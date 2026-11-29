@@ -380,6 +380,7 @@
   "macro_week:2026-11-08",
   "macro_week:2026-11-15",
   "macro_week:2026-11-22",
+  "macro_week:2026-11-29",
   "nebius:2026-10-19",
   "nebius:2026-10-20",
   "nebius:2026-10-21",
@@ -421,6 +422,7 @@
   "nebius:2026-11-26",
   "nebius:2026-11-27",
   "nebius:2026-11-28",
+  "nebius:2026-11-29",
   "or:2026-10-06",
   "or:2026-10-07",
   "or:2026-10-08",
@@ -2299,12 +2301,6 @@
   "weekly:2026-11-16"
  ],
  "msg": {
-  "trk:blog-techcrunch:b0e30aed18f6": [
-   1652
-  ],
-  "trk:blog-techcrunch:3c71cd386487": [
-   1653
-  ],
   "trk:blog-techcrunch:29bc1ccebd48": [
    1654
   ],
@@ -3878,8 +3874,14 @@
   ],
   "gpu:2026-11-27": [
    727
+  ],
+  "nebius:2026-11-29": [
+   728
+  ],
+  "macro_week:2026-11-29": [
+   729
   ]
  },
  "topics": {},
- "topic_fail_at": 1795901345.202599
+ "topic_fail_at": 1795910633.8784
 }
