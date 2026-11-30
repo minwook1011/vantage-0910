@@ -1,6 +1,25 @@
 {
- "updated": "2026-11-30 12:34 KST",
+ "updated": "2026-11-30 13:43 KST",
  "episodes": [
+  {
+   "id": "2026-11-30-dumbmoney-Ab5vzblw39g",
+   "show": "dumbmoney",
+   "show_name": "Dumb Money Live",
+   "title": "The Market Hates Uncertainty 📉📈",
+   "date": "2026-11-30",
+   "published": "2026-11-30 12:30 KST",
+   "link": "https://www.youtube.com/shorts/Ab5vzblw39g",
+   "youtube": "https://www.youtube.com/shorts/Ab5vzblw39g",
+   "audio": null,
+   "duration": "",
+   "desc": "👍 LIKE what we're doing? Smash the thumbs up! 🔔 SUBSCRIBE with \"all\" notifications to know when we're on ✅ CONNECT on IG, FB & Twitter @DumbMoneyTV 💬 JOIN our Discord https://DumbMoney.tv/discord 🐦 TWEET @ChrisCamillo @DaveHanson and @Jordan_Mclain 🎧 LISTEN to our podcast https://DumbMoney.tv/podcast 👕 BUY stuff with our logo https://DumbMoney.tv/merch — Our videos contain personal views and opinions and are intended strictly for information, education & entertainment purposes. We do not provide investment advice or investment strategy. #nvidia #jensenhuang #ai #artificialintelligence #investi…",
+   "status": "skip",
+   "found": "2026-11-30 13:25 KST",
+   "image": "https://i2.ytimg.com/vi/Ab5vzblw39g/hqdefault.jpg",
+   "show_image": null,
+   "reason": "쇼츠",
+   "title_ko": "[쇼츠] 시장은 불확실성을 싫어한다"
+  },
   {
    "id": "2026-11-30-sixsigma-AIhJe6Vel6A",
    "show": "sixsigma",
@@ -876,13 +895,20 @@
    "audio": null,
    "duration": "",
    "desc": "앤트로픽 상장 서류의 순손실 1,040억 달러는 대부분 기업가치가 오르면서 생긴 평가손이고, 고객 서비스에 쓴 1달러는 매출 약 6.9달러를 벌었습니다. 크리슈나 라오 CFO가 밝힌 컴퓨트 75%의 쓰임, 연구개발비 192억 달러를 다 비용으로 넣고도 남은 조정 영업이익 41억 달러, 로드쇼에서 밝힌 장기 목표(조정 영업이익률 35% 이상), 아모데이 CEO가 1년 전 설명한 \"모델 하나는 흑자\" 구조까지 상장 서류 원문과 원음으로 짚었습니다. [원본] 1. 블룸버그 텔레비전 · Anthropic CFO on 'Democratizing Access' to Company Stock (2026.11.19) https://www.youtube.com/watch?v=oaPu57EKffo 2. 스트라이프 · A Cheeky Pint with Anthropic CEO Dario Amodei (2025.08.06) https://www.youtube.com/watch?v=GcqQ1ebBqkc 3. 앤트로픽 · IPO 로드쇼 영상 (2026.11.10, 앤트로픽 공식 IPO 사이트) 4. 블룸버그 · 나스닥 타종 현장 (2026.11.19) https://www.youtu…",
-   "status": "new",
+   "status": "done",
    "found": "2026-11-23 22:42 KST",
    "image": "https://i1.ytimg.com/vi/8f-mznHBHnU/hqdefault.jpg",
    "show_image": null,
    "lang": "ko",
    "title_ko": "AI 회사는 정말 돈을 못 벌까? 앤트로픽 재무제표에 숨은 진짜 수익성",
-   "desc_ko": "앤트로픽 상장 서류의 1,040억 달러 순손실 대부분이 평가손이라는 점, 컴퓨트 비용 구성, 연구개발비를 모두 비용 처리하고도 남은 조정 영업이익, 장기 이익률 목표를 상장 서류와 경영진 발언으로 짚는다."
+   "desc_ko": "앤트로픽 상장 서류의 1,040억 달러 순손실 대부분이 평가손이라는 점, 컴퓨트 비용 구성, 연구개발비를 모두 비용 처리하고도 남은 조정 영업이익, 장기 이익률 목표를 상장 서류와 경영진 발언으로 짚는다.",
+   "summary": {
+    "title_ko": "AI 회사는 정말 돈을 못 벌까? 앤트로픽 재무제표에 숨은 진짜 수익성",
+    "headline": "앤트로픽은 못 버는 게 아니라 안 번다 — 컴퓨트 4분의 3을 다음 모델에 넣은 결과",
+    "image": "https://i.ytimg.com/vi/8f-mznHBHnU/hqdefault.jpg",
+    "guest": "크리슈나 라오(Krishna Rao)·다리오 아모데이(Dario Amodei) — 앤트로픽 CFO·CEO — 상장 첫날 인터뷰와 2025년 대담 원음을 식스시그마 채널이 상장 서류 숫자와 엮어 해설",
+    "company": "앤트로픽(Anthropic, ANT) (AI 모델 · 생성형 AI 연구소 · AI 컴퓨트 수요)"
+   }
   },
   {
    "id": "2026-11-23-riskrev-the-fed-can-t-save-the-market-from-a-crash-with",
@@ -970,13 +996,20 @@
    "audio": null,
    "duration": "",
    "desc": "증류가 막히자 중국 AI가 추락했습니다. 8월만 해도 세계 상위 10개 AI 모델 가운데 4개가 중국 모델이었는데, 11월 20일에는 하나도 없습니다. 미국 AI의 답과 풀이 과정을 받아 와 배우던 길이 막힌 뒤, 평가 회사가 처음 보는 문제로 점수를 매기자 미국 상위 모델은 그대로였고 중국 모델 점수는 크게 빠졌습니다. 증류가 막힌 뒤 처음 나온 큐원4 맥스도 미국 1위와 22점 차였습니다. 앤트로픽·오픈AI의 증류 차단, 아티피셜 애널리시스 지수 v5의 비공개 문제와 같은 모델 재측정, 상위 10위 순위를 원자료로 짚고, 2027년에 제2의 딥시크 쇼크는 오지 않는다고 판단했습니다. [원본] 1. 네이선 램버트 강의 · Open Language Models: Overview, Open Source History, Distillation, Risks, & Chinese Labs (2026.10.26) https://www.youtube.com/watch?v=79Pnm5hANsA 2. 블룸버그 오드랏츠 · How an American AI Company Uses Chinese Open-Weight Models, 다니엘 사에디 (2026.11.20) https…",
-   "status": "new",
+   "status": "done",
    "found": "2026-11-23 22:42 KST",
    "image": "https://i2.ytimg.com/vi/E_ExmbwO1io/hqdefault.jpg",
    "show_image": null,
    "lang": "ko",
    "title_ko": "상위 10위 4개에서 0개로, 증류가 막힌 뒤 중국 AI에 생긴 일",
-   "desc_ko": "8월 세계 상위 10개 AI 모델 중 4개였던 중국 모델이 11월에는 하나도 남지 않았다. 앤트로픽·오픈AI의 증류 차단과 처음 보는 문제로 다시 매긴 평가 점수를 근거로, 2027년에 제2의 딥시크 충격은 오지 않는다고 보는 논리를 정리한다."
+   "desc_ko": "8월 세계 상위 10개 AI 모델 중 4개였던 중국 모델이 11월에는 하나도 남지 않았다. 앤트로픽·오픈AI의 증류 차단과 처음 보는 문제로 다시 매긴 평가 점수를 근거로, 2027년에 제2의 딥시크 충격은 오지 않는다고 보는 논리를 정리한다.",
+   "summary": {
+    "title_ko": "상위 10위 4개에서 0개로, 증류가 막힌 뒤 중국 AI에 생긴 일",
+    "headline": "증류가 막히고 시험 문제를 숨기자 중국 AI 점수가 급락 — 상위 10위 4개→0개",
+    "image": "https://i.ytimg.com/vi/E_ExmbwO1io/hqdefault.jpg",
+    "guest": "식스시그마(Six Sigma) — 한국어 유튜브 채널 — 네이선 램버트·딘 볼·조던 나노스 등의 발언과 평가 지수를 엮어 해설",
+    "company": "앤트로픽·오픈AI / 알리바바·딥시크·문샷 (AI 파운데이션 모델 · 증류·모델 보안 · 벤치마크)"
+   }
   },
   {
    "id": "2026-11-22-understanding-btuym36c2QM",
@@ -1029,13 +1062,20 @@
    "audio": null,
    "duration": "",
    "desc": "AI 회사는 메모리를 더 넣을수록 같은 GPU로 더 많은 답을 팔아 돈을 더 법니다. 마이크론 CEO 산제이 메로트라가 11월 18일 TomorrowX 서밋에서 한 말을 출발점으로, AI 메모리를 칩에서 가까운 순서(G0 S램부터 G4 스토리지 서버, 새로 생긴 G0.5·G1.5·G2.5까지)로 내려가며 층마다 메모리를 더 넣으면 AI 회사가 무엇을 더 버는지, 그 돈이 어느 회사로 가는지 짚었습니다. 값이 올라도 AI 회사는 HBM을 더 붙이고, 그 HBM이 D램 웨이퍼를 먼저 가져가 서버 D램까지 모자랍니다. D램 값 전망은 하우스마다 갈리지만, 마이크론은 2027·2028년 공급이 올해보다 더 빠듯하다고 했고, 삼성전자와 SK하이닉스는 2029년 물량까지 계약을 마쳤으며, 애플마저 4~5년짜리 장기 계약에 나섰습니다. 낸드 현물 값이 빠지는 와중에도 서버 SSD 값은 내년까지 오른다는 전망이 많습니다. 새 공장이 도는 2028년 전까지 D램 값은 떨어지지 않습니다. [목차] 0:00 인트로 0:57 1장 AI가 한 단어를 쓸 때 메모리에 생기는 일 3:20 2장 메모리는 왜 여러 층으로 나뉘나 5:07 3장 G0 S램: 칩 안의 메모리 10:31 4장 …",
-   "status": "new",
+   "status": "done",
    "found": "2026-11-22 21:01 KST",
    "image": "https://i2.ytimg.com/vi/Ihb7cu998Fk/hqdefault.jpg",
    "show_image": null,
    "lang": "ko",
    "title_ko": "메모리 고점론이 놓치는 것, 메모리를 더 넣을수록 AI 회사가 더 버는 이유",
-   "desc_ko": "마이크론 CEO의 TomorrowX 발언을 출발점으로 AI 메모리 계층(S램부터 스토리지까지)을 내려가며, 층마다 메모리를 늘리면 AI 회사 매출이 왜 느는지, 그 돈이 어느 회사로 가는지 짚는다. 장기계약 동향과 2028년 이전 D램 가격 전망도 다룬다."
+   "desc_ko": "마이크론 CEO의 TomorrowX 발언을 출발점으로 AI 메모리 계층(S램부터 스토리지까지)을 내려가며, 층마다 메모리를 늘리면 AI 회사 매출이 왜 느는지, 그 돈이 어느 회사로 가는지 짚는다. 장기계약 동향과 2028년 이전 D램 가격 전망도 다룬다.",
+   "summary": {
+    "title_ko": "메모리 고점론이 놓치는 것, 메모리를 더 넣을수록 AI 회사가 더 버는 이유",
+    "headline": "메모리를 더 넣을수록 GPU 매출이 는다 — HBM이 웨이퍼를 먼저 가져가 2028년 전 D램 값은 안 떨어진다는 주장",
+    "image": "https://i.ytimg.com/vi/Ihb7cu998Fk/hqdefault.jpg",
+    "guest": "식스시그마(Six Sigma) — 한국어 유튜브 채널 — 마이크론 CEO 발언과 업계 발표 원음으로 AI 메모리 계층을 해설",
+    "company": "마이크론·SK하이닉스·삼성전자 / 엔비디아·샌디스크·키옥시아·시게이트 (AI 메모리 · HBM·서버 D램·서버 SSD·스토리지)"
+   }
   },
   {
    "id": "2026-11-22-sixsigma-nKKkrnyvrt8",
@@ -1087,13 +1127,20 @@
    "audio": null,
    "duration": "",
    "desc": "텍사스가 11월 16일 데이터센터 허가를 다시 열었고 첫 허가는 스페이스X 발전소가 받았습니다. 같은 달 공화당과 민주당 의원들은 데이터센터가 안 내던 판매세를 내게 하는 법안을 함께 냈습니다. 1월 19일 새 주지사 취임 전에 주 정부 허가를 다 받은 사업과 아직 남은 사업, 판매세 면제를 계속 받을 수 있는지가 텍사스 데이터센터의 처지를 가릅니다. 애벗 주지사의 중단부터 선거, 판매세 면제 폐지 법안, 스페이스X 허가, 남은 일정까지 당사자의 원래 발언과 원문 자료로 짚었습니다. [원본] 1. CNN The Lead (2026.11.05) Gina Hinojosa 인터뷰 https://www.youtube.com/watch?v=tiplUw9DcIU 2. CBS TEXAS (2026.08.23) Greg Abbott 인터뷰 https://www.youtube.com/watch?v=fWuvSk5rjzU 3. FOX 4 Dallas-Fort Worth (2026.08.08, Punchbowl News 트럼프 인터뷰 인용) https://www.youtube.com/watch?v=iIcVuXrmyw0 4. CBS News The Takeout (2026.09.0…",
-   "status": "new",
+   "status": "done",
    "found": "2026-11-22 21:01 KST",
    "image": "https://i4.ytimg.com/vi/Oae5m8zKh-Q/hqdefault.jpg",
    "show_image": null,
    "lang": "ko",
    "title_ko": "새 주지사 취임 두 달 전, 텍사스가 데이터센터 허가를 다시 열었다",
-   "desc_ko": "텍사스가 11월 16일 데이터센터 허가를 재개하고 첫 허가가 스페이스X 발전소에 나간 과정을 정리한다. 판매세 면제 폐지 법안, 1월 새 주지사 취임 전후로 갈리는 사업 처지, 남은 일정을 짚는다."
+   "desc_ko": "텍사스가 11월 16일 데이터센터 허가를 재개하고 첫 허가가 스페이스X 발전소에 나간 과정을 정리한다. 판매세 면제 폐지 법안, 1월 새 주지사 취임 전후로 갈리는 사업 처지, 남은 일정을 짚는다.",
+   "summary": {
+    "title_ko": "새 주지사 취임 두 달 전, 텍사스가 데이터센터 허가를 다시 열었다",
+    "headline": "텍사스 데이터센터, 1월 19일 전 허가 완료 여부와 판매세 면제가 운명을 가른다 — 첫 재개 허가는 스페이스X",
+    "image": "https://i.ytimg.com/vi/Oae5m8zKh-Q/hqdefault.jpg",
+    "guest": "식스시그마(Six Sigma) — 한국어 해설 채널 — 지나 히노호사(Gina Hinojosa)·그레그 애벗(Greg Abbott)·일론 머스크(Elon Musk) 원음과 원문 자료로 텍사스 데이터센터 허가·세금 문제를 정리",
+    "company": "텍사스 데이터센터 / 스페이스X·앤트로픽·QTS (AI 데이터센터 · 전력·가스 발전 · 주 정부 세제·인허가)"
+   }
   },
   {
    "id": "2026-11-22-dumbmoney-pzN4xXH_Y10",
@@ -1200,13 +1247,20 @@
    "audio": null,
    "duration": "",
    "desc": "메모리 가격이 꺾이면 고객이 장기계약을 깨지 않을까. 11월 18일 TomorrowX 서밋에서 아트레이디스의 개빈 베이커가 바로 그 가정(2029년 AI 반도체 수요 10~15% 감소)을 던졌고, 마이크론 CEO 산제이 메로트라는 고객이 원한 물량조차 다 못 줄 만큼 메모리가 모자라고 메모리를 더 넣을수록 고객 데이터센터의 투자수익률이 오른다며 \"고객이 빠져나갈 수 있다고 보지 않는다\"고 답했습니다. 예전 1년짜리 계약과 지금 5년짜리 계약(26건, 320억 달러)의 차이, 고객 칩 위에 쌓는 적층 D램, 12월 9일 주주환원 제한 종료까지 짚었습니다. [원본] 1. iConnections 공식 생중계 「TomorrowX Summit 2026 - Day 2」 (2026.11.18) https://www.youtube.com/watch?v=kp_IVfttnqk (마이크론 세션 1:45:00~2:14:40, 마이크론 IR 행사 페이지가 공식 웹캐스트로 안내한 채널) [자료] - 마이크론 주가: 야후 파이낸스 MU 일봉(2026.05.01~2026.11.18). 6/25 장중 고가 1,255.00달러, 10/19 종가 904.90달러, 11/18 종가 705.27…",
-   "status": "new",
+   "status": "done",
    "found": "2026-11-21 20:49 KST",
    "image": "https://i4.ytimg.com/vi/kSjNYBUDYDo/hqdefault.jpg",
    "show_image": null,
    "lang": "ko",
    "title_ko": "2029년에 고객이 메모리 장기계약을 깨자고 하면? 마이크론 CEO의 답 | TomorrowX",
-   "desc_ko": "TomorrowX 서밋에서 개빈 베이커가 2029년 AI 반도체 수요 감소 가정을 던지자 마이크론 CEO 산제이 메로트라가 답한 내용을 정리한다. 예전 1년 계약과 지금 5년 계약의 차이, 고객 칩 위에 쌓는 적층 D램, 주주환원 제한 종료 일정을 다룬다."
+   "desc_ko": "TomorrowX 서밋에서 개빈 베이커가 2029년 AI 반도체 수요 감소 가정을 던지자 마이크론 CEO 산제이 메로트라가 답한 내용을 정리한다. 예전 1년 계약과 지금 5년 계약의 차이, 고객 칩 위에 쌓는 적층 D램, 주주환원 제한 종료 일정을 다룬다.",
+   "summary": {
+    "title_ko": "2029년에 고객이 메모리 장기계약을 깨자고 하면? 마이크론 CEO의 답 | TomorrowX",
+    "headline": "고객이 계약을 깨자고 하면? 마이크론 CEO \"빠져나갈 수 없다\" — 근거는 공급 부족과 고객 ROI",
+    "image": "https://i.ytimg.com/vi/kSjNYBUDYDo/hqdefault.jpg",
+    "guest": "산제이 메로트라(Sanjay Mehrotra) — 마이크론 회장 겸 CEO — 11월 18일 TomorrowX 서밋에서 개빈 베이커와 나눈 대담을 식스시그마 채널이 해설",
+    "company": "마이크론 테크놀로지(Micron Technology) (메모리 반도체 · HBM · AI 데이터센터)"
+   }
   },
   {
    "id": "2026-11-21-oddlots-how-ai-is-forcing-china-to-reshape-industrial-po",
@@ -1277,13 +1331,20 @@
    "audio": null,
    "duration": "",
    "desc": "조지 소로스는 열네 살에 겪은 전쟁에서 \"예상하지 못한 일을 예상하라\"를 배웠고, 사람들이 믿는 것과 현실 사이의 차이에 돈을 거는 방식으로 50년을 투자했습니다. 1992년 파운드 거래로 '영국을 무너뜨린 남자'가 됐지만, 1987년과 1998년에는 그 차이가 자기 판단 안에 있었습니다. 소로스 본인과 스탠리 드러켄밀러의 육성으로, 그의 투자관이 칼 포퍼와 기업 인수 붐, 플라자 합의, 파운드, 루블, 2008년 금융위기를 거치며 어떻게 생기고 바뀌었는지 따라갔습니다. 마지막 장에서는 그 질문을 2026년 미·일 공동 외환 개입과 미 국채 되사기에 적용합니다. [목차] 0:00 조지 소로스는 정말 영국을 무너뜨렸나 1:20 가짜 이름으로 산 열네 살 3:28 철학을 돈 버는 법으로 6:39 정부들이 달러를 끌어내린 날 8:55 도쿄가 아니라 뉴욕이었다 10:14 영국이 지키지 못한 약속 13:52 그도 틀렸다: 엔과 루블 17:16 펀드를 줄이고 물러나다 19:16 틀릴 수 있다는 것 21:34 지금: 약속을 지키는 데 드는 돈 22:48 마무리 [원본] 1. 1994.02.16 · Charlie Rose, George Soros 인터뷰 · https://…",
-   "status": "new",
+   "status": "done",
    "found": "2026-11-21 20:49 KST",
    "image": "https://i3.ytimg.com/vi/vzw0FGSOctw/hqdefault.jpg",
    "show_image": null,
    "lang": "ko",
    "title_ko": "조지 소로스는 정말 영국을 무너뜨렸나 | 본인이 말한 100억 달러 베팅과 실패들",
-   "desc_ko": "조지 소로스의 투자관이 칼 포퍼 철학, 플라자 합의, 1992년 파운드 거래, 엔·루블 실패, 2008년 금융위기를 거치며 어떻게 만들어지고 바뀌었는지 본인과 드러켄밀러의 발언으로 따라간다. 마지막에 2026년 미·일 외환 개입에 그 질문을 적용한다."
+   "desc_ko": "조지 소로스의 투자관이 칼 포퍼 철학, 플라자 합의, 1992년 파운드 거래, 엔·루블 실패, 2008년 금융위기를 거치며 어떻게 만들어지고 바뀌었는지 본인과 드러켄밀러의 발언으로 따라간다. 마지막에 2026년 미·일 외환 개입에 그 질문을 적용한다.",
+   "summary": {
+    "title_ko": "조지 소로스는 정말 영국을 무너뜨렸나 | 본인이 말한 100억 달러 베팅과 실패들",
+    "headline": "소로스의 1992년 승리와 1998년 패배는 같은 질문이었다 — 약속을 지키는 비용을 누가 낼 수 있나",
+    "image": "https://i.ytimg.com/vi/vzw0FGSOctw/hqdefault.jpg",
+    "guest": "조지 소로스(George Soros) — 소로스 펀드 매니지먼트 창업자 — 본인·드러켄밀러 인터뷰 원음을 식스시그마 채널이 해설",
+    "company": "퀀텀 펀드 / 소로스 펀드 매니지먼트 (거시 투자 · 외환 · 국채 금리)"
+   }
   },
   {
    "id": "2026-11-21-sixsigma-0A2z7Jg9tFc",
@@ -2286,12 +2347,19 @@
    "audio": "https://traffic.megaphone.fm/RRM2230417463.mp3",
    "duration": "36:16",
    "desc": "Guy Adami and Dan Nathan focus on Nvidia ahead of Tuesday earnings, noting heavy implied volatility, extreme growth expectations, and the market’s reliance on technical support as valuation has taken a back seat. They discuss reported leadership upheaval and a Wall Street Journal story suggesting internal concern about demand, circular financing, and “Neocloud” buyers that exist primarily to purchase Nvidia GPUs, warning these firms could be first to fail if funding and utilization weaken. They connect the AI unwind to broader semiconductor weakness, Bitcoin’s drop below $70,000, rising rates,…",
-   "status": "new",
+   "status": "done",
    "found": "2026-11-16 21:06 KST",
    "image": "https://megaphone.imgix.net/podcasts/ca19feda-9d80-11eb-b14a-370397312000/image/d97c0647b679fdf2b4fe26069b6b2fc1.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "show_image": "https://megaphone.imgix.net/podcasts/ca19feda-9d80-11eb-b14a-370397312000/image/d97c0647b679fdf2b4fe26069b6b2fc1.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "title_ko": "새로운 주인공의 등장: 엔비디아, 앤트로픽, 그리고 AI 되감기",
-   "desc_ko": "Guy Adami와 Dan Nathan이 화요일 실적을 앞둔 엔비디아를 본다. 높은 내재변동성과 과도한 성장 기대, 밸류에이션 대신 기술적 지지선에 기대는 시장을 지적한다. 경영진 격변 보도, 수요에 대한 내부 우려를 전한 WSJ 기사, 순환 투자 문제와 앤트로픽 상장을 함께 다룬다."
+   "desc_ko": "Guy Adami와 Dan Nathan이 화요일 실적을 앞둔 엔비디아를 본다. 높은 내재변동성과 과도한 성장 기대, 밸류에이션 대신 기술적 지지선에 기대는 시장을 지적한다. 경영진 격변 보도, 수요에 대한 내부 우려를 전한 WSJ 기사, 순환 투자 문제와 앤트로픽 상장을 함께 다룬다.",
+   "summary": {
+    "title_ko": "새로운 주인공의 등장: 엔비디아, 앤트로픽, 그리고 AI 되감기",
+    "headline": "진행자들은 엔비디아가 가이던스를 거둘 것이라 봤지만, 실제로는 4분기 1,300억 달러를 제시했다 — 핵심은 네오클라우드를 받치는 구조",
+    "image": null,
+    "guest": "댄 네이선(Dan Nathan)·가이 아다미(Guy Adami) — RiskReversal Media 진행자 둘이 진행하는 편(게스트 없음)",
+    "company": "NVIDIA · Anthropic · CoreWeave · Palo Alto Networks (AI 반도체 · 네오클라우드 · AI 모델 · 보안)"
+   }
   },
   {
    "id": "2026-11-16-ca-single-manager-hedge-funds-pod-shops-and-the-age",
@@ -2322,12 +2390,19 @@
    "audio": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/4bf9cb81-2185-4513-8d9c-b5010173862f/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
    "duration": "46:18",
    "desc": "Tian Yang, CIO and manager of the VPX fund at Variant Perception, recently published a report called The Sovereign Impossible Trinity that is especially salient right now. Yang's thesis is that the US-China rivalry is exposing three main policy trade-offs: The necessity of sovereignty (which both of the great powers insist on) means that neither state can assure they can maintain the trio of guns (or the AI 'arms race'), butter (social spending), and sound money because of physical constraints, political conditions, and inflation. Given that the US-China AI arms race forms the backdrop of the …",
-   "status": "new",
+   "status": "done",
    "found": "2026-11-16 21:06 KST",
    "image": "https://omny.fm/shows/odd-lots/the-impossible-trilemma-that-hangs-over-the-nvidia-crisis/image.jpg?t=1681324767&size=wideShare",
    "show_image": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/982f5071-765c-403d-969d-ae27003a8d83/image.jpg?t=1681322812&size=Large",
    "title_ko": "엔비디아 위기 위에 드리운 '불가능한 삼각형' — Tian Yang",
-   "desc_ko": "Variant Perception CIO Tian Yang이 보고서 '주권의 불가능한 삼위일체'를 설명한다. 미·중 경쟁이 세 가지 정책 상충을 드러낸다는 주장으로, 두 나라 모두 주권을 고집하는 한 어느 쪽도 원하는 것을 다 가질 수 없다고 본다. 이 틀로 엔비디아 사태와 반도체 수출 통제, 시장 영향을 읽는다."
+   "desc_ko": "Variant Perception CIO Tian Yang이 보고서 '주권의 불가능한 삼위일체'를 설명한다. 미·중 경쟁이 세 가지 정책 상충을 드러낸다는 주장으로, 두 나라 모두 주권을 고집하는 한 어느 쪽도 원하는 것을 다 가질 수 없다고 본다. 이 틀로 엔비디아 사태와 반도체 수출 통제, 시장 영향을 읽는다.",
+   "summary": {
+    "title_ko": "엔비디아 위기 위에 드리운 '불가능한 삼각형' — Tian Yang",
+    "headline": "총과 버터는 못 줄인다 — 그러면 무너지는 건 건전한 화폐라는 1960년대식 경고",
+    "image": "https://i.ytimg.com/vi/k-mWEYffNT8/hqdefault.jpg",
+    "guest": "티안 양(Tian Yang) — Variant Perception CIO·VPX 펀드 운용 — 보고서 '주권의 불가능한 삼위일체' 저자",
+    "company": "Variant Perception · Nvidia(NVDA) (매크로 · 지정학 · AI 반도체)"
+   }
   },
   {
    "id": "2026-11-16-ca-replay-paul-enright-inside-long-short-equity-inv",
@@ -2358,13 +2433,20 @@
    "audio": null,
    "duration": "",
    "desc": "💡내용 요약 인공지능 확산을 가로막는 요인 가운데 이번 영상은 노동의 경직성을 먼저 다룬다. 전기차와 자율주행이 보급되면 자동차는 차별화 요소가 줄어 가전제품에 가까워지고, 중국 업체의 진입도 쉬워진다는 진단이다. 유럽 자동차 업체의 주가가 낮은 이유로는 고용 안정을 지켜야 해서 사업 구조를 바꾸지 못하는 점이 꼽힌다. 현대차 노조가 올해 휴머노이드 로봇의 공장 투입에 반대한 뒤 주가 흐름이 꺾였다는 해석도 제시된다. 두 번째 쟁점은 반도체 공급이다. 2030년경 메모리 수요가 약 5배로 늘 것으로 보지만, 삼성전자와 SK하이닉스는 설비 증설에 보수적이고 마이크론(Micron)이 가장 적극적이라는 비교가 나온다. 반면 수율이 40% 안팎에서 85%로 오르고 적층 단수가 8~12단에서 24~32단으로 늘면 실질 공급 능력은 약 9배까지 커질 수 있다고 설명한다. 공급이 예상보다 늘면 가격이 내려가고, 이익이 늘어도 기업가치 평가는 낮아질 수 있다는 점이 논점으로 제시된다. 마지막으로 유럽의 고령화와 인력 부족, 부의 불균형이 오히려 인공지능 도입의 필요성을 보여준다는 시각이 소개된다. 과거 정보기술 붐처럼 수요는 충분하지만 전력망과 규제 같은 기반이 따라오지 …",
-   "status": "new",
+   "status": "done",
    "found": "2026-11-16 21:06 KST",
    "image": "https://i3.ytimg.com/vi/rV0JuzjTdkg/hqdefault.jpg",
    "show_image": null,
    "lang": "ko",
    "title_ko": "김학주 2부 — 2배 증설 나선 마이크론과 메모리 단가 하락 경고, 로봇을 막은 현대차 주가가 꺾인 이유",
-   "desc_ko": "김학주 교수가 AI 확산을 막는 요인으로 노동 경직성과 반도체 공급을 짚는다. 전기차·자율주행이 보급되면 차는 가전처럼 차별화가 줄고, 현대차 노조의 휴머노이드 투입 반대 뒤 주가가 꺾였다고 해석한다. 2030년 메모리 수요 약 5배 전망 속에 삼성·SK하이닉스는 보수적이고 마이크론이 가장 공격적으로 증설한다는 비교와 단가 하락 경고를 다룬다."
+   "desc_ko": "김학주 교수가 AI 확산을 막는 요인으로 노동 경직성과 반도체 공급을 짚는다. 전기차·자율주행이 보급되면 차는 가전처럼 차별화가 줄고, 현대차 노조의 휴머노이드 투입 반대 뒤 주가가 꺾였다고 해석한다. 2030년 메모리 수요 약 5배 전망 속에 삼성·SK하이닉스는 보수적이고 마이크론이 가장 공격적으로 증설한다는 비교와 단가 하락 경고를 다룬다.",
+   "summary": {
+    "title_ko": "김학주 2부 — 2배 증설 나선 마이크론과 메모리 단가 하락 경고, 로봇을 막은 현대차 주가가 꺾인 이유",
+    "headline": "메모리 팹은 1.5배지만 실제 공급은 9배 — 김학주 교수, 단가 하락과 밸류에이션 하향을 경고하고 로봇 막힌 현대차를 짚다",
+    "image": "https://i.ytimg.com/vi/rV0JuzjTdkg/hqdefault.jpg",
+    "guest": "김학주 — 한동대 교수·전 삼성증권 리서치센터장 — 노동 경직성과 메모리 공급 과잉 위험을 설명",
+    "company": "현대차(005380) · Micron(MU) · 삼성전자(005930) · SK하이닉스(000660) · Volkswagen(VOW3) · BMW(BMW) · Mercedes-Benz(MBG) (자동차 · 휴머노이드 로봇 · 메모리 반도체)"
+   }
   },
   {
    "id": "2026-11-16-sixsigma-yaFYpyCpzpw",
