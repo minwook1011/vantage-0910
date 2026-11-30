@@ -1,0 +1,229 @@
+{
+  "id": "2026-11-23-riskrev-the-fed-can-t-save-the-market-from-a-crash-with",
+  "title_ko": "Peter Boockvar·Peter Tuchman — 연준은 시장 폭락을 막아 주지 못한다",
+  "guest": {
+    "name": "피터 북바(Peter Boockvar) · 피터 터크먼(Peter Tuchman)",
+    "role": "OnePoint BFG Wealth Partners CIO · 뉴욕증권거래소 객장 브로커(TradeMas)"
+  },
+  "guest_profile": [
+    {
+      "name": "피터 북바(Peter Boockvar)",
+      "title": "OnePoint BFG Wealth Partners 최고투자책임자(CIO)",
+      "what": "자산관리 회사 OnePoint BFG Wealth Partners의 CIO로 운용 전략을 맡는다. 매일 거시경제·시장 분석 뉴스레터 The Boock Report를 Substack에 쓰며, 원자재·채권·통화·주식을 함께 다룬다. 회사 운용 규모는 확인 못 함.",
+      "career": "George Washington University에서 금융을 전공했다. Miller Tabak & Company 파트너로 주식 전략가 겸 포트폴리오 매니저, Omega Advisors 매크로 애널리스트 겸 포트폴리오 매니저를 지냈다. 이어 전 연준 이사 Larry Lindsey가 세운 Lindsey Group에서 수석 시장 애널리스트로 일했다. 2018년 1월 Bleakley Advisory Group CIO로 합류했고 지금은 OnePoint BFG Wealth Partners CIO로 소개된다.",
+      "track": "공개된 운용 수익률 없음. 2018년 합류 당시 회사 발표에서 25년 경력의 업계 베테랑으로 소개됐고, CNBC에 자주 나오는 고정 출연자다.",
+      "why": "연준·채권·원자재를 한 그림으로 엮어 보는 매크로 분석가다. AI 설비투자 둔화가 금리와 금·달러로 번지는 경로를 설명하는 이번 주제와 맞는다."
+    },
+    {
+      "name": "피터 터크먼(Peter Tuchman)",
+      "title": "TradeMas 뉴욕증권거래소 객장 브로커",
+      "what": "뉴욕증권거래소(NYSE) 객장에서 일하는 브로커다. FINRA 기록상 2022년 2월부터 TradeMas 소속이다. 'Einstein of Wall Street'라는 별명으로 소셜미디어 활동을 하며 2026년 9월 Forbes와 콘텐츠 제휴를 맺었다.",
+      "career": "1957년생. 1985년 객장 텔레타이피스트로 시작해 지금까지 객장에서 일해 왔다. 대본에 따르면 Cowen의 여름 일자리로 들어와 약 3년 반 만에 거래소 회원권을 얻었다. 2011~2022년에는 Quattro M Securities에서 객장 브로커로 일했다. 2020년 3월 코로나에 걸린 사실도 알려졌다.",
+      "track": "공개된 매매 수익률 없음. 언론에서 '월가에서 사진이 가장 많이 찍힌 트레이더'로 불린다. 대본에서 말한 NYSE 청동상과 수상 이력은 외부에서 확인 못 함.",
+      "why": "40년 넘게 객장에서 시장 심리를 지켜본 사람이다. 새 세대 개인투자자가 만든 변동성을 현장 관점에서 설명한다."
+    }
+  ],
+  "company": {
+    "name": "Nvidia(NVDA) · Microsoft(MSFT) · Alphabet(GOOGL) · Amazon(AMZN) · Meta(META) · Oracle(ORCL) · NextDC(ASX: NXT) · Cameco(CCJ) · AirTrunk(비상장)",
+    "sector": "AI 데이터센터 설비투자 · 연준·금리 · 원자재·금 · 비트코인 · 거래소 객장",
+    "what": "AI 설비투자 증가율 정점과 매파 연준이 시장에 주는 충격, 장기금리·금·비트코인 전망, 그리고 NYSE 객장에서 본 새 세대 투자자"
+  },
+  "topic": "AI 트레이드 붕괴와 매파 연준 — 금리 인하가 시장을 구하지 못하는 이유, 그리고 41년차 객장 브로커가 본 변동성",
+  "headline": "Boockvar: 설비투자 증가율이 반토막 나는데 연준은 매파 — 인하가 와도 AI 기술주는 제 갈 길을 간다",
+  "tldr": [
+    "Boockvar: 하이퍼스케일러 설비투자 증가율 2026년 약 100%→2027년 약 50%, 2027년이 금액 기준 정점",
+    "Boockvar: 침체 시 재정적자가 GDP 12%로 커져 장기금리는 오히려 오를 수 있다",
+    "Boockvar: 연준 인하는 닷컴·2008년 폭락을 못 막았다 — 인하 기대로 주식을 판단하지 말 것",
+    "Boockvar: 금은 항복 바닥 근처, 비트코인은 레버리지 나스닥처럼 움직인다",
+    "Tuchman: 큰 변동성은 약세장을 모르는 새 세대 투자자 탓, 경고 신호는 아니다",
+    "외부 확인: AirTrunk 상장은 연기, NextDC 하루 41.7% 급락, 연준 9월 인상 후 10월 동결"
+  ],
+  "summary_md": "### 1. 두 명의 Peter, 그리고 무너진 AI 트레이드\n- Guy Adami가 진행한 이번 편은 'Peter 특집'이다. 앞부분은 OnePoint BFG Wealth Partners의 CIO Peter Boockvar, 뒷부분은 뉴욕증권거래소(NYSE) 객장의 Peter Tuchman이 나왔다.\n- Adami는 최근 몇 주를 **AI 트레이드의 붕괴**로 규정했다. 회복 여부와 시점은 모르지만 가장 강한 낙관론자도 피해를 인정해야 할 수준이라는 진단이다. Boockvar도 동의하며, 한 달 사이 악재가 하나씩 겹쳐 왔다고 정리했다.\n\n### 2. 악재가 쌓인 순서\n- 첫 신호는 해외 데이터센터였다. Boockvar는 AirTrunk 같은 회사의 상장 계획이 무산됐고, NextDC가 지역 사회 반대로 전력을 확보하지 못했다고 짚었다.\n- 데이터센터에 물건을 파는 공급업체 주가는 6~7월에 이미 고점을 찍었다고 봤다. 이익 증가율과 이익률 모두 지금이 최고라는 판단이 반영됐고, 시장은 2027년을 **설비투자 정점**으로 가격에 넣고 있다는 해석이다.\n- 그다음이 Jensen Huang 관련 사건이었다. 다만 그는 엔비디아 주가가 그 일 때문만은 아니라고 강조했다. 엔비디아도 결국 데이터센터 건물이 계속 지어져야 돈을 버는 '곡괭이와 삽' 회사라는 것이다.\n- 중간선거 이후 정치 변화로 아시아에 칩을 팔거나 데이터센터를 지어 중국에 임대하던 흐름이 둔해질 수 있다고 했다. 미국과 아시아에서 동시에 건설이 느려지는 그림이다.\n- 응용 쪽에서는 Anthropic의 거대한 시가총액과 조달 금액이 시장의 다른 곳에서 돈을 빨아들였을 것이라고 봤다. 마지막으로 **매파적 연준**이 이 모든 것 위에 얹혔다.\n\n### 3. 연준이 보지 못하는 것\n- Boockvar는 연준의 매파 발언을 들으며 다른 우주에 사는 느낌이라고 했다. 시장은 AI 설비투자 사이클의 취약함을 드러내는데 연준은 긴축 이야기만 한다는 것이다.\n- 그래도 Kevin Warsh 의장은 시장을 잘 아는 인물이라고 믿는다고 했다. Stan Druckenmiller 곁에서 오래 일했다는 이력을 근거로 들었다.\n- Adami는 미국 경제가 원래 소비가 65~70%를 차지하는 구조였지만, 최근 성장은 AI 설비투자에 크게 기댔다고 짚었다. 이것이 꺾이면 연준이 보는 그림도 달라진다고 했다.\n- Adami는 연준이 태도를 바꾸면 주식은 반길지 몰라도 **채권시장**은 싫어할 수 있다고 물었다.\n\n### 4. 원자재 급락과 장기금리의 역설\n- Boockvar는 매파 위원들이 놓친 것으로 원자재 가격을 꼽았다. 장기 강세장은 이어진다고 보지만 지금은 크게 빠졌다. AI 수혜로 묶인 구리 같은 산업금속, 원유와 석유제품이 모두 하락했다.\n- 장기금리에 대해서는 반직관적 경고를 했다. 데이터센터 건설이 둔화하고 주가가 빠져 경기침체가 오면, GDP 대비 5~6%대 재정적자가 12%까지 커질 수 있다고 봤다. 그러면 국채 공급이 쏟아져 **장기금리가 오히려 오를 수 있다**는 것이다.\n- 지난 40년은 경기 둔화→연준 인하→금리 전반 하락의 공식이었지만, 이번에는 단기금리만 내리고 장기금리는 반대로 움직일 수 있다는 주장이다.\n\n### 5. 인플레이션이 3~4%일 때 연준의 손발\n- 2000년대 초, 2008년, 1990년대 초, 1987년에는 인플레이션이 낮아 연준이 마음껏 대응할 수 있었다. 지금처럼 3~4%대에서는 쓸 수 있는 수단이 줄고 부작용이 커진다는 설명이다.\n- 예로 이자소득을 들었다. 머니마켓펀드에 8조 달러 넘게 쌓여 높은 이자를 받는데, 주가 하락에 연준이 금리를 내리면 부유층은 주식과 이자소득을 동시에 잃는다. 그래서 '인하는 호재'라는 공식이 단순하지 않다고 했다.\n- 공격적 인하가 달러 약세로 이어져 달러지수가 103에서 93으로 가면 유가가 다시 100달러를 넘을 수 있다는 시나리오도 제시했다.\n\n### 6. 2% 목표는 바꿀 수 있나\n- Adami가 2% 물가 목표에서 빠져나올 방법이 있느냐고 묻자, Boockvar는 숫자 자체는 **임의적**이라고 답했다. 뉴질랜드 중앙은행에서 시작됐고, 기준금리를 그 위에 두어 침체 때 내릴 여지를 만들려는 계산이었다는 설명이다.\n- 그래도 목표를 3%로 옮기면 10년물 금리가 5%에서 6~7%로 뛸 수 있어 재앙이라고 했다. Warsh는 높은 인플레이션을 혐오하는 인물이라 그런 변경을 하지 않을 것이라고 봤다.\n- 6% 재정적자는 연간 약 2조 달러를 경제에 더 붓는 셈이라 그 자체로 인플레이션 요인이며, 연준은 한 손을 묶고 싸우는 처지라고 했다. 연준이 주택저당증권(MBS)을 사들여 주택시장에 자본을 배분한 결과 집값 부담이 커졌다는 비판도 덧붙였다.\n\n### 7. 금은 항복 국면, 설비투자 증가율은 반토막\n- Boockvar는 귀금속이 12~1월 급등 뒤 실질금리 상승과 달러 강세로 조정받았지만 **항복 매도** 국면에 가까워졌다고 봤다. 녹화 당일 금의 14일 RSI가 2023년 10월 이후 최저, 일일 심리지수는 한 자릿수라고 했다.\n- 2년물 금리가 일주일 전 약 4.85%에서 4.69%로 내려왔다는 점도 근거로 들었다. 연준은 12월에 한 번 올릴 수는 있어도 '매파 정점'은 지났고, 2027년 추가 인상을 말하는 위원들은 현실에 부딪힐 것이라고 했다. Christopher Waller의 50bp 인상 주장도 비판했다.\n- 숫자로는 5대 하이퍼스케일러 설비투자가 2026년 전년 대비 약 100%, 2027년 약 50% 늘 것으로 봤다. 여전히 강한 증가지만 **증가율 둔화**가 크고, 주가는 증가율로 움직인다는 논리다. 2027년이 금액 기준 정점이고 2028년은 잘해야 같은 수준일 것이라고 했다.\n\n[[chart:1]]\n\n- 연준이 비둘기로 돌아서면 단기금리와 실질금리가 내려가고, 달러가 약해지면 금에는 우호적이라고 했다. 세계가 미국 기술주를 과도하게 보유한 만큼 외국인이 비중을 줄이면 달러에 큰 역풍이 될 수 있다고 덧붙였다.\n\n### 8. 비트코인과 '연준이 구해 주지 않는다'\n- Adami는 비트코인이 봄 이후 6만 달러에서 9만 달러로 갔다가 다시 6만 달러로 돌아왔다고 짚었다. Boockvar는 지난 10년 비트코인이 사실상 **레버리지 나스닥100**처럼 움직였다고 답했다. 금처럼 가치 저장 수단이 되려면 엔비디아가 아니라 금처럼 거래돼야 한다고 했다.\n- 마지막 경고는 이번 편의 제목이다. 닷컴 붕괴 때 연준이 크게 내렸지만 나스닥은 82% 빠졌고, 2008년에도 인하가 시작됐지만 시장은 반토막 났다. 금리 인하가 AI 기술주를 구해 줄 것이라는 기대로 사고팔지 말고 펀더멘털을 보라는 당부다.\n\n### 9. Peter Tuchman — 레코드 가게에서 NYSE 객장까지\n- 2부의 Tuchman은 자신을 TradeMas 소속 객장 브로커라고 소개했다. 뉴욕에서 자라 Riverdale Country School과 University of Massachusetts를 나왔고, 10대 때 Grateful Dead 공연장에서 티셔츠를 팔았다고 했다.\n- 20대 초 Bleecker Street에 재즈 레코드 가게를 열었지만 사업 모델은 실패했다. 이후 서아프리카 베냉에서 노르웨이 석유회사의 컴퓨터를 1년 반 맡았다.\n- 그는 1985년 Cowen의 여름 일자리로 객장에 들어와 **텔레타이피스트**로 시작했다고 했다. 첫날이 Ronald Reagan이 개장 종을 친 날이었다고 기억했다. 약 3년 반 만에 거래소 회원권(시트)을 얻었고 1987년 폭락을 객장에서 겪었다고 했다.\n- Ivan Boesky 사건 직전 그에게서 일자리 제안을 받았다가 피했다는 일화도 풀었다.\n\n### 10. 살아남은 비결과 동상\n- 기술이 객장을 바꿀 때 대부분은 적응하지 못했지만 자신은 사람을 상대하는 능력과 일에 대한 애정 덕에 버텼다고 했다. MarketWatch 기사에 반박 글을 쓴 것을 계기로 **소셜미디어**로 활동 무대를 넓혔다고 설명했다.\n- 그는 NYSE VIP 입구에 자신의 **청동상**이 세워졌다고 말했다. Adami는 Michael Jordan의 Bulls 동상에 비유했다. 그는 아직 컴퓨터가 없어 휴대전화로 인터뷰한다고 했고, 책과 상품 라인을 준비 중이라고 밝혔다.\n- 코로나 이후 Robinhood·Webull로 누구나 매매할 수 있게 된 '투자의 민주화'에 교육이 빠졌다고 보고, 파트너 David Green과 교육 활동을 해 왔다고 했다.\n\n### 11. 변동성은 경고인가\n- Adami가 대형주가 한 주에 8~10%씩 움직이는 변동성이 경고 신호냐고 묻자, Tuchman은 아니라고 답했다. 새 세대 투자자와 새 참가자들이 들어와 감정적으로 사고판 결과라는 것이다. 이들은 **약세장을 겪어 보지 않았다**고 짚었다.\n- 코로나 때는 3~4개월 만에 **3조 달러**가 풀려 그해 8월 전 고점을 회복했고, 2022년을 빼면 매년 올랐다고 했다. 2025년 기록적 종가가 72번, 올해 68번이었다고도 했다. 그는 지금 시장을 두고 \"not your grandfather's stock market\"이라고 표현했다.\n- AI가 사람을 대체하지 못할 것이며 돈이 거래되는 곳엔 늘 사람이 있을 것이라는 말로 마무리했다.",
+  "insights_md": "### 투자 관점\n- 이번 편의 축은 **설비투자 증가율**이다. Boockvar는 금액이 아니라 증가율이 꺾이는 순간 공급망 주가가 먼저 빠진다고 본다. 직접 연결되는 곳은 엔비디아(NVDA)와 하이퍼스케일러인 Microsoft(MSFT)·Alphabet(GOOGL)·Amazon(AMZN)·Meta(META)·Oracle(ORCL), 그리고 데이터센터 운영사 NextDC(ASX: NXT)다.\n- 한국에서는 HBM을 공급하는 SK하이닉스(000660)·삼성전자(005930)가 같은 사이클에 묶인다. 이 연결은 정리 과정에서 붙인 것이며 방송에서 나온 말은 아니다.\n- 원자재 쪽에서는 구리와 우라늄이 'AI 바구니'로 묶여 함께 빠졌다는 지적이 중요하다. Boockvar는 **우라늄 장기계약 가격**이 사상 최고인데도 관련주가 빠졌다고 봤다. 외부 자료도 장기 가격 96달러 신기록과 원전주 급락이 같이 나타났다고 전한다. Cameco(CCJ)가 대표적이다.\n- 금리 쪽 핵심은 **장기금리 역설**이다. 침체가 와도 재정적자 확대로 장기금리가 오를 수 있다면, 인하 기대만으로 장기채나 성장주를 보는 시각은 다시 따져 볼 필요가 있다.\n\n### 반론\n- Boockvar의 '2027년 정점' 시각은 비주류다. S&P Global 추정은 2027년 6개 하이퍼스케일러 설비투자를 **1조 3,000억 달러**로 본다. Alphabet은 2027년 설비투자가 크게 늘 것이라고 밝혔다.\n- 연준은 9월에 이미 올렸고 10월에는 오히려 인상을 원한 반대표가 2명 나왔다. 12월 인하로 돌아설 근거는 아직 약하다. **매파 정점론**은 12월 회의와 물가 지표로 검증된다.\n- Tuchman의 동상, 기록적 종가 횟수 같은 숫자는 외부에서 확인하지 못했다.\n\n### 체크포인트\n- 12월 8~9일 FOMC 결정과 점도표, 12월 10일 11월 CPI\n- 하이퍼스케일러 4분기 실적에서 나올 2027년 설비투자 가이던스\n- AirTrunk 싱가포르 리츠 상장 재추진(2027년 상반기 거론) 여부, NextDC M3 전력 공사 재개(2027년 2월 이후)\n- 금의 RSI 반등과 달러지수 방향, 비트코인이 기술주와 따로 움직이기 시작하는지",
+  "deep_md": "### 1. 팩트 체크 — 대본과 외부 자료 비교\n- **연준**: 대본에서 Boockvar는 Warsh 연준이 매파적이고 12월 인상 가능성이 있다고 했다. 외부 자료로 보면 연준은 2026년 9월 16일 기준금리를 0.25%p 올려 3.75~4.00%로 만들었다. 2023년 이후 첫 인상이었다. 10월 회의는 동결했지만 Lisa Cook 이사와 Beth Hammack 총재가 인상을 주장하며 반대했다.\n- **Waller의 50bp**: Reuters 칼럼에 따르면 Waller는 10월 근원 CPI가 0.3% 이상이면 12월 50bp 인상을 검토해야 한다고 했다. 실제 수치는 0.296%였다. 칼럼은 이 발언이 선제 안내를 싫어하는 Warsh의 방식과 충돌한다고 봤다. 대본의 비판과 방향이 같다.\n- **AirTrunk·NextDC**: 대본은 AirTrunk 상장이 '취소'됐다고 했지만 외부 보도는 **연기**다. Blackstone이 소유한 AirTrunk는 10월 13일 싱가포르 리츠 상장을 내년으로 미룬 것으로 보도됐다. 실제로 취소된 건 Firmus의 호주 상장이었다. NextDC는 10월 21일 하루 41.7% 급락했다. 전력회사 Jemena가 지역 사회 반대 등을 이유로 M3 Melbourne 전력 공사를 멈춘 탓이다.\n- **엔비디아**: 대본의 'Jensen 사건'은 11월 중순 Jensen Huang의 갑작스러운 퇴진 보도로 확인된다. 보도에 따르면 주가가 하루 장중 최대 14% 빠졌다. 퇴진 경위는 매체마다 다르게 전해 확인 못 함.\n- **Peter Tuchman**: FINRA BrokerCheck상 2022년 2월부터 TradeMas 객장 브로커이고, 2011~2022년에는 Quattro M Securities에 있었다. Wikipedia는 객장 첫 출근을 1985년 5월 23일로 적고 있다. 대본에서 말한 날짜(Reagan이 방문한 날)와 다르다. 청동상, Junior Achievement 수상, Davos 초청은 확인 못 함.\n- **Boesky 일화**: 대본은 Boesky에게 정보를 준 Dennis Levine을 Goldman Sachs 소속이라고 했다. 하지만 기록상 Levine은 Drexel Burnham Lambert의 전무였다.\n\n### 2. 밸류체인·관련 상장사\n- 하이퍼스케일러: Alphabet·Amazon·Microsoft·Meta·Oracle. 설비투자를 결정하는 쪽이다. S&P Global 추정에는 SpaceX도 포함된다.\n- 반도체·장비: 엔비디아(NVDA)를 비롯해 메모리를 공급하는 SK하이닉스·삼성전자. Boockvar가 말한 '공급업체 주가 정점'이 이 고리에 해당한다(연결은 정리 과정에서 붙임).\n- 데이터센터 운영: NextDC(ASX: NXT), 비상장 AirTrunk. 전력과 지역 사회 동의가 병목임을 보여 줬다.\n- 원자재: 우라늄 Cameco(CCJ). 귀금속은 금광주, 비트코인은 Coinbase(COIN) 같은 거래소 주식과 연결된다.\n\n### 3. 숫자의 맥락\n- Boockvar는 5대 하이퍼스케일러 설비투자가 2026년 약 100%, 2027년 약 50% 늘 것으로 봤다. S&P Global 추정(6개사)은 2025년 4,700억 달러, 2026년 8,700억 달러, 2027년 1조 3,000억 달러다. 증가율로는 약 85%와 49%로(필자 계산), **증가율이 반쯤 꺾인다**는 그림은 외부 추정과도 맞는다.\n\n[[chart:2]]\n\n- 다만 S&P Global 추정은 2027년을 정점으로 보지 않는다. 회사별로는 Alphabet 3,570억 달러, Amazon 3,191억 달러가 가장 크다. 같은 추정에서 2027년 잉여현금흐름이 플러스인 곳은 Microsoft(336억 달러)뿐이다. 설비투자가 **현금흐름을 넘어선다**는 점이 Boockvar가 말한 '자본 비용 급등'과 이어진다.\n\n[[chart:3]]\n\n- NextDC는 M3 계약을 빼며 2026/27 회계연도 매출 전망을 6억 1,500만~6억 4,000만 호주달러에서 4억 7,500만~5억 호주달러로 낮췄다. 설비투자도 7억 5,000만 호주달러 줄였다. 전력 문제 하나가 실적 전망을 20% 넘게 깎은 셈이다(중간값 기준 필자 계산).\n\n[[chart:4]]\n\n- 금은 11월 19일 하루 약 3.3% 빠져 3,723달러 부근에서 마쳤다는 시황 보고가 있다. StoneX는 RSI가 과매도 기준인 30에 도달했지만 바닥 신호로는 부족하다고 봤다. 대본의 'RSI 2023년 10월 이후 최저'는 확인 못 함.\n- 우라늄은 대본에서 현물 90달러, 장기계약 약 100달러 사상 최고라고 했다. 외부 자료로는 장기 가격 96달러가 2007년 고점을 넘은 신기록이고, Cameco 월말 현물은 86~94달러 구간이었다.\n\n### 4. 반론·리스크\n- 정점론의 반대편: 시장 추정은 2027년에도 설비투자 증가를 예상한다. 정점이 2028년 이후로 밀리면 공급망 주가 고점론도 틀릴 수 있다.\n- 연준의 방향: 10월 반대표는 인상 쪽이었고 Waller는 50bp까지 거론했다. 인플레이션이 끈적하면 Boockvar가 말한 '매파 정점'이 늦어질 수 있다.\n- 비트코인 상관관계: 6월에는 나스닥100이 사상 최고 부근인데도 비트코인이 6만 달러 아래로 빠진 적이 있다. '레버리지 나스닥'이라는 설명이 늘 맞지는 않는다는 반례다.\n- Tuchman의 시각: 변동성이 건강하다는 주장은 개인적 관찰이다. 기록적 종가 횟수(2025년 72번)는 외부에서 확인하지 못했다. 2025년 10월 27일까지 43번이었다는 집계만 있다.\n\n### 5. 앞으로 볼 것\n- 12월 8~9일 FOMC: 25bp 인상인지, 50bp인지, 동결인지. 점도표의 2027년 경로.\n- 12월 10일 11월 CPI: StoneX는 금 반등의 촉매로 이 지표를 꼽았다.\n- 하이퍼스케일러 4분기 실적(2027년 1~2월): 2027년 설비투자 가이던스가 50% 증가에 가까운지.\n- 데이터센터 상장 재개: AirTrunk 리츠, Firmus의 미국 상장 계획.\n- 엔비디아 경영 공백 이후 주문·가이던스 변화.",
+  "sources": [
+    {
+      "label": "RiskReversal Media 유튜브 — 이 편 영상(자막 출처)",
+      "url": "https://www.youtube.com/watch?v=EZ1sr3gbBFg"
+    },
+    {
+      "label": "PR Newswire — Peter Boockvar, Bleakley Advisory Group CIO 합류(2018년 1월)와 이전 경력",
+      "url": "https://prnewswire.com/news-releases/peter-boockvar-joins-bleakley-advisory-group-as-chief-investment-officer-300585987.html"
+    },
+    {
+      "label": "The Boock Report(Substack) — Boockvar 소개, OnePoint BFG Wealth Partners CIO",
+      "url": "https://peterboockvar.substack.com/about"
+    },
+    {
+      "label": "Wikipedia — Peter Tuchman 출생연도·1985년 5월 객장 입문·별명",
+      "url": "https://en.wikipedia.org/wiki/Peter_Tuchman"
+    },
+    {
+      "label": "FINRA BrokerCheck — Peter Tuchman 소속(TradeMas 2022년~, Quattro M Securities 2011~2022년)",
+      "url": "https://files.brokercheck.finra.org/individual/individual_4641898.pdf"
+    },
+    {
+      "label": "InvestmentNews — Forbes와 Peter Tuchman 콘텐츠 제휴(2026년 9월)",
+      "url": "https://www.investmentnews.com/independent-broker-dealers/forbes-moves-to-creator-era-with-wall-street-icon-peter-tuchman/268059"
+    },
+    {
+      "label": "Fox Business — 연준 2026년 9월 16일 기준금리 인상(2023년 이후 처음)",
+      "url": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-september-16-2026"
+    },
+    {
+      "label": "Fortune — 10월 연준 동결, Cook·Hammack 인상 주장 반대",
+      "url": "https://fortune.com/2026/10/28/fed-rates-steady-kevin-warsh-president-governor-laura-ullrich/"
+    },
+    {
+      "label": "Reuters 칼럼(Devdiscourse 게재) — Waller의 12월 50bp 인상 거론, 10월 근원 CPI 0.296%",
+      "url": "https://www.devdiscourse.com/article/international/4005438-roi-a-50-bps-rate-hike-warshs-fed-has-a-comms-problemmcgeever"
+    },
+    {
+      "label": "Fortune — NextDC 41.7% 급락, Jemena 전력 공사 중단, 전망·설비투자 하향, AirTrunk 상장 연기",
+      "url": "https://fortune.com/2026/10/21/australia-nextdc-shares-fall-data-center/"
+    },
+    {
+      "label": "Bisnow — AirTrunk 15억 달러 상장 연기 보도",
+      "url": "https://www.bisnow.com/news/national/data-center-capital-markets/data-center-firm-airtrunk-may-delay-1-5b-ipo"
+    },
+    {
+      "label": "The Motley Fool — S&P Global 하이퍼스케일러 설비투자·잉여현금흐름 추정(2026년 9월)",
+      "url": "https://fool.com/investing/2026/09/06/hyperscalers-driving-ai-capex-cash-flow"
+    },
+    {
+      "label": "San Francisco Standard — Jensen Huang 퇴진 보도 후 엔비디아 주가 급락(2026년 11월 12일)",
+      "url": "https://sfstandard.com/2026/11/12/nvidia-shares-tumble-as-wall-street-reacts-huang-s-exit/"
+    },
+    {
+      "label": "ISA Bullion — 2026년 11월 19일 금·은 시황(금 3.3% 하락)",
+      "url": "https://www.isabullion.com/reports/daily-gold-and-silver-market-analysis-19-november-2026/"
+    },
+    {
+      "label": "StoneX — 금·은 RSI 과매도, 11월 CPI가 촉매(2026년 11월 19일)",
+      "url": "https://www.stonex.com/en-gb/news-and-analysis/gold-and-silver-forecast-stretched-dollar-leaves-xau-and-xag-in-need-of-a-reversal-2026-11-19/"
+    },
+    {
+      "label": "24/7 Wall St. — 우라늄 장기 가격 96달러 신기록과 원전주 급락(2026년 10월)",
+      "url": "https://247wallst.com/investing/2026/10/03/uranium-prices-just-broke-a-19-year-record-but-nuclear-stocks-are-collapsing-anyway/"
+    },
+    {
+      "label": "Cointelegraph — 2026년 6월 비트코인 6만 달러 하회와 나스닥 탈동조화",
+      "url": "https://cointelegraph.com/news/bitcoin-decouples-from-tech-stocks-is-60k-btcs-next-stop"
+    },
+    {
+      "label": "Nasdaq Dorsey Wright — 2025년 10월 27일까지 S&P 500 신고가 43회",
+      "url": "https://dorseywright.nasdaq.com/research/bigwire/2025/10/28/10-28-2025/the-sandp-has-hit-40-record-highs-this-year"
+    },
+    {
+      "label": "Wikipedia — Dennis Levine(Drexel Burnham Lambert 소속, 1986년 체포)",
+      "url": "https://en.wikipedia.org/wiki/Dennis_Levine"
+    }
+  ],
+  "charts": [
+    {
+      "at": "tldr",
+      "title": "Boockvar가 본 하이퍼스케일러 설비투자 증가율",
+      "sub": "% · 전년 대비 · 5대 하이퍼스케일러",
+      "type": "bar",
+      "unit": "%",
+      "labels": [
+        "2026년",
+        "2027년(예상)"
+      ],
+      "series": [
+        {
+          "name": "설비투자 증가율",
+          "values": [
+            100,
+            50
+          ]
+        }
+      ],
+      "note": "금액은 계속 늘지만 증가율이 절반으로 꺾인다 — 그는 주가가 이 증가율을 따라간다고 본다",
+      "source": "RiskReversal Pod 대본(Peter Boockvar 발언)"
+    },
+    {
+      "at": "deep",
+      "title": "6개 하이퍼스케일러 설비투자 합계",
+      "sub": "억 달러 · 2025년 실적, 2026·2027년 추정",
+      "type": "bar",
+      "unit": "억 달러",
+      "labels": [
+        "2025",
+        "2026(추정)",
+        "2027(추정)"
+      ],
+      "series": [
+        {
+          "name": "설비투자",
+          "values": [
+            4700,
+            8700,
+            13000
+          ]
+        }
+      ],
+      "note": "증가율은 약 85%→49%로 둔화 — 대본의 '100%→50%'와 방향이 같다(추정치, SpaceX 포함)",
+      "source": "S&P Global(The Motley Fool 인용, 2026년 9월)"
+    },
+    {
+      "at": "deep",
+      "title": "2027년 회사별 설비투자 추정",
+      "sub": "억 달러 · 2027년 예상",
+      "type": "hbar",
+      "unit": "억 달러",
+      "labels": [
+        "Alphabet",
+        "Amazon",
+        "SpaceX",
+        "Microsoft",
+        "Meta",
+        "Oracle"
+      ],
+      "series": [
+        {
+          "name": "2027년 설비투자",
+          "values": [
+            3570,
+            3191,
+            1972,
+            1890,
+            1640,
+            950
+          ]
+        }
+      ],
+      "note": "이 가운데 2027년 잉여현금흐름이 플러스로 추정되는 곳은 Microsoft뿐이다(추정)",
+      "source": "S&P Global(The Motley Fool 인용, 2026년 9월)"
+    },
+    {
+      "at": "deep",
+      "title": "NextDC 2026/27 매출 전망 하향",
+      "sub": "백만 호주달러 · 전망 범위 중간값",
+      "type": "bar",
+      "unit": "백만 호주달러",
+      "labels": [
+        "하향 전",
+        "하향 후"
+      ],
+      "series": [
+        {
+          "name": "매출 전망(중간값)",
+          "values": [
+            627.5,
+            487.5
+          ]
+        }
+      ],
+      "note": "M3 Melbourne 전력 공사 중단 하나로 전망이 약 22% 깎였다 — 중간값은 범위에서 필자 계산",
+      "source": "Fortune(2026년 10월 21일)"
+    }
+  ],
+  "tg": "RiskReversal Pod: Peter Boockvar는 AI 트레이드가 설비투자 증가율 정점(2026년 +100%→2027년 +50%)과 매파 연준에 꺾였다고 봤다.\n침체 시 재정적자 확대로 장기금리가 오히려 오를 수 있고, 금은 항복 바닥에 가깝다고 했다.\n연준 인하가 닷컴(나스닥 -82%)·2008년 폭락을 막지 못했다며 인하 기대만으로 판단하지 말라고 경고했다.\n외부 확인: AirTrunk 상장은 취소가 아닌 연기, NextDC는 전력 문제로 하루 41.7% 급락, S&P Global은 2027년 설비투자 1조 3,000억 달러로 추정.",
+  "tg_body": "RiskReversal Pod 이번 편에서 Peter Boockvar는 AI 트레이드가 무너진 이유를 차례로 짚었다. 해외 데이터센터 상장 무산과 전력 문제, 엔비디아 악재, Anthropic 상장의 자금 흡수, 그리고 매파적 연준이 겹쳤다는 진단이다.\n\n그는 하이퍼스케일러 설비투자가 2026년 약 100%, 2027년 약 50% 늘어 증가율이 꺾인다고 봤다. 주가는 증가율을 따라가므로 공급업체 주가는 이미 여름에 고점을 찍었다는 것이다.\n\n금리에 대해서는 경기침체가 와도 재정적자가 커져 장기금리가 오를 수 있다고 경고했다. 금은 항복 매도 국면에 가깝고, 비트코인은 레버리지 나스닥처럼 움직인다고 했다. 연준 인하가 과거 폭락을 막지 못했다는 점도 강조했다.\n\n2부의 NYSE 브로커 Peter Tuchman은 41년 객장 경력을 돌아봤다. 요즘 큰 변동성은 약세장을 겪지 않은 새 세대 투자자 때문이며 경고 신호는 아니라고 봤다.\n\n외부 자료로 보면 AirTrunk 상장은 취소가 아니라 연기였고, NextDC는 전력 공사 중단으로 하루 41.7% 급락했다. 연준은 10월 동결 때 인상 쪽 반대표가 2명 나왔다. S&P Global은 2027년 설비투자를 1조 3,000억 달러로 봐 정점론과 다르다.",
+  "youtube": "https://www.youtube.com/watch?v=EZ1sr3gbBFg",
+  "image": "https://i.ytimg.com/vi/EZ1sr3gbBFg/hqdefault.jpg",
+  "transcript_source": "youtube",
+  "no_transcript": false,
+  "written": "2026-12-01 04:42 KST"
+}
