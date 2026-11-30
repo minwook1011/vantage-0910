@@ -1,0 +1,202 @@
+{
+ "id": "2026-11-21-oddlots-how-ai-is-forcing-china-to-reshape-industrial-po",
+ "title_ko": "Kyle Chan — AI가 중국 산업정책을 어떻게 바꾸고 있나",
+ "guest": {
+  "name": "카일 챈(Kyle Chan)",
+  "role": "Brookings 존 L. 손턴 중국센터 연구위원 — 중국 기술·산업정책 연구자, 뉴스레터 High Capacity 저자"
+ },
+ "guest_profile": [
+  {
+   "name": "카일 챈(Kyle Chan)",
+   "title": "Brookings Institution 존 L. 손턴 중국센터 연구위원(Fellow)",
+   "what": "Brookings에서 중국의 기술 발전과 산업정책, 미중 관계를 연구한다. 중국 기술·산업정책을 다루는 뉴스레터 High Capacity를 쓰고 같은 이름의 팟캐스트도 진행한다.",
+   "career": "Princeton University에서 사회학 박사 학위를 받고 같은 학과에서 박사후연구원으로 일했다. RAND Corporation 겸임연구원을 거쳐 2025년 10월 Brookings에 합류했다. 2025년 2월에는 미 의회 산하 미중경제안보검토위원회(USCC)에서 중국 산업정책에 관해 전문가 증언을 했다.",
+   "track": "투자자가 아닌 정책 연구자로, 공개된 투자 성과는 없음. 평판은 의회 증언, Brookings 영입, CSIS 등 주요 싱크탱크 팟캐스트 출연으로 확인된다.",
+   "why": "중국 산업을 회사·정부·공급망이 겹친 연결망으로 보는 연구자라, 엔비디아 칩 우회 수입 논란이 커진 시점에 중국이 왜 국산 칩을 고집하는지 정책 논리로 설명해 준다."
+  }
+ ],
+ "company": {
+  "name": "Huawei(비상장) · SMIC(0981.HK) · Cambricon(688256) · CXMT · Alibaba(BABA) · Nvidia(NVDA)",
+  "sector": "AI 반도체 · 중국 산업정책",
+  "what": "엔비디아 대체를 노리는 Huawei Ascend 칩과 이를 둘러싼 파운드리·메모리·클라우드 공급망"
+ },
+ "topic": "중국은 왜 엔비디아 대신 국산 AI 칩을 밀고, 그 병목은 어디인가 — 연결망형 산업정책, Huawei, 수출 통제의 역효과",
+ "headline": "중국 AI의 속도는 모델이 아니라 국산 칩 물량이 정한다 — 베이징은 오늘의 최전선보다 내일의 자립을 택했다",
+ "tldr": [
+  "Huawei Ascend는 추론에선 쓸 만해졌지만, SMIC 생산능력·노광장비·HBM이 물량을 묶는다",
+  "베이징은 AI 기업의 H200 수요에 제동 — 최전선 경쟁보다 공급망 자립이 우선",
+  "Chan: 시진핑의 목표는 GDP가 아니라 첨단기술 자립, 부양책이 늦는 이유도 여기에",
+  "BYD·Xiaomi처럼 인접 산업으로 건너뛰는 기업 + 정부 신호가 풀스택 기업을 양산",
+  "외부 확인: Huawei AI 칩 매출 75억→120억 달러 전망, 그러나 연산량은 엔비디아의 4% 미만(Epoch AI)",
+  "외부 확인: 엔비디아는 11월 중국 H200 출하 중단, 미국은 제3국 원격 임차 경로도 차단"
+ ],
+ "summary_md": "### 1. 녹화 시점과 문제 제기\n- 녹화는 11월 11일이다. 진행자 Joe Weisenthal과 Tracy Alloway는 직전 편에서 동남아 데이터센터를 통해 중국 기업에 엔비디아 GPU가 흘러간 Megaspeed 의혹을 다뤘다. 이번 편의 질문은 그 반대편이다. 중국 AI 기업이 언제까지 미국 GPU에 매달릴지, 아니면 결국 **자국 칩으로 갈아탈지**다.\n- Alloway는 중국 기술 발전의 긴 흐름이 수직계열화와 자립 쪽을 가리켜 왔다고 짚었다. Weisenthal은 Baidu를 예로 들었다. 언어모델 Ernie, 칩 설계, 데이터센터, 검색, 자율주행까지 한 회사가 전 층을 쥐고 있다는 것이다.\n- 동시에 두 사람은 오래된 의문도 꺼냈다. 중국은 물건을 싸고 잘 만들지만 과잉 생산 탓에 돈을 잘 못 벌고, 그래서 주식 투자자도 수익을 못 낸다는 점이다. 이 질문은 마지막에 다시 나온다.\n\n### 2. 게스트 Kyle Chan과 '거대한 벤 다이어그램'\n- 게스트 Kyle Chan은 Brookings 연구위원이고 뉴스레터 High Capacity를 쓴다. 그는 개별 산업보다 기업·중앙정부·지방정부·산업정책이 얽힌 **연결망**과 산업 간 파급효과를 본다고 소개했다.\n- 그의 그림에는 전기차·배터리·로봇·스마트폰·가전·AI 같은 원이 열 개 넘게 겹친다. BYD는 배터리 회사로 출발해 전기차, 자체 칩, 자율주행, 로봇으로 넓혔다. Xiaomi는 값싼 스마트폰·가전 회사에서 전기차로 뛰어들었는데, 창업자의 결단만큼이나 이미 쌓여 있던 공급망과 인력 풀 덕이라고 했다.\n- Weisenthal은 Apple이 자동차를 접은 사이 Xiaomi는 좋은 차를 만든다는 점이 미국 입장에선 씁쓸하다고 했다.\n\n### 3. 미국 빅테크와 무엇이 다른가\n- 미국도 Google(TPU·자율주행), Amazon(Trainium)처럼 전 층을 하려 한다. Chan은 차이를 두 가지로 봤다. 첫째는 숫자다. 음식 배달 회사까지 자체 파운데이션 모델을 만들 만큼 **풀스택 기업**이 많다. 둘째는 하드웨어 제조까지 직접 쥔다는 점이다. 미국 기업이 기기 생산을 외주로 돌리는 것과 달리, 중국 기업은 공장과 부품까지 내려간다.\n\n### 4. 왜 이렇게 움직이나 — 공급·수요·정부\n- 공급 쪽은 이미 있는 공급망과 인재다. Chan은 원숭이가 옆 나무로 건너가듯 인접 산업으로 옮겨 간다는 Ricardo Hausmann의 비유가 잘 맞는다고 했다. 수요 쪽은 전기차 같은 **저마진 산업**을 벗어나 로봇처럼 더 빨리 크는 시장을 찾으려는 동기다.\n- 그리고 정부다. 그는 이를 \"it's the government, stupid\"라고 줄였다. 5개년 계획이 반도체·AI·로봇·양자·핵융합·바이오·뇌-컴퓨터 인터페이스 같은 우선 분야를 적으면, 지방정부 지원과 국가 펀드가 그쪽으로 열린다. 반대로 헤지펀드 업계 단속 같은 부정적 신호도 있다. 그는 DeepSeek이 AI로 들어간 배경에 이런 압박이 있었다는 가설을 소개하며, 연결이 약하다는 단서를 달았다.\n- ByteDance가 ZTE와 만든 AI 에이전트폰은 앱을 대신 조작하려다 Tencent 등 대형 플랫폼에 막혔다. Weisenthal은 에이전트 시대에도 **닫힌 정원** 싸움이 반복될 것이라고 했다.\n\n### 5. 한가운데의 Huawei — 성능은 넘었고, 물량이 문제\n- 그림의 거의 모든 원에 걸친 회사가 Huawei다. Chan은 그동안의 문제가 Ascend 칩의 안정성과 소프트웨어였다고 했다. CUDA 수준의 라이브러리가 없으니 사용자가 안 오고, 사용자가 없으니 라이브러리가 안 쌓이는 닭과 달걀 문제였다.\n- 수출 통제로 엔비디아 접근이 막히자 베이징이 AI 기업과 칩 회사의 **공동 설계**를 밀었다. DeepSeek과 Huawei는 서로 직원을 상주시킬 만큼 긴밀하고, 다른 중국 AI 기업들도 새 모델을 출시 첫날부터 국산 칩에서 돌릴 수 있다고 발표한다.\n- 추론은 이미 쓸 만하지만, 2조~3조 파라미터급 학습은 아직 부족했다. Huawei는 네트워크 기술로 칩을 대량으로 묶는 슈퍼노드를 만들어 질을 양으로 메우려 한다. 다음 DeepSeek 모델이 Huawei 칩만으로 사전학습될 것이라는 소문도 전했다.\n- 문제는 생산량이다. Huawei는 SMIC에 크게 기대는데, SMIC는 ASML 액침 노광장비 등 장비 제약을 받고 생산능력 상당 부분이 이미 Huawei 몫이다. Huawei는 자체 팹 네트워크도 키우는 중이다. 메모리도 병목이다. CXMT가 DRAM에서 **HBM**으로 넘어가려 하지만 2~3년은 걸리고, Huawei가 고객에게 HBM은 직접 구해 오라고 했다는 보도도 있다고 했다.\n\n[[chart:1]]\n\n### 6. 수출 통제는 각성제였다\n- Chan은 미국 수출 통제가 중국의 반도체 자립을 크게 자극했다고 봤다. 국가 반도체 펀드는 2010년대부터 있었지만, 지금은 장비·소재·감광액·식각·증착까지 **공급망 전체를 복제**하려 한다. 어느 나라도 해 본 적 없는 일이라는 평가다.\n- 상징은 노광이다. 중국은 장비를 계속 살 수 있으리라 보고 노광을 뒷순위로 뒀는데, 트럼프 1기 때 ASML EUV 장비 반입이 사실상 막히며 판이 바뀌었다. 이후 Huawei가 ASML 출신을 포함한 엔지니어를 모으고, 선전에서 EUV 시제품을 만든다는 소문이 돌 만큼 '만들면 좋다'에서 '반드시 만든다'로 바뀌었다.\n\n### 7. 오늘의 최전선 vs 내일의 자립\n- Weisenthal은 AI 경쟁은 몇 달 차이로 갈리는데, 국산 칩을 고집하다 9~12개월 뒤처지면 손해 아니냐고 물었다. Chan은 바로 그 **긴장 관계**가 핵심이라고 했다. DeepSeek·Alibaba 같은 AI 기업은 익숙한 엔비디아를 계속 쓰고 싶어 하고, 트럼프가 허용한 H200 주문에도 적극적이었다. 반면 베이징은 속도를 늦추고 국산 칩과 손잡으라고 한다. 국산 칩 회사들은 수출 통제와 자립 정책 덕에 전례 없는 수요를 누린다.\n\n### 8. 시진핑의 성공 기준\n- Alloway가 마진은 얇고 가계는 부유해지지 않아도 성공이냐고 묻자, Chan은 논쟁적인 답을 냈다. 시진핑의 목표는 GDP나 소비가 아니라 미래 산업에서 이기는 **첨단기술 자립**이라는 것이다. 이 전제로 보면 부양책이 왜 늦는지 이해된다고 했다. '신품질 생산력'과 '완전한 산업 체계'가 갖춰지면 성장과 일자리는 따라온다는 논리이고, 공장 노동 대신 로봇을 정비하는 '보라색 칼라' 일자리를 예로 들었다.\n- AI가 바이오 같은 다른 분야를 다 대신할 것이냐는 질문에는 아니라고 봤다. 시진핑은 AI를 중시하지만, AI를 신약·제조·로봇 등 **모든 산업에 스며들게** 하는 쪽이고 바이오·양자 등은 여전히 미래 기둥 산업으로 계획에 올라 있다.\n\n### 9. 5년 뒤에도 못 따라잡는다면\n- Chan은 반도체 추격을 달리는 고속열차 잡기에 비유했다. TSMC가 일본·네덜란드·독일·미국의 최고 장비로 계속 앞으로 가니 결승선 자체가 멀어진다. 다만 중국 AI가 지금 속도를 유지할 만큼 '충분히 좋은' 칩이 목표라면, 가장 큰 장벽은 **노광장비**다. Huawei의 로직 폴딩 같은 패키징 우회나 멀티패터닝도 있지만 수율이 떨어진다. 노광 하나에도 Trumpf 레이저, Zeiss 렌즈처럼 수백 개 공급망이 걸려 있다.\n\n### 10. 왜 주식 투자자는 돈을 못 버나\n- Chan의 답은 지속적인 해자가 없다는 것이다. 엔지니어가 쉽게 옮기고 지방정부 자금이 붙으니 진입장벽이 낮고, 과잉 설비와 중복 투자가 생긴다. 그 결과 세계적으로 경쟁력 있는 산업이 되지만 이익은 오래가지 않는다. 예외로 DJI, 메모리의 CXMT를 들었다.\n- 끝에서 Weisenthal은 CSI 300 시가총액 1위가 다시 Kweichow Moutai, 2위가 CATL이라고 했다. Alloway는 AI의 가치가 경제 전반 확산에 있다면 중국식 접근도 일리가 있다고 했고, Weisenthal은 기업이 흡수할 수 있는 지능에 한계가 있다면 최전선 모델 밖은 **범용화**될 수 있다는 가설을 덧붙였다.",
+ "insights_md": "### 투자 관점\n- 이 편의 축은 중국 AI 경쟁력을 모델 성능이 아니라 **국산 칩 공급량**으로 보라는 것이다. Chan은 성능 격차는 줄었지만 SMIC 생산능력, 노광장비, HBM이 속도를 정한다고 봤다.\n- 중국 쪽 수혜 축: Huawei(비상장)와 협력하는 SMIC(0981.HK·688981), AI 칩 Cambricon(688256), 메모리 CXMT(2026년 7월 상하이 상장). 외부 자료로 보면 Cambricon의 3분기 매출은 두 배로 늘었지만 시장 기대에 못 미쳤고, 원인으로 메모리 부족이 거론됐다. 수요보다 **공급 병목**이 실적을 가른다는 대본의 논리와 맞는다.\n- 클라우드: Alibaba(BABA)·Tencent(0700.HK)·Baidu(BIDU)는 설비투자를 늘리며 **자체 칩**도 키운다. Alibaba의 9월 분기 설비투자는 1년 전보다 60% 많았다. Alibaba는 칩 자회사 T-Head의 Zhenwu V900을 2027년 1분기에 내놓겠다고 밝혔다.\n- 미국·한국·일본: Nvidia(NVDA)의 중국 매출은 베이징의 견제와 미국 규제 사이에 끼어 있다. HBM 병목은 SK하이닉스(000660)·삼성전자(005930)가 사실상 공급을 쥔 영역이고, 중국의 장비 국산화는 ASML(ASML)·Tokyo Electron(8035)의 중국 매출과 맞물린다(종목 연결은 정리 과정에서 붙인 것).\n\n### 반론\n- Chan 스스로 결승선이 계속 멀어진다고 했다. 외부 추정(Epoch AI)으로는 2026년 Huawei의 연산 생산량이 엔비디아의 4%에도 못 미친다. 자립이 곧 **경쟁력**이라는 보장은 없다.\n- 주식 측면에서는 Chan의 결론 그대로 **해자가 약하다**. 기술이 이겨도 과잉 경쟁이 이익을 깎을 수 있다.\n\n### 체크포인트\n- Ascend 950 출하량(외부 보도상 950PR 연 75만 개 목표)과 950DT 학습용 칩 출시 시점\n- 다음 DeepSeek 모델의 학습 하드웨어 공개 여부\n- CXMT HBM3 양산·수율, SMIC 7nm급 생산능력 확대\n- 미국 원격 접속 규제 시행과 엔비디아 중국 출하 재개 여부",
+ "deep_md": "### 1. 게스트·사실 확인\n- **Kyle Chan**: 외부 자료로 확인한 것 — Brookings John L. Thornton China Center 연구위원으로 2025년 10월 합류했다. Princeton 사회학 박사, 같은 학과 박사후연구원, RAND 겸임연구원을 거쳤고, 2025년 2월 미중경제안보검토위원회(USCC)에서 중국 산업정책에 관해 증언했다. 대본 소개와 일치한다.\n- **H200**: 대본에서 Chan은 중국 기업들이 H200을 원했지만 베이징이 제동을 걸었다고 말했다. 외부 확인 — 녹화 엿새 뒤인 11월 17일 엔비디아는 중국 출하를 멈췄다고 밝혔다. 7월 마감 분기 H200 중국 판매는 데이터센터 매출의 1% 미만이었다. 미 상무부는 11월 16일 제3국 데이터센터 원격 임차 경로를 막는 규정을 냈다. 하원 자료로는 5월까지 중국 기업 대상 AI 칩 87만 9,000개 판매가 승인됐다.\n- **DeepSeek 학습**: 대본의 '다음 모델은 Huawei 칩으로 사전학습' 소문은 확인 못 함. 4월 공개된 V4는 학습 칩을 밝히지 않았고, 사후학습 일부에 Ascend 910C가 쓰였다는 Huawei 측 주장만 있다.\n- **EUV 시제품**: Reuters는 2025년 12월 선전에서 ASML 출신이 참여한 EUV 시제품이 광원을 만드는 단계라고 보도했다. 아직 칩은 못 만들었고, 목표는 2028년, 전문가들은 2030년을 더 현실적으로 본다.\n- **Megaspeed**: 직전 편 주제였던 싱가포르 업체로, CNBC에 따르면 미국 수사당국은 이 회사가 엔비디아 칩을 중국으로 돌렸다고 의심한다. 11월 16일 규정은 바로 이런 제3국 경로를 겨냥했다.\n- **CSI 300 1위 Moutai**: 진행자 발언으로, 현재 순위는 확인 못 함.\n\n### 2. 숫자의 맥락 — 물량 격차\n- Epoch AI의 9월 추정(중앙값)으로 2026년 Huawei는 Ascend 약 150만 개, 엔비디아는 590만 개를 만든다. H100 환산 연산량으로는 88만 대 2,300만으로 **4% 미만**이다. 칩당 성능도 Ascend 950이 FP4 기준 약 2 PFLOPS로 엔비디아 B300(13.5)의 7분의 1 수준이다.\n\n[[chart:3]]\n\n- 그래도 매출은 빠르게 큰다. Tom's Hardware 보도로 Huawei의 AI 칩 매출은 2025년 약 75억 달러에서 2026년 120억 달러로 늘 전망이다. Alibaba·ByteDance·Tencent 주문이 근거다. 950PR 가격이 약 20% 올랐다는 보도도 있어, 대본의 **수요 초과** 진단과 맞는다.\n\n[[chart:2]]\n\n- HBM 우회도 숫자로 보인다. Epoch AI는 올해 Ascend 중 약 75만 개가 HBM 대신 LPDDR 계열 메모리를 쓰는 950PR이고, 910C 약 43만 개는 비축해 둔 외국산 HBM과 밀수 물량에 기댄다고 봤다. 대본의 'HBM은 직접 구해 오라'는 보도와 같은 방향이다.\n- 병목은 대본 그대로다. SMIC의 Ascend 생산 사이클은 약 8개월로 TSMC(약 3개월)보다 훨씬 길다는 JP Morgan 추정이 있고, Epoch AI는 국산 HBM만으로는 2028년까지도 엔비디아의 1% 안팎에 머문다고 봤다. CXMT는 2026년 7월 상장으로 약 86억 달러를 조달했지만 투자설명서에 **HBM 사업**은 없었다.\n\n### 3. 밸류체인과 관련 상장사\n- 칩 설계·생산: Huawei(비상장) → SMIC(파운드리) → CXMT(메모리). Cambricon은 3분기 매출 35.3억 위안으로 104% 늘었지만 기대에 못 미쳤고, 메모리 부족이 원인으로 거론됐다. 올해 목표 135억 위안 이상은 유지했다.\n- 수요처: Alibaba는 9월 분기 설비투자 505억 위안(전년 대비 +60%)을 썼고, AI 클라우드 매출은 53% 늘었다. 자체 칩 Zhenwu 계열과 슈퍼노드 상품도 내놨다.\n\n[[chart:4]]\n\n- 해외 공급망: HBM은 SK하이닉스·삼성전자·Micron, 노광은 ASML, 장비는 Tokyo Electron 등이다. 중국이 장비·소재를 국산화할수록 이들의 중국 매출은 줄 수 있다(연결은 정리 과정에서 붙인 것).\n\n### 4. 반론과 리스크\n- 자립 노선의 대가는 **시간**이다. Epoch AI는 Huawei 칩이 2030년까지 엔비디아보다 3~4년 뒤처질 것으로 봤고, 로직 적층도 2030년에야 나올 것으로 예상했다.\n- 역으로 베이징의 전략이 먹히고 있다는 신호도 있다. Jensen Huang은 엔비디아의 중국 AI 가속기 점유율이 사실상 0이 됐다고 말했고, Bernstein은 2024년 66%였던 점유율을 한 자릿수로 내다봤다. 국산 칩 업체로서는 경쟁자 없는 시장이 열린 셈이다.\n- 정책 측면에서 국무원의 'AI+' 문건은 2027년 지능형 단말·에이전트 보급률 70%, 2030년 90%를 목표로 잡았다. Chan이 말한 '확산 우선'의 근거지만, 보급률 목표가 수익으로 이어진다는 보장은 없다.\n\n### 5. 앞으로 볼 것\n- Ascend 950DT(학습용) 출하, 960(2027년 말 예정) 일정\n- SMIC 7·5nm급 월 10만 장 목표(2년 내) 진행과 Huawei 자체 팹 가동\n- CXMT HBM3 양산 수율, Cambricon 4분기 매출과 연간 목표 달성 여부\n- 미국 원격 접속 규정 집행과 엔비디아의 중국 출하 재개 여부",
+ "sources": [
+  {
+   "label": "Brookings — Kyle Chan 연구위원 소개(직함·연구 분야)",
+   "url": "https://www.brookings.edu/people/kyle-chan"
+  },
+  {
+   "label": "Brookings — 신임 연구위원 Kyle Chan 소개(2025년 10월 합류, Princeton·RAND 경력, High Capacity)",
+   "url": "https://www.brookings.edu/articles/meet-new-fellow-kyle-chan-china-technology-expert"
+  },
+  {
+   "label": "USCC — Kyle Chan 의회 증언문(2025년 2월)",
+   "url": "https://uscc.gov/sites/default/files/2025-02/Kyle_Chan_Testimony.pdf"
+  },
+  {
+   "label": "Epoch AI — Huawei 로드맵 2031: 2026년 Ascend vs 엔비디아 생산량·성능·HBM 제약",
+   "url": "https://epoch.ai/publications/huaweis-roadmap-to-2031"
+  },
+  {
+   "label": "Tom's Hardware — Huawei AI 칩 매출 75억→120억 달러 전망, 950PR 목표, SMIC 사이클",
+   "url": "https://www.tomshardware.com/tech-industry/huawei-expects-12-billion-in-ai-chip-revenue-this-year-as-nvidias-china-market-share-hits-zero"
+  },
+  {
+   "label": "CNBC — 상무부 AI 칩 87만 9,000개 승인, 엔비디아 H200 중국 출하 중단, 원격 임차 규정",
+   "url": "https://www.cnbc.com/2026/11/19/nvidia-amd-china-chip-sales-congress.html"
+  },
+  {
+   "label": "Alibaba 6-K — 2026년 9월 분기 설비투자·AI 클라우드 매출·Zhenwu 칩",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001577552/000110465926130115/tm2630263d1_ex99-1.htm"
+  },
+  {
+   "label": "Yicai Global — Cambricon 3분기 매출·순이익",
+   "url": "https://www.yicaiglobal.com/news/cambricons-third-quarter-revenue-net-profit-both-hit-all-time-quarterly-highs-since-the-company-went-public"
+  },
+  {
+   "label": "The Next Web — Cambricon 매출 미달과 칩 공급 부족, 연간 목표",
+   "url": "https://thenextweb.com/news/cambricon-q3-sales-miss-chip-supply"
+  },
+  {
+   "label": "The Register — DeepSeek V4 공개, 학습 하드웨어 비공개·Ascend 검증",
+   "url": "https://www.theregister.com/2026/04/24/deepseek_v4/"
+  },
+  {
+   "label": "TechRepublic(Reuters 인용) — 선전 EUV 시제품, ASML 출신 참여, 2028년 목표",
+   "url": "https://www.techrepublic.com/article/news-china-euv-prototype/"
+  },
+  {
+   "label": "Tom's Hardware — CXMT 상하이 상장, 투자설명서에 HBM 사업 없음",
+   "url": "https://www.tomshardware.com/tech-industry/cxmt-closes-up-466-percent-in-shanghai-debut-with-no-hbm-project-in-its-ipo-prospectus"
+  },
+  {
+   "label": "Georgetown CSET — 국무원 'AI+' 의견 영문 번역(2027년 70%, 2030년 90% 목표)",
+   "url": "https://cset.georgetown.edu/publication/china-ai-plus-opinions-2025/"
+  }
+ ],
+ "charts": [
+  {
+   "at": "tldr",
+   "title": "2026년 AI 칩 생산 전망 — Huawei vs 엔비디아",
+   "sub": "만 개 · 2026년 중앙값 추정, 칩 수량과 H100 환산 연산량",
+   "type": "bar",
+   "unit": "만 개",
+   "labels": [
+    "칩 수량",
+    "H100 환산 연산량"
+   ],
+   "series": [
+    {
+     "name": "Huawei Ascend",
+     "values": [
+      150,
+      88
+     ]
+    },
+    {
+     "name": "Nvidia",
+     "values": [
+      590,
+      2300
+     ]
+    }
+   ],
+   "note": "칩 개수 차이는 4배지만 연산량 차이는 25배 — 대본의 '질을 양으로 메운다' 전략에도 물량이 부족하다는 뜻(추정)",
+   "source": "Epoch AI(2026년 9월)"
+  },
+  {
+   "at": "deep",
+   "title": "Huawei AI 칩 매출 — 1년 새 60% 증가 전망",
+   "sub": "억 달러 · 2025년 실적 추정, 2026년 전망",
+   "type": "bar",
+   "unit": "억 달러",
+   "labels": [
+    "2025년",
+    "2026년(전망)"
+   ],
+   "series": [
+    {
+     "name": "AI 칩 매출",
+     "values": [
+      75,
+      120
+     ]
+    }
+   ],
+   "note": "Alibaba·ByteDance·Tencent 주문이 근거 — 엔비디아 공백을 국산 칩이 메우는 속도를 보여 준다",
+   "source": "Tom's Hardware(2026년 5월)"
+  },
+  {
+   "at": "deep",
+   "title": "Ascend 로드맵 칩당 성능 — 엔비디아 B300과 비교",
+   "sub": "PFLOPS(FP4) · 칩 1개 기준, 출시 예정 시점",
+   "type": "bar",
+   "unit": "PFLOPS",
+   "labels": [
+    "Ascend 950(2026)",
+    "Ascend 960(2027 말)",
+    "Ascend 970(2028 말)",
+    "Ascend 980(2029 말)",
+    "Nvidia B300(참고)"
+   ],
+   "series": [
+    {
+     "name": "FP4 성능",
+     "values": [
+      2,
+      8,
+      14,
+      28,
+      13.5
+     ]
+    }
+   ],
+   "note": "Huawei가 B300 수준에 닿는 건 2028년 말 970 — Chan의 '달리는 고속열차' 비유처럼 그때 엔비디아는 더 앞에 있다(예정 사양)",
+   "source": "Epoch AI(2026년 9월)"
+  },
+  {
+   "at": "deep",
+   "title": "Alibaba 분기 설비투자 — AI 인프라에 쏟는 돈",
+   "sub": "억 위안 · 분기 기준",
+   "type": "bar",
+   "unit": "억 위안",
+   "labels": [
+    "2025년 9월 분기",
+    "2026년 6월 분기",
+    "2026년 9월 분기"
+   ],
+   "series": [
+    {
+     "name": "설비투자",
+     "values": [
+      315,
+      677,
+      505
+     ]
+    }
+   ],
+   "note": "6월 분기는 6개월 누계(1,182억)에서 9월 분기를 빼 계산 — 1년 전보다 60% 많고, 국산 칩 수요의 큰 축이다",
+   "source": "Alibaba 6-K(2026년 9월 분기 실적)"
+  }
+ ],
+ "tg": "Odd Lots: Brookings의 Kyle Chan은 중국이 AI를 계기로 반도체 공급망 전체를 국산화하려 한다고 봤다. Huawei 칩은 추론에선 쓸 만해졌지만 SMIC·노광장비·HBM이 물량을 막는다. 베이징은 H200 대신 국산 칩을 밀고, 목표는 GDP가 아니라 첨단기술 자립이라는 해석. 외부 확인: Huawei AI 칩 매출 75억→120억 달러 전망, 그러나 연산량은 엔비디아의 4% 미만(Epoch AI).",
+ "tg_body": "Odd Lots가 Brookings의 Kyle Chan과 중국 AI 산업정책을 다뤘다. BYD·Xiaomi처럼 인접 산업으로 건너뛰는 기업, 저마진 탈출 욕구, 그리고 5개년 계획으로 신호를 주는 정부가 함께 판을 움직인다는 진단이다.\n\n중심에는 Huawei가 있다. 수출 통제 이후 베이징이 DeepSeek 같은 AI 기업과 국산 칩의 공동 설계를 밀었고, 추론은 이미 쓸 만해졌다. 남은 문제는 SMIC 생산능력, 노광장비, HBM 같은 물량 병목이라고 했다.\n\nAI 기업은 엔비디아 H200을 원하지만 베이징은 국산 칩을 쓰라며 제동을 건다. 오늘의 최전선 경쟁과 내일의 공급망 자립 사이의 긴장이다. Chan은 시진핑의 목표가 GDP가 아니라 첨단기술 자립이라고 봤다.\n\n주식 투자자가 돈을 못 버는 이유로는 해자가 약하다는 점을 들었다. 인재가 쉽게 옮기고 지방정부 자금이 붙어 과잉 경쟁이 생긴다는 것이다.\n\n외부 자료로 보면 Huawei AI 칩 매출은 2025년 75억 달러에서 올해 120억 달러로 늘 전망이다. 다만 Epoch AI 추정으로 2026년 Huawei의 연산 생산량은 엔비디아의 4%에도 못 미친다.",
+ "youtube": "https://www.youtube.com/watch?v=stp-Jc8nHfI",
+ "image": "https://i.ytimg.com/vi/stp-Jc8nHfI/hqdefault.jpg",
+ "transcript_source": "youtube",
+ "no_transcript": false,
+ "written": "2026-12-01 15:30 KST"
+}

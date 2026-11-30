@@ -1,0 +1,260 @@
+{
+ "id": "2026-11-20-oddlots-how-an-american-ai-company-uses-chinese-open-wei",
+ "title_ko": "Daniel Saedi — 미국 AI 회사는 중국 오픈웨이트 모델을 어떻게 쓰나",
+ "guest": {
+  "name": "대니얼 사에디(Daniel Saedi)",
+  "role": "Minerva 공동 창업자 — 마케팅 AI 에이전트에 Qwen 등 오픈웨이트 모델을 파인튜닝해 쓰는 실무자"
+ },
+ "guest_profile": [
+  {
+   "name": "대니얼 사에디(Daniel Saedi)",
+   "title": "Minerva 공동 창업자",
+   "what": "소비자 마케팅용 AI 플랫폼 Minerva를 공동 창업했다. 회사는 2026년 6월 The General Partnership 주도로 2,000만 달러를 유치하고 OpenAI와 협업을 발표했다(외부 확인). 브랜드의 고객 데이터를 하나로 묶고 AI 에이전트로 캠페인을 기획·집행한다. 한 채용 사이트는 직함을 CSO로 표기하지만 회사 공식 자료로는 확인 못 함.",
+   "career": "대본의 본인 소개로는 Bridgewater에서 약 5년 반을 일했다. 처음엔 Pure Alpha 등 펀드 자금 모집 영업을 했고, 마지막 2년 반은 은행·리츠·보험주 트레이딩을 맡았다. AdExchanger는 그가 Bridgewater에서 웹 브라우징·소비 지출 데이터로 투자 판단을 도왔다고 소개했다. 공동 창업자들과 Berkeley에서 만났고, 2023년 Minerva를 세웠다(대본).",
+   "track": "공개된 투자 성과 없음. 회사 기업가치·매출도 공개된 자료 없음. 고객 사례로 Ramp·Wander가 보도됐다.",
+   "why": "모델을 만드는 연구소가 아니라 사서 쓰는 응용 회사 입장이다. 최전선 모델과 중국 오픈웨이트 모델 사이의 비용·성능 저울질을 실제 숫자 감각으로 들려준다."
+  }
+ ],
+ "company": {
+  "name": "Minerva(비상장) · Alibaba(BABA·9988.HK) · Moonshot AI(비상장) · DeepSeek(비상장) · Fireworks AI(비상장)",
+  "sector": "AI 응용 · 오픈웨이트 모델 · 추론·파인튜닝 인프라",
+  "what": "중국 오픈웨이트 모델을 내려받아 자기 데이터로 다듬어 쓰는 미국 응용 회사와, 그 과정을 받쳐 주는 서빙·데이터 공급망"
+ },
+ "topic": "미국 AI 스타트업이 중국 오픈웨이트 모델(Qwen·Kimi·DeepSeek)을 언제, 왜, 어떻게 쓰나 — 비용·파인튜닝·보안·증류 논쟁",
+ "headline": "만들 땐 최전선, 반복 업무엔 파인튜닝한 중국 모델 — 기준은 토큰값이 아니라 작업당 비용",
+ "tldr": [
+  "개발은 최전선 모델, 반복 업무는 싼 오픈웨이트 — 기준은 100만 토큰당 가격이 아니라 완료 작업당 비용",
+  "Qwen을 자체 데이터로 파인튜닝해 OpenAI 모델보다 빠르고 정확해졌다 — 장점은 비용·데이터 주권·협상력 순",
+  "가장 큰 위험은 탈검열 DeepSeek — 최상위 Claude의 약 1/100 가격(100만 토큰당 0.30달러)으로 해킹 에이전트 가능",
+  "증류는 실재하지만 전부는 아니다 — 엔비디아 지원 Reflection AI도 최전선보다 6~9개월 뒤",
+  "외부 확인: OpenRouter 중국 모델 토큰 비중 약 61%(2026년 5월), Harvey는 Kimi K3로 자체 법률 모델 Tenet 출시",
+  "외부 확인: Kimi K3는 Sonnet 5와 같은 100만 토큰당 3/15달러, 미 하원은 Airbnb 등의 중국 모델 사용을 조사 중"
+ ],
+ "summary_md": "### 1. 문제 제기 — 최전선 지능은 범용품이 되나\n- 진행자 Tracy Alloway와 Joe Weisenthal은 2025년 1월 DeepSeek 충격 이후 이어진 질문에서 출발했다. 최전선이나 그 근처의 지능이 **범용품**이 되면 높은 값을 받을 수 없다는 걱정이다. 칩을 파는 쪽은 어떤 모델이 이기든 상관없지만, 막대한 설비투자를 프리미엄 가격으로 회수해야 하는 Anthropic·OpenAI에는 큰 숙제라고 짚었다.\n- 중국 오픈 모델에 붙는 의심도 나열했다. 서구 모델을 증류해 따라왔다는 주장, 벤치마크 시험에만 강하다는 주장, 동남아에 있는 엔비디아 칩으로 훈련했을 수 있다는 주장이다. Weisenthal은 스타트업이 가격 경쟁을 반기기 때문에 보안을 이유로 오픈 모델을 막지 말라고 요구해 왔다고 덧붙였다.\n\n### 2. 게스트 Daniel Saedi와 Minerva\n- Daniel Saedi는 Bridgewater에서 5년 반을 일했다. 처음엔 Pure Alpha 등 펀드 자금 모집 영업을 했고, 마지막 2년 반은 은행·리츠·보험주 트레이딩을 맡았다.\n- 그가 공동 창업한 Minerva는 마케팅용 AI 에이전트 회사다. 캠페인 기획부터 집행, 실시간 모니터링까지 반복 업무를 자동화하고, 사람은 이야기와 문구 같은 창의적 일에 집중하게 한다. 이 과정에 오픈·클로즈드 모델을 모두 쓴다.\n\n### 3. 만들 때는 최전선, 반복할 때는 싼 모델\n- 제품을 만드는 단계에서는 Claude와 OpenAI의 최신 모델 같은 최전선 모델을 쓴다. 개발자가 오류를 붙잡고 씨름하는 시간이 더 비싸기 때문이다.\n- 제품이 돌아가는 반복 작업에서는 셈법이 바뀐다. 언론이 보는 100만 토큰당 가격이 아니라 **완료된 작업당 비용**이 기준이다. 고객이 만족하는 최소 품질을 가장 싸게 맞추면 나머지가 모두 마진이라는 설명이다.\n\n### 4. 오픈소스와 오픈웨이트는 다르다\n- 오픈소스는 코드·데이터·훈련 방법을 모두 공개하는 것이다. 중국 연구소는 결과물인 **가중치만** 공개한다. API로 질문을 보내고 답만 받는 Anthropic·OpenAI와 달리 내려받아 직접 돌릴 수 있지만, 논문 외에는 어떻게 만들었는지 알 수 없다.\n\n### 5. 파인튜닝이 응용 회사의 무기\n- 스타트업은 연구소처럼 수십억 달러어치 데이터를 살 수 없다. 대신 고객 데이터로 범용 모델을 특정 작업에 맞게 다듬는 **파인튜닝**이 경쟁 수단이 된다.\n- 예로 'OpenAI에 다니고 축구를 좋아하는 사람' 같은 고객군 요청을 들었다. 예전엔 비싼 OpenAI 모델로 요청을 SQL로 바꿨는데 느렸다. Qwen을 그대로 쓰면 비슷한 수준이었지만, 정답이 달린 예시 수천 개로 다듬자 **더 빠르고 정확해졌다**고 한다. 그는 Harvey와 Cognition도 Kimi를 파인튜닝한다고 말했다.\n\n### 6. 장점의 순서 — 비용, 주권, 협상력\n- 첫째는 비용이다. 초기 훈련비와 운영비를 합쳐도 API 요금보다 싼지 따져야 하고, 싸지 않은 경우도 있다고 했다.\n- 둘째는 데이터 주권이다. 연구소들이 기업 데이터로 훈련하지 않는다는 약속을 어겼다는 증거는 없다고 그도 인정했다. 다만 데이터를 넘겨도 모델이 내 업무에 맞게 나아지지 않는다는 점이 문제라고 봤다.\n- 셋째는 협상력이다. 자체 모델이 있으면 연구소에 **가치 기반 가격**을 요구할 수 있다.\n- 약점은 **내구성**이다. Kimi 새 버전이 나와도 다듬은 결과를 옮길 수 없고, 데이터셋만 재사용할 수 있다.\n\n### 7. 파인튜닝 비용의 붕괴\n- 1년 전만 해도 GPU 동시 처리와 서빙 소프트웨어를 다룰 추론 엔지니어 팀이 필요했다. 지금은 Fireworks·Modal 같은 회사에 데이터만 맡기면 된다. 그는 Fireworks 비용이 100만 토큰당 7~9달러 수준이고, 최종 훈련을 90달러에 끝낸 사례도 있다고 했다.\n- Harvey의 법률 모델은 연산에 약 600만 달러를 썼는데, 최전선 모델을 돌리는 비용보다 두세 자릿수 작다는 비교도 했다. 그는 Fireworks와 Modal이 각각 **연 매출 10억 달러** 수준이라고 말했다.\n- 이제 좋은 파인튜닝과 나쁜 파인튜닝을 가르는 건 데이터와 평가다. 그래서 Mercor·Surge 같은 데이터 회사가 연구소에서 큰돈을 받는다는 것이다.\n\n### 8. 데이터는 어디서 오나\n- 마케팅은 통화 기록, 광고, 웹 활동 데이터가 풍부해 **강화학습 환경**을 만들기 쉽다. 광고를 AI에게 보여 주고 클릭·구매까지 가는지 시뮬레이션하는 식이다. 반면 건설처럼 '풀이 과정' 데이터가 없는 분야는 훨씬 어렵다.\n- 데이터 몸값의 예로 micro1을 들었다. 회사 데이터 한 묶음에 25만~50만 달러, 소개만 해도 5만~10만 달러를 줬다고 한다. Alloway는 Google이 Spirit Airlines 데이터를 1,000만 달러에 산 일을 꺼냈다.\n\n### 9. 가장 큰 위험 — 탈검열 모델\n- 그는 최신 DeepSeek의 탈검열판을 직접 써 봤다. 누군가 거절을 담당하는 부분을 꺼 버린 버전이다. 성능은 최상위보다 낮지만 100만 토큰당 약 0.30달러로, Claude Sonnet보다 10배, 최상위 Claude보다 약 100배 싸다고 했다.\n- 위험은 데이터 유출이 아니라 싸고 유능한 **해킹 에이전트 군집**이라고 봤다. 그러나 다운로드에 신원 확인을 붙이는 정도 말고는 좋은 정책 해법을 못 봤다고 인정했다.\n\n[[chart:1]]\n\n### 10. 증류는 얼마나 기여했나\n- Weisenthal은 약관을 어긴 증류 없이도 중국 모델이 이 수준일 수 있었는지 물었다. Saedi는 Reflection AI를 기준으로 들었다. 엔비디아 지원을 받고 1만 2,000~1만 4,000개 GPU로 훈련했는데도 최전선보다 6~9개월 뒤처졌다는 것이다.\n- 그래서 증류는 실재하지만 전부는 아니라고 봤다. 희소 모델 구조, 추론 프레임워크 공개처럼 중국 연구진의 **연구 기여**를 미국 연구소들도 인정한다고 했다.\n\n### 11. 따라잡았다는 신호는\n- 벤치마크 점수는 점점 의미가 없어진다. 매일 쓰는 코딩 도구를 **Kimi로 바꿔도 불편이 없는지**가 진짜 신호라고 했다.\n\n### 12. 고정 매출과 변동 비용\n- Weisenthal은 만들 때는 최전선, 돌릴 때는 싼 모델이라고 정리했다. 토큰 가격이 해마다 크게 떨어지는 동안 고정 가격으로 팔면 차이가 마진이 된다는 것이다. Saedi는 좌석당 고정 요금인 Harvey가 사용량 과금인 Legora보다 **먼저 자체 모델**로 간 이유가 이것이라고 했다.\n- Minerva의 토큰 예산은 오히려 늘었다. 회사가 커졌고 에이전트 코딩을 본격 도입했기 때문이다.\n\n### 13. 연산은 모자라나\n- 그는 원하는 만큼 GPU를 구할 수 있다고 했다. 대신 AI를 제대로 쓰는 직원 1명은 GPU 1개 분량의 토큰을 쓴다는 어림셈을 내놨다. 미국에 깔린 Blackwell은 500만~1,000만 개, 지식노동자는 약 1억 명이라 장기적으로는 **연산이 크게 부족**하다는 결론이다.\n\n[[chart:2]]\n\n### 14. 진행자 정리\n- 무엇이 싼지는 엔지니어 시간의 값에 따라 달라진다. 미국 대기업도 사석에선 Qwen 등을 쓴다고 말하지만 공개는 꺼린다는 관찰이 나왔다. 끝으로 OpenAI 모델이 Qwen 가중치를 직접 고쳐 수학 실력을 높였다는 MIT 연구를 화제로 삼았다.",
+ "insights_md": "### 투자 관점\n- 이 편의 핵심은 응용 회사가 모델을 **용도별로 나눠 쓰기** 시작했다는 것이다. 개발에는 비싼 최전선, 반복 업무에는 싼 오픈웨이트를 쓴다. 비용이 싼 쪽으로 쏠릴수록 Anthropic(ANT)·OpenAI가 받는 프리미엄의 폭이 좁아진다.\n- 돈이 모이는 중간층은 파인튜닝·추론 플랫폼(Fireworks·Modal)과 데이터 공급(micro1·Mercor)이다. 모두 비상장이다.\n- 상장사로 보면 오픈웨이트 모델을 내는 Alibaba(BABA·9988.HK)·Zhipu(2513.HK)·MiniMax(0100.HK)·Xiaomi(1810.HK)가 사용량의 수혜를 받는다. 다만 무료 가중치가 곧 매출은 아니다. 어떤 모델이 이기든 칩은 팔린다는 진행자 말처럼 Nvidia(NVDA)는 양쪽에 걸쳐 있다.\n- Saedi의 어림셈(직원 1명당 GPU 1개)이 맞다면 연산 수요는 장기적으로 모자란다. 이는 **HBM 공급사**인 SK하이닉스(000660)·삼성전자(005930)와 이어진다(연결은 정리 과정에서 붙인 것).\n- 가격 구조로 보면 Harvey처럼 **좌석당 고정 요금**을 받는 응용 회사가 자체 모델로 옮길 이유가 가장 크다. 사용량이 늘수록 변동 비용만 커지기 때문이다. 모델 연구소에는 이런 고객의 이탈이나 가격 인하 요구가 압력이 된다.\n\n### 반론\n- Kimi K3는 Claude Sonnet 5와 같은 100만 토큰당 3/15달러로 나와 **싼 중국 모델** 공식이 흔들린다.\n- 미 하원은 4월 Airbnb(ABNB)와 Cursor 운영사의 중국 모델 사용을 조사했다. 규제가 강해지면 비용 차익은 줄어든다.\n- 보안 면에서 Sequoia는 오픈 가중치만으로는 **백도어가 없음을 증명**할 수 없다고 봤다. 국방·기반시설 고객이 있는 회사에는 쓰기 어려운 선택지다.\n\n### 체크포인트\n- OpenRouter의 중국 모델 토큰 점유율(2026년 5월 약 61%)이 유지되는지\n- 하원 조사의 결론과 중국 모델 사용 제한 입법 여부\n- 다음 Kimi·DeepSeek 모델의 가격, 그리고 Harvey처럼 자체 모델로 옮기는 응용 회사가 늘어나는지\n- Fireworks·Modal의 다음 투자 유치 때 공개되는 매출",
+ "deep_md": "### 1. 회사·게스트 팩트 체크\n- **Minerva**: 외부 자료로 확인한 것 — 2026년 6월 2,000만 달러를 유치하며 공개됐다. The General Partnership이 주도했고 8VC·Lingotto Innovation·Topology Ventures·NBA Investments가 참여했다. OpenAI와 협업도 발표했다. 공동 창업자는 Jackson Engles(CEO)·Daniel Saedi·Mathew Joseph이고, 셋은 Berkeley에서 만났다. 고객 사례로 Ramp(마케팅 리드 비율 약 80% 상승)와 Wander(광고 수익률이 Meta 기본 타기팅의 3.4배)가 소개됐다. 기업가치와 매출은 확인 못 함.\n- **Harvey Tenet**: 대본 자막의 'tenant'는 Harvey가 8월 공개한 첫 자체 모델 Tenet이다. Kimi K3를 기반으로 Fireworks에서 강화학습으로 후훈련했다. 대본의 '연산 약 600만 달러'는 확인 못 함. Kimi K3 라이선스는 연 매출 2,000만 달러가 넘는 서비스 사업자에게 별도 계약을 요구한다는 보도가 있다.\n\n[[chart:5]]\n\n- **Fireworks·Modal**: Fireworks는 7월 15억 500만 달러를 기업가치 175억 달러에 유치하며 연환산 매출이 10억 달러를 넘었다고 발표했다. 대본 숫자와 맞는다. Modal은 5월 3억 5,500만 달러를 46억 5,000만 달러에 유치했고 당시 연환산 매출은 3억 달러대였다. Modal의 10억 달러 수치는 2차 출처에만 있다.\n- **Reflection AI**: 10월 5일 첫 오픈웨이트 모델 Beam(전체 5,010억·활성 230억 파라미터)을 냈다. 엔비디아 인수설은 FT가 보도한 협상 단계라 확정되지 않았다. 대본의 GPU 1만 2,000~1만 4,000개는 확인 못 함.\n- **일화 검증**: Google은 Spirit Airlines 파산 경매에서 이메일·채팅 데이터를 1,000만 달러에 낙찰받았다(Mercor 750만 달러). micro1은 회사 데이터에 10만~300만 달러 이상을 내건다고 광고하고, 소개 보상은 최대 5만 달러다. 대본 숫자(25만~50만, 5만~10만)와는 차이가 있다. MIT 연구는 GPT-6 Astra가 Qwen3.5-0.8B 가중치 0.016%를 고쳐 MATH-500 점수를 7.9%에서 48.1%로 올린 실험이다. 새 능력이 아니라 반복 버그를 고친 것이라는 비판도 있다.\n\n### 2. 밸류체인과 관련 상장사\n- 모델: Alibaba(Qwen), Xiaomi(MiMo), Zhipu(GLM), MiniMax는 상장사이고 DeepSeek·Moonshot(Kimi)은 비상장이다. Qwen은 오픈 모델 파인튜닝의 기본 바탕이 됐다. 새 파인튜닝 가운데 Qwen 기반 비중이 2024년 1월 1%에서 2026년 2월 **69%**로 올랐다는 집계가 있다.\n- 서빙·훈련: Fireworks·Modal(비상장), 칩은 Nvidia다. 응용: Harvey·Minerva(비상장), 상장사로는 Qwen을 고객 상담에 쓴 Airbnb가 있다.\n- 한국·일본 상장사와 직접 이어진 공개 자료는 확인 못 함. 연산 수요 전반을 통해 메모리와 이어지는 정도다.\n\n### 3. 숫자의 맥락\n- 점유율: Wing VC 집계로 OpenRouter의 중국 모델 토큰 비중은 2025년 초 약 2%에서 2026년 5월 약 61%로 뛰었다(공급사를 식별한 기준 56%). Google 비중은 1년 새 약 37%에서 13%로 줄었다. OpenRouter는 API 중개 트래픽만 잡는다는 한계가 있다.\n\n[[chart:3]]\n\n- 가격: 대본의 탈검열 DeepSeek '100만 토큰당 0.30달러'는 외부 가격과 비슷한 수준이다. DeepSeek V4-Flash는 입력 0.14·출력 0.28달러, Claude Sonnet 5는 3·15달러다. 완료 작업당 비용으로 보면 격차가 더 분명하다. Artificial Analysis 집계에서 DeepSeek V4 Pro는 약 0.04달러, Claude Fable 5는 약 2.75달러였다. **작업당 비용**을 보라는 Saedi의 기준과 같은 결론이다.\n\n[[chart:4]]\n\n### 4. 반론과 리스크\n- **가격 차익 축소**: Kimi K3는 전작 K2.6보다 3~4배 비싸고 Sonnet 5와 값이 같다. 다만 작업당 비용은 OpenAI 최상위급과 비슷하다는 집계도 함께 나왔다.\n- **정책 위험**: 미 하원 국토안보위와 중국특위는 4월 29일 Airbnb와 Cursor 운영사 Anysphere의 중국 모델 사용을 조사하기 시작했다. 이후 다른 회사로 넓어졌다는 보도도 있다. Sequoia는 오픈 가중치로는 **백도어 부재**를 증명할 수 없어 국방·기반시설에는 맞지 않는다고 봤다. 중국 당국이 해외 접근 제한을 논의했다는 보도도 있다.\n- **보안 위협의 크기**: Palo Alto Unit 42는 DeepSeek와 에이전트 도구로 460여 곳을 공격한 사례를 보고했다(2차 보도 기준). 반면 BI.ZONE은 인기 탈검열 모델들이 바로 쓸 수 있는 공격 도구까지 만들지는 못했다고 봤다.\n- **이해관계**: Minerva는 싼 모델로 마진을 넓히는 쪽이라 오픈웨이트 규제에 반대할 동기가 있다.\n\n### 5. 앞으로 볼 것\n- 하원 조사 결론과 관련 입법, 상무부 조치\n- 다음 Kimi·DeepSeek의 가격과 라이선스 조건\n- OpenRouter 중국 모델 비중, Qwen 기반 파인튜닝 비중\n- Harvey 다음으로 자체 모델을 내는 응용 회사, Reflection 인수 성사 여부",
+ "sources": [
+  {
+   "label": "AdExchanger — Minerva 창업자·Bridgewater 경력·고객 사례(2026년 10월)",
+   "url": "https://www.adexchanger.com/ai/ai-startup-minerva-built-an-agentic-cdp-but-dont-call-it-that/"
+  },
+  {
+   "label": "Pulse 2.0 — Minerva 2,000만 달러 유치와 OpenAI 협업",
+   "url": "https://pulse2.com/minerva-raises-20-million-and-launches-ai-marketing-platform-in-collaboration-with-openai/"
+  },
+  {
+   "label": "Wing VC — OpenRouter 중국 모델 토큰 비중·공급사별 점유율",
+   "url": "https://www.wing.vc/content/chinas-open-weight-takeover"
+  },
+  {
+   "label": "Dataconomy — OpenRouter 상위 모델 토큰·가격(2026년 2월)",
+   "url": "https://dataconomy.com/2026/02/25/chinese-ai-models-hit-61-market-share-on-openrouter/"
+  },
+  {
+   "label": "Sequoia — America's Open-Model Paradox, Qwen 파인튜닝 비중·보안 논점",
+   "url": "https://sequoiacap.com/article/americas-open-model-paradox"
+  },
+  {
+   "label": "Fireworks — Harvey Tenet(Kimi K3 후훈련) 벤치마크 결과",
+   "url": "https://fireworks.ai/blog/post-training-kimi-k3-with-harvey-for-long-horizon-legal-work"
+  },
+  {
+   "label": "The Next Web — Harvey 첫 자체 법률 모델 Tenet",
+   "url": "https://thenextweb.com/news/harvey-tenet-legal-model-kimi-k3-chinese-base"
+  },
+  {
+   "label": "daily.dev — Kimi K3 라이선스 조건과 Harvey 매출 규모",
+   "url": "https://daily.dev/posts/harvey-s-first-in-house-model-for-legal-work-is-here-r9itodh1m"
+  },
+  {
+   "label": "Fireworks — Series D 15억 500만 달러, 연환산 매출 10억 달러 돌파",
+   "url": "https://fireworks.ai/news/fireworks-raises-1-5-billion-series-d"
+  },
+  {
+   "label": "SiliconANGLE — Modal Labs 3억 5,500만 달러 유치(2026년 5월)",
+   "url": "https://siliconangle.com/2026/05/21/serverless-ai-infrastructure-startup-modal-labs-seals-355m-funding-round/"
+  },
+  {
+   "label": "Startup Fortune — Kimi K3 가격과 작업당 비용 비교(Artificial Analysis 인용)",
+   "url": "https://startupfortune.com/kimi-k3-shows-the-cheap-chinese-ai-era-is-coming-to-an-end/"
+  },
+  {
+   "label": "Nextgov — 미 하원, Airbnb·Anysphere의 중국 모델 사용 조사",
+   "url": "https://www.nextgov.com/artificial-intelligence/2026/04/house-panels-probe-airbnb-anysphere-over-use-chinese-ai-models/413207/"
+  },
+  {
+   "label": "AI Magazine — Reflection AI 오픈웨이트 모델과 엔비디아 인수설",
+   "url": "https://aimagazine.com/news/will-nvidia-acquire-us-open-model-startup-reflection-ai"
+  },
+  {
+   "label": "Axios — Google, Spirit Airlines 데이터 경매 낙찰",
+   "url": "https://axios.com/2026/08/17/google-spirit-airlines-bankruptcy"
+  },
+  {
+   "label": "micro1 — 회사 데이터 매입 조건 안내",
+   "url": "https://www.micro1.ai/data"
+  },
+  {
+   "label": "Let's Data Science — GPT-6 Astra의 Qwen 가중치 수정 실험(MIT)",
+   "url": "https://letsdatascience.com/blog/gpt-6-astra-edited-0-016-percent-qwen-weights-math-sixfold"
+  },
+  {
+   "label": "Tech Insider — DeepSeek 활용 공격 사례(Unit 42 보고 인용, 2차 보도)",
+   "url": "https://tech-insider.org/deepseek-ai-cyberattack-460-targets-2026/"
+  },
+  {
+   "label": "BI.ZONE — 탈검열 모델의 공격 능력 한계 조사",
+   "url": "https://bi.zone/eng/news/tenevoy-ii-izuchili-kakie-vozmozhnosti-iskusstvennogo-intellekta-naibolee-interesny-kiberprestupnika/"
+  },
+  {
+   "label": "Caixin Global — MiniMax 홍콩 상장(Zhipu 2513·MiniMax 0100)",
+   "url": "https://www.caixinglobal.com/2026-01-09/chinese-ai-startup-minimax-pops-in-hong-kong-debut-102402143.html"
+  }
+ ],
+ "charts": [
+  {
+   "at": "tldr",
+   "title": "게스트가 말한 토큰값 사다리 — 단계마다 약 10배",
+   "sub": "달러 / 100만 토큰(입·출력 혼합) · 대본 발언 환산",
+   "type": "bar",
+   "unit": "달러",
+   "labels": [
+    "탈검열 DeepSeek",
+    "Claude Sonnet",
+    "최상위 Claude(Fable)"
+   ],
+   "series": [
+    {
+     "name": "100만 토큰당 가격",
+     "values": [
+      0.3,
+      3,
+      30
+     ]
+    }
+   ],
+   "note": "추정: 0.30달러만 직접 말한 숫자이고 나머지는 '약 10배씩'을 환산한 대략치 — 같은 일을 100분의 1 값에 시킬 수 있다는 뜻",
+   "source": "Odd Lots(Daniel Saedi 발언)"
+  },
+  {
+   "at": "summary",
+   "title": "미국 Blackwell 배치량 vs 지식노동자 수",
+   "sub": "만 개·만 명 · 게스트의 어림셈",
+   "type": "hbar",
+   "unit": "만",
+   "labels": [
+    "Blackwell GPU(하단)",
+    "Blackwell GPU(상단)",
+    "지식노동자"
+   ],
+   "series": [
+    {
+     "name": "규모",
+     "values": [
+      500,
+      1000,
+      10000
+     ]
+    }
+   ],
+   "note": "직원 1명당 GPU 1개가 필요하다는 가정이면 지금 배치량은 필요량의 5~10% — 장기 연산 부족론의 근거",
+   "source": "Odd Lots(Daniel Saedi 발언)"
+  },
+  {
+   "at": "deep",
+   "title": "OpenRouter 공급사별 토큰 점유율",
+   "sub": "% · 2026년",
+   "type": "hbar",
+   "unit": "%",
+   "labels": [
+    "Xiaomi",
+    "DeepSeek",
+    "Anthropic",
+    "Google"
+   ],
+   "series": [
+    {
+     "name": "토큰 점유율",
+     "values": [
+      21,
+      17.6,
+      15.4,
+      13
+     ]
+    }
+   ],
+   "note": "상위 두 곳이 중국 회사 — Google은 1년 전 약 37%에서 내려왔다. API 중개 트래픽만 잡은 수치",
+   "source": "Wing VC"
+  },
+  {
+   "at": "deep",
+   "title": "완료 작업 1건당 비용 — 모델별",
+   "sub": "달러 / 작업 · Artificial Analysis 집계",
+   "type": "hbar",
+   "unit": "달러",
+   "labels": [
+    "DeepSeek V4 Pro",
+    "GLM-5.2",
+    "Kimi K3",
+    "GPT-5.6 Sol",
+    "Claude Fable 5"
+   ],
+   "series": [
+    {
+     "name": "작업당 비용",
+     "values": [
+      0.04,
+      0.32,
+      0.94,
+      1.04,
+      2.75
+     ]
+    }
+   ],
+   "note": "Saedi가 말한 '작업당 비용' 기준으로 보면 격차가 수십 배 — 단 Kimi K3는 이미 OpenAI 최상위급과 비슷하다",
+   "source": "Startup Fortune(Artificial Analysis 인용)"
+  },
+  {
+   "at": "deep",
+   "title": "Harvey Tenet vs 기반 모델 Kimi K3",
+   "sub": "% · 법률 벤치마크 통과율, 2026년 8월",
+   "type": "bar",
+   "unit": "%",
+   "labels": [
+    "LAB 전체",
+    "LAB 계약",
+    "Apex Agents 기업법",
+    "Redline Bench"
+   ],
+   "series": [
+    {
+     "name": "Harvey Tenet",
+     "values": [
+      19.7,
+      11.3,
+      74.0,
+      55.5
+     ]
+    },
+    {
+     "name": "Kimi K3(기반)",
+     "values": [
+      10.8,
+      9.3,
+      58.8,
+      49.3
+     ]
+    }
+   ],
+   "note": "작업당 비용은 5.62→5.92달러로 거의 그대로인데 통과율은 크게 올랐다 — 회사 자체 발표 수치",
+   "source": "Fireworks 블로그"
+  }
+ ],
+ "tg": "Odd Lots: Minerva 공동 창업자 Daniel Saedi는 제품 개발엔 최전선 모델, 반복 업무엔 파인튜닝한 Qwen 같은 중국 오픈웨이트를 쓴다고 했다. 기준은 토큰값이 아니라 작업당 비용이다. 가장 큰 위험은 탈검열 DeepSeek로, 최상위 Claude의 약 1/100 가격이다. 외부 확인: OpenRouter 중국 모델 비중 약 61%, Kimi K3는 Sonnet 5와 같은 가격, 미 하원은 중국 모델 사용을 조사 중.",
+ "tg_body": "Odd Lots가 마케팅 AI 스타트업 Minerva의 공동 창업자 Daniel Saedi를 불러 미국 회사가 중국 오픈웨이트 모델을 실제로 어떻게 쓰는지 물었다. 출발점은 최전선 지능이 범용품이 되면 Anthropic·OpenAI가 프리미엄을 받을 수 있느냐는 질문이었다.\n\nSaedi는 제품을 만들 땐 비싼 최전선 모델을, 반복 업무엔 싼 모델을 쓴다고 했다. 기준은 100만 토큰당 가격이 아니라 완료된 작업당 비용이다. Qwen을 자기 데이터로 파인튜닝해 OpenAI 모델보다 빠르고 정확한 결과를 얻었다고 했다.\n\n장점은 비용, 데이터 주권, 연구소와의 협상력 순이다. 파인튜닝 비용은 무너졌고, Fireworks·Modal 같은 플랫폼이 연 매출 10억 달러 수준으로 컸다고 봤다. 이제 차이를 만드는 건 데이터와 평가라는 것이다.\n\n가장 큰 위험으로는 거절 기능을 없앤 탈검열 DeepSeek를 꼽았다. 최상위 Claude의 약 100분의 1 가격으로 해킹 에이전트를 돌릴 수 있다는 것이다. 증류는 실재하지만 중국 모델 성능의 전부는 아니라고 봤다.\n\n외부 자료로 보면 OpenRouter에서 중국 모델 토큰 비중은 2026년 5월 약 61%다. 다만 Kimi K3는 Claude Sonnet 5와 같은 가격으로 나왔고, 미 하원은 Airbnb 등의 중국 모델 사용을 조사하고 있다.",
+ "youtube": "https://www.youtube.com/watch?v=nKOs2G5QdS8",
+ "image": "https://i.ytimg.com/vi/nKOs2G5QdS8/hqdefault.jpg",
+ "transcript_source": "youtube",
+ "no_transcript": false,
+ "written": "2026-12-01 15:35 KST"
+}
