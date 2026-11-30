@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 14:37 KST",
+ "updated": "2026-11-30 14:42 KST",
  "episodes": [
   {
    "id": "2026-11-30-dumbmoney-Ab5vzblw39g",
@@ -2221,12 +2221,19 @@
    "audio": "https://traffic.megaphone.fm/RRM8027665254.mp3",
    "duration": "59:47",
    "desc": "RBC Capital Markets: This content is based on information available at the time it was recorded, and is for informational purposes only. It is not an offer to buy or sell, or a solicitation, and no recommendations are implied. It is outside the scope of this communication to consider whether it is suitable for you and your financial objectives. For Required Conflicts Disclosures, see: https://www.rbccm.com/GLDisclosure/PublicWeb/DisclosureLookup.aspx?entityId=1 Dan Nathan hosts RBC Capital’s software equity research team (Rishi Jaluria, Matthew Hedberg & Matthew Swanson) ahead of their global …",
-   "status": "new",
+   "status": "done",
    "found": "2026-11-17 21:31 KST",
    "image": "https://megaphone.imgix.net/podcasts/8acd5220-e205-11f1-b11a-23affb6a3148/image/2373212d5e66ed3cad21fcff932f07cb.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "show_image": "https://megaphone.imgix.net/podcasts/ca19feda-9d80-11eb-b14a-370397312000/image/d97c0647b679fdf2b4fe26069b6b2fc1.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "title_ko": "RBC 캐피털 소프트웨어 리서치팀과 짚는 AI 충격 속 소프트웨어주",
-   "desc_ko": "RBC Capital Markets 소프트웨어 애널리스트들이 AI가 기존 소프트웨어 기업의 사업 모델을 흔드는 상황을 진단한다. 좌석 기반 과금, 에이전트 확산, 성장 둔화 우려가 주가에 어떻게 반영되는지 이야기한다. 어떤 유형의 소프트웨어 회사가 버티고 어떤 곳이 위험한지 나눠 본다."
+   "desc_ko": "RBC Capital Markets 소프트웨어 애널리스트들이 AI가 기존 소프트웨어 기업의 사업 모델을 흔드는 상황을 진단한다. 좌석 기반 과금, 에이전트 확산, 성장 둔화 우려가 주가에 어떻게 반영되는지 이야기한다. 어떤 유형의 소프트웨어 회사가 버티고 어떤 곳이 위험한지 나눠 본다.",
+   "summary": {
+    "title_ko": "RBC 캐피털 소프트웨어 리서치팀과 짚는 AI 충격 속 소프트웨어주",
+    "headline": "RBC 애널리스트들은 2027년 응용 소프트웨어 AI 수익화를 기대했지만, 녹화 뒤 한 달 서비스나우·데이터독은 약 40% 빠졌다",
+    "image": null,
+    "guest": "리시 잘루리아(Rishi Jaluria)·매슈 헤드버그(Matthew Hedberg)·매슈 스완슨(Matthew Swanson) — RBC Capital Markets 소프트웨어 주식 리서치팀 — 응용·보안·인프라·광고 기술 담당",
+    "company": "Microsoft · ServiceNow · Cloudflare · AppLovin · IBM (응용 소프트웨어 · 보안 · 데이터 인프라 · 광고 기술)"
+   }
   },
   {
    "id": "2026-11-17-understanding-tD2Ehtle4hk",
