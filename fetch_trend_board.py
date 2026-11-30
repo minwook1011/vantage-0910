@@ -139,6 +139,8 @@ def main():
             if k in have:
                 continue
             pts = [[p[0], p[1 + i]] + (["p"] if p[-1] == "p" else []) for p in d["pts"]]
+            if not pts:   # 점이 없는 일본 트렌드 파일은 건너뜀(2026-11-30 IndexError)
+                continue
             rows.append({"k": k, "kw": kw, "geo": "JP", "tk": d["c"], "mk": "jp", "cat": CATMAP.get(cat_of.get(d["c"]), "etc"),
                          "asof": d.get("asof"), **metrics(pts), "pts": [x[1] for x in pts[-104:]], "d0": pts[-104:][0][0],
                          "partial": len(pts[-1]) > 2})
