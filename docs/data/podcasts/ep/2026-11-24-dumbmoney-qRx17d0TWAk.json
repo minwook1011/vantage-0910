@@ -1,0 +1,208 @@
+{
+ "id": "2026-11-24-dumbmoney-qRx17d0TWAk",
+ "title_ko": "젠슨이 돌아왔다, 이제 어떻게 되나",
+ "guest": {
+  "name": "크리스 카밀로(Chris Camillo) 외",
+  "role": "Dumb Money 진행자들 — 소셜 차익거래로 알려진 개인 투자자 팀"
+ },
+ "guest_profile": [
+  {
+   "name": "크리스 카밀로(Chris Camillo)",
+   "title": "개인 투자자 · Dumb Money 공동 진행자",
+   "what": "자기 돈으로 운용하는 개인 트레이더다. 일상·소셜미디어에서 남보다 먼저 소비 흐름을 포착하는 '소셜 차익거래' 방식으로 투자하며, 유튜브 Dumb Money에서 포지션과 논리를 공개한다.",
+   "career": "2007년 2만 달러로 본격적인 투자를 시작했다. 2015년 소셜 데이터 분석 도구 TickerTags를 만들었고, 2018년 Jefferies 계열 MScience에 매각했다. 2020년 Jack Schwager의 책 〈Unknown Market Wizards〉에 실린 트레이더 중 한 명이다.",
+   "track": "2007년부터 3년간 2만 달러로 200만 달러 넘는 수익을 냈다고 알려졌다(본인 인터뷰 기준). 최근 Amazon·Bloom Energy·Robinhood로 약 90일간 1,000만 달러 넘는 수익을 냈다고 밝혔다. 외부 감사를 받은 수익률은 아니다.",
+   "why": "AI 강세론의 대표적 개인 투자자가 '지금은 레버리지를 낮췄다'고 말하는 편이라, 강세론자들의 심리와 포지션 변화를 읽을 수 있다."
+  },
+  {
+   "name": "조던 매클레인(Jordan McLain)",
+   "title": "Dumb Money 공동 진행자",
+   "what": "Camillo와 함께 Dumb Money를 진행하며 자기 포지션을 공개하는 개인 투자자다.",
+   "career": "Camillo·Hanson과 함께 일상에서 투자 아이디어를 찾는 팀으로 활동해 왔다. 그 밖의 경력은 확인 못 함.",
+   "track": "공개된 수익률 없음.",
+   "why": "이번 편에서 Nvidia·Micron·SanDisk를 모두 판 '반대편'으로, 지배구조와 사이클 정점 리스크를 대변한다."
+  },
+  {
+   "name": "데이브 핸슨(Dave Hanson)",
+   "title": "Dumb Money 공동 진행자 · 사회자",
+   "what": "Dumb Money의 진행을 맡아 쟁점을 정리하고, Tesla FSD 같은 소비자 기술을 직접 써 본 경험을 전한다.",
+   "career": "Camillo와 함께 오랫동안 기업에서 일했다고 방송에서 언급됐다. 세부 경력은 확인 못 함.",
+   "track": "공개된 수익률 없음.",
+   "why": "이사회 지분 구조 문제를 짚고 Tesla 실사용 데이터를 전하는 역할이다."
+  }
+ ],
+ "company": {
+  "name": "Nvidia · Amazon · Micron · SanDisk · Bloom Energy · Take-Two · Tesla",
+  "sector": "AI 반도체 · 클라우드 · 전력 · 게임 · 자율주행",
+  "what": "Jensen Huang 복귀 뒤 AI 트레이드의 취약성과 진행자들의 포트폴리오 조정"
+ },
+ "topic": "Jensen 복귀 하루 뒤, 개인 투자자 세 사람이 본 AI 트레이드 — 복귀 찬반과 포트폴리오 조정",
+ "headline": "AI 트레이드는 살아났지만 그 어느 때보다 취약하다 — Camillo는 Amazon 몰빵·레버리지 축소, Jordan은 Nvidia·메모리 전량 매도",
+ "tldr": [
+  "Nvidia는 2주 만에 시가총액 3분의 1을 잃고, 복귀 하루 만에 1조 달러 가까이 회복했다",
+  "Camillo: 'AI 트레이드는 유지됐지만 가장 취약' — 레버리지를 크게 줄이고 포트폴리오 대부분을 Amazon에",
+  "Jordan: 정부 개입 속 조사 전 복귀는 나쁜 선례 — Nvidia·Micron·SanDisk 매도, Amazon·에너지주는 보유",
+  "칩 업체 전반에 '사이클 정점' 인식이 퍼져 멀티플 압축이 길게 갈 것이라는 데는 둘 다 동의",
+  "외부 자료: 복귀 당일 주가 +31% 뒤 이틀 -7%·-8%, 12월 3일 상원 청문회·Megaspeed 문제는 남아 있다"
+ ],
+ "summary_md": "### 1. 오프닝 — 2주 만에 3분의 1, 하루 만에 1조 달러\n- 진행자 Dave Hanson은 숫자로 문을 열었다. Nvidia가 시가총액의 3분의 1을 잃는 데 2주가 안 걸렸고, 이사회가 '복귀 불가'에서 만장일치 복귀로 돌아서는 데 6일, 다시 1조 달러 가까이 되찾는 데 하루가 걸렸다는 것이다.\n- 질문은 하나다. 밸류에이션, 순환 투자(서로 투자하고 서로 사 주는 구조), 수조 달러 설비투자에 대한 걱정이 정말 사라졌는가, 아니면 투자자가 **AI 투자 논리**에 대한 믿음을 잃을 때 어떤 일이 벌어지는지 미리 본 것인가.\n- Dave는 쟁점을 나열했다. 여러 건의 불륜 의혹, 중국 쪽 인물과의 연루 의혹, 대통령이 이사회를 설득했다는 발언, 상무부의 Megaspeed 제재 문제, **12월 3일 공개 상원 청문회**, 그리고 민주당이 이사회 독립 조사에 소환권을 갖게 된 상황이다.\n\n[[chart:1]]\n\n### 2. Chris Camillo — '모든 게 깨지기 쉬운 장'\n- Chris Camillo는 갈비뼈 골절로 몇 주 쉬었는데, 그 사이 **레버리지를 줄여 둔 것**이 결과적으로 맞았다고 했다. 그는 지금을 **역사상 가장 어리석은 장**이라고 부르며 적극 매매하기 최악의 환경이라고 봤다.\n- 그의 논리는 불확실성이다. 오픈소스와 프런티어 모델, 정부 규제, 데이터센터 입지와 전력, 일자리 충격, 금리 방향까지 경로가 전혀 보이지 않는다. 10개 시나리오 중 9개가 좋은 결말이어도 어느 길로 갈지 모르면 시장은 일단 떨어진다는 것이다.\n- Jensen은 원래 괴짜 CEO들 사이에서 '정상적인 사람'이었는데, 이번 일로 그 역시 시스템의 **취약성**을 이루는 한 조각이 됐다고 Camillo는 정리했다.\n\n### 3. Jordan McLain — '복귀는 잘못된 결정, Nvidia는 다 팔았다'\n- Jordan McLain은 정반대 입장이다. 이사회가 이미 복귀 불가를 밝혔는데 대통령 전화 한 통으로 뒤집은 것은 정부가 민간 기업에 개입한 나쁜 선례라고 봤다. 그는 불륜 소식이 나오자마자 **Nvidia를 전량 매도**했다.\n- 문제는 도덕이 아니라 상대라고 했다. 사내 직원, 그리고 수출 규제를 피하는 통로로 의심받는 Megaspeed 관련 인물과의 관계는 **이해 상충**이고, 조사도 끝나기 전에 전면 복귀시킨 것은 이르다는 것이다. 조사가 끝날 때까지 자문역으로 두는 방안을 거론했다.\n- 또 한 사람이 빠지면 무너지는 회사라면 그 자체가 문제라고 했다. 내일 심장마비가 와도 같은 일이 벌어진다는 지적이다.\n\n### 4. Camillo의 반박 — Nvidia는 AI 생태계의 '닻'\n- Camillo는 Nvidia가 시드 자금을 대고 컴퓨트 계약을 보증하며 업계 전체가 **5~10배 더 많은 자금**을 조달할 수 있게 해 왔다고 설명했다. 회사를 위험에 걸고 이런 결정을 내릴 사람이 필요했고, 그게 Jensen이었다는 것이다.\n- 이미 레버리지를 걸었다면 중간에 발을 뗄 수 없다고 했다. Jordan이 '카드로 쌓은 집 같다'고 하자, Camillo는 틀리면 그렇고 맞으면 새 산업에 필요한 돈을 대는 것일 뿐이라고 답했다.\n- 그는 확실한 증거 없이 '연기'만으로 해임해선 안 된다고 했다. 범죄가 입증된 것도 아니고, 중국 첩보원 보도는 1주 뒤 상당 부분 과장으로 드러났다는 주장이다. Jordan은 본인이 불륜을 인정했고 중국 정보기관과 접촉한 사실은 조사가 필요하다고 맞섰다. 둘 다 결론은 '확인되지 않은 부분이 많다'였다.\n\n### 5. 이사회와 주주 — '주가가 30~40% 오르는데 누가 반대하나'\n- Dave는 이사 대부분이 지분이 거의 없다는 점을 문제 삼았다. 복귀 불가를 외치고 며칠 만에 번복한 것은 이사회가 주주 이익을 대변하지 못한다는 방증이라는 것이다.\n- Camillo는 독립 이사가 지분이 적은 건 괜찮지만, 주주가 이사를 더 쉽게 교체할 수 있어야 한다고 했다. 그는 CEO 한 명의 복귀로 시가총액이 1~2조 달러, 주가가 **30~40%** 오르는 사례는 처음 본다며 복귀는 뻔했다고 봤다. 직원들도 대주주라는 점을 덧붙였다.\n- Jordan은 주가가 폭락하지 않았어도 이렇게 서둘렀겠느냐고 되물었다.\n\n[[chart:2]]\n\n### 6. 포트폴리오 — 누가 무엇을 팔고 남겼나\n- Jordan: Nvidia·Micron·SanDisk를 팔았다. 메모리와 반도체 **주문 사이클 정점** 가능성에 대한 소문이 있고, 지금은 질문이 너무 많다는 이유다. 대신 Amazon과 에너지주는 남겼다. 데이터센터는 어차피 전력이 필요하고, 하드웨어 사이클 정점과 무관하다는 판단이다.\n- Camillo: 칩 업체 전반에 '사이클 정점'이라는 인식이 퍼져 **멀티플 압축**이 길게 갈 것으로 봤다. 그래서 큰 초과 수익은 어렵다고 판단했다. 그는 포트폴리오 대부분을 Amazon에 두고 Bloom Energy·Nvidia·메모리주는 중간 비중만 남겼다. 레버리지는 2~3년에 한 번 있을 정도로 낮췄다.\n- Amazon을 고른 이유는 **비대칭적 위험·보상**이다. Anthropic이 응용 계층까지 장악해 거대 기업이 되면 Amazon이 이긴다. 반대로 Anthropic이 과잉 차입으로 컴퓨트 약정을 줄여도, 오픈소스와 실용적 지출이 늘어나는 쪽으로 Amazon이 이긴다. 금리가 올라 자금이 마르면 현금이 있는 Amazon·Google만 계속 지을 수 있다는 논리다.\n- Camillo는 AI 강세론자 상당수가 레버리지를 썼다가 이번에 잃어 현금이 부족하다고 봤다. 그래서 당장 AI주를 끌어올릴 유동성이 어디서 올지 모르겠다고 했다.\n\n### 7. 장애·보안 사고 — 또 하나의 불확실성\n- 항공사 시스템 장애, Outlook이 하루 반 동안 멈춘 일, 자바스크립트 프레임워크에 악성 코드가 섞여 든 사건 등이 거론됐다. 기업들은 AI를 이용한 공격과, 서둘러 배포한 AI 기반 패치가 겹친 결과라고 설명한다는 것이다.\n- Camillo는 시장이 가장 싫어하는 것은 '모르는 것'이며 지금은 모르는 게 너무 많다고 했다. 그래서 몇 주가 될지 1년이 될지 모르지만 **레버리지를 쓰지 않겠다**고 했다. 확신이 없을 때는 확신이 없다고 인정하는 것이 투자자의 정직함이라는 말도 덧붙였다.\n\n### 8. 다른 종목들 — Take-Two, Tesla\n- Take-Two: Camillo는 GTA VI 출시 직전 평가가 엇갈려 큰 포지션을 정리했다. 확실한 '역대 최고' 평가가 나오면 다시 들어가겠다고 했다. Dave는 출시 무렵 결근이 늘었다는 급여 업체 통계를 소개했다.\n- Tesla: Dave는 FSD v15의 실시간 3인칭 시각화를 칭찬했고, 일부 도시에서 개인용 로보택시를 3만 달러에 월 300달러로 판다는 소식에 관심을 보였다. Camillo는 로보택시·Optimus 모두 기술 문제가 아니라 **배포 속도**의 문제라며, 예상보다 10배 오래 걸릴 것이라고 했다.\n- 마지막으로 Camillo는 기술과 무관한 새 트레이드를 준비 중이라고만 밝혔다. 비이성적인 장에서는 AI 회사에 대한 논리를 방어하기 어렵다는 이유다.",
+ "insights_md": "### 투자 관점에서 읽을 것\n- 세 사람의 결론은 엇갈렸지만 공통점은 하나다. 'Jensen이 돌아와 AI 트레이드는 유지됐지만 **그 어느 때보다 취약하다**.' 이들은 확신이 낮은 장이라 레버리지를 줄이고 사이클에 덜 민감한 자산으로 옮겼다.\n\n### 언급된 회사와 밸류체인\n- 반도체·메모리: Nvidia, Micron, SanDisk. Jordan은 주문 사이클 정점 우려로 매도했고, Camillo는 멀티플 압축을 예상했다. 한국에서는 SK hynix·삼성전자가 같은 '메모리 정점론'에 묶여 있다.\n- 클라우드·모델: **Amazon**(두 사람 모두 보유), Google, Anthropic. Anthropic의 성패와 무관하게 AWS가 이긴다는 논리다.\n- 전력: Bloom Energy, 에너지주 전반. 데이터센터 전력 수요는 하드웨어 주기와 별개라는 판단이다.\n- 기타: Take-Two(GTA VI), Tesla(FSD v15·로보택시·Optimus).\n\n### 숫자와 주장\n- 대본에서: Nvidia는 2주 안에 시가총액 3분의 1을 잃었고, 하루 만에 1조 달러 가까이 되찾았다. Camillo는 CEO 복귀 효과를 시가총액 1~2조 달러, 주가 30~40%로 봤다.\n- 외부 자료: 복귀 당일 주가는 31% 올랐고, 이후 이틀 연속 7%·8% 빠졌다.\n\n### 반론과 리스크\n- Camillo의 'Nvidia가 업계 자금 조달을 5~10배 키웠다'는 주장은 정량 근거가 제시되지 않았다(확인 못 함). 뒤집어 보면 **순환 투자 구조**에 대한 회의론과 같은 이야기다.\n- 정부 개입 논란과 의회 조사는 **지배구조 할인** 요인이 될 수 있다. 이사회가 외부 압력에 6일 만에 입장을 바꿨다는 사실 자체가 다음 위기 때 이사회 결정의 신뢰도를 낮춘다.\n- '사이클 정점'은 진행자들도 스스로 '인식일 뿐 현실인지 모른다'고 했다. 메모리 가격이 버티면 **반도체 매도**가 너무 이른 결정이 될 수 있다.\n\n### 체크포인트\n- 12월 3일 상원 청문회, Nvidia 독립 조사 결과, Megaspeed 제재 여부.\n- 메모리 가격과 Micron 실적 가이던스로 '사이클 정점론'이 맞는지.\n- AWS 매출 성장률과 Anthropic의 컴퓨트 약정 변화.",
+ "deep_md": "\"대본에서\"는 방송 발언, \"외부 자료\"는 회사 공시·언론 보도로 확인한 것이다.\n\n### 1. 사건 팩트 체크\n- 외부 자료: Nvidia는 11월 12일 Jensen Huang이 CEO·이사직에서 사임하고 CFO Colette Kress가 임시 CEO를 맡는다고 발표했다. 회사는 행동 규범에 맞지 않는 사생활이 공개된 뒤의 자발적 사임이라고 설명했다.\n- 외부 자료: 11월 17일 실적 발표에서 Harvey Jones 의장은 **복귀 의사가 없다**고 밝혔다. 11월 23일 이사회는 미국 정부 고위층의 의견을 들은 뒤 만장일치로 그를 복귀시켰다. 대본의 '6일 만의 번복'은 이 날짜와 맞는다. 같은 기간 직원 9,788명을 포함한 약 19만 4천 명이 복귀 청원에 서명했다.\n- 대본의 '대통령이 이사회를 설득했다'는 부분: 외부 보도로 Trump 대통령이 직접 개입했다는 보도가 있고, 이사회 보도자료도 정부 고위층 의견을 언급했다. 통화 내용 자체는 확인 못 함.\n- 대본의 '중국 첩보원 보도는 과장'(Camillo 주장)과 '중국 정보기관 접촉이 입증됐다'(Jordan 주장)는 서로 엇갈리며, 이 편 범위에서는 어느 쪽도 **독립 확인을 못 했다**.\n\n### 2. Megaspeed와 의회\n- 외부 자료: 상원 은행위원회 Tim Scott 위원장은 Huang에게 12월 3일, Lutnick 상무장관에게 12월 10일 공개 청문회 출석을 요청했다. 출석하지 않으면 소환장을 쓸 수 있다고 했다.\n- 외부 자료: FT 보도로 상무부는 엔티티 리스트 추가를 두 달 미루며 Megaspeed를 빼 놓았다. 재무부 등 4개 부처는 등재를 지지했다고 한다(익명 소식통 기반). 상원 의원들은 Nvidia의 Megaspeed 관련 판매 **약 48억 달러** 기록 보존도 요구했다.\n- 대본에서 Dave는 'Megaspeed가 블랙리스트에 올랐다'고 했는데, 확인한 보도(11월 중순)와는 다르다. 이후 상황이 바뀌었을 수 있어 **최신 여부는 확인 못 함**.\n\n### 3. 실적은 사태와 무관하게 강했다\n- 외부 자료: 3분기(2027 회계연도) 매출은 약 1,158억 달러로 1년 전 570억 달러의 두 배였다. 4분기 가이던스는 1,300억 달러다. 데이터센터 매출 비중은 약 93%다. 가이던스에는 중국 데이터센터 매출이 0으로 들어가 있어, 수출 통제 문제가 단기 숫자에 미치는 영향은 이미 반영된 상태다.\n- 즉 '2주 만에 3분의 1 하락'은 실적이 아니라 **CEO 리스크**가 만든 것이다. Camillo가 말한 '취약성'의 실체가 숫자 밖에 있다는 뜻이기도 하다.\n\n[[chart:3]]\n\n### 4. 출연자 이력과 이번 판단의 무게\n- 외부 자료: Camillo는 2007년 **2만 달러**로 시작해 3년 만에 200만 달러 넘는 수익을 냈다고 알려졌다. 2020년 Jack Schwager의 〈Unknown Market Wizards〉에 '펀더멘털도 기술적 분석도 아닌' 방식의 트레이더로 소개됐다. 2015년 만든 소셜 데이터 도구 TickerTags는 2018년 Jefferies 계열 MScience에 인수됐다.\n- 외부 보도로 그는 최근 Amazon·Bloom Energy·Robinhood로 약 90일간 1,000만 달러 넘는 수익을 냈다고 밝혔다(본인 공개 기준). 이번 방송에서 Amazon을 포트폴리오 대부분으로 유지하고 Bloom Energy를 남긴 것과 이어진다.\n\n### 5. 밸류체인과 관련 상장사\n- 미국: Nvidia·Micron·SanDisk(사이클 정점 우려), **Amazon·Google**(자금력 있는 인프라 구축자), Bloom Energy(데이터센터 전력).\n- 한국: SK hynix·삼성전자는 Micron과 같은 메모리 사이클에 묶여 있다. 두산에너빌리티·LS ELECTRIC 같은 전력 설비주는 Jordan이 말한 '전력은 하드웨어 사이클과 별개'라는 논리와 연결된다(방송에서 직접 언급되지는 않았다).\n- 일본: Kioxia(낸드)는 SanDisk와 합작 공장을 운영해 같은 낸드 사이클에 노출돼 있다(방송 언급 없음). Advantest·Tokyo Electron 같은 반도체 장비·검사 업체도 **설비투자 기대**에 함께 묶여 있다.\n\n[[chart:4]]\n\n### 6. 반론과 리스크\n- Camillo의 '정부·대중 압박으로 복귀는 뻔했다'는 논리는 사후적이다. 외부 자료로 투자자·지배구조 전문가들은 조사 종료 전 복귀가 이사회 독립성을 훼손했다고 비판했다.\n- 외부 자료: 복귀 랠리 뒤 이틀 연속 하락해 상승분 일부를 반납했다. '복귀만으로 문제가 끝나지 않는다'는 Jordan 쪽 시각에 힘을 싣는 움직임이다.\n- Amazon '비대칭' 논리의 약점은 AWS도 대규모 설비투자를 하고 있어 조달 비용 상승과 공급 과잉에서 완전히 자유롭지 않다는 점이다. 또 Anthropic 같은 대형 고객이 컴퓨트 약정을 줄이면 AWS의 **가동률**이 먼저 영향을 받는다.\n\n### 7. 앞으로 볼 것\n- 12월 3일 청문회에 Huang이 출석하는지, 독립 조사 결과와 Megaspeed 엔티티 리스트 결정.\n- 메모리 가격 추이와 Micron의 다음 실적 가이던스.\n- 2월 Nvidia 4분기 실적에서 1,300억 달러 가이던스 달성 여부와 지배구조 개편안.",
+ "sources": [
+  {
+   "label": "Nvidia 보도자료 — CEO 교체 발표",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition"
+  },
+  {
+   "label": "Nvidia 보도자료 — 이사회, Jensen Huang 복귀 결정",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+  },
+  {
+   "label": "CNBC — 복귀 당일 주가 31% 상승",
+   "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html"
+  },
+  {
+   "label": "Yahoo Finance — 복귀 뒤 이틀 연속 하락",
+   "url": "https://finance.yahoo.com/markets/stocks/live/nvidia-live-updates-nvidia-stock-falls-as-exuberance-fades-after-jensen-huangs-return-as-ceo-142100906.html"
+  },
+  {
+   "label": "YourStory — 이사회 '복귀 의사 없음', 청원 서명자 수",
+   "url": "https://yourstory.com/2026/11/nvidia-chair-says-no-plan-to-reinstate-jensen-huang-as-ceo"
+  },
+  {
+   "label": "Let's Data Science — Nvidia 3분기 매출 1,158억 달러",
+   "url": "https://letsdatascience.com/news/nvidia-reports-third-quarter-revenue-of-1158-billion-up-103-385a5092"
+  },
+  {
+   "label": "ValueAdd VC — 4분기 가이던스 1,300억 달러",
+   "url": "https://valueaddvc.com/pulse/nvidia-q3-115-8b-revenue-130b-guidance-2026"
+  },
+  {
+   "label": "Bloomberg Government — 상원, Huang·Lutnick 증언 요청",
+   "url": "https://news.bgov.com/bloomberg-government-news/senate-republicans-seek-lutnick-testimony-on-nvidia-enforcement"
+  },
+  {
+   "label": "Let's Data Science — Megaspeed 엔티티 리스트 미포함 보도(FT 인용)",
+   "url": "https://letsdatascience.com/news/commerce-department-reportedly-leaves-megaspeed-off-entity-l-e97af199"
+  },
+  {
+   "label": "FourWeekMBA — 상원, Megaspeed 관련 48억 달러 판매 기록 보존 요구",
+   "url": "https://fourweekmba.com/ai-senators-ask-to-keep-nvidia-records-on-4-8b-megaspeed-buys/"
+  },
+  {
+   "label": "Wikipedia — Chris Camillo 이력(TickerTags, Unknown Market Wizards)",
+   "url": "https://en.wikipedia.org/wiki/Chris_Camillo"
+  },
+  {
+   "label": "IBTimes — Camillo, Amazon·Bloom Energy·Robinhood로 1,000만 달러 수익",
+   "url": "https://www.ibtimes.co.uk/chris-camillo-10-million-stock-success-1798668"
+  },
+  {
+   "label": "Stansberry Investor Hour — 2만 달러를 200만 달러로(2007~2010)",
+   "url": "https://stansberryresearch.com/stansberry-investor-hour/episode-192-turning-20k-to-2-million-during-the-financial-crisis"
+  }
+ ],
+ "charts": [
+  {
+   "at": "tldr",
+   "title": "Jensen 복귀 전후 Nvidia 주가",
+   "sub": "% 일간 등락, 2026년 11월",
+   "type": "bar",
+   "unit": "%",
+   "labels": [
+    "11/23(복귀 발표)",
+    "11/24",
+    "11/25(개장 직후)"
+   ],
+   "series": [
+    {
+     "name": "일간 등락",
+     "values": [
+      31,
+      -7,
+      -8
+     ]
+    }
+   ],
+   "note": "하루 31% 급등 뒤 이틀 연속 하락 — 진행자들이 말한 '유지됐지만 더 취약해진' AI 트레이드가 가격에 나타났다.",
+   "source": "CNBC·Yahoo Finance 보도"
+  },
+  {
+   "at": "summary",
+   "title": "대본에 나온 Nvidia 주가 숫자",
+   "sub": "%, 진행자 발언 기준",
+   "type": "bar",
+   "unit": "%",
+   "labels": [
+    "사임 뒤 2주간 하락",
+    "Camillo가 본 복귀 효과(하단)",
+    "Camillo가 본 복귀 효과(상단)"
+   ],
+   "series": [
+    {
+     "name": "등락",
+     "values": [
+      -33,
+      30,
+      40
+     ]
+    }
+   ],
+   "note": "'시가총액 3분의 1 손실'과 '복귀하면 30~40% 상승'을 나란히 놓은 것. 복귀 효과는 Camillo의 어림이다.",
+   "source": "Dumb Money Live 방송 대본"
+  },
+  {
+   "at": "deep",
+   "title": "Nvidia 분기 매출과 가이던스",
+   "sub": "억 달러, 회계연도 기준",
+   "type": "bar",
+   "unit": "억 달러",
+   "labels": [
+    "3분기 FY2026",
+    "3분기 FY2027",
+    "4분기 FY2027 가이던스"
+   ],
+   "series": [
+    {
+     "name": "매출",
+     "values": [
+      570,
+      1158,
+      1300
+     ]
+    }
+   ],
+   "note": "주가가 3분의 1 빠지는 동안에도 매출은 1년 새 두 배 — 급락의 원인은 실적이 아니었다.",
+   "source": "Let's Data Science·ValueAdd VC 보도(Nvidia 3분기 실적)"
+  },
+  {
+   "at": "deep",
+   "title": "Jensen 복귀 청원 서명자",
+   "sub": "명, 11월 17일 기준",
+   "type": "hbar",
+   "unit": "명",
+   "labels": [
+    "전체 서명자",
+    "현직 Nvidia 직원이라 밝힌 서명자"
+   ],
+   "series": [
+    {
+     "name": "서명자",
+     "values": [
+      194000,
+      9788
+     ]
+    }
+   ],
+   "note": "직원 1만 명 가까이가 공개 서명 — Camillo가 말한 '직원도 대주주'라는 압력이 숫자로 보인다.",
+   "source": "YourStory·New Straits Times 보도"
+  }
+ ],
+ "tg": "Dumb Money 진행자들은 Jensen 복귀로 AI 트레이드는 살아났지만 그 어느 때보다 취약하다고 봤다.\nCamillo는 레버리지를 줄이고 포트폴리오 대부분을 Amazon에 두었다.\nJordan은 조사 전 복귀가 나쁜 선례라며 Nvidia·Micron·SanDisk를 팔았다.\n외부 자료로 Nvidia는 복귀 당일 31% 오른 뒤 이틀 연속 하락했다.",
+ "tg_body": "Dumb Money는 Jensen Huang 복귀 다음 날 긴급 방송을 했다. Nvidia는 2주 만에 시가총액 3분의 1을 잃고, 이사회가 6일 만에 입장을 바꾸자 하루 만에 1조 달러 가까이 되찾았다.\n\nChris Camillo는 Jensen이 돌아와 AI 트레이드는 유지됐지만 가장 취약한 상태라고 봤다. 규제·전력·금리·일자리까지 경로가 보이지 않아 시장이 불안해한다는 것이다. 그는 Nvidia가 업계 자금 조달의 닻 역할을 해 왔다며 복귀를 지지했다.\n\nJordan McLain은 대통령 전화 한 통으로 조사 전에 복귀시킨 것은 나쁜 선례라고 반대했다. 사내 직원·Megaspeed 관련 인물과의 관계는 이해 상충이라며 Nvidia·Micron·SanDisk를 팔고 Amazon과 에너지주만 남겼다.\n\n둘 다 칩 업체에 사이클 정점 인식이 퍼져 멀티플이 눌릴 것으로 봤다. Camillo는 Anthropic이 성공해도 실패해도 Amazon이 이긴다며 포트폴리오 대부분을 Amazon에 두고 레버리지를 크게 낮췄다.\n\n외부 자료로 Nvidia 3분기 매출은 1,158억 달러로 두 배가 됐다. 주가는 복귀 당일 31% 올랐다가 이틀 연속 빠졌고, 12월 3일 상원 청문회와 Megaspeed 제재 문제가 남아 있다.",
+ "youtube": "https://www.youtube.com/watch?v=qRx17d0TWAk",
+ "image": "https://i.ytimg.com/vi/qRx17d0TWAk/hqdefault.jpg",
+ "transcript_source": "youtube",
+ "no_transcript": false,
+ "written": "2026-12-01 06:41 KST"
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 04:44 KST",
+ "updated": "2026-12-01 06:42 KST",
  "episodes": [
   {
    "id": "2026-11-30-understanding-R09a6VkWISk",
@@ -917,12 +917,19 @@
    "audio": null,
    "duration": "",
    "desc": "Last week, the AI bubble had burst. This week, Jensen Huang is back and so is Wall Street’s appetite for AI. But has anything fundamentally changed? Today on Dumb Money, what the chaos of the last two weeks tells us about the AI trade... and where we go from here.",
-   "status": "new",
+   "status": "done",
    "found": "2026-11-24 23:18 KST",
    "image": "https://i2.ytimg.com/vi/qRx17d0TWAk/hqdefault.jpg",
    "show_image": null,
    "title_ko": "젠슨이 돌아왔다, 이제 어떻게 되나",
-   "desc_ko": "지난주 'AI 거품이 터졌다'던 시장이 이번 주 젠슨 황 복귀로 다시 AI에 몰렸다. Chris Camillo와 Dumb Money 진행자들이 지난 2주의 혼란이 무엇을 바꿨는지, 엔비디아와 AI 관련주를 어떻게 볼지 이야기한다."
+   "desc_ko": "지난주 'AI 거품이 터졌다'던 시장이 이번 주 젠슨 황 복귀로 다시 AI에 몰렸다. Chris Camillo와 Dumb Money 진행자들이 지난 2주의 혼란이 무엇을 바꿨는지, 엔비디아와 AI 관련주를 어떻게 볼지 이야기한다.",
+   "summary": {
+    "title_ko": "젠슨이 돌아왔다, 이제 어떻게 되나",
+    "headline": "AI 트레이드는 살아났지만 그 어느 때보다 취약하다 — Camillo는 Amazon 몰빵·레버리지 축소, Jordan은 Nvidia·메모리 전량 매도",
+    "image": "https://i.ytimg.com/vi/qRx17d0TWAk/hqdefault.jpg",
+    "guest": "크리스 카밀로(Chris Camillo) 외 — Dumb Money 진행자들 — 소셜 차익거래로 알려진 개인 투자자 팀",
+    "company": "Nvidia · Amazon · Micron · SanDisk · Bloom Energy · Take-Two · Tesla (AI 반도체 · 클라우드 · 전력 · 게임 · 자율주행)"
+   }
   },
   {
    "id": "2026-11-24-understanding-vglWdH8Lxek",
@@ -982,12 +989,19 @@
    "audio": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/e1cd0e3e-9e03-40db-bc4b-b50b0165eab4/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
    "duration": "36:02",
    "desc": "On Monday morning, Nvidia's board stunned the world and announced that it was reinstating Jensen Huang as CEO. Reportedly, President Trump pressed the board to bring back Huang, and his return kicked off a historic rally for the chip maker. (Nasdaq 100 futures went up so fast yesterday, they briefly halted trading.) All of this follows a weekend full of doom and gloom; the S&P 500 was entering correction territory last Friday, just days after Anthropic's blockbuster IPO. When we spoke with Alexander 'Alty' Altmann, global head of equities tactical strategies at Barclays, at the end of October,…",
-   "status": "new",
+   "status": "done",
    "found": "2026-11-24 23:18 KST",
    "image": "https://omny.fm/shows/odd-lots/what-jensen-huangs-stunning-return-means-for-the-ai-trade/image.jpg?t=1681324767&size=wideShare",
    "show_image": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/982f5071-765c-403d-969d-ae27003a8d83/image.jpg?t=1681322812&size=Large",
    "title_ko": "젠슨 황의 깜짝 복귀가 AI 트레이드에 뜻하는 것",
-   "desc_ko": "엔비디아 이사회가 월요일 아침 젠슨 황을 CEO로 복귀시키자 주가와 AI 관련주가 급등했다. 트럼프 대통령이 이사회를 압박했다는 보도 속에서, Odd Lots가 이번 복귀가 엔비디아 지배구조와 AI 투자 사이클, 정부와 기업의 관계에 무엇을 남겼는지 짚는다."
+   "desc_ko": "엔비디아 이사회가 월요일 아침 젠슨 황을 CEO로 복귀시키자 주가와 AI 관련주가 급등했다. 트럼프 대통령이 이사회를 압박했다는 보도 속에서, Odd Lots가 이번 복귀가 엔비디아 지배구조와 AI 투자 사이클, 정부와 기업의 관계에 무엇을 남겼는지 짚는다.",
+   "summary": {
+    "title_ko": "젠슨 황의 깜짝 복귀가 AI 트레이드에 뜻하는 것",
+    "headline": "Jensen이 돌아와도 자금 조달·매출 질문은 그대로 — 다만 포지션이 바닥이라 'AI 안도 랠리' 쪽으로 기운다는 Barclays 전략가",
+    "image": "https://i.ytimg.com/vi/pvv6fMGs2fQ/hqdefault.jpg",
+    "guest": "알렉산더 알트만(Alexander Altmann) — Barclays 글로벌 주식 전술 전략 헤드 — 수급·변동성으로 시장을 읽는 전략가",
+    "company": "Nvidia · Barclays · SK hynix · Anthropic · CoreWeave (AI 반도체 · 주식 시장 구조 · 신용)"
+   }
   },
   {
    "id": "2026-11-24-understanding--1Vki92B0mA",
