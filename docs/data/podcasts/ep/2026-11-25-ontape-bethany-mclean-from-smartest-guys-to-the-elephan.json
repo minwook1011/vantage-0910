@@ -1,0 +1,215 @@
+{
+ "id": "2026-11-25-ontape-bethany-mclean-from-smartest-guys-to-the-elephan",
+ "title_ko": "Bethany McLean — 엔론에서 AI까지, 방 안의 코끼리가 된 AI 자금 조달",
+ "guest": {
+  "name": "베서니 매클린(Bethany McLean)",
+  "role": "Enron 사기를 처음 파헤친 탐사 금융 기자 — Inc. 수석 금융 특파원, 'The Smartest Guys in the Room' 공저자"
+ },
+ "guest_profile": [
+  {
+   "name": "베서니 매클린(Bethany McLean)",
+   "title": "탐사 금융 기자 · Inc. 수석 금융 특파원 · Vanity Fair 기고 편집자 · Hunterbrook Media Reporter-at-Large",
+   "what": "Inc.에서 금융·사모 시장과 공개 시장의 관계를 취재하고, Vanity Fair에 기고하며, Hunterbrook Media에서 탐사 기사를 쓴다. 팟캐스트 'Capitalisn't'를 공동 진행한다.",
+   "career": "Goldman Sachs에서 3년 일한 뒤 Fortune으로 옮겨 editor-at-large를 지냈다. 2001년 3월 Fortune 기사 'Is Enron Overpriced?'로 Enron 회계에 처음 공개적으로 의문을 던졌고, Peter Elkind와 'The Smartest Guys in the Room'(2003)을 썼다. 이 책을 원작으로 한 다큐멘터리는 아카데미상 후보에 올랐다. 이후 금융위기를 다룬 'All the Devils Are Here', 'Shaky Ground'(Fannie Mae·Freddie Mac), 'Saudi America'(셰일), 'The Big Fail'(팬데믹)을 냈다. 2008년 Vanity Fair, 2010년 Slate에 합류했고 Reuters에도 썼으며, 2026년 10월 Inc.에 영입됐다.",
+   "track": "투자자가 아니라 기자라 운용 수익률은 없다. Enron 붕괴 전 의문을 먼저 제기한 기사가 대표 업적이다. 최근 'Bank of Nvidia' 분석은 Nvidia 10-Q를 바탕으로 약정·보증을 약 5,305억 달러로 집계했다(Unusual Whales 요약 기준).",
+   "why": "회계 구조와 장부 밖 금융에서 위기의 씨앗을 찾아 온 기자다. Nvidia의 약정·보증과 데이터센터 자금 구조를 직접 더해 본 사람이라 이번 주제와 바로 연결된다."
+  },
+  {
+   "name": "대니 모지스(Danny Moses)",
+   "title": "On The Tape 진행자 · Seawolf Capital 공동창업자(전) · Moses Ventures",
+   "what": "외부 자금 없이 Moses Ventures로 비상장 투자·자문을 한다. Porter Collins·Vincent Daniel과 함께 뉴스레터 'What Are We Doing? Contrarians at the Gate'를 쓴다.",
+   "career": "1991년 채권 보증사 MBIA의 지방채 애널리스트로 시작했고, Oppenheimer 등에서 기관 영업을 했다. Steve Eisman의 FrontPoint Partners에서 수석 트레이더를 맡았고, 2011년 동료들과 Seawolf Capital을 세웠다.",
+   "track": "FrontPoint 시절 서브프라임 붕괴에 건 베팅으로 Michael Lewis의 'The Big Short'에 등장했다. 개인 운용 수익률은 공개되지 않아 확인 못 함.",
+   "why": "금융위기 때 신용시장 붕괴를 직접 겪은 트레이더라 CoreWeave를 WeWork에 빗대며 신용 스프레드와 부채 구조부터 본다."
+  }
+ ],
+ "company": {
+  "name": "Nvidia · CoreWeave · SpaceX · Anthropic(ANT)",
+  "sector": "AI 인프라 금융 · 사모 신용 · 기업 지배구조",
+  "what": "Nvidia의 약정·지분 투자·데이터센터 보증으로 본 'Bank of Nvidia'와 네오클라우드 부채, Jensen Huang 복귀가 드러낸 시장의 취약성"
+ },
+ "topic": "Nvidia가 AI 생태계의 돈줄이 된 구조와 Jensen Huang 복귀, 네오클라우드 부채, 채권과 주식의 괴리를 Enron을 파헤친 기자의 눈으로 본다",
+ "headline": "\"AI 자금 구조, 이제는 시스템 위험\" — Nvidia 약정·보증이 Huang 한 사람에 대한 신뢰 위에 서 있다",
+ "tldr": [
+  "McLean은 9월엔 AI 자금 구조가 '시스템 위기는 아니다'라고 봤지만 생각을 바꿨다 — 사모 신용·데이터센터 금융의 불투명성이 금융 시스템을 흔들 수 있다",
+  "'Bank of Nvidia': 공급 약정 2,790억 달러, 지분 투자 990억 달러, OpenAI 입주 데이터센터 보증까지 — 생태계가 Nvidia와 Huang에 대한 신뢰에 기댄다",
+  "Huang 복귀는 '워싱턴이 물러선 것' — 주가 급락이 결정을 바꿨고, 강함이 아니라 시장 붕괴를 두려워한 약함의 신호",
+  "중국 매출이 정말 0인지, SEC 회계 조사, Nvidia가 칩 가격을 떠받치는지 등 답 없는 질문이 남아 있다",
+  "채권과 주식이 다른 말을 하면 신용시장을 보라 — SpaceX와 CoreWeave가 그 예",
+  "데이터센터 계획 40%가 반대 주지사 당선 주에, 애널리스트의 매수 의견은 경영진 접근권 때문이라는 비판"
+ ],
+ "summary_md": "### 1. 9월에는 '시스템 위기는 아니다'라고 봤다\n- 진행자 Danny Moses는 Bethany McLean을 Goldman Sachs 출신으로 Fortune에서 Enron 사기를 파헤쳤고, 금융위기·Fannie Mae·셰일·팬데믹 책을 낸 기자로 소개했다. 최근 Inc. 수석 금융 특파원을 맡았고, 11월 초 Hunterbrook Media에 'Bank of Nvidia' 종합 분석을 썼다는 점도 짚었다.\n- 출발점은 9월 말 뉴욕타임스 기고다. 당시 McLean은 AI 투자 규모는 크지만 그 자금 구조가 2008년 서브프라임 증권처럼 월가의 자금 조달 시스템 안으로 스며들지는 않았다고 판단했다. 금융위기를 직접 겪은 사람들도 '크지만 시스템 위기는 아니다'라고 했다고 한다. 그래서 붙인 표현이 '너무 커서 멈출 수 없는' 투자였다.\n- 이번 대담에서 그는 그 판단이 **너무 낙관적**이었다고 스스로 고쳤다. AI 거래가 무너지면 금융 시스템에도 충격이 갈 수 있다고 생각이 바뀌었다는 것이다.\n- Moses는 사모 신용(private credit) 안에 무엇이 묻혀 있는지 밖에서 추적하기 어렵고, Nvidia가 BlackRock·Blackstone 같은 운용사와 만드는 금융 플랫폼과 증권화 거래도 늘었다고 거들었다. 그는 2008년엔 가계 자산이 집에 있었지만 지금은 **주식시장**에 있어서, 주가가 흔들리면 소비 심리가 곧바로 흔들린다고 봤다.\n\n### 2. Jensen Huang 복귀는 '강함'이 아니라 '약함'의 신호\n- McLean은 여러 대화를 종합한 자기 해석이라며, 행정부 안에 Huang이 물러나길 바란 사람들이 있었다고 했다. 그런데 일주일 사이 주가가 크게 빠지자 분위기가 바뀌었고, 그게 복귀로 이어졌다는 것이다. 주가가 버텼다면 복귀는 없었을 거라는 게 그의 추정이다.\n- 그의 요약은 \"Washington blinked\", 곧 워싱턴이 먼저 물러섰다는 것이다. 공화당 재선 걱정과 함께, 복잡한 AI 자금 구조가 깨지면 경제 전체가 어떻게 될지 겁을 먹었다는 해석이다.\n- 실리콘밸리 쪽은 정부를 움직여 Huang을 데려온 것을 힘의 과시로 보지만, McLean은 오히려 모두가 얼마나 **절박하고 두려운지** 보여 준 사건이라고 했다.\n\n### 3. 'Bank of Nvidia' — 숫자를 다 더해 보니\n- 11월 6일 Hunterbrook 기사는 편집자 Sam Koppelman과 '순환 금융이라는 말이 정확히 무엇을 뜻하는지 숫자를 다 더해 보자'는 데서 출발했다. McLean은 투자자들이 같은 질문을 하면서 Nvidia 공시가 꽤 투명해졌고, 재무제표만 봐도 노출을 찾을 수 있다고 공정하게 덧붙였다.\n- 당시 기준으로 Nvidia는 공급사에 약 **2,790억 달러**의 구매 약정을 걸어 두었다. 그는 닷컴 시절 **Cisco·Nortel·Lucent**를 떠올렸다. 필요한 공급을 잠그는 거라면 현명하지만, 막상 필요 없어지면 위험해진다.\n- 또 약 990억 달러를 스타트업과 다른 회사 지분에 투자했고, 그 회사들이 다시 Nvidia 칩을 산다. 여기에 데이터센터 건설에 대한 **지급 보증**도 있다.\n\n[[chart:1]]\n\n- 그가 가장 놀란 건 보증이었다. 큰 보증 한 건의 입주사가 OpenAI인데, 모두가 AI를 믿는다면 대표 기업인 OpenAI에 왜 Nvidia 보증까지 필요하냐는 것이다. 이 생태계가 Nvidia, 더 나아가 Huang 개인에 대한 신뢰 위에 서 있다는 걸 보여 준다고 했다.\n- 선순환이 악순환으로 뒤집힐 방아쇠가 무엇일지 기사에서 추측했지만, 그게 CEO의 사생활 문제일 줄은 몰랐다고 했다.\n\n### 4. 실적 발표, 'tech bros', 그리고 개인숭배\n- Moses는 Huang 없이 치른 실적 발표에서 회사가 앞으로 전략 투자·보증·약정을 다시 따져 보겠다는 뉘앙스만 내비쳤는데도 시장이 겁을 먹었다고 봤다. 규제를 싫어하던 업계가 2023년 SVB 때처럼 또 구조를 요청하는 모습이 이 거래가 얼마나 위험한지 보여 준다는 것이다. 한 사람이 시장 전체에 이렇게 중요해선 안 된다는 게 그의 주장이다.\n- McLean은 가장 무서웠던 대목으로, 공급사에 내준 돈 규모를 두고 CFO Colette Kress와 Huang이 부딪혔고 Huang도 걱정했다는 Wall Street Journal 보도를 꼽았다.\n- Financial Times에 쓴 **개인숭배** 칼럼 이야기도 나왔다. 지난봄 Marvell 투자 발표 때 Huang이 기술 대신 '다음 1조 달러 기업'이라고 소개하는 걸 보고 Jim Chanos에게 메일을 보냈다고 한다. 기술 창업자가 시가총액·순위로 말하기 시작하면 우선순위가 어긋났다는 신호라는 것이다.\n- 워싱턴에 적을 많이 만들었다는 보도에선 Fannie Mae·Freddie Mac의 교훈을 떠올렸다. 잘나갈 땐 괜찮지만 판이 뒤집히면 적들이 몰려온다. 가죽 재킷이 100만 달러에 팔렸다는 소식처럼 우상이 되면 아무도 제대로 된 질문을 하지 않는다는 점도 짚었다.\n\n### 5. 답을 듣지 못한 질문들\n- McLean은 사생활 자체보다 사업의 근본 질문이 더 크다고 했다. Huang은 **중국 매출**이 0이라고 여러 번 말했는데 정말 0이었는지, 일각의 주장처럼 20%까지인지, 사내에서 누가 알았는지, Alice Huang이 실제로 스파이였는지 답이 나와야 한다.\n- 또 Nvidia가 칩 가격을 끌어올려 AI 생태계를 떠받치고 있는지도 묻는다. 지난주 금요일 SEC가 Nvidia 회계를 들여다본다는 보도가 나왔는데, 그 답이 복귀 전에 나왔어야 한다는 것이다.\n- Moses는 녹화일(화요일) 기준 Nvidia가 165달러 근처로 되돌아온 걸 두고, 이 가격에서 크게 오를 여지는 별로 없다는 개인 의견을 냈다. McLean은 종목을 고르는 사람이 아니라고 선을 그으면서도, 연기가 나면 불이 있기 마련이고 Nvidia의 **AI 왕좌**는 처음부터 당연한 게 아니었다고 했다.\n\n### 6. 중간선거와 '자본 투자-매출' 간극\n- 민주당 압승으로 데이터센터 확장이 느려질 수 있다. McLean은 새 데이터센터 계획의 40%가 데이터센터 반대를 내건 민주당 주지사가 당선된 세 주에 몰려 있다는 증권사 자료를 인용했다.\n- 가장 낙관적으로 봐도 지금의 투자 규모와 예상 매출 사이엔 **간극**이 있고, 누군가는 그 비용을 떠안아야 한다는 게 그의 계산이다. 실리콘밸리가 대중에게 얼마나 미움받는지 모른다는 비판, 정부와 기업이 한편이 되면 자본주의가 부패한다는 역사적 경고(메디치 시대 피렌체, 베네치아)도 덧붙였다.\n- Moses는 AI 거래가 이미 늦여름부터 약해졌고 9월엔 **신용 스프레드**가 벌어지고 있었다며, 선거를 핑계로 삼아선 안 된다고 했다.\n\n### 7. SpaceX와 CoreWeave — 채권이 말하는 것\n- McLean은 Inc. 칼럼에서 Musk가 SpaceX를 사실상 거대한 **네오클라우드**로 만들었다고 썼다. 장기 계약으로 가격을 잠그지 않고 단기 연산 가격이 오른다는 데 베팅했다는 것이다. CoreWeave 경제성이 걱정이라면 SpaceX도 걱정해야 한다는 논리다.\n- 올여름엔 SpaceX 채권은 문제를 예고하는 가격인데 주식은 Musk가 옳다는 가격이라고 지적한 적도 있다. 채권과 주식이 다른 말을 하면 **신용시장** 쪽을 들으라는 게 그의 교훈이다.\n- Moses는 CoreWeave를 WeWork에 빗댔고, 칩 수명 문제를 짚는 Jim Chanos 이야기도 꺼냈다. McLean은 추측이라고 전제하면서, Nvidia가 신형·구형 칩 가격을 높게 유지하려는 장치가 있는지 묻고 싶다고 했다. 구형 칩 가격이 버티면 감가상각 걱정이 줄어들기 때문이다. 투자받은 스타트업이 일정 가격에 칩을 사기로 했는지도 궁금하다고 했다.\n\n### 8. 애널리스트, Anthropic 공모, 개인 투자자\n- Moses는 JPMorgan이 CoreWeave를 올리면서 단기 계약이 낫다고 한 걸 비판했다. 회사 빚은 장기로 묶여 있는데 계약만 짧게 가는 건 맞지 않는다는 것이다. McLean은 닷컴 이후 개혁에도 애널리스트가 **경영진 접근권**을 팔고, 그 접근권을 지키려면 매수 의견이 필요한 구조가 됐다고 진단했다.\n- Moses는 Anthropic 공모가 기대보다 크게 늘었고 공모가 83달러가 지금은 깨졌다고 했다. McLean은 '6배 초과 청약' 같은 홍보 문구가 이후 주가와 맞지 않는다며, 시장이 개인에게 공정하다는 말은 하지 말라고 했다.\n- 마지막으로 그가 진행하는 팟캐스트 Capitalisn't에서 경제학자 Luis Garicano의 '사람만 할 수 있는 지저분한 일' 개념을 소개했다. 쓰고 있는 책 제목은 농담처럼 'The Elephant in the Room'이라고 했다.",
+ "insights_md": "### 투자 관점\n- 이 편의 핵심은 **Nvidia의 장부 밖 노출**이다. 공급 약정, 지분 투자, 데이터센터 보증이 모두 'Nvidia가 계속 잘 된다'는 전제에 묶여 있다. 수요가 버티면 Nvidia는 두 번 벌지만, 수요가 꺾이면 보증이 실제 부담이 된다.\n- 관련 상장사: 미국 Nvidia(NVDA)·CoreWeave(CRWV)·Anthropic(ANT)·Meta(META)·Marvell(MRVL)·SpaceX(SPCX). 일본은 SB Energy를 가진 SoftBank Group(9984), CoreWeave 대출을 이끈 MUFG(8306). 한국은 HBM을 대는 **SK하이닉스·삼성전자**가 같은 GPU 공급망에 있다. 네오클라우드가 빚을 내 GPU를 사는 속도가 곧 메모리 주문 속도라, 신용시장이 막히면 이 공급망으로 바로 전해진다. 다만 Nvidia 공급 약정에서 회사별 금액은 확인 못 함.\n- **채권과 주식의 괴리**가 McLean이 보는 경고등이다. CoreWeave는 담보·고객 계약이 붙은 대출은 투자등급 금리로 빌리지만 무담보채는 고금리에 거래된다. 어느 쪽이 맞는지는 담보로 잡힌 GPU 가치와 고객의 신용에 달렸다.\n- **GPU 감가상각**이 숨은 변수다. 구형 칩 가격이 버티면 네오클라우드 이익이 유지되지만, 가격이 인위적으로 받쳐진 거라면 이익과 담보 가치가 함께 흔들린다.\n\n### 반론·리스크\n- Nvidia는 상반기에만 **잉여현금흐름이 약 700억 달러**였다. SemiAnalysis는 Nvidia 재무가 튼튼한 한 보증의 위험·보상이 Nvidia에 유리하다고 본다. 진짜 뒷배는 Nvidia보다 큰 하이퍼스케일러라는 시각도 있다.\n- McLean도 스스로 일부는 추측이라고 했다. 칩 가격 조작이나 중국 매출 비중에는 확인된 증거가 나오지 않았고, SEC 조사도 위법의 증거는 아니다.\n\n### 체크포인트\n- 12월 Huang 의회 청문회, SEC 회계 조사와 이사회 독립 조사 결과\n- Nvidia 다음 10-Q의 보증·약정 합계 변화\n- CoreWeave 투자등급 대출이 7~7.5%에 팔리는지와 무담보채 가격\n- Anthropic 주가가 공모가 83달러를 회복하는지",
+ "deep_md": "### 1. 출연자·주장 팩트 체크\n- 대본에서: McLean은 9월 말 뉴욕타임스에 AI 거품이 꺼지면 무슨 일이 생기는지 썼고, 11월 6일 Hunterbrook에 'Bank of Nvidia' 종합 분석을 냈다고 했다.\n- 외부 자료로 확인한 것: 그는 2001년 3월 Fortune에 'Is Enron Overpriced?'를 썼고, Peter Elkind와 함께 'The Smartest Guys in the Room'(2003)을 냈다. Hunterbrook 팀 페이지는 그를 탐사 기자(Reporter-at-Large)로 올려 두었다. 10월에는 Inc. 수석 금융 특파원으로 영입됐다. Unusual Whales가 전한 FT 칼럼 요약에 따르면 그의 'Bank of Nvidia' 작업은 10-Q를 근거로 약정·보증을 약 **5,305억 달러**로 더했다. 다만 Hunterbrook 원문과 뉴욕타임스 기고 원문은 확인 못 함.\n- Huang 사건: Nvidia는 11월 12일 사임을 발표했고, 17일 이사회 의장은 복귀 계획이 없다고 했다. 그런데 23일 이사회가 **만장일치로 복귀**를 결정했고 주가는 하루 31% 올랐다. CNBC는 Trump 대통령이 직접 이사회와 이야기했다고 전했다. 'Washington blinked'라는 McLean 해석과 맞는 정황이지만, 행정부 일부가 퇴진을 원했다는 말은 확인 못 함.\n- SEC: WSJ는 17일 SEC가 공시의 투자자 오도 여부를 보는 **민사 조사**를 열었다고 보도했고, Reuters는 20일 회계 관행 조사를 전했다. SEC는 논평하지 않았고, 조사는 위법의 증거가 아니다.\n\n### 2. Nvidia 보증의 구조\n- SemiAnalysis(AI Weekly 요약)에 따르면 Nvidia의 2분기(2027 회계연도) 10-Q에 나온 장부 밖 보증·약정 총액은 5,300억 달러다. 직전 분기 **1,840억 달러**에서 크게 늘었다.\n- 구성은 공급·용량 약정 2,790억 달러, Ohio의 SB Energy PORTS-Pike 캠퍼스 보증 1,085억 달러, AI 클라우드 파트너 최소 매입 보장 360억 달러, 재배정 예정 데이터센터 임차 약 200억 달러다. **PORTS-Pike**는 OpenAI에 20년 임대되는 4.25GW 캠퍼스로, McLean이 놀랐다는 'OpenAI 입주 보증'과 맞아떨어진다. 대본의 2,790억 달러도 이 자료와 일치한다.\n\n[[chart:2]]\n\n- 파트너 최소 매입 단가는 GPU 시간당 약 2.35달러, 시장 가격은 4.5~4.6달러로 추정된다. 시장 가격이 최소 단가 근처까지 내려오기 전엔 보증이 발동하지 않는 구조다.\n\n### 3. CoreWeave — 이자와 담보\n- 외부 자료로 확인한 것: CoreWeave 3분기 매출은 36억 6,000만 달러로 168% 늘었지만, GAAP 영업이익 2억 700만 달러에 **순이자비용 8억 4,600만 달러**, 순손실 7억 900만 달러였다. 4분기 이자비용 가이던스는 10억 5,000만~11억 5,000만 달러, 수주잔고는 1,325억 달러, 부채는 469억 달러다.\n\n[[chart:3]]\n\n- 금리 괴리: Bloomberg 보도(AI Weekly 요약)에 따르면 Morgan Stanley·MUFG가 최소 40억 달러 규모 투자등급 대출을 7~7.5%로 모집했다. 같은 날 2032년 만기 무담보채 수익률은 **14.21%**였다. 대출은 칩과 투자등급 고객 계약을 담보로 잡는다. 3월에 Meta 계약을 담보로 한 85억 달러 대출과 같은 구조다. 같은 회사라도 **담보와 계약 상대**에 따라 금리가 두 배 차이 난다.\n\n[[chart:4]]\n\n### 4. 반론과 리스크\n- Nvidia 쪽 반론: SemiAnalysis는 보증받은 네오클라우드가 약정을 못 지키는 일과 Nvidia 자체 현금 창출이 꺾이는 일이 동시에 일어날 때만 Nvidia가 진다고 봤다. 하이퍼스케일러 임차 규모가 Nvidia 직접 보증(**약 6.5GW**)보다 훨씬 크다는 점도 짚었다.\n- Meta의 Hyperion 합작사(약 270억 달러)처럼 장부 밖 구조라도 S&P가 신용등급(AA-)엔 영향이 없다고 본 사례가 있다. 장부 밖이라는 사실만으로 숨겼다고 볼 수는 없다.\n- 데이터센터 규제: 40% 수치는 대본에선 Bernstein 자료라고 했지만, Bloomberg 보도로는 **Cleanview 집계**(158.6GW, 전체 계획의 약 41%)다. Goldman Sachs는 45%로 본다. 이건 계획 용량이고 실제 착공은 그보다 훨씬 적다.\n- SpaceX: 6월 공모 뒤 투자등급(Baa1/BBB+/BBB) 채권을 냈다. 대본의 '430억~440억 달러 부채 조달'은 외부 보도의 400억 달러 GPU 대출과 규모가 다르고, 정확한 금액은 확인 못 함.\n\n### 5. 앞으로 볼 것\n- Huang의 12월 의회 출석과 이사회 독립 조사, 캘리포니아 법무부·SEC 조사 결과\n- Nvidia 다음 분기 10-Q의 보증·약정 총액, 회사가 예고한 전략 투자 재검토의 실제 내용\n- CoreWeave 투자등급 대출의 최종 금리와 무담보채 가격, 4분기 이자비용이 가이던스 안에 드는지\n- 미국 GPU 임대 가격이 Nvidia 최소 매입 단가(시간당 약 2.35달러) 쪽으로 내려오는지\n- 민주당 주지사 주(텍사스·조지아·미시간)의 데이터센터 유예 조치. 한국 HBM 공급사에는 **미국 데이터센터 착공 속도**가 주문으로 돌아온다.",
+ "sources": [
+  {
+   "label": "acast — On The Tape 에피소드 페이지·소개글(Bethany McLean 편)",
+   "url": "https://shows.acast.com/on-the-tape-with-danny-moses/episodes/bethany-mclean-show-of-strength-or-show-of-weakness"
+  },
+  {
+   "label": "Wikipedia — Bethany McLean 경력(Fortune·Vanity Fair·저서, 2001년 Enron 기사)",
+   "url": "https://en.wikipedia.org/wiki/Bethany_McLean"
+  },
+  {
+   "label": "Talking Biz News — Inc., McLean을 수석 금융 특파원으로 영입(2026-10)",
+   "url": "https://talkingbiznews.com/highlighted-news/inc-hires-mclean-as-chief-financial-correspondent/"
+  },
+  {
+   "label": "Hunterbrook Media 팀 페이지 — McLean, Reporter-at-Large",
+   "url": "https://webflow.hntrbrk.com/team"
+  },
+  {
+   "label": "Unusual Whales — McLean FT 칼럼 요약, 'Bank of Nvidia' 약정·보증 약 5,305억 달러, 상반기 FCF 약 700억 달러",
+   "url": "https://unusualwhales.com/news/bethany-mclean-nvidia-scandal-bigger-uglier-ft"
+  },
+  {
+   "label": "AI Weekly — SemiAnalysis 요약: Nvidia 장부 밖 보증 5,300억 달러(직전 분기 1,840억), 구성 항목",
+   "url": "https://aiweekly.co/alerts/nvidias-off-balance-sheet-backstops-hit-530b-in-latest-10-q"
+  },
+  {
+   "label": "CNBC — Huang 복귀(11/23), 주가 31% 상승, Trump 개입, SEC·캘리포니아 조사, 12월 의회 출석(2026-11-24)",
+   "url": "https://www.cnbc.com/2026/11/24/nvidia-jensen-huang-ceo-return.html"
+  },
+  {
+   "label": "SCMP — Nvidia 이사회, 11월 17일 Huang 복귀 계획 없다고 밝힘",
+   "url": "https://www.scmp.com/tech/article/3374812/nvidia-board-says-it-has-no-plans-reinstate-jensen-huang-ceo"
+  },
+  {
+   "label": "PYMNTS — WSJ 보도: SEC, Nvidia 공시의 투자자 오도 여부 민사 조사",
+   "url": "https://pymnts.com/legal/2026/sec-investigating-whether-nvidia-misled-investors"
+  },
+  {
+   "label": "Business News Today — CoreWeave 3분기 매출 168% 증가, 순이자비용 8억 4,600만 달러",
+   "url": "https://business-news-today.com/coreweave-revenue-surges-168-but-846m-interest-bill-threatens-ai-cloud-returns/"
+  },
+  {
+   "label": "AI Weekly — Bloomberg 보도 요약: CoreWeave 40억 달러 투자등급 대출 7~7.5%, 2032년 무담보채 14.21%, 부채 469억 달러",
+   "url": "https://aiweekly.co/alerts/coreweave-shops-4b-investment-grade-loan-at-7-75-half-the-yield-of-its-14-junk"
+  },
+  {
+   "label": "Insurance Journal(Bloomberg) — 미국 계획 데이터센터 용량 약 40%가 유예 원하는 주에(Cleanview)",
+   "url": "https://www.insurancejournal.com/news/midwest/2026/11/06/891870.htm"
+  },
+  {
+   "label": "Renaissance Capital — Anthropic, 공모가 83달러로 상향·증액 상장",
+   "url": "https://www.renaissancecapital.com/IPO-Center/News/122776/anthropic-prices-upsized-ipo-at-83-above-the-range"
+  },
+  {
+   "label": "Mahoning Matters — SpaceX 첫 채권 발행, Moody's Baa1·Fitch BBB+·S&P BBB",
+   "url": "https://www.mahoningmatters.com/news/business/article316194140.html"
+  },
+  {
+   "label": "IFR — Meta·Blue Owl Hyperion 합작사 장부 밖 구조 분석",
+   "url": "https://www.ifre.com/ifr-awards/2340435/the-metablue-owl-deal-broken-down-off-balance-sheet-gymnastics-24-years-after-enron"
+  },
+  {
+   "label": "The Free Press — McLean, 'Will Data Centers Be the Next Big Short?'",
+   "url": "https://www.thefp.com/p/will-data-centers-be-the-next-big-finance-business"
+  },
+  {
+   "label": "Hedge Fund Alpha — Danny Moses 프로필(FrontPoint·MBIA·Seawolf)",
+   "url": "https://hedgefundalpha.com/profile/the-big-short-danny-moses/"
+  }
+ ],
+ "charts": [
+  {
+   "at": "tldr",
+   "title": "'Bank of Nvidia' — McLean이 더한 두 가지 노출",
+   "sub": "억 달러 · 11월 6일 Hunterbrook 기사 시점, 대본에서 McLean 발언",
+   "type": "hbar",
+   "unit": "억 달러",
+   "labels": [
+    "공급사 구매 약정",
+    "스타트업·다른 회사 지분 투자"
+   ],
+   "series": [
+    {
+     "name": "금액",
+     "values": [
+      2790,
+      990
+     ]
+    }
+   ],
+   "note": "여기에 데이터센터 지급 보증이 더해진다(대본에선 금액 언급 없음) — 공급 약정이 지분 투자의 약 3배",
+   "source": "On The Tape(Bethany McLean 발언)"
+  },
+  {
+   "at": "deep",
+   "title": "Nvidia 장부 밖 보증·약정 구성",
+   "sub": "억 달러 · 2027 회계연도 2분기 10-Q, 총 5,300억 달러",
+   "type": "hbar",
+   "unit": "억 달러",
+   "labels": [
+    "공급·용량 약정",
+    "SB Energy PORTS-Pike 보증(OpenAI 임대)",
+    "AI 클라우드 파트너 최소 매입 보장",
+    "재배정 예정 데이터센터 임차"
+   ],
+   "series": [
+    {
+     "name": "금액",
+     "values": [
+      2790,
+      1085,
+      360,
+      200
+     ]
+    }
+   ],
+   "note": "가장 큰 건 공급 약정, 단일 보증으로는 OpenAI가 입주하는 Ohio 캠퍼스가 가장 크다 — 임차는 약 200억 달러(근사)",
+   "source": "AI Weekly(SemiAnalysis 'Nvidia's Backstop Universe' 요약)"
+  },
+  {
+   "at": "deep",
+   "title": "CoreWeave — 영업이익보다 큰 이자비용",
+   "sub": "억 달러 · 2026년 3분기 실적과 4분기 가이던스",
+   "type": "bar",
+   "unit": "억 달러",
+   "labels": [
+    "3분기 GAAP 영업이익",
+    "3분기 순이자비용",
+    "4분기 이자비용 가이던스(하단)"
+   ],
+   "series": [
+    {
+     "name": "금액",
+     "values": [
+      2.07,
+      8.46,
+      10.5
+     ]
+    }
+   ],
+   "note": "3분기 이자비용은 영업이익의 약 4.1배, 4분기엔 더 늘어날 전망",
+   "source": "Business News Today(CoreWeave 3분기 실적 정리)"
+  },
+  {
+   "at": "deep",
+   "title": "같은 회사, 다른 금리 — CoreWeave 담보 대출 vs 무담보채",
+   "sub": "% · 2026년 11월 11일 전후",
+   "type": "bar",
+   "unit": "%",
+   "labels": [
+    "투자등급 담보 대출 예상 금리(상단)",
+    "2032년 만기 무담보채 수익률"
+   ],
+   "series": [
+    {
+     "name": "금리",
+     "values": [
+      7.5,
+      14.21
+     ]
+    }
+   ],
+   "note": "대출 금리는 7~7.5% 범위의 상단 — 칩과 투자등급 고객 계약을 담보로 잡으면 금리가 절반으로 내려간다",
+   "source": "AI Weekly(Bloomberg 보도 요약, CoreWeave 40억 달러 대출)"
+  }
+ ],
+ "tg": "Bethany McLean: 9월엔 AI 자금 구조가 시스템 위기는 아니라고 봤지만 지금은 생각을 바꿨다.\nNvidia는 공급 약정 2,790억·지분 투자 990억 달러에 데이터센터 보증까지 — 생태계가 Jensen Huang에 대한 신뢰에 기대고 있다.\nHuang 복귀는 '강함'이 아니라 시장 붕괴를 두려워한 약함의 신호.\n채권과 주식이 다른 말을 하면 신용시장을 보라 — SpaceX·CoreWeave가 그 예.",
+ "tg_body": "Enron 사기를 처음 파헤친 기자 Bethany McLean은 9월만 해도 AI 자금 구조가 2008년처럼 금융 시스템에 스며들진 않았다고 봤다. 이번 대담에서는 그 판단이 너무 낙관적이었다며 생각을 바꿨다고 했다.\n\n그가 Hunterbrook에 정리한 'Bank of Nvidia'에 따르면 Nvidia는 공급사에 2,790억 달러를 약정했고, 칩을 사는 회사들에 990억 달러를 투자했으며, OpenAI가 입주하는 데이터센터에 보증까지 섰다. 생태계 전체가 Nvidia와 Jensen Huang에 대한 신뢰에 기대고 있다는 것이다.\n\nMcLean은 주가 급락 뒤 Huang이 복귀한 것을 워싱턴이 물러선 것으로 해석했다. 강함이 아니라 시장 붕괴를 두려워한 약함의 신호라는 것이다. 중국 매출, SEC 회계 조사, 칩 가격을 떠받치는 장치가 있는지 등 답이 안 나온 질문도 남아 있다고 했다.\n\nSpaceX와 CoreWeave처럼 채권과 주식이 다른 말을 할 때는 신용시장을 보라고 했다. 애널리스트가 경영진 접근권 때문에 매수 의견을 낸다는 비판도 했다.\n\n외부 자료로 보면 Nvidia의 장부 밖 보증은 직전 분기 1,840억에서 5,300억 달러로 늘었다. 다만 SemiAnalysis는 Nvidia 재무가 튼튼한 한 위험은 관리 가능하다고 본다. CoreWeave는 담보 대출을 7~7.5%에 모집하는 반면 무담보채 수익률은 14%대다.",
+ "transcript_source": "audio",
+ "no_transcript": false,
+ "written": "2026-12-01 09:40 KST"
+}

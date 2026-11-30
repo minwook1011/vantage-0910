@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 06:42 KST",
+ "updated": "2026-12-01 08:57 KST",
  "episodes": [
   {
    "id": "2026-11-30-understanding-R09a6VkWISk",
@@ -759,12 +759,19 @@
    "audio": "https://sphinx.acast.com/p/open/s/68dbe57346a2532cdd5600b8/e/6b05e0efd9d40019724f0065/media.mp3",
    "duration": "34:02",
    "desc": "Host Danny Moses welcomes investigative journalist and author Bethany McLean to discuss her recent reporting on the AI trade, Nvidia, and related financing risks. McLean revisits her New York Times piece on what happens if an AI bubble bursts, noting she has become more concerned that opaque structures in private credit and data-center financing could become systemic. She summarizes her Hunter Brook Media analysis of the “Bank of Nvidia,” detailing Nvidia’s commitments to suppliers, equity investments in companies that buy its chips, and backstop guarantees for data centers, arguing the ecosys…",
-   "status": "new",
+   "status": "done",
    "found": "2026-11-25 22:33 KST",
    "image": "https://open-images.acast.com/shows/68dbe57346a2532cdd5600b8/1791300656478-fd76d1ed-c030-417d-86e1-284a9669c38c.jpeg?height=315",
    "show_image": "https://assets.pippa.io/shows/68dbe57346a2532cdd5600b8/1791300656478-fd76d1ed-c030-417d-86e1-284a9669c38c.jpeg",
    "title_ko": "Bethany McLean — 엔론에서 AI까지, 방 안의 코끼리가 된 AI 자금 조달",
-   "desc_ko": "엔론 사태를 파헤친 탐사 기자 Bethany McLean이 Danny Moses와 AI 트레이드, 엔비디아, 그리고 데이터센터를 둘러싼 자금 조달 위험을 이야기한다. 뉴욕타임스에 쓴 최근 기사를 바탕으로 순환 거래·부채 구조가 과거 금융 사고와 어떤 점이 닮았는지 짚는다."
+   "desc_ko": "엔론 사태를 파헤친 탐사 기자 Bethany McLean이 Danny Moses와 AI 트레이드, 엔비디아, 그리고 데이터센터를 둘러싼 자금 조달 위험을 이야기한다. 뉴욕타임스에 쓴 최근 기사를 바탕으로 순환 거래·부채 구조가 과거 금융 사고와 어떤 점이 닮았는지 짚는다.",
+   "summary": {
+    "title_ko": "Bethany McLean — 엔론에서 AI까지, 방 안의 코끼리가 된 AI 자금 조달",
+    "headline": "\"AI 자금 구조, 이제는 시스템 위험\" — Nvidia 약정·보증이 Huang 한 사람에 대한 신뢰 위에 서 있다",
+    "image": null,
+    "guest": "베서니 매클린(Bethany McLean) — Enron 사기를 처음 파헤친 탐사 금융 기자 — Inc. 수석 금융 특파원, 'The Smartest Guys in the Room' 공저자",
+    "company": "Nvidia · CoreWeave · SpaceX · Anthropic(ANT) (AI 인프라 금융 · 사모 신용 · 기업 지배구조)"
+   }
   },
   {
    "id": "2026-11-25-sixsigma-cJY5gpau1EQ",
@@ -805,13 +812,20 @@
    "audio": null,
    "duration": "",
    "desc": "💡내용 요약 김상훈 기자가 증시안정펀드의 개념과 해외 운용 사례를 설명한다. 증시안정펀드의 목적은 주가를 끌어올리는 것이 아니라 수급 붕괴로 주가가 급락할 때 매물을 받아내 변동성을 줄이는 데 있다고 짚는다. 기관투자자 비중이 낮고 개인투자자 비중이 높은 동아시아 시장의 구조가 이 제도가 쓰이는 배경으로 제시된다. 대만은 2000년 특별법으로 국가금융안정기금을 설치해 여러 차례 발동했고, 대부분 수익을 냈지만 투입 규모가 시가총액의 1%에도 못 미쳐 변동성 억제 효과는 입증하기 어렵다는 평가가 따른다. 한국은 1990년 4조 원 규모의 증시안정기금을 조성했으나 청산이 2010년에야 끝났다. 일본이 1960년대에 운용한 공동증권이 이 한국 사례의 원형으로 소개된다. 현재 한국에 마련된 10조 원 규모가 외국인 매도 물량에 대응하기에 충분한지에 대한 의문도 제기된다. 시가총액 대비 일정 비율의 실탄이 있어야 시장에 경고 효과가 생긴다는 논리다. 한편 펀드 운용 시점과 기준을 누가 정하느냐에 따라 정치적으로 활용될 수 있다는 우려도 나온다. 📌핵심 주제 증시안정펀드의 목적은 변동성 완화 개인투자자 비중과 동아시아 시장 대만·일본·한국의 운용 사례 10조 원 규모의…",
-   "status": "new",
+   "status": "done",
    "found": "2026-11-25 22:33 KST",
    "image": "https://i2.ytimg.com/vi/yRrDaFMlpCM/hqdefault.jpg",
    "show_image": null,
    "lang": "ko",
    "title_ko": "김상훈 — 증시안정펀드의 흑역사, 대만은 돈 벌고 한국은 반 토막 난 이유",
-   "desc_ko": "김상훈 기자가 증시안정펀드의 개념과 해외 운용 사례를 설명한다. 이 펀드의 목적은 주가 부양이 아니라 급락 때 매물을 받아 변동성을 줄이는 데 있다고 짚고, 대만 국가금융안정기금이 수익을 낸 반면 한국의 과거 증안펀드는 외국인 매도 물량만 받아 큰 손실을 본 차이를 비교한다."
+   "desc_ko": "김상훈 기자가 증시안정펀드의 개념과 해외 운용 사례를 설명한다. 이 펀드의 목적은 주가 부양이 아니라 급락 때 매물을 받아 변동성을 줄이는 데 있다고 짚고, 대만 국가금융안정기금이 수익을 낸 반면 한국의 과거 증안펀드는 외국인 매도 물량만 받아 큰 손실을 본 차이를 비교한다.",
+   "summary": {
+    "title_ko": "김상훈 — 증시안정펀드의 흑역사, 대만은 돈 벌고 한국은 반 토막 난 이유",
+    "headline": "지수를 올리는 돈이 아니라 받쳐 주는 돈 — 대만은 타이밍으로 벌었고, 한국은 1990년 4조 원 이후 제대로 쓴 적이 없다",
+    "image": "https://i.ytimg.com/vi/yRrDaFMlpCM/hqdefault.jpg",
+    "guest": "김상훈 — 언더스탠딩 기자 — 서울경제 기자 출신",
+    "company": "산업은행 · KB금융 · 신한지주 · 하나금융지주 · 우리금융지주 · NH농협금융 · 한국거래소 (금융지주 · 증권 · 증시 정책)"
+   }
   },
   {
    "id": "2026-11-25-dumbmoney-dygWWc8y87g",
@@ -879,12 +893,19 @@
    "audio": "https://traffic.megaphone.fm/CLS5759445410.mp3",
    "duration": "1:04:30",
    "desc": "Scott Wu is the CEO and co-founder of Cognition, the company behind the AI coding agent Devin. Cognition made its first dollar of revenue in September 2024. Less than two years later, it crossed a $1 billion run rate, and Citi is rolling Devin out to about 14,000 engineers as it brings software projects in-house. We talk about what that means for the job of an engineer, and the trade-off between buying too much compute and not having enough to serve your customers. Scott thinks major breaches at some of the world's largest companies and government agencies are almost inevitable in the next six…",
-   "status": "new",
+   "status": "done",
    "found": "2026-11-25 05:53 KST",
    "image": "https://megaphone-images.spotifycdn.com/podcasts/9a5d37c6-e7d9-11f1-b2ec-930476c9d7cf/image/cb1dd892680d9e24d932ac36ae69feb0.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "show_image": "https://megaphone-images.spotifycdn.com/podcasts/ef669774-cccd-11ed-889b-c36caad6646f/image/158efdddfb983d2678b3530d484e8aa2.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "title_ko": "Scott Wu — 사이버보안, 컴퓨트, 그리고 엔지니어링의 미래 (502회)",
-   "desc_ko": "AI 코딩 에이전트 Devin을 만든 Cognition의 공동창업자 겸 CEO Scott Wu가 출연한다. Cognition은 2024년 9월 첫 매출을 낸 뒤 2년이 안 돼 연 매출 규모 10억 달러를 넘겼다. 코딩 에이전트가 소프트웨어 개발을 어떻게 바꾸는지, AI가 사이버보안 공격·방어에 주는 영향, 컴퓨트 확보 경쟁을 이야기한다."
+   "desc_ko": "AI 코딩 에이전트 Devin을 만든 Cognition의 공동창업자 겸 CEO Scott Wu가 출연한다. Cognition은 2024년 9월 첫 매출을 낸 뒤 2년이 안 돼 연 매출 규모 10억 달러를 넘겼다. 코딩 에이전트가 소프트웨어 개발을 어떻게 바꾸는지, AI가 사이버보안 공격·방어에 주는 영향, 컴퓨트 확보 경쟁을 이야기한다.",
+   "summary": {
+    "title_ko": "Scott Wu — 사이버보안, 컴퓨트, 그리고 엔지니어링의 미래 (502회)",
+    "headline": "AI 에이전트 무리 탓에 6~12개월 안에 대형 침해가 거의 불가피 — 컴퓨트는 모자라도 토큰의 가치는 진짜라는 Scott Wu",
+    "image": "https://i.ytimg.com/vi/efoZj_7oVJs/hqdefault.jpg",
+    "guest": "스콧 우(Scott Wu) — Cognition 공동 창업자·CEO — AI 소프트웨어 엔지니어 Devin을 만든 회사",
+    "company": "Cognition · Citi · Cursor · CrowdStrike · Palo Alto Networks (AI 코딩 에이전트 · 사이버보안 · 컴퓨트)"
+   }
   },
   {
    "id": "2026-11-24-understanding-CoeJmksylRk",
