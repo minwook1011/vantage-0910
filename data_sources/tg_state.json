@@ -108,6 +108,7 @@
   "digest:2026-11-12:asia",
   "digest:2026-11-12:us",
   "digest:2026-11-20:asia",
+  "digest:2026-11-30:asia",
   "gpu:2026-10-06",
   "gpu:2026-10-07",
   "gpu:2026-10-08",
@@ -2312,9 +2313,6 @@
   "weekly:2026-11-23"
  ],
  "msg": {
-  "trk:blog-techcrunch:c1f0243a94de": [
-   1664
-  ],
   "trk:blog-techcrunch:fd5e9b11f713": [
    1665
   ],
@@ -3894,6 +3892,10 @@
   "bond:2026-11-27": [
    738,
    739
+  ],
+  "digest:2026-11-30:asia": [
+   740,
+   741
   ]
  },
  "topics": {},
