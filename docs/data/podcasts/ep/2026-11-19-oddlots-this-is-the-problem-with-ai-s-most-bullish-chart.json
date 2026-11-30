@@ -1,0 +1,236 @@
+{
+ "id": "2026-11-19-oddlots-this-is-the-problem-with-ai-s-most-bullish-chart",
+ "title_ko": "AI 강세론 그래프의 맹점 — Stanley Lee·Paul Kedrosky",
+ "guest": {
+  "name": "스탠리 리(Stanley Lee) · 폴 케드로스키(Paul Kedrosky)",
+  "role": "Liquid Compute 최고제품책임자 · SK Ventures 파트너 — GPU 금융과 AI 매출 산식"
+ },
+ "guest_profile": [
+  {
+   "name": "스탠리 리(Stanley Lee)",
+   "title": "Liquid Compute 최고제품책임자(CPO)",
+   "what": "GPU 연산 용량을 사고파는 장터, GPU 임대료 지수, 대출기관용 헤지 상품을 만드는 뉴욕 스타트업 Liquid Compute에서 제품을 맡고 있다(대본 소개). 회사는 2026년 9월 FirstMark·Chemistry 주도로 1,500만 달러 시드 투자를 받고 공개됐으며, CFTC 규제 연산 선물 시장 승인을 기다리고 있다(외부 확인).",
+   "career": "대본에서 밝힌 본인 소개로는 Barclays에서 5년 동안 하이일드 채권과 CDS를 거래했고, 이후 바이사이드로 옮겨 Point72에서 하이일드·부실채권을 거래하다 2026년 Liquid Compute에 합류했다. 공개 자료에서 이 경력과 직함은 확인 못 함.",
+   "track": "투자 성과 공개 자료 없음. 회사 공개 자료의 주요 인물 명단에도 이름이 보이지 않아 외부 확인은 못 했다.",
+   "why": "GPU 담보대출을 실제로 중개하며 사모신용사들의 문의를 매일 받는 자리라, 임대료 지수 뒤의 대출 조건(LTV·선급금) 변화를 현장 숫자로 전해 준다."
+  },
+  {
+   "name": "폴 케드로스키(Paul Kedrosky)",
+   "title": "SK Ventures 파트너 · MIT 디지털경제이니셔티브 연구원",
+   "what": "초기 단계 벤처 투자사 SK Ventures의 파트너 겸 리서치 펠로이며, MIT 디지털경제이니셔티브 연구원이다. AI 설비투자의 경제학을 꾸준히 써 왔다.",
+   "career": "UC San Diego의 초기 기술사업화 센터장, Kauffman Foundation 선임 펠로를 지냈다. Bloomberg·CNBC·New York Times 등에 글을 써 왔다(Milken Institute 소개). 대본에서 소개된 Oxford Mann Institute 펠로 직함은 확인 못 함.",
+   "track": "공개된 펀드 수익률 없음. 2025년 11월 Odd Lots에서 AI를 '모든 버블을 합친 것'에 비유해 대표적인 AI 설비투자 회의론자로 자리 잡았다.",
+   "why": "AI 설비투자를 회수하려면 얼마의 매출이 필요한지 프로젝트 금융 방식으로 거꾸로 계산해 온 사람이라, Anthropic 상장과 엔비디아 경영 공백이 겹친 주에 강세 논리의 빈틈을 짚어 준다."
+  }
+ ],
+ "company": {
+  "name": "Nvidia(NVDA) · Anthropic(ANT) · CoreWeave(CRWV) · Liquid Compute(비상장)",
+  "sector": "AI 인프라 금융 · GPU 클라우드",
+  "what": "GPU를 담보로 돈을 빌려 연산을 파는 네오클라우드와, 그 수요를 대는 AI 연구소·엔비디아의 자금 순환"
+ },
+ "topic": "GPU 임대료 상승은 수요 신호인가 자금 비용 신호인가 — 네오클라우드 신용 경색, Anthropic 상장, 엔비디아 경영 공백",
+ "headline": "GPU 임대료가 오르는 건 수요만이 아니라 돈 빌리기가 어려워져서다 — 강세론 그래프의 이면",
+ "tldr": [
+  "GPU 임대료 상승의 상당 부분은 수요가 아니라 자금 비용 — 장기 계약을 못 하는 구매자가 비싼 현물로 밀려난다",
+  "네오클라우드 대출 LTV가 여름 80% → 9월 70% → 지금 50~60%로 급락, 선급금 요구도 커졌다",
+  "Kedrosky: AI 설비투자를 회수하려면 2032년까지 연 3조~6조 달러 매출 필요, 대체 효과는 아직 코딩뿐",
+  "엔비디아는 자기 신용으로 수요를 만든 '부분지급준비 은행' — 거꾸로 돌면 한꺼번에 줄어든다",
+  "외부 확인: Anthropic 공모가 83달러·813억 달러 조달로 사상 최대 IPO, 첫날 종가 97.17달러",
+  "외부 확인: 엔비디아 네오클라우드 약정 320억 달러는 고객이 자금을 구해야 효력이 나는 조건부"
+ ],
+ "summary_md": "### 1. 녹화 시점과 '가장 강세론적인 그래프'\n- 녹화는 11월 18일 아침이다. 진행자 Joe Weisenthal과 Tracy Alloway는 엔비디아 스캔들, 엔비디아 실적, 다음 날로 잡힌 Anthropic 상장, 중간선거가 한 주에 몰린 시점이라고 정리했다. AI 트레이드는 6월에 이미 고점을 찍었고, CoreWeave와 신용 스프레드처럼 균열 신호도 여러 번 다뤘다고 짚었다.\n- 그래도 강세론자들이 늘 꺼내는 그래프가 하나 있다. Michael Dell도 올린 **GPU 임대료 지수**다. 수익성 논란과 상관없이 GPU 빌리는 값은 계속 오른다는 논리다. 진행자들은 이 그래프가 실제로 무엇을 재는지, GPU를 확보하는 데 드는 자금 비용이 섞여 있지 않은지 묻는 것으로 2부작을 시작했다.\n\n### 2. 1부 게스트 Stanley Lee — GPU 시장은 신용 시장이다\n- Stanley Lee는 Liquid Compute의 최고제품책임자다. 본인 소개로는 Barclays에서 5년 동안 하이일드 채권과 CDS를 거래했고, Point72에서 하이일드·부실채권을 거래하다 올해 옮겨 왔다. 회사는 연산 용량 거래 장터, GPU 임대료 지수, 대출기관을 위한 헤지 상품을 만든다.\n- 그의 출발점은 GPU 장터가 단순한 사고팔기 시장이 아니라 **신용·자금조달 생태계**라는 것이다. 투자등급 아래 구간에서는 연산을 사는 쪽(오프테이커)의 신용이 대출의 근거가 되고, 운영사는 차입자가 된다.\n- 2026년은 AI 업계가 자금조달 문제를 깨달은 해라는 Alloway의 말에 그는 동의했다. 위쪽에서는 AI 설비투자가 미국 성장을 떠받치는 이중 경제가 생겼고, 중간 시장에서는 벤처 지분과 사모신용이 GPU 대출을 대 왔다고 설명했다.\n\n### 3. 중간 시장 GPU 대출의 전형\n- 가장 흔한 형태는 중견 네오클라우드에 가는 수억 달러 규모의 **3년 완전 상환형 대출**이다. 작은 쪽에는 비트코인 채굴에서 업종을 바꾼 회사가 많고, 몇 명짜리 회사도 있다고 했다.\n- 여름에 쓰인 대출은 LTV 70% 안팎이었다. 1,000달러어치 연산을 사면 300달러는 지분, 700달러는 대출이다. 그런데 그 300달러마저 자기 돈이 아니라 대형 추론 고객에게 받은 **선급금**으로 채우는 경우가 많다고 했다.\n- 그는 지난주 CoreWeave가 고객 선급금을 올리고, 새 대출을 더 우량한 오프테이커 쪽으로 돌린 일을 예로 들었다. 직전 대출은 Anthropic·Jane Street 계약을 바탕으로 했다고 한다. 사모신용도 똑같이 LTV를 낮추고 선급금을 늘리며, 기업가치가 큰 고객 5~6곳만 원한다고 했다.\n- 조건이 조여지는 속도도 숫자로 들었다. 여름에는 LTV 80% 대출도 나왔고, 노동절 이후 70%, 지금은 50~60%를 요구한다.\n\n[[chart:1]]\n\n### 4. 현물 가격이 높은 진짜 이유 — 수요보다 자금 비용\n- 핵심 주장은 이렇다. 현물·단기 임대료가 높은 것은 수요만이 아니라 **사는 쪽의 자금 비용** 때문이다. 많은 구매자가 B300을 시간당 4.30달러, 선급 30%로 장기 계약하고 싶어도 할 수 없다. 네오클라우드가 그 계약을 들고 대출을 받지 못하니 팔지 못하고, 구매자는 비싼 현물·단기 시장으로 밀려난다.\n- 심사 기준도 바뀌었다. 초기에는 오프테이커가 누구냐만 봤지만, 이제는 운영사가 가동률을 지키는지가 중요해졌다. 한 대형 사모신용 담당자는 첫 번째나 두 번째 배치인 운영사 대출은 더 가져오지 말라고 했다고 한다.\n- 앞으로 대출기관은 10%대 중후반 금리에 LTV 50%를 요구할 것이고, 운영사는 고객에게 선급금을 더 받거나 지주회사 지분을 더 모아야 한다. 그의 요약은 중간 시장에서 **부채 접근성이 곧 지분 접근성**이 된다는 것이다.\n\n### 5. B200 지수 7.10달러를 어떻게 읽나\n- 진행자가 Silicon Data의 B200 임대료 지수를 띄웠다. 시간당 7.10달러로, 8월만 해도 5달러대였다. Lee는 수요도 분명 있지만 상당 부분은 자금 비용이라고 봤다. 3분기 벤처 투자액이 1분기보다 약 25% 적었다는 점도 덧붙였다.\n- Weisenthal은 차이를 짚었다. 이 수요는 매출이 아니라 **벤처 지분**으로 사는 연산이다. Anthropic처럼 지분으로 사던 연산을 매출로 사는 연산으로 바꾸는 회사가 늘지 않으면 잔존가치 가정이 흔들린다. 게다가 현물 거래는 전체의 작은 일부인데, 그 가격이 기준 지수 노릇을 한다.\n- 쓸 만한 지수는 대부분 하이퍼스케일러 가격을 빼고 네오클라우드 거래를 반영한다. 한 대형 사모신용사가 바닥이 꺼지려면 매수 호가가 몇 개나 체결돼야 하느냐고 묻자, 그는 생각보다 훨씬 적다고 답했다고 한다.\n\n### 6. 회수·헤지, 그리고 엔비디아의 자리\n- 운영사가 망하면 대출기관이 계약을 넘겨받아 재가동할 권리가 계약에 적혀 있어야 한다. 재가동 자체는 접속 키만 넘기면 되는 일이라 기술적으로는 빠르지만, 법률 구조는 거의 표준화돼 있지 않다. 그는 2008년 이후 정기 감정 같은 금융 인프라가 생기며 대출이 가능해진 항공기 금융을 비유로 들었다.\n- 헤지 수요는 최근 급증했다. 지난 2주 동안 대형 사모신용사에서 하루 2~3건씩 B300 지수 **풋옵션** 가격 문의가 온다고 했다. 헤지는 엔비디아 백스톱을 합성으로 만드는 셈이라는 설명이다.\n- 엔비디아 새 경영진이 보수적으로 돌아서면 생태계에 큰 부담이라고 봤다. 엔비디아는 연구소 지분 투자와 대출 보증 양쪽을 맡아 왔다. 그는 지금이 중간 시장을 질서 있게 정리할 때라고 했다. 부실 네오클라우드가 줄줄이 무너져 싼 매물이 쏟아지면 오르던 그래프가 꺾일 수 있다는 것이다.\n- Anthropic 같은 대형 연구소 수요가 바닥을 받쳐 주지 않느냐는 질문에는, 수요는 있겠지만 나빠진 분위기를 압도하지는 못한다고 답했다. 3년 B300 계약을 선급 30%에 4.40달러로 할지, 선급 없이 5달러대 중후반으로 할지 고르게 하면 거의 다 후자를 고른다며, 그만큼 현금을 아낀다고 했다.\n\n### 7. 2부 게스트 Paul Kedrosky — 그래프는 상환 능력을 말해 주지 않는다\n- SK Ventures의 Paul Kedrosky는 '숫자가 오른다'와 '대출을 갚을 수 있다'를 헷갈리지 말라고 했다. 임대료 지수에 매달리는 건 잃어버린 열쇠를 가로등 밑에서만 찾는 것과 같은 가용성 편향이라는 비유다.\n- 계산은 단순하다. 2030~2032년까지의 설비투자에 요구수익률과 마진을 넣고 거꾸로 풀면 연 **3조~6조 달러 매출**이 필요하다. 화이트칼라 노동 전체를 시장 규모로 잡는 방식도, 그 일부를 대체하는 순간 시장 전체 가격이 다시 매겨진다며 비판했다.\n- 가정이 월 200달러를 낼 리 없으니 결국 기업 시장, 즉 Anthropic 이야기라고 했다. 그런데 대체 효과가 확인된 곳은 코딩뿐이다. 코드는 돌아가느냐 아니냐라는 정답이 있어 모델이 스스로 개선할 수 있지만, 대부분 사무 업무에는 정답이 없다. 초기 고객은 나중 고객과 다르다는 벤처의 원칙도 꺼냈다.\n- 생산성 대신 늘어난 건 소프트웨어 취약점이라고 했다. 수혜자는 Palo Alto·CrowdStrike 같은 보안 회사와 Swiss Re·Munich Re·Chubb 같은 **재보험사**라는 것이다.\n\n### 8. Anthropic 상장과 수직 진출의 긴장\n- 그는 Anthropic이 최근 18~24개월 동안 모델 업데이트보다 법률·금융·헬스케어 같은 **수직 제품**을 더 많이 냈다고 했다. 최전선 훈련을 줄이고 추론에 집중할수록 단위 경제가 좋아진다는 게 그의 오랜 주장이다.\n- 대신 유통을 맡아 온 클라우드 파트너와 경쟁하게 된다. 그는 매출의 절반 가까이가 클라우드 마켓플레이스를 거친다며, S-1이 클라우드 임대 의존을 줄이고 직접 데이터센터를 더 짓겠다고 시사했다고 짚었다. 앞으로의 의무는 8,000억 달러에 가깝다고 했다.\n- 2025년 데이터센터 대출이 2026년 것보다 부진한 건 심사가 나아진 증거라는 반박에는, 공급이 빠듯해도 넘쳐도 다 좋다는 논리는 신앙에 가깝다고 받아쳤다. 미국식 고객 확인(KYC) 조항이 동남아 대출 약관에까지 들어오고 있어 대출은 더 비싸지고 스프레드가 벌어질 것이라고 했다.\n\n### 9. 정부·엔비디아·IPO 열기\n- 그는 지금 상황을 정부가 거드는 **민간 경기부양**으로 봤다. 행정명령 십여 건이 데이터센터 건설과 전력망 연결을 쉽게 했고, 백악관은 AI 설비투자가 주식시장과 퇴직연금을 떠받친다는 걸 알고 있다는 것이다. 텍사스가 나라라면 데이터센터 건설 세계 3위인데, 속도를 늦추겠다는 주지사 당선인이 들어온다고 했다.\n- 엔비디아는 자기 대차대조표로 고객에게 신용을 주고 그 돈이 다시 칩 구매로 돌아오는 **부분지급준비 은행** 같다고 했다. 이런 구조는 거꾸로 돌 때 한꺼번에 줄어든다. 실적 발표에서 네오클라우드를 계속 지원하되 더 가려 받겠다는 말이 나왔다는 점을 그 신호로 읽었다.\n- 끝으로 IPO 초과청약은 구속력 없는 주문이라 의미가 없다고 잘라 말했다. 올여름 중국에서 수천 배 청약이 몰린 공모주가 반토막 난 예를 들었다.\n\n### 10. 마무리 — 지분으로 산 연산 vs 매출로 산 연산\n- 진행자들은 AI 분야의 신용 경색이 지금 가장 큰 이야기라고 정리했다. 지켜볼 지표는 연산 구매 중 **매출로 대는 비율**이다. 다만 다음 모델 훈련이라는 쳇바퀴에서 내리지 못하면 현금흐름은 나오지 않는다는 단서를 달았다.",
+ "insights_md": "### 투자 관점\n- 이 편의 결론은 GPU 임대료 상승을 곧 수요 강세로 읽지 말라는 것이다. Stanley Lee는 지수 상승의 상당 부분이 **자금 비용**에서 나온다고 봤다. 임대료는 오르는데 대출 조건은 조여지는 조합은 건강한 신호가 아니라는 해석이다.\n- 가장 민감한 곳은 상장 네오클라우드와 채굴 전환 업체다. CoreWeave(CRWV), Nebius(NBIS), IREN(IREN), Cipher Mining(CIFR), TeraWulf(WULF)는 선급금·LTV·대출 스프레드 변화에 실적이 직접 묶여 있다(종목 연결은 정리 과정에서 붙인 것).\n- Nvidia(NVDA)는 네오클라우드 지원을 **조건부 약정**으로 정리했다. 외부 자료로 보면 320억 달러 약정은 고객이 자금을 확보해야 효력이 난다. 엔비디아가 보증을 줄이는 쪽으로 가면 중간 시장 구조조정이 빨라진다.\n- 반대편 수혜로 Kedrosky는 **보안과 재보험**을 꼽았다. Palo Alto(PANW)·CrowdStrike(CRWD), Swiss Re·Munich Re·Chubb(CB)가 여기에 해당한다.\n- 한국·일본: 엔비디아의 구매 약정이 다년 메모리 계약을 중심으로 3,900억 달러까지 늘어, SK하이닉스(000660)·삼성전자(005930)는 공급 쪽 버팀목이 아직 있다. 반대로 **데이터센터 건설 둔화**는 HD현대일렉트릭(267260)·LS ELECTRIC(010120)·효성중공업(298040), 일본 Fujikura(5803) 같은 건설 연동 공급망에 먼저 닿는다. SoftBank Group(9984)은 AI 연구소 지분 가치와 차입이 함께 걸려 있다(연결은 정리 과정에서 붙인 것).\n\n### 반론\n- 엔비디아 3분기 매출은 컨센서스를 크게 넘었고 4분기 가이던스도 높다. Anthropic은 연산 1달러당 매출 2달러 이상이라고 S-1에 적어, 진행자들이 말한 **매출로 사는 연산** 전환의 실제 사례이기도 하다.\n\n### 체크포인트\n- Silicon Data B200·H100 지수 방향, B300 풋옵션 등 헤지 상품 등장, 네오클라우드 대출 LTV\n- Anthropic 상장 후 첫 실적의 매출 대비 연산비와 클라우드 마켓플레이스 비중\n- 엔비디아 4분기 실적(가이던스 1,300억 달러±3%)과 새 CEO 선임, 네오클라우드 약정 변화\n- 텍사스 주의회의 데이터센터 규제 입법",
+ "deep_md": "### 1. 팩트 체크\n- **Paul Kedrosky**: 외부 자료로 확인한 것 — Milken Institute 소개상 SK Ventures 파트너 겸 리서치 펠로이고, MIT 디지털경제이니셔티브 연구원이다. UC San Diego 초기 기술사업화 센터장, Kauffman Foundation 선임 펠로를 지냈다. 대본에서 소개된 Oxford Mann Institute 펠로 직함은 확인 못 함.\n- **Stanley Lee**: Liquid Compute는 2026년 9월 FirstMark·Chemistry 주도로 1,500만 달러 시드 투자를 받으며 공개된 뉴욕 회사다. 연산 용량 장터 위에 CFTC 규제를 받는 현금결제 선물 시장을 만들겠다고 밝혔고, 승인은 아직 대기 중이다. 공개 자료의 주요 인물 명단에서 Stanley Lee의 이름과 Barclays·Point72 경력은 확인 못 함 — 대본의 본인 소개 기준이다.\n- 엔비디아: 외부 확인 — Jensen Huang은 11월 12일 CEO·이사직에서 물러났고 CFO Colette Kress가 임시 CEO를 겸한다. 주가는 한때 19% 빠졌다. 11월 17일 발표한 3분기(2027 회계연도) 매출은 1,158억 달러(+103%), 데이터센터 1,076억 달러, 4분기 가이던스 1,300억 달러±3%다. 네오클라우드 약정은 **320억 달러**로, 고객이 자금을 확보하고 설비를 배치해야 효력이 나는 조건부다. 대본의 '더 가려 받겠다' 발언과 Stacy Rasgon 질문의 원문은 확인 못 함.\n- Anthropic: 외부 확인 — 11월 19일 Nasdaq(ANT)에 상장했다. 공모가 83달러(희망 70~78달러), 9억 8,000만 주, 약 813억 달러로 **사상 최대 IPO**다. 시초가 111.50달러, 첫날 종가 97.17달러. 기업가치는 완전희석 기준 약 2조 달러로, 대본의 '1조 4,000억 달러 예상'보다 높게 출발했다. 9개월 순손실은 1,040억 달러다.\n\n[[chart:4]]\n\n### 2. 밸류체인과 관련 상장사\n- 연산 공급 사슬: Nvidia(NVDA) → 네오클라우드 CoreWeave(CRWV)·Nebius(NBIS)·IREN·Cipher(CIFR)·TeraWulf(WULF) → 추론 고객 Anthropic(ANT) 등. 대본의 **비트코인 채굴 전환 업체**가 가운데 층이다.\n- 자금 공급: 사모신용 운용사(Blue Owl OWL, Apollo APO, Ares ARES)와 은행 신디케이트. 대본의 LTV 하락은 이 층의 위험 회피를 말한다.\n- 메모리·부품: SK하이닉스·삼성전자·Micron(MU). 외부 자료로 보면 엔비디아의 구매 약정은 2,790억 달러에서 3,900억 달러로, 데이터센터 리스·클라우드 약정은 740억 달러에서 1,020억 달러로 늘었다. 엔비디아 스스로 공급망과 연산 임차에 묶인 금액이 커졌다는 뜻이다.\n\n[[chart:3]]\n\n- 전력·건설: HD현대일렉트릭·LS ELECTRIC·효성중공업, 일본 Fujikura·Furukawa Electric(5801)은 데이터센터 착공 속도에 연동된다. 반대편에는 보안(PANW·CRWD)과 재보험사가 있다(연결은 정리 과정에서 붙인 것).\n\n### 3. 숫자의 맥락\n- B200 임대료: 대본은 시간당 7.10달러, 8월엔 5달러대라고 했다. Silicon Data 공개 자료로는 6월 초 5.42달러, 8월 초 5.67달러, 9월 7일 5.69달러로 여름 내내 **횡보**했고 연초 대비 상승률은 27.6%(9월 1일)였다. 대본 숫자가 맞다면 9월 이후 두 달 사이 약 25% 뛴 셈이다. 다른 지수 Ornn은 10월 11~25일 7.45달러에서 9.70달러로 올랐다. 지수마다 표본이 달라 수준 비교는 조심해야 한다.\n\n[[chart:2]]\n\n- 필요 매출: Kedrosky는 2032년까지 연 3조~6조 달러를 말했다. Bain은 2025년 보고서에서 2030년 연 **2조 달러 매출**이 필요하고 약 8,000억 달러가 모자란다고 봤다. 방향은 같고 크기 차이는 가정 차이다.\n- 대출 조건: CoreWeave의 8월 26억 달러 대출은 SOFR+5.50%로, 3월 투자등급 85억 달러 대출(SOFR+2.25%)보다 훨씬 비쌌다. 11월 선급금 상향과 새 대출 내용은 확인 못 함. 2025년 이후 발행된 데이터센터 증권의 약 80%가 발행 때보다 스프레드가 넓다는 보도도 있다.\n- 클라우드 의존: Kedrosky는 매출 약 48%가 마켓플레이스를 거친다고 했지만, 보도된 S-1 수치는 9개월 기준 약 44%이고 Microsoft 단독 수치는 아니다. 연산 약정도 대본 8,000억 달러, 보도 4,750억~9,000억 달러로 엇갈린다.\n- 텍사스: Baker Institute 추정 연간 데이터센터 투자는 2022년 34억 달러에서 2026년 662억 달러다. 당선인 Gina Hinojosa는 **신규 승인 중단**을 공약했다. '세계 3위' 비교는 확인 못 함.\n\n### 4. 반론과 리스크\n- 강세 측 반론: 엔비디아 3분기 매출은 컨센서스(약 1,091억 달러)를 크게 넘었고, 하이퍼스케일러 데이터센터 매출만 601억 달러였다. 최종 수요는 아직 견조하다. Anthropic은 연산 1달러당 매출 2달러 이상이라고 밝혀 '지분 → 매출' 전환의 사례다.\n- 임대료 상승이 신규 건설 둔화로 기존 연산이 귀해진 결과라는 해석도 있다. Kedrosky는 이를 어떤 뉴스도 호재로 보는 논리라고 비판했다.\n- 약세 측 리스크: S-1은 고객이 사용량을 줄이거나 계약을 끝낼 수 있다고 적었다. 엔비디아 **보증 노출**은 1,180억 달러다.\n- 이해관계: Liquid Compute는 지수·헤지 상품을 파는 회사라 '금융 인프라가 필요하다'는 주장과 **사업이 겹친다**. Kedrosky는 오래된 AI 회의론자다.\n\n### 5. 앞으로 볼 것\n- 엔비디아 4분기 실적(2027년 2월 예정)과 새 CEO 선임\n- Anthropic 상장 후 첫 실적과 보호예수 해제 일정\n- B200·B300 지수 방향 — 꺾이면 담보가치 재평가가 시작된다\n- 텍사스 주의회 2027년 정기 회기의 데이터센터 규제, CME·Silicon Data 연산 선물 출시",
+ "sources": [
+  {
+   "label": "Al Jazeera — Anthropic 상장 공모가·조달액·시초가·종가",
+   "url": "https://www.aljazeera.com/economy/2026/11/19/anthropic-starts-trading-in-the-us-after-blockbuster-ipo"
+  },
+  {
+   "label": "Cyprus Mail(Reuters) — Anthropic 상장 첫날 기업가치 2조 달러",
+   "url": "https://cyprus-mail.com/2026/11/19/anthropic-tops-spacex-with-record-2-trillion-nasdaq-debut"
+  },
+  {
+   "label": "CTV News — Jensen Huang 엔비디아 CEO 사임",
+   "url": "https://www.ctvnews.ca/business/article/nvidia-ceo-jensen-huang-to-step-down-in-big-blow-to-ai-boom/"
+  },
+  {
+   "label": "Digital Trends — Huang 사임, Colette Kress 임시 CEO",
+   "url": "https://www.digitaltrends.com/computing/jensen-huang-steps-down-as-nvidia-chief-and-the-hunt-for-a-new-ceo-begins/"
+  },
+  {
+   "label": "InsiderFinance — 엔비디아 3분기 실적, 조건부 네오클라우드 약정 320억 달러·구매 약정",
+   "url": "https://www.insiderfinance.io/news/nvidia-has-32-billion-in-conditional-neocloud-commitments"
+  },
+  {
+   "label": "Blockspace — 엔비디아 보증 노출 1,180억 달러",
+   "url": "https://blockspace.media/insight/nvidia-trims-neocloud-commitments-2026/"
+  },
+  {
+   "label": "Silicon Data — B200 임대료 지수 2026년 8월 업데이트",
+   "url": "https://www.silicondata.com/blog/b200-rental-price-august-2026-update"
+  },
+  {
+   "label": "Tech Insider — Ornn 지수 B200 임대료 10월 급등",
+   "url": "https://tech-insider.org/nvidia-blackwell-gpu-rental-price-surge-ornn-index-2026/"
+  },
+  {
+   "label": "Pulse 2.0 — Liquid Compute 1,500만 달러 시드 투자",
+   "url": "https://pulse2.com/liquid-compute-raises-15-million-seed-round/"
+  },
+  {
+   "label": "MarketsWiki — Liquid Compute 주요 인물·사업",
+   "url": "https://www.marketswiki.com/wiki/Liquid_Compute"
+  },
+  {
+   "label": "Milken Institute — Paul Kedrosky 약력",
+   "url": "https://milkeninstitute.org/events/a0c1u00000cf196uab/speakers/paul-kedrosky"
+  },
+  {
+   "label": "Bloomberg Odd Lots — Kedrosky, AI는 모든 버블을 합친 것(2025)",
+   "url": "https://www.bloomberg.com/news/articles/2025-11-14/why-paul-kedrosky-says-ai-is-like-every-bubble-all-rolled-into-one"
+  },
+  {
+   "label": "Bain & Company — 2030년 연 2조 달러 AI 매출 필요",
+   "url": "https://www.bain.com/about/media-center/press-releases/20252/$2-trillion-in-new-revenue-needed-to-fund-ais-scaling-trend---bain--companys-6th-annual-global-technology-report/"
+  },
+  {
+   "label": "Fortune — Anthropic S-1 연산 약정과 고객 계약 위험",
+   "url": "https://fortune.com/2026/10/26/anthropics-s-1-makes-clear-its-on-the-hook-for-billions-in-compute-its-customers-can-walk-at-any-time-2/"
+  },
+  {
+   "label": "The Energy Mag — CoreWeave 26억 달러 대출, 더 넓어진 스프레드",
+   "url": "https://theenergymag.com/news/2026-08-11/coreweave-ai-2-6-billion-wider-spread/"
+  },
+  {
+   "label": "Dealroom — 데이터센터 채권 매도, 2025년 이후 발행분 스프레드 확대",
+   "url": "https://dealroom.co/news/other-1ni755j-investors-dump-data-centre-bonds-as-ai-borrowers-face-darwin-moment/"
+  },
+  {
+   "label": "Texas Tribune — 당선인 Hinojosa의 데이터센터 중단 공약",
+   "url": "https://texastribune.org/2026/11/04/data-center-texas-pause-gina-hinojosa-governor-policies/"
+  },
+  {
+   "label": "Texas Public Radio — 텍사스 데이터센터 투자 추정(Baker Institute)",
+   "url": "https://www.tpr.org/news/2026-11-12/texas-democrats-promised-to-rein-in-data-centers-now-they-have-their-chance"
+  }
+ ],
+ "charts": [
+  {
+   "at": "tldr",
+   "title": "네오클라우드 GPU 대출 LTV — 석 달 새 급락",
+   "sub": "% · 대출 금액 / 담보 연산 가치, 2026년",
+   "type": "bar",
+   "unit": "%",
+   "labels": [
+    "여름(7~8월)",
+    "노동절 이후(9월)",
+    "11월 현재"
+   ],
+   "series": [
+    {
+     "name": "LTV",
+     "values": [
+      80,
+      70,
+      55
+     ]
+    }
+   ],
+   "note": "11월은 Lee가 말한 50~60%의 중간값 — 같은 GPU로 빌릴 수 있는 돈이 줄어 운영사는 지분·선급금을 더 구해야 한다",
+   "source": "Odd Lots(Stanley Lee 발언)"
+  },
+  {
+   "at": "deep",
+   "title": "Silicon Data B200 임대료 지수 — 여름은 횡보",
+   "sub": "달러/GPU·시간 · 2026년 6~9월",
+   "type": "line",
+   "unit": "달러",
+   "labels": [
+    "6월 초",
+    "7월 초",
+    "8월 초",
+    "9월 1일",
+    "9월 7일"
+   ],
+   "series": [
+    {
+     "name": "B200 지수",
+     "values": [
+      5.42,
+      5.63,
+      5.67,
+      5.62,
+      5.69
+     ]
+    }
+   ],
+   "note": "대본의 11월 7.10달러가 맞다면 9월 이후 약 25% 급등 — 같은 기간 대출 조건은 오히려 조여졌다",
+   "source": "Silicon Data 블로그(2026년 8월 업데이트)"
+  },
+  {
+   "at": "deep",
+   "title": "엔비디아가 떠안은 약정 — 이전 공시 vs 3분기 말",
+   "sub": "억 달러 · 2027 회계연도 3분기(2026년 10월 25일 마감)",
+   "type": "bar",
+   "unit": "억 달러",
+   "labels": [
+    "구매 약정(메모리 등)",
+    "데이터센터 리스·클라우드 약정"
+   ],
+   "series": [
+    {
+     "name": "이전 공시",
+     "values": [
+      2790,
+      740
+     ]
+    },
+    {
+     "name": "3분기 말",
+     "values": [
+      3900,
+      1020
+     ]
+    }
+   ],
+   "note": "수요를 받치려 엔비디아 자신이 공급망·연산 임차에 묶인 금액이 커졌다 — 메모리 공급사에는 버팀목",
+   "source": "InsiderFinance(엔비디아 3분기 공시 인용)"
+  },
+  {
+   "at": "deep",
+   "title": "Anthropic 상장 — 희망가에서 첫날 종가까지",
+   "sub": "달러/주 · 2026년 11월 19일 Nasdaq",
+   "type": "bar",
+   "unit": "달러",
+   "labels": [
+    "희망가 하단",
+    "희망가 상단",
+    "공모가",
+    "시초가",
+    "첫날 종가"
+   ],
+   "series": [
+    {
+     "name": "주가",
+     "values": [
+      70,
+      78,
+      83,
+      111.5,
+      97.17
+     ]
+    }
+   ],
+   "note": "희망가를 올려 팔고 34% 높게 출발했지만 장중 상승분 절반가량을 반납 — Kedrosky의 '초과청약은 의미 없다'와 겹쳐 볼 대목",
+   "source": "Al Jazeera"
+  }
+ ],
+ "tg": "Odd Lots 2부작: GPU 임대료가 오르는 건 수요만이 아니라 돈 빌리기가 어려워져서라고 Liquid Compute의 Stanley Lee는 말했다. 네오클라우드 대출 LTV는 여름 80%에서 지금 50~60%로 떨어졌다. SK Ventures의 Paul Kedrosky는 AI 설비투자 회수에 연 3조~6조 달러 매출이 필요하다고 봤다. 외부 확인: Anthropic은 공모가 83달러로 사상 최대 IPO, 엔비디아 네오클라우드 약정은 조건부 320억 달러.",
+ "tg_body": "Odd Lots가 Anthropic 상장 전날 2부작으로 AI 금융을 다뤘다. 강세론자들이 내세우는 GPU 임대료 지수는 계속 오르지만, 그 그래프가 실제로 무엇을 재는지가 질문이었다.\n\nLiquid Compute의 Stanley Lee는 GPU 시장을 신용 시장으로 봤다. 네오클라우드 대출 LTV는 여름 80%에서 9월 70%, 지금 50~60%로 떨어졌다. 장기 계약 자금을 못 구한 구매자가 비싼 현물로 밀려나 임대료가 오른다는 해석이다.\n\nB200 지수는 시간당 7.10달러지만, 그 수요의 상당 부분이 매출이 아니라 벤처 지분으로 사는 연산이라고 했다. 부실 네오클라우드 매물이 쏟아지면 그래프가 생각보다 쉽게 꺾일 수 있다는 경고도 했다.\n\nSK Ventures의 Paul Kedrosky는 AI 설비투자를 회수하려면 2032년까지 연 3조~6조 달러 매출이 필요하다고 계산했다. 대체 효과는 아직 코딩뿐이고, 엔비디아는 자기 신용으로 수요를 만든 은행 같아 거꾸로 돌면 한꺼번에 줄어든다고 봤다.\n\n외부 자료로 보면 Anthropic은 공모가 83달러, 813억 달러 조달로 사상 최대 IPO를 했고 첫날 97.17달러에 마쳤다. 엔비디아 3분기 매출은 1,158억 달러로 컨센서스를 넘었지만, 네오클라우드 약정 320억 달러는 고객이 자금을 구해야 효력이 나는 조건부다.",
+ "youtube": "https://www.youtube.com/watch?v=j6lvUm1hn40",
+ "image": "https://i.ytimg.com/vi/j6lvUm1hn40/hqdefault.jpg",
+ "transcript_source": "youtube",
+ "no_transcript": false,
+ "written": "2026-11-30 11:35 KST"
+}
