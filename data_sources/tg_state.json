@@ -680,6 +680,7 @@
   "trk:009150:3b959b70cbc3",
   "trk:009150:46203cd66fbe",
   "trk:009150:65c979c47823",
+  "trk:009150:6964467db023",
   "trk:009150:7966b6393cf2",
   "trk:009150:7aedc5d54677",
   "trk:009150:c82248f53471",
@@ -727,6 +728,7 @@
   "trk:aws:1da0791ea3f9",
   "trk:aws:2acefb044502",
   "trk:aws:42cd05bc8595",
+  "trk:aws:b81a04530010",
   "trk:aws:be35ae71db44",
   "trk:ax:0ee7f0e6d228",
   "trk:ax:1781bfe21d50",
@@ -782,6 +784,7 @@
   "trk:blog-pillion21:824b2c53616f",
   "trk:blog-pillion21:caf11a33e761",
   "trk:blog-pillion21:d7b2ece66888",
+  "trk:blog-pillion21:f137e9cf6fc6",
   "trk:blog-ranto28:02a57e1d3b20",
   "trk:blog-ranto28:07d8ba5c9741",
   "trk:blog-ranto28:080e0c381328",
@@ -1450,6 +1453,7 @@
   "trk:open-ai:00fc72a34dc1",
   "trk:open-ai:05d434b12b33",
   "trk:open-ai:073fa83da257",
+  "trk:open-ai:082cc28666bf",
   "trk:open-ai:0d884ef9c2f3",
   "trk:open-ai:0f1ffa8b837a",
   "trk:open-ai:1104ef13905d",
@@ -1518,6 +1522,7 @@
   "trk:open-ai:b8cc7b24c7fe",
   "trk:open-ai:bdbc67fd9f01",
   "trk:open-ai:be25f8bae946",
+  "trk:open-ai:c0691779e3b1",
   "trk:open-ai:c1e816a33966",
   "trk:open-ai:cc2da5ba597a",
   "trk:open-ai:ccba6ff6fb59",
@@ -1545,6 +1550,7 @@
   "trk:open-ai:fea4ee1d4e06",
   "trk:open-ai:fedd0346a0f3",
   "trk:t-0a23e71f:077908a0702a",
+  "trk:t-0a23e71f:07b774817a81",
   "trk:t-0a23e71f:145d21e1e8e1",
   "trk:t-0a23e71f:1c65f205d90d",
   "trk:t-0a23e71f:1e2d9bdc06f8",
@@ -1669,6 +1675,7 @@
   "trk:t-678e8450:55aa3df57a03",
   "trk:t-678e8450:5716d2802232",
   "trk:t-678e8450:5754ef7c3bb4",
+  "trk:t-678e8450:57eb5a427034",
   "trk:t-678e8450:692149035b80",
   "trk:t-678e8450:6a31cf43afff",
   "trk:t-678e8450:6adb1a23e531",
@@ -1723,6 +1730,7 @@
   "trk:t-678e8450:ef6652efed03",
   "trk:t-678e8450:f2aa6ede3e2a",
   "trk:t-678e8450:f3a8b644d9bd",
+  "trk:t-678e8450:f4abf42961de",
   "trk:t-678e8450:f7b05899c293",
   "trk:t-678e8450:f98389c2f97f",
   "trk:t-678e8450:fbbff9fb35db",
@@ -2326,30 +2334,6 @@
   "weekly:2026-11-23"
  ],
  "msg": {
-  "trk:blog-techcrunch:19357becbbc5": [
-   1674
-  ],
-  "ins:ins-20261109-solomon-dc-offshoring-deal-pipeline": [
-   1675
-  ],
-  "ins:ins-20261109-trump-gulf-blockade-status-quo-oil-floor-fed": [
-   1676
-  ],
-  "ins:ins-20261109-musk-cybertruck-opportunity-cost-cybercab-unit-economics-crystal-sun": [
-   1677
-  ],
-  "ins:ins-20261109-tom-lee-last-week-low-retest-odds-cpi-hike": [
-   1678
-  ],
-  "ins:ins-20261109-goolsbee-services-inflation-datacenter-overheating": [
-   1679
-  ],
-  "ins:ins-20261109-samsung-hyundai-one-team-supply-reality-check": [
-   1680
-  ],
-  "trk:t-759fd052:b35c49f68501": [
-   1681
-  ],
   "trk:yt--jklonfa:54dd4b04e3d3": [
    1682
   ],
@@ -3910,6 +3894,30 @@
   "digest:2026-12-01:asia": [
    756,
    757
+  ],
+  "trk:t-0a23e71f:07b774817a81": [
+   2028
+  ],
+  "trk:009150:6964467db023": [
+   2029
+  ],
+  "trk:aws:b81a04530010": [
+   2030
+  ],
+  "trk:open-ai:c0691779e3b1": [
+   2031
+  ],
+  "trk:open-ai:082cc28666bf": [
+   2032
+  ],
+  "trk:blog-pillion21:f137e9cf6fc6": [
+   2033
+  ],
+  "trk:t-678e8450:57eb5a427034": [
+   2034
+  ],
+  "trk:t-678e8450:f4abf42961de": [
+   2035
   ]
  },
  "topics": {},
