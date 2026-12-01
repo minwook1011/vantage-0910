@@ -37,8 +37,8 @@
    "resolved": true,
    "added": "2026-10-10 13:30",
    "by": "telegram",
-   "count": 35,
-   "last": "2026-11-11 20:54 KST"
+   "count": 36,
+   "last": "2026-12-01 15:30 KST"
   },
   {
    "term": "티엘비",
@@ -86,8 +86,8 @@
    "resolved": true,
    "added": "2026-10-10 13:30",
    "by": "telegram",
-   "count": 11,
-   "last": "2026-11-12 16:25 KST"
+   "count": 12,
+   "last": "2026-12-01 15:59 KST"
   },
   {
    "term": "코리아써키트",
@@ -211,8 +211,8 @@
    "added": "2026-10-10 13:14",
    "by": "telegram",
    "name": "Amazon Web Services",
-   "count": 5,
-   "last": "2026-11-10 11:28 KST"
+   "count": 6,
+   "last": "2026-12-01 15:45 KST"
   },
   {
    "term": "OPEN AI",
@@ -231,8 +231,8 @@
    "added": "2026-10-10 13:44",
    "by": "telegram",
    "name": "OpenAI",
-   "count": 97,
-   "last": "2026-11-11 18:12 KST"
+   "count": 99,
+   "last": "2026-12-01 14:22 KST"
   },
   {
    "term": "엔스로픽",
@@ -372,20 +372,6 @@
    "last": "2026-11-19 18:57 KST"
   },
   {
-   "term": "삼프로TV",
-   "slug": "yt--jklonfa",
-   "market": "youtube",
-   "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
-   "ticker": "",
-   "name": "삼프로TV 3PROTV",
-   "aliases": [],
-   "resolved": true,
-   "added": "2026-10-12 09:30",
-   "by": "claude",
-   "count": 300,
-   "last": "2026-11-20 17:52 KST"
-  },
-  {
    "term": "ABF",
    "slug": "abf",
    "market": "theme",
@@ -491,8 +477,8 @@
    "resolved": true,
    "added": "2026-10-13 09:00",
    "by": "claude",
-   "count": 20,
-   "last": "2026-11-11 20:34 KST"
+   "count": 21,
+   "last": "2026-12-01 15:04 KST"
   },
   {
    "term": "CXMT",
@@ -752,24 +738,6 @@
    "last": "2026-11-09 11:00 KST"
   },
   {
-   "term": "테크크런치",
-   "slug": "blog-techcrunch",
-   "market": "blog",
-   "ticker": "",
-   "name": "TechCrunch",
-   "feed": "https://techcrunch.com/feed/",
-   "dest": "news",
-   "aliases": [
-    "TechCrunch",
-    "테크크런치"
-   ],
-   "resolved": true,
-   "added": "2026-10-21 09:00",
-   "by": "claude",
-   "count": 278,
-   "last": "2026-11-20 18:14 KST"
-  },
-  {
    "term": "일본 방위",
    "slug": "t-f05c5b60",
    "market": "theme",
@@ -828,8 +796,8 @@
    "added": "2026-10-26 21:30",
    "by": "claude",
    "focus": "사이버보안 산업·기업(크라우드스트라이크·팔로알토·지스케일러 등, 국내 보안주) 실적·수주·M&A, 대형 해킹·랜섬웨어 사고, 보안 규제·정책만. 보이스피싱·개인 사기 같은 생활 범죄 기사는 drop.",
-   "count": 87,
-   "last": "2026-11-20 17:40 KST"
+   "count": 89,
+   "last": "2026-12-01 15:32 KST"
   },
   {
    "term": "AX",
@@ -893,5 +861,5 @@
    "last": "2026-11-11 23:47 KST"
   }
  ],
- "updated": "2026-11-20 18:30 KST"
+ "updated": "2026-12-01 16:29 KST"
 }

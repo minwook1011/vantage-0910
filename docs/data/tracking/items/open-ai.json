@@ -3,6 +3,38 @@
  "slug": "open-ai",
  "items": [
   {
+   "id": "c0691779e3b1",
+   "kind": "news",
+   "headline": "오픈AI, '인간 통제 못 하는 초지능은 안 만든다' — 인공지능 지능에 단계적 상한 제안",
+   "bullets": [
+    "샘 올트먼 최고경영자와 그레그 브록먼 사장이 11월 30일 회사 홈페이지 글에서 인간 대비 인공지능 지능에 상대적 상한을 두자고 제안했다.",
+    "다음 단계로 넘어가기 전 충분한 안전장치를 입증해야 하며, 기준은 '감시 가능성'에 맞추자고 했다.",
+    "오픈AI는 자사 모델의 퍼플렉시티(다음 단어 예측 성능 지표) 변화 추이를 공개하기로 했다."
+   ],
+   "summary": "두 가지 원칙을 내놨다. 인간 대비 인공지능 지능의 상대적 상한을 정하고, 단계별 상한을 넘기 전 안전장치를 갖췄다는 걸 입증하는 것이다. 정렬(인공지능의 목표를 인간 의도에 맞추는 것) 문제를 완벽히 풀어도 인간 이해 범위를 크게 넘는 인공지능은 통제가 어려울 수 있다는 이유다. 안전·보안 기술 신뢰도와 인간 역량이 올라가는 데 맞춰 상한도 조정하자고 했다.\n\n신중하게 개발하는 회사가 경쟁에서 불리해지지 않도록 업계 공통 기준이 필요하다는 게 핵심 요구다. 능력을 재는 지표로는 퍼플렉시티를 다른 지표와 함께 쓰자고 했고, 오픈AI는 9월 경쟁상 불이익을 감수하고 최고 성능 모델의 훈련·평가를 멈춘 채 안전·보안 작업을 했다고 밝혔다.\n\n같은 날 앤트로픽도 차세대 모델 사전훈련을 최소 6주 미룬다고 밝혀, 선두 연구소 두 곳이 동시에 속도 조절에 나선 모양새다. 다른 연구소들이 이 기준에 동참할지가 남은 쟁점이다.",
+   "title": "오픈AI \"인간통제 벗어날 초지능 개발 않겠다\"…AI 능력 상한 제안",
+   "source": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YVFAzVmlMbjZQS1htcmlobFVnV3g2ZURpNS01NFlyQUJkM1JTU0VPTVpKcVpLUU9jaHNfNER2alJiRkV3R1pJQlpMZGJqR2NkMDh6aTU0Qm0?oc=5",
+   "published": "2026-12-01 14:22 KST",
+   "written": "2026-12-01 16:29 KST"
+  },
+  {
+   "id": "082cc28666bf",
+   "kind": "news",
+   "headline": "오픈AI, 기업가치 1조2500억달러로 낮추고도 200억달러 투자 유치 마감 못 해(FT)",
+   "bullets": [
+    "파이낸셜타임스에 따르면 오픈AI는 기업가치 1조2500억달러 기준 최대 200억달러 조달을 추진 중이지만 투자 수요가 약해 참여 기한까지 연장했다.",
+    "9월엔 최소 1조4000억달러 가치로 300억달러를 모으려다 목표를 낮춘 것이다. 상장도 내년 상반기로 미뤘다.",
+    "투자자들은 3분기 영업손실 약 135억달러(앤트로픽 5억6700만달러의 약 24배)와 현금 소진 속도를 문제로 꼽는다."
+   ],
+   "summary": "챗GPT 출시 뒤 오픈AI는 투자 유치 때마다 목표를 넘겨 왔는데, 이번엔 목표를 낮추고도 마감을 못 하고 있다. 배경으로는 인공지능 투자 대비 수익성 우려, 그리고 경쟁사 앤트로픽이 지난달 기업공개로 1000억달러 넘게 모았지만 예상(2조달러)보다 낮은 1조5000억달러 가치로 상장한 점이 꼽힌다. 두 회사에 모두 투자한 한 투자자는 앤트로픽 상장의 최대 패자가 오픈AI라고 말했다.\n\n오픈AI는 3분기 연환산 매출이 70% 넘게 늘었고 기업용 매출은 두 배가 됐다고 반박했다. 주간 활성 이용자 12억명, 유료 이용자 약 1억명이며 올해 350억달러인 매출이 내년 1050억달러로 늘 것으로 본다. 다만 연환산 매출과 구속력 없는 약정을 근거로 숫자를 제시해 실제 실적을 파악하기 어렵다는 지적도 있다.\n\n남은 쟁점은 상장 가격이다. 일부 투자자는 심리가 빨리 회복되지 않으면 1조2500억달러보다 낮은 가치로 상장해야 할 수 있다고 본다.",
+   "title": "OpenAI struggles to close $20 billion fundraise as investor doubts grow, FT reports",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa0JPTG1nelJnd2k0SllSRjZPTEtoQXQtTFpBcUtLNjNHWDJfUUZrQlFkSzFFakJTSFZuRzA5RVFDU25PZ1JpUC1CRnRNNzNFbjRUSFBoemZwZXFkM243dWkyaG9HRkVER0hqdkVNREJsSGVrYVlINFdrMWFBeTJHMlpfWWNnbGVZNFJPTGJYb0JTMHQ5ZmRJZnBWMkFYSnNjeFJUNTE4YllUaGFreHdtaGRub0hVaUN0bE41Y0M5QXpEc2JUajQyY3M4cw?oc=5",
+   "published": "2026-12-01 14:12 KST",
+   "written": "2026-12-01 16:29 KST"
+  },
+  {
    "id": "5a68a3373e1e",
    "kind": "news",
    "headline": "올트먼, 삼성 사장단에 \"AI 디바이스 같이 만들자\" 제안 — 오픈AI는 내년 목표로 화면 없는 소형 기기 개발 중",
@@ -1555,5 +1587,5 @@
    "written": "2026-10-10 14:48 KST"
   }
  ],
- "updated": "2026-11-11 18:19 KST"
+ "updated": "2026-12-01 16:29 KST"
 }

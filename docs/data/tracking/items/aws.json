@@ -3,6 +3,22 @@
  "slug": "aws",
  "items": [
   {
+   "id": "b81a04530010",
+   "kind": "news",
+   "headline": "AWS, 리인벤트서 에이전트 개발 도구 공개 — 새 '앰플리파이'·'키로 크루'로 코드에서 배포까지 몇 분",
+   "bullets": [
+    "AWS는 11월 30일 리인벤트 2026 개발자 기조연설에서 AI 코딩 도구로 쓴 코드를 바로 서비스로 배포하는 새 'AWS 앰플리파이'를 공개했다.",
+    "AI 코딩 도구 '키로'에 여러 에이전트를 한 작업 공간에서 관리하는 '키로 크루'와 팀 공유판 '셰어드 키로 크루'를 추가했다.",
+    "마크 브루커 부사장은 2016년 1년간 약 7만7000줄을 썼는데 올해는 AI 에이전트와 30만줄 넘게 만들었다고 소개했다."
+   ],
+   "summary": "앰플리파이는 데이터베이스·사용자 인증·보안·모니터링을 한데 묶어, 쓰던 코딩 에이전트로 몇 분 만에 실제 앱을 띄우게 한다. 개발·테스트 단계엔 AWS 계정도 필요 없고, 일부 이용자에게 먼저 배포한 뒤 문제가 생기면 몇 초 만에 되돌릴 수 있다. 실행은 람다, 데이터베이스는 오로라 서버리스, 운영 지표는 클라우드워치가 맡는다.\n\n키로 크루의 각 에이전트는 독립된 메모리와 작업 세션을 갖고, 미리 정한 목표·일정대로 계속 일한다. 한 사람이 에이전트 작업 방식을 고치면 팀 전체가 개선된 방식을 공유한다. AWS는 여러 에이전트가 개발·배포·유지보수를 하며 스스로 개선하는 '소프트웨어 팩토리'를 목표로 제시했다.\n\nAWS는 내부 분석에서 업무 방식을 에이전트에 맞춰 재설계한 조직이 생산성 개선이 더 컸다며, 아마존 내부 '프론티어 엔지니어링' 10가지 원칙도 공개했다.",
+   "title": "AWS推3大開發新工具 強化AI代理協作與除錯",
+   "source": "經濟日報",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ibklnSEt5NnZPbmtVTkl4NnRMQVI4bnN6SzgtZTV2dmVSdE1USkl2NDFpV3JsYlRNZjJpYWpVUWREYnFpZXlIRnpMd1prREUwU2M3SFB2NnY3UdIBX0FVX3lxTE1xQ0VCY2pfUHgtRnJrWFV4cXVBOEV2VVVwRzlvSXhXTWdhLVN6dHItbEM1VFBBM0pJWE5zQVVYbVF0Q3o4MENoQmgya0pRc2Q5WlhoaGMwOUREbEJLeTA4?oc=5",
+   "published": "2026-12-01 15:45 KST",
+   "written": "2026-12-01 16:29 KST"
+  },
+  {
    "id": "2acefb044502",
    "kind": "news",
    "headline": "AWS, 의료 소외 지역 돕는 기관에 5년간 1억달러어치 AI·클라우드 지원 — '헬스 임팩트 이니셔티브' 출범",
@@ -83,5 +99,5 @@
    "written": "2026-10-21 04:48 KST"
   }
  ],
- "updated": "2026-11-10 16:27 KST"
+ "updated": "2026-12-01 16:29 KST"
 }
