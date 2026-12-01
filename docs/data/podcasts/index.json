@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 19:14 KST",
+ "updated": "2026-12-01 20:24 KST",
  "episodes": [
   {
    "id": "2026-12-01-sixsigma-0tcYGahxmaU",
@@ -13,11 +13,20 @@
    "audio": null,
    "duration": "",
    "desc": "테슬라가 줄여 잡은 96GB로 쳐도 휴머노이드 100억 대에는 올해 세계 D램 생산량의 20년치가 들어갑니다. 피규어 CEO 브렛 애드콕이 만난 메모리 회사는 이 수요를 예측에 넣지 않았습니다. [원본] 1. 문샷(피터 디아만디스) 「Robotic Deep-Dive: Beating China, the Race Against Tesla, & New Robotics Timeline With Brett Adcock」 (2026.11.16) https://www.youtube.com/watch?v=E864U582FVY 2. 일론 머스크 X, 테슬라 AI5 칩 램 72GB (2026.10.01) https://x.com/elonmusk/status/2105747471045370250 3. 일론 머스크 X, AI5 램 96GB (2026.10.02) https://x.com/elonmusk/status/2105930010205024419 4. 제퍼(@zephyr_z9) X, 휴머노이드 D램 0.04% 분석 (2026.10.26) https://x.com/zephyr_z9/status/2114662531709178306 5. 일론 머스크 X, 제퍼 글에 단 답글 (202…",
-   "status": "new",
+   "status": "done",
    "found": "2026-12-01 19:14 KST",
    "image": "https://i1.ytimg.com/vi/0tcYGahxmaU/hqdefault.jpg",
    "show_image": null,
-   "lang": "ko"
+   "lang": "ko",
+   "title_ko": "\"로봇에 줄 메모리가 없다\" — Figure CEO가 몇 년치 메모리를 먼저 사 둔 이유",
+   "desc_ko": "휴머노이드 로봇 한 대에 들어갈 D램을 테슬라 AI5 칩 기준 96GB로 잡아도, 100억 대를 만들려면 올해 세계 D램 생산량의 20년치가 필요하다는 계산을 다룬다. Figure AI CEO Brett Adcock은 메모리 회사들이 로봇 수요를 전망에 넣지 않았다는 답을 듣고 여러 해 물량을 미리 확보했다고 밝혔다. 로봇·AI 칩의 메모리 탑재량과 D램 공급 여력, 메모리 업체 투자 전략에 주는 의미를 짚는다.",
+   "summary": {
+    "title_ko": "\"로봇에 줄 메모리가 없다\" — Figure CEO가 몇 년치 메모리를 먼저 사 둔 이유",
+    "headline": "로봇 100억 대 × 96GB면 세계 D램 생산 20년치 — 메모리 회사 전망엔 로봇이 없다",
+    "image": "https://i.ytimg.com/vi/0tcYGahxmaU/hqdefault.jpg",
+    "guest": "식스시그마(Six Sigma) — 한국어 유튜브 채널 — 기업·업계 발표 원음을 엮어 반도체·AI 인프라를 해설",
+    "company": "Figure AI · 마이크론(Micron) · 테슬라(Tesla) (메모리(D램) · 휴머노이드 로봇)"
+   }
   },
   {
    "id": "2026-12-01-understanding-ClIITZu80V0",
@@ -31,11 +40,14 @@
    "audio": null,
    "duration": "",
    "desc": "제작 지원 (주) 고래사 / 듀오 주식회사 / 어슈런스(주) / 한화자산운용(주) / 한국언론진흥재단 ▶ https://www.musinsa.com/curator/shop/GyVEuRcF *본 링크는 무신사 큐레이터 활동의 일환으로 링크를 통해 구매가 발생할 경우 일정 수수료를 제공 받습니다",
-   "status": "new",
+   "status": "skip",
    "found": "2026-12-01 19:14 KST",
    "image": "https://i4.ytimg.com/vi/ClIITZu80V0/hqdefault.jpg",
    "show_image": null,
-   "lang": "ko"
+   "lang": "ko",
+   "title_ko": "무리한 부동산 정책이 반복되는 이유 (최병천 겸임교수 / 명지대 실물투자분석학과)",
+   "desc_ko": "언더스탠딩 라이브 방송으로, 최병천 겸임교수가 한국에서 무리한 부동산 정책이 되풀이되는 배경을 이야기한다.",
+   "reason": "주제 무관 — 부동산 정책 이야기(언더스탠딩은 부동산 skip)"
   },
   {
    "id": "2026-12-01-understanding-Ad2fsS1k77Q",
