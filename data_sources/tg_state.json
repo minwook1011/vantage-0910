@@ -110,6 +110,7 @@
   "digest:2026-11-12:us",
   "digest:2026-11-20:asia",
   "digest:2026-11-30:asia",
+  "digest:2026-12-01:asia",
   "digest:2026-12-01:us",
   "gpu:2026-10-06",
   "gpu:2026-10-07",
@@ -2325,9 +2326,6 @@
   "weekly:2026-11-23"
  ],
  "msg": {
-  "trk:blog-ssh-fedinsight:d0542f124ceb": [
-   1673
-  ],
   "trk:blog-techcrunch:19357becbbc5": [
    1674
   ],
@@ -3908,6 +3906,10 @@
   ],
   "gpu:2026-11-30": [
    754
+  ],
+  "digest:2026-12-01:asia": [
+   756,
+   757
   ]
  },
  "topics": {},
