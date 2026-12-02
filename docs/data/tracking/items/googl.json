@@ -3,6 +3,54 @@
  "slug": "googl",
  "items": [
   {
+   "id": "51752de833f4",
+   "kind": "news",
+   "headline": "구글, 스마트안경 출시 앞두고 빨라진 음성·번역 모델 공개 — 응답 0.4초, 12월 10일 판매",
+   "bullets": [
+    "구글이 스마트안경의 음성 비서와 동시통역에 쓸 새 인공지능 모델 두 개를 12월 2일 발표했다.",
+    "'제미나이 4 라이브'는 응답 시작까지 약 0.4초로, 1초 넘던 제미나이 3.8보다 빨라졌고, 번역 모델은 2초 안에 통역을 시작한다(기존 3초 이상).",
+    "안경 '인텔리전트 아이웨어'는 12월 10일 출시되며 가격은 395달러부터다."
+   ],
+   "summary": "새 번역 모델은 구글 번역과 구글 미트에도 들어간다. 구글은 인공지능이 대화 속도를 따라잡을 만큼 빨라야 사람들이 안경을 쓸 것으로 보고 반응 속도를 줄이는 데 집중했다.\n\n첫 모델은 화면 없이 내장 스피커만 달려, 착용자가 실시간 통역을 듣거나 보고 있는 것에 대해 제미나이에게 물을 수 있다. 과거 1,500달러였던 구글 글래스보다 일반 안경에 가까운 모양이다.\n\n픽셀폰 점유율이 낮은 구글에게 안경은 소비자에게 제미나이를 노출할 새 통로다. 메타는 하루 전 299달러짜리 휴대용 인공지능 기기 '뮤즈 참'을 내놨다.",
+   "title": "Google rolls out faster voice and translation models ahead of smart glasses launch",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/article/google-rolls-out-faster-voice-and-translation-models-ahead-of-smart-glasses-launch-190719860.html?.tsrc=rss",
+   "published": "2026-12-03 04:07 KST",
+   "written": "2026-12-03 04:19 KST"
+  },
+  {
+   "id": "8a3eddda7769",
+   "kind": "news",
+   "headline": "전 구글 수석과학자 제프 딘의 '디스커버리 루프', 시드 투자로 12억달러 유치 — 알파벳도 참여",
+   "bullets": [
+    "제프 딘이 산제이 게마왓, 쿼크 레, 오리올 비냘스와 세운 인공지능 스타트업 디스커버리 루프가 12억달러 시드 투자를 마감했다(로이터).",
+    "래디컬벤처스·코슬라벤처스가 주도했고 라이트스피드·클라이너퍼킨스·도어캐피털·알파벳이 참여했다.",
+    "머신러닝·과학·공학 문제를 스스로 푸는 인공지능을 목표로 하는 공익법인이며, 직원은 43명, 기업가치는 공개되지 않았다."
+   ],
+   "summary": "디스커버리 루프는 구글 인공지능 핵심 인력이 나와 만든 회사로, 연구 과정을 자동화하는 인공지능 에이전트를 만든다. 공동창업자 네 명 모두 구글 브레인·딥마인드 출신이다.\n\n12억달러는 시드 라운드로는 이례적인 규모로, AMI 랩스(10억3천만달러)·인에퍼블 인텔리전스(11억달러)보다 크고 미라 무라티의 싱킹머신스 랩(20억달러)보다는 작다. 제프리 힌턴, 얀 르쿤 등 개인 투자자 200여 명도 이름을 올렸다고 일부 매체가 전했다.\n\n투자 규모·투자자 명단은 회사 발표 기준이다. 알파벳이 투자자로 참여해 구글과의 협력 관계가 이어질지가 관심이다.",
+   "title": "Ex-Google chief scientist Jeff Dean's AI startup Discovery Loop raises $1.2 billion in seed round",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPc2ZGZ3B2LWY0M3RSVTU2aUVzVmV0OE9wMXV2dnpnMkRKMXpSal9vLUxLMVBvSHJQQVJPNnJfYWJSY05LY0JtOHB1NGxwUVlFd1dzZjE3Q1Ytcmx1cnlXaW9ST0h3N1BvaklJUEFjS2pQRTZXVHZiQXplMU9ieG5HR01MNUhvVWlFNGtHZUhwQzVhZnA3d0E3YW9zMHlrT2tGWTdZODRLUHdSTkM4TFhZNDVIa0lrcHJDcE1FMGdUQkY2X3c3X3c?oc=5",
+   "published": "2026-12-03 03:19 KST",
+   "written": "2026-12-03 04:19 KST"
+  },
+  {
+   "id": "72d87636f792",
+   "kind": "news",
+   "headline": "구글, 미국 조지아주에 170억달러 데이터센터 단지 짓는다 — 건물 23동·상시 일자리 450개",
+   "bullets": [
+    "구글이 조지아주 컬럼비아카운티(오거스타 인근)에 170억달러를 들여 '화이트오크' 데이터센터 단지를 짓는다고 12월 2일 발표했다.",
+    "부지는 약 1,900에이커, 건물 23동·연면적 약 800만 제곱피트로, 자회사 키네틱 인프라스트럭처 솔루션즈가 개발한다.",
+    "건설 일자리 수천 개와 상시 운영 인력 약 450명이 생긴다."
+   ],
+   "summary": "구글은 조지아주 에너지 영향 기금을 1,500만달러로 늘리고, 전기공 견습 프로그램에 100만달러를 내기로 했다. 2030년까지 2,700명 넘는 견습생을 교육할 계획이라고 로이터가 전했다.\n\n이 지역 데이터센터 구역 규정에 따라 주거지와 500피트 완충거리, 65데시벨 소음 한도, 폐쇄형 냉각을 적용한다. 카운티와는 올해 8월 양해각서를 맺었다.\n\n남은 변수는 주 정부 정책이다. 마켓스크리너 보도에 따르면 차기 조지아 주지사 당선인이 데이터센터 건설 중단(모라토리엄)을 제안한 상태다.",
+   "title": "Google Invests $17 Billion in Georgia Data Center Campus",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNXp6RGdoT2RmU3BoLVhHMnliMEkyYmR6RjZRSkZQQTQ4bjFfNTViQ3dYdGxRNUhPOXZPOW5GVWxlajR3bnl0Y0QyQnZBaXhPZ0JRa2NvTElScF84OEk4UHdBR3hkS3pSeWMyMk91V0dDakVBY25Zb2Zfd1FCeGpCeHBURHVtU1NYYXNRZ083M21nckk1MEZKVnVtMlpIOXd6Uklxb3pfcjZmamJxZXRUNVd3?oc=5",
+   "published": "2026-12-03 02:35 KST",
+   "written": "2026-12-03 04:19 KST"
+  },
+  {
    "id": "aa8cf104769e",
    "kind": "news",
    "headline": "웨이모, 자율주행 차량 컴퓨터에 AMD 임베디드 칩 채택 — 다년 공급 계약",
@@ -785,5 +833,5 @@
    "written": "2026-10-10 13:16 KST"
   }
  ],
- "updated": "2026-12-02 06:21 KST"
+ "updated": "2026-12-03 04:19 KST"
 }

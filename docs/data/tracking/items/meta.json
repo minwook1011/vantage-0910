@@ -3,6 +3,22 @@
  "slug": "meta",
  "items": [
   {
+   "id": "39675a9ef0f1",
+   "kind": "news",
+   "headline": "메타, 구글·블랙스톤 합작 '크럭스 AI'에서 인공지능 칩 임대 계약 임박 — 규모 수백억달러(블룸버그)",
+   "bullets": [
+    "메타가 블랙스톤과 알파벳이 투자한 컴퓨팅 회사 크럭스 AI에서 인공지능 칩을 빌리는 계약 마무리 단계에 들어갔다고 블룸버그가 12월 2일 보도했다.",
+    "거래 규모는 수백억달러로 예상되며, 메타는 이와 별도로 구글 클라우드와도 수백억달러 규모 연산 용량 계약을 앞두고 있다.",
+    "두 계약 모두 아직 확정되지 않았다."
+   ],
+   "summary": "블룸버그에 따르면 메타는 블랙스톤·알파벳이 함께 투자한 크럭스 AI로부터 인공지능 칩을 임대하는 계약에 근접했다. 거래액은 수백억달러 수준으로 전해졌다. 크럭스 AI는 12월 1일 칩 담보 대출 규모를 290억달러로 늘리려 한다는 보도가 나온 회사다.\n\n메타는 같은 시기 구글 클라우드와도 별도 용량 계약을 협상 중이며 이 역시 수백억달러 규모가 될 수 있다. 메타는 올해 2월 구글 텐서처리장치(TPU)를 빌리는 수십억달러 계약을 맺은 바 있어, 엔비디아·AMD에 이어 구글 칩 의존을 크게 늘리는 셈이다.\n\n남은 쟁점은 최종 서명 여부와 계약 기간·가격 조건이다. 본문이 유료라 세부 조건은 확인되지 않았다.",
+   "title": "Meta Nears Deal to Lease AI Chips From Google-Blackstone Venture",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLVFFZkVMaE16Nm5KdVpuS0IxbHdXaDl5NGZfYkdyajlDbXJzX0dMdjltMGs3Mk4zM3JRUEFaMDYxSXY5ZWNEdWhEWGJ2OWVUdzlKU1hzYkdoR011MGhiT2Rjd05vX0U1MkIzdFljczdKNzgxcm9uQmVlSEx1SGx4dkFjdVp6LUhTdm1iTFE0RTJjUGJkOEdZV0R4U0hoR2RFYVZ3VjdBY0ZlUU5NOWdpa0dWbzU0Zw?oc=5",
+   "published": "2026-12-03 04:06 KST",
+   "written": "2026-12-03 04:19 KST"
+  },
+  {
    "id": "8aa04a790b51",
    "kind": "news",
    "headline": "스코샤뱅크, 메타 '시장수익률 상회'로 상향 — 목표가 650→750달러",
@@ -609,5 +625,5 @@
    "written": "2026-10-10 13:48 KST"
   }
  ],
- "updated": "2026-12-02 00:20 KST"
+ "updated": "2026-12-03 04:19 KST"
 }
