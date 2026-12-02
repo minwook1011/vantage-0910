@@ -3,6 +3,22 @@
  "slug": "nvda",
  "items": [
   {
+   "id": "cb6a01c14747",
+   "kind": "news",
+   "headline": "미국 법무부, 엔비디아에 칩 밀수 수사 협조 소환장 발송(블룸버그)",
+   "bullets": [
+    "블룸버그에 따르면 미국 법무부가 첨단 인공지능 칩 밀수 수사와 관련해 엔비디아에 협조를 요구하는 소환장을 보냈다. 로이터도 이 보도를 받아 전했다.",
+    "엔비디아는 칩 밀수 수사에서 피의자가 아니라 자료를 내야 하는 쪽으로 불려 간 것으로 보도됐다. 구체적인 수사 대상과 요구 자료는 공개되지 않았다.",
+    "황 사태로 의회 청문회와 러트닉 상무장관 소환 논란이 이어지는 가운데 행정부 수사도 엔비디아 판매 기록으로 넓어지는 모양새다."
+   ],
+   "summary": "블룸버그 원문은 유료라 본문을 확인하지 못했고, 제목과 로이터 전재 기사 요지만 확인됐다. 법무부가 엔비디아에 보낸 것은 칩 밀수 수사에 필요한 협조를 요구하는 소환장이라는 내용이다.\n\n배경은 최근 잇따른 우회 수출 의혹이다. 법무부는 싱가포르 클라우드 업체 메가스피드의 칩 우회 수출 가능성을 형사 수사 중이고, 로이터는 메가스피드 내부 기록에 엔비디아 장비 거래가 133억달러에 이른다고 보도한 바 있다. 수사당국은 2025년 5월에도 엔비디아에 메가스피드 직·간접 판매 기록을 요청했고, 엔비디아는 다음 달 이 회사를 판매 금지 목록에 올렸다. 말레이시아도 미국에 엔비디아 첨단 칩 수입 기업 명단을 요청했다.\n\n남은 쟁점은 소환장이 어떤 수사(메가스피드 건인지 동남아 경유 서버 밀수 건인지)와 연결되는지, 그리고 엔비디아의 수출 관리 책임으로 번지는지다.",
+   "title": "DOJ Sent Subpoenas to Nvidia for Help in Chip Smuggling Probes",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZHpmM2RhOW5CSGt5VFpVMlZCZWpDUTJRbUl2Y2laWWEyUU5pT1JpRTlTZzc4QlJRZVEtaHQ0eWRpRVVXak1UWDZYaVZTVWFGQ2VOWHZtVlpCZFJKUHpYWFRER2V0a3VOREJScHpVQ21rRF82LTNvdWJZTDV1ZW15WGtFYmljN1dhbEJ5SUxJb2RLUUJKZmc2R3FnNVVrREttTWxSbWNUYU42cFFxazNVNlFWOA?oc=5",
+   "published": "2026-12-02 10:58 KST",
+   "written": "2026-12-02 12:26 KST"
+  },
+  {
    "id": "7e95781dcb26",
    "kind": "news",
    "headline": "러트닉 상무장관, '엔비디아 사태' 상원 청문회 불참 — 공화당 의원도 \"소환장 발부 찬성\"",
@@ -1315,5 +1331,5 @@
    "written": "2026-10-13 11:47 KST"
   }
  ],
- "updated": "2026-12-02 08:20 KST"
+ "updated": "2026-12-02 12:26 KST"
 }
