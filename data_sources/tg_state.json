@@ -747,6 +747,7 @@
   "trk:aws:1da0791ea3f9",
   "trk:aws:2acefb044502",
   "trk:aws:42cd05bc8595",
+  "trk:aws:85862f603d6c",
   "trk:aws:a975ee63a03d",
   "trk:aws:b81a04530010",
   "trk:aws:be35ae71db44",
@@ -758,6 +759,7 @@
   "trk:ax:4bdb163b2b91",
   "trk:ax:5f6c6697d6c1",
   "trk:ax:69eff68418a4",
+  "trk:ax:6bdabe9ebffe",
   "trk:ax:7916c8205ccb",
   "trk:ax:809cff583eff",
   "trk:ax:8180980bb25d",
@@ -1263,6 +1265,7 @@
   "trk:cxmt:c786be2462dc",
   "trk:cxmt:d2808aa74046",
   "trk:cxmt:dfc16b1dc575",
+  "trk:cxmt:efef8f81940a",
   "trk:cxmt:f14693d74aec",
   "trk:gartner:00d231f4d4a6",
   "trk:gartner:0cd126e4da80",
@@ -1327,6 +1330,7 @@
   "trk:howard-marks:1ee9b3a2267b",
   "trk:howard-marks:783c303fb6bc",
   "trk:jp-ldp-policy:c72338d4f6c0",
+  "trk:jp-ldp-policy:fc389703ed56",
   "trk:meta:00c18b7ec6a6",
   "trk:meta:0231f8cdde23",
   "trk:meta:06b5b0b5a7a1",
@@ -1474,6 +1478,7 @@
   "trk:nvda:aca50a466dfb",
   "trk:nvda:b627da8fa8c9",
   "trk:nvda:b9aafe599c33",
+  "trk:nvda:be99c1764ac2",
   "trk:nvda:bea09dde4603",
   "trk:nvda:c4c3397f4c0f",
   "trk:nvda:cb6a01c14747",
@@ -1623,6 +1628,7 @@
   "trk:t-0a23e71f:9fcb31e3da60",
   "trk:t-0a23e71f:af0010fcd0cb",
   "trk:t-0a23e71f:b277d0345934",
+  "trk:t-0a23e71f:b7d27d08b818",
   "trk:t-0a23e71f:b95d4479e04f",
   "trk:t-0a23e71f:c138c4ce952d",
   "trk:t-0a23e71f:c27726f08f25",
@@ -1665,6 +1671,7 @@
   "trk:t-62bbe9b6:25a765eb0d0b",
   "trk:t-62bbe9b6:26b445bdac06",
   "trk:t-62bbe9b6:29761b176af1",
+  "trk:t-62bbe9b6:2a2c1d2c8acc",
   "trk:t-62bbe9b6:2fe9fa83fffd",
   "trk:t-62bbe9b6:32ae2825eef8",
   "trk:t-62bbe9b6:330d323d1668",
@@ -1789,6 +1796,7 @@
   "trk:t-678e8450:f4abf42961de",
   "trk:t-678e8450:f7b05899c293",
   "trk:t-678e8450:f98389c2f97f",
+  "trk:t-678e8450:fa336398c4f0",
   "trk:t-678e8450:fb3ed2724266",
   "trk:t-678e8450:fbbff9fb35db",
   "trk:t-678e8450:fcd755fd0212",
@@ -2329,6 +2337,7 @@
   "trk:yt-wy-8burq:26ce90cced2e",
   "trk:yt-wy-8burq:29f62a72bcd5",
   "trk:yt-wy-8burq:2cd6819447bb",
+  "trk:yt-wy-8burq:4aba858c29dd",
   "trk:yt-wy-8burq:69b92e80501e",
   "trk:yt-wy-8burq:6b85e4260b4c",
   "trk:yt-wy-8burq:726543ddfa3d",
@@ -2400,33 +2409,6 @@
   "weekly:2026-11-23"
  ],
  "msg": {
-  "trk:t-759fd052:118717a506a5": [
-   1742
-  ],
-  "trk:blog-techcrunch:bed8474ee789": [
-   1743
-  ],
-  "pod:2026-11-10-understanding-hpZF_zMPXvk": [
-   1744
-  ],
-  "trk:nvda:b627da8fa8c9": [
-   1745
-  ],
-  "trk:blog-techcrunch:a401f8fdb3ab": [
-   1746
-  ],
-  "trk:googl:8015179676cc": [
-   1747
-  ],
-  "trk:open-ai:8d0e4e911a71": [
-   1748
-  ],
-  "trk:blog-techcrunch:5dc77901c871": [
-   1749
-  ],
-  "trk:blog-techcrunch:25d8d9b1a079": [
-   1750
-  ],
   "trk:blog-techcrunch:351f88e45621": [
    1751
   ],
@@ -3987,6 +3969,33 @@
   ],
   "hc:6532:2026-12-02": [
    2091
+  ],
+  "trk:t-0a23e71f:b7d27d08b818": [
+   2092
+  ],
+  "trk:aws:85862f603d6c": [
+   2093
+  ],
+  "trk:yt-wy-8burq:4aba858c29dd": [
+   2094
+  ],
+  "trk:t-62bbe9b6:2a2c1d2c8acc": [
+   2095
+  ],
+  "trk:cxmt:efef8f81940a": [
+   2096
+  ],
+  "trk:nvda:be99c1764ac2": [
+   2097
+  ],
+  "trk:t-678e8450:fa336398c4f0": [
+   2098
+  ],
+  "trk:ax:6bdabe9ebffe": [
+   2099
+  ],
+  "trk:jp-ldp-policy:fc389703ed56": [
+   2100
   ]
  },
  "topics": {},
