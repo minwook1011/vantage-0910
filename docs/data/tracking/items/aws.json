@@ -3,6 +3,22 @@
  "slug": "aws",
  "items": [
   {
+   "id": "a975ee63a03d",
+   "kind": "news",
+   "headline": "AWS·오픈AI, 사이버보안 협력 확대 — 'GPT-6 사이버' 베드록 제공, 고객 테스트용 2,500만달러 크레딧",
+   "bullets": [
+    "오픈AI의 보안 특화 모델 GPT-6 사이버(데이브레이크 레드)와 GPT-6 솔·루나(데이브레이크 블루)를 아마존 베드록에서 자격 있는 고객이 쓸 수 있게 됐다. GPT-6.2 사이버도 곧 나온다.",
+    "오픈AI는 필수 서비스 업종 고객에 최대 5만달러씩, 총 2,500만달러 AWS 크레딧을 줘 자기 소프트웨어를 점검하게 한다.",
+    "두 회사는 고객 현장에 함께 들어가는 공동 엔지니어링 팀도 꾸린다."
+   ],
+   "summary": "AWS 연례 행사 리인벤트에서 발표됐다. AWS 보안 서비스 '컨티뉴엄'이 데이브레이크와 연결돼, 오픈AI 코덱스로 짠 코드의 취약점 점검 결과가 컨티뉴엄으로 넘어가고 수정안이 돌아오는 구조다.\n\n공동 현장 엔지니어링 팀에는 AWS 프로서브와 오픈AI, 오픈AI 배포 회사가 참여하며, AWS는 클라우드 기업과 인공지능 연구소가 이렇게 하는 건 처음이라고 했다. 베드록에서 오픈AI 모델을 쓰는 고객으로 알파센스·암젠·오토데스크·박스·JP모건체이스가 거론됐다. 확대 협력의 금전 조건은 공개되지 않았다.",
+   "title": "AWS, OpenAI announce expanded cybersecurity partnership",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcGNlYXFZTFpsQ1ljYkdPbDJTOUhsdHJfTW9oaklKbDFKU2VvakxLSDBvZGJJVFVjSk0wRXVfeFhQMzhsQTlSdVBIY3VxR3RIR0hiOEdwWnFtd25rLVBJUG1WaVViWDlfX0k2RjQ3R0ltdVpBcmQ3aDAxU0NTMXpjLTNISWt1bHZIazRrMVh6QU9veXRlZWtIV1hZSG41UQ?oc=5",
+   "published": "2026-12-02 01:42 KST",
+   "written": "2026-12-02 02:22 KST"
+  },
+  {
    "id": "b81a04530010",
    "kind": "news",
    "headline": "AWS, 리인벤트서 에이전트 개발 도구 공개 — 새 '앰플리파이'·'키로 크루'로 코드에서 배포까지 몇 분",
@@ -99,5 +115,5 @@
    "written": "2026-10-21 04:48 KST"
   }
  ],
- "updated": "2026-12-01 16:29 KST"
+ "updated": "2026-12-02 02:22 KST"
 }

@@ -3,6 +3,22 @@
  "slug": "googl",
  "items": [
   {
+   "id": "aa8cf104769e",
+   "kind": "news",
+   "headline": "웨이모, 자율주행 차량 컴퓨터에 AMD 임베디드 칩 채택 — 다년 공급 계약",
+   "bullets": [
+    "알파벳 자회사 웨이모가 차량 탑재 컴퓨팅에 AMD의 x86 임베디드 프로세서를 쓰는 다년 계약을 맺었다. 인지·경로 계획·실시간 차량 제어를 맡는다.",
+    "계약 금액·물량·일정은 공개되지 않았다.",
+    "AMD 주가는 12월 1일 장중 8% 넘게 올랐다."
+   ],
+   "summary": "웨이모는 미국 15개 도시에서 완전 무인 로보택시를 운영 중이다. 이 계약은 AMD 데이터센터 부문이 아니라 임베디드 부문에 속해, 인공지능 서버 사업에 비하면 매출 기여는 작을 가능성이 크다. 인텔이 최대주주인 모빌아이에는 경쟁 압박이 될 수 있다.\n\n변수는 웨이모의 자체 칩이다. 웨이모는 8월 TSMC가 만드는 1,000TOPS(초당 1천조 회 연산) 이상 맞춤형 칩을 개발했다며 엔비디아·AMD 같은 외부 공급사 의존을 줄이겠다고 밝힌 바 있다. 따라서 AMD 칩은 이 맞춤형 칩 옆에서 범용 연산을 맡는 역할일 가능성이 높고, 그 비중은 시간이 지나며 줄 수 있다. 공급 물량은 웨이모의 차량 확대 속도에 달려 있다.",
+   "title": "AMD’s Waymo deal: strategic credibility win but limited near-term earnings impact",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amd-waymo-deal-strategic-credibility-203733662.html?.tsrc=rss",
+   "published": "2026-12-02 05:37 KST",
+   "written": "2026-12-02 06:21 KST"
+  },
+  {
    "id": "4889c8a9379e",
    "kind": "news",
    "headline": "알파벳, 첫 홍콩달러·싱가포르달러 회사채 마케팅 시작 — 초기 주문 약 50억달러 몰려(로이터)",
@@ -769,5 +785,5 @@
    "written": "2026-10-10 13:16 KST"
   }
  ],
- "updated": "2026-11-12 17:26 KST"
+ "updated": "2026-12-02 06:21 KST"
 }

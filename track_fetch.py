@@ -48,6 +48,36 @@ KO_SITES = ["hankyung.com", "mk.co.kr", "edaily.co.kr", "mt.co.kr", "sedaily.com
 KO_FEEDS = ["https://www.hankyung.com/feed/finance", "https://www.yna.co.kr/rss/economy.xml"]
 # 대만 경제지(2026-10-10 사용자 요청: 공상시보) — TSMC·엔비디아 공급망·AI 서버·메모리·기판 보도가 빠르고 깊다. 검색은 중국어 이름+영문 이름
 TW_SITES = ["ctee.com.tw", "money.udn.com"]
+# 일본 매체 직접 피드(2026-12-02 사용자: 자민당 정책·경감세율을 일본 사이트 원문 링크로) — 구글 뉴스 우회 주소가 아니라 기사 주소가 그대로 온다.
+# 단어에 "ja": [일본어 키워드…] 가 있을 때만 이 피드들에서 제목·요약에 키워드가 든 기사를 후보로 올린다.
+JP_FEEDS = [("NHK 정치", "https://news.web.nhk/n-data/conf/na/rss/cat4.xml"), ("NHK 경제", "https://news.web.nhk/n-data/conf/na/rss/cat5.xml"),
+            ("NHK 주요", "https://news.web.nhk/n-data/conf/na/rss/cat0.xml"),
+            ("닛케이", "https://assets.wor.jp/rss/rdf/nikkei/news.rdf"), ("닛케이 경제", "https://assets.wor.jp/rss/rdf/nikkei/economy.rdf"),
+            ("요미우리 정치", "https://assets.wor.jp/rss/rdf/yomiuri/politics.rdf"), ("요미우리 경제", "https://assets.wor.jp/rss/rdf/yomiuri/economy.rdf"),
+            ("아사히 정치", "https://www.asahi.com/rss/asahi/politics.rdf"), ("아사히 경제", "https://www.asahi.com/rss/asahi/business.rdf"),
+            ("산케이 정치", "https://assets.wor.jp/rss/rdf/sankei/politics.rdf"),
+            ("야후재팬 국내", "https://news.yahoo.co.jp/rss/categories/domestic.xml"), ("야후재팬 경제", "https://news.yahoo.co.jp/rss/categories/business.xml")]
+_JP_CACHE = {}
+
+
+def jp_feeds(keys):
+    """일본 매체 피드(한 회차에 한 번만 받음)에서 키워드가 든 기사만"""
+    if not _JP_CACHE:
+        for name, u in JP_FEEDS:
+            try:
+                _JP_CACHE[u] = parse_rss(http(u), name)
+            except Exception as e:
+                _JP_CACHE[u] = []
+                print(f"일본 피드 실패 {name}: {str(e)[:60]}")
+    out, urls = [], set()
+    for items in _JP_CACHE.values():
+        for it in items:
+            if it["url"] in urls:
+                continue
+            if any(k in it["title"] or k in it["snippet"] for k in keys):
+                urls.add(it["url"])
+                out.append(dict(it))
+    return out
 
 # 잡글: 추천·전망 낚시, 장기 가정, 자동 생성 시세 기사
 JUNK = re.compile(
@@ -260,7 +290,10 @@ def parse_rss(xml, default_src=""):
         try:
             pub = parsedate_to_datetime(tag("pubDate")).astimezone(KST)
         except Exception:
-            continue
+            try:                                                           # RDF(닛케이·요미우리·아사히 등): dc:date ISO
+                pub = datetime.fromisoformat(tag("dc:date").replace("Z", "+00:00")).astimezone(KST)
+            except Exception:
+                continue
         title = re.sub(r"\s+", " ", tag("title"))
         link = tag("link") or (re.search(r"<link>(.*?)</link>", it, re.S) or [None, ""])[1]
         out.append({"title": title, "url": link.strip(), "source": src, "published": pub, "src_url": su.group(1) if su else "",
@@ -358,6 +391,9 @@ def fetch_term(t):
         except Exception as e:
             errs.append(f"{fn.__name__}: {str(e)[:80]}")
 
+    if t.get("jp_only") and t.get("ja"):                 # 일본 매체 원문만(자민당 정책·경감세율 등) — 한국·영문·대만 검색은 건너뜀
+        add(jp_feeds, [a for a in t["ja"] if a])
+        return got, errs, aliases + list(t["ja"])
     if market in ("us", "theme") and en:
         add(gnews, q(en), EN_SITES, "en")
     if market in ("kr", "theme") or (market == "us" and not en):
@@ -367,12 +403,15 @@ def fetch_term(t):
     zh = [a for a in aliases if re.search(r"[一-鿿]", a) and not re.search(r"[가-힣]", a)]
     if zh or en:                                         # 대만 경제지(공상시보·경제일보)
         add(gnews, q(zh + en), TW_SITES, "zh")
+    ja = [a for a in (t.get("ja") or []) if a]
+    if ja:                                               # 일본 매체 직접 피드(원문 링크)
+        add(jp_feeds, ja)
     tk = (t.get("ticker") or "").upper()
     if market == "us" and tk:
         add(lambda: parse_rss(http(f"https://seekingalpha.com/api/sa/combined/{tk}.xml"), "Seeking Alpha"))
         add(lambda: parse_rss(http(f"https://feeds.finance.yahoo.com/rss/2.0/headline?s={tk}&region=US&lang=en-US"), "Yahoo Finance"))
         add(lambda: parse_rss(http(f"https://www.nasdaq.com/feed/rssoutbound?symbol={tk}"), "Nasdaq"))
-    return got, errs, aliases + ([tk] if tk else [])
+    return got, errs, aliases + ja + ([tk] if tk else [])
 
 
 # ── 3) 최근 일주일 중복 확인(2026-10-10 사용자 지시: 새롭고 가장 최근 뉴스만, 지난 보도를 재탕한 기사는 뺀다) ──

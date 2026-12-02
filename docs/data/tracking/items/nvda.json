@@ -3,6 +3,134 @@
  "slug": "nvda",
  "items": [
   {
+   "id": "7e95781dcb26",
+   "kind": "news",
+   "headline": "러트닉 상무장관, '엔비디아 사태' 상원 청문회 불참 — 공화당 의원도 \"소환장 발부 찬성\"",
+   "bullets": [
+    "존 케네디 공화당 상원의원이 1일 러트닉 장관이 다음 주 상원 은행위원회 청문회에 더 이상 나올 생각이 없다고 전했다.",
+    "케네디 의원은 이를 큰 실수라고 하며 소환장 발부에 찬성표를 던지겠다고 밝혔다.",
+    "은행위는 상무부가 메가스피드를 수출통제 명단에 올리는 걸 왜 늦췄는지 따지려 했다. 상무부는 지난달 23일에야 명단에 추가했다."
+   ],
+   "summary": "팀 스콧 상원 은행위원장(공화)은 지난달 러트닉 장관에게 10일 공개 청문회에서 증언하라고 요구했고, 당시 상무부 대변인은 장관이 자발적으로 출석하기로 했다고 밝혔다. 그런데 출석을 하루아침에 뒤집었다는 게 케네디 의원(은행위 경제정책소위원장) 전언이다. CBS·블룸버그·뉴욕타임스·NBC가 같은 내용을 보도했다.\n\n쟁점은 싱가포르 업체 메가스피드다. 젠슨 황 엔비디아 최고경영자와 관계가 드러난 앨리스 황이 임원을 지낸 회사로, 엔비디아 칩이 수출통제를 우회해 중국으로 들어가는 통로로 지목됐다. 상무부는 황 CEO가 복귀한 11월 23일 이 회사를 명단에 올렸다. 트럼프 대통령은 \"미루지 않았다면 중국과 심각한 갈등이 생길 수 있었다\"며 결정은 자신이 내린다고 러트닉을 감싸 왔다.\n\n의회는 소환장에도 불응하면 법무부에 의회 모독 기소를 요청할 수 있지만, 법무부가 움직이지 않으면 실효가 없다. 같은 공화당 안에서 반발이 커지는지, 황 CEO의 3일 상원 공개 청문회 증언과 맞물려 수출통제 입법 논의가 빨라지는지가 남은 변수다.",
+   "title": "GOP Sen. says he’d subpoena Lutnick if he refuses to testify on Nvidia",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aZzB5OUZBTTV4YXRMUldyR0xObTNwX1JwaE1zMWtPcnd1aXI3Vl9UNy1RbnlnYm5xU2NWQm40X0Viay1waXE4SVVYaWpaRFhPTlFDRVhFWHBSN0xyd3VXT082dGRyMFk3SmdLQXh3YXhwcloweVlKVmFZWjhYOUXSAYQBQVVfeXFMTWJPNFkzbW9EX0Y3V0pEZHdVbVhfckJiWklVTGEtaU5rYl9lOTUtR1BhNTUyR1VEOGxzTU1VV3JSaUhxdzNuZjJaMWVKTmwtTGIyWTVwVG85Vm5iZFR3R0NGQjc5SGIwUU1UMW1mNEI3NV9qNzY5cjdwc0k3QnRqeW45c21O?oc=5",
+   "published": "2026-12-02 07:03 KST",
+   "written": "2026-12-02 08:20 KST"
+  },
+  {
+   "id": "62883f46866d",
+   "kind": "news",
+   "headline": "엔비디아·스페이스X, 궤도용 베라 루빈 랙 '카이버 갤럭시' 공개 — 크기·무게 3분의 1, 2027년 첫 발사",
+   "bullets": [
+    "엔비디아와 스페이스X가 궤도 데이터센터용 베라 루빈 NVL72 랙 '카이버 갤럭시'를 공개했다. 지상용의 3분의 1 크기·무게로, 첫 발사 목표는 2027년이다.",
+    "일론 머스크는 X에서 성능이 일반 베라 루빈 랙보다 '상당히 높다'고 했지만, 엔비디아 발표는 연산 밀도가 지상 랙과 같다고만 했고 벤치마크는 없다.",
+    "방사선으로 생긴 오류를 스스로 복구하도록 설계했지만, 궤도에선 고장 난 트레이를 사람이 교체할 수 없다."
+   ],
+   "summary": "지금까지 우주 컴퓨팅의 논리는 비용이었다. 태양광 전력이 무제한이고 데이터센터 건설을 반대하는 지역 주민도 없다는 것이다. 머스크 주장대로 성능이 더 높다면 스페이스X는 GPU당 더 비싸게 받을 수 있고, 지상에서 같은 랙을 빌려주는 코어위브·아이렌 같은 회사엔 부담이 될 수 있다.\n\n다만 지상 쪽은 이미 앞서 있다. 코어위브는 3분기에 여러 랙 규모 베라 루빈을 가동했고, 코그니션용 첫 작업에서 GB200 NVL72 대비 토큰 처리량 4.8배를 냈다고 밝혔다. 9월 말 수주 잔고는 1,325억달러다. 아이렌은 최근 분기 3년·5년 계약 단가가 각각 11%·12% 올랐다.\n\n스페이스X 설비투자는 2023년 44억2천만달러에서 2025년 209억달러, 최근 12개월 551억달러로 늘었고 대부분 지상 데이터센터용이다. 엔비디아 입장에선 베라 루빈 수요처가 하나 늘지만, 매출 규모를 움직이려면 수년이 걸린다. 궤도 컴퓨팅의 경제성은 아직 검증되지 않은 스타십 발사 단가에 달려 있다.",
+   "title": "Musk Says SpaceX’s Orbital Nvidia Rack Has “Significantly Higher” Performance Than a Standard Vera Rubin Rack",
+   "source": "Yahoo Finance",
+   "url": "https://www.tikr.com/blog/musk-says-spacexs-orbital-nvidia-rack-has-significantly-higher-performance-than-a-standard-vera-rubin-rack?ref=yahoofinance&tlnk=yf-261201-55hgf8c6&.tsrc=rss",
+   "published": "2026-12-02 05:32 KST",
+   "written": "2026-12-02 06:21 KST"
+  },
+  {
+   "id": "933fc9890948",
+   "kind": "news",
+   "headline": "폭스콘, 엔비디아 '모듈형 AI 공장' 컨테이너 DSX POD 독점 수주 — 내년 1분기 양산",
+   "bullets": [
+    "대만 경제일보에 따르면 폭스콘(훙하이)이 엔비디아 DSX POD 참조 설계 기반 모듈형 인공지능 공장 컨테이너 물량을 독점 수주했고, 내년 1분기 양산한다.",
+    "류양웨이 회장은 이 제품이 전력을 30% 줄이고 와트당 토큰 처리량을 50% 높인다고 밝혔다.",
+    "폭스콘의 인공지능 서버 랙 생산량은 주당 1천여 개에서 2천 개로 늘었다."
+   ],
+   "summary": "업계는 폭스콘이 엔비디아 물량을 따낸 이유로 정밀 가공 능력과 수직 계열화를 꼽는다. 류 회장은 DSX POD는 물·전기 배관을 손실 없이 배치하는 게 어렵고, 시중에서 구할 수 없는 케이블은 직접 만들어야 한다며 이것이 수직 계열화의 경쟁력이라고 설명했다.\n\n광학 부품과 칩을 한 패키지에 넣는 공동 패키징 광학(CPO) 제품, 예컨대 엔비디아 스펙트럼-X CPO도 마이크론 단위 정렬과 클린룸 조립·검사가 필요해 정밀 제조 역량이 관건이라고 했다. 폭스콘은 세계 정보통신 기기 시장 점유율을 40% 넘게 유지하고 있고, 스마트폰 부품의 최대 50%까지 공급할 수 있다고 덧붙였다.",
+   "title": "鴻海兩大優勢 獨家奪下輝達模組化 AI 工廠貨櫃大單",
+   "source": "經濟日報",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xakwySW9NUERPdFpBNXBRT2NWUkp5aEk0NEZtMzNMdUJOYTJZUU1zNVd4OFZfUnpIUTI2c0s5blY5MXFsWkpOSWp1S20wUi1pWVl0elRIQTdrUdIBX0FVX3lxTE9icFNpSGt1cEN4Y2NCeDM5dkdNdTFlXzRrMWhPYkFqbjNXd042S1J3SVFuSWFoVW9OMHA4czZEOFdrV0NRVDFZV3hzSE4tNlAzd0JWT2xBNWYwNFY4MDZJ?oc=5",
+   "published": "2026-12-02 04:56 KST",
+   "written": "2026-12-02 06:21 KST"
+  },
+  {
+   "id": "0dd0ced0b032",
+   "kind": "news",
+   "headline": "엔비디아·세레브라스, 추론 분업 다년 협력 — 엔비디아 랙이 질문 처리, 세레브라스 웨이퍼칩이 답 생성",
+   "bullets": [
+    "엔비디아와 세레브라스가 12월 1일 인공지능 추론 작업을 두 회사 하드웨어로 나눠 맡는 다년 협력을 발표했다.",
+    "엔비디아 GB300 NVL72 랙이 입력(프롬프트)을 처리하고 세레브라스 CS-3가 답을 만들어 내며, 엔비디아 다이너모 소프트웨어가 둘을 잇는다.",
+    "세레브라스 주가는 이 소식에 20% 넘게 뛰었고, 베라 루빈 기반 구성은 2027년부터 차례로 나온다."
+   ],
+   "summary": "엔비디아의 워싱턴 행사에서 나온 발표다. 그동안 엔비디아의 경쟁사로 꼽히던 세레브라스가 추론의 '답 생성' 구간을 맡는 구조로, 응답 속도가 중요한 에이전트·코딩용 고급 추론 시장을 겨냥한다. 첫 통합 제품(GB300 NVL72 + CS-3)은 세레브라스 클라우드에서 이미 쓸 수 있고, 고객 데이터센터 설치도 시작됐다고 한다.\n\n세레브라스는 이 참조 설계를 엔비디아 베라 루빈 NVL72와 자사 CS-4·CS-5 세대로 넓힐 계획이지만, 아직은 계획 단계다. 대상 분야로는 신약 개발, 유통 의사결정, 금융 리서치, 소프트웨어 개발이 꼽혔다. 발표 당일 세레브라스 주가는 20~26%, 엔비디아는 4% 넘게 올랐다.",
+   "title": "Cerebras’s stock soars toward best day ever following Nvidia partnership",
+   "source": "MarketWatch",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTE9GZG1HbDlFdG1hUDh6LXNobU56U05FeWRLTlVPRVVnLXN1NE5tNVpjNzRSOGZqbFdrLVFyZjhjTEJPTDVrNnBGNlM4QnJVRFNuRDJXSXBBY0phZTQ1RjdtMlJwdk1XUnExR0xLSjNpQ0NTV1BneGMtODg4cVpRQlBLV1FRcTlyMlR4T1RiZnNiRWtkOWhzM2ludU9OWUg4ekUzSEdjQ1dEOHdkRVQ3emVmNEM?oc=5",
+   "published": "2026-12-02 00:24 KST",
+   "written": "2026-12-02 02:22 KST"
+  },
+  {
+   "id": "559ac1fe4fd5",
+   "kind": "news",
+   "headline": "엔비디아 재무책임자 \"황 사태·수출 규제에도 성장 계획 그대로\" — 2028회계연도 매출 75% 성장 전망 재확인",
+   "bullets": [
+    "콜레트 크레스 최고재무책임자가 젠슨 황 최고경영자 사태와 미국 수출 규제에도 회사 계획과 성장세가 그대로라고 밝혔다.",
+    "2028회계연도 매출 증가율 75% 전망을 다시 확인했고, 대형 클라우드 기업 인공지능 투자가 2027·2028년에 정점이라는 근거는 없다고 했다.",
+    "자본 비용이 오르면서 신생 클라우드(네오클라우드) 기업들이 증설 계획을 다시 검토하고 있다고도 언급했다."
+   ],
+   "summary": "엔비디아 콜레트 크레스 최고재무책임자가 12월 1일 젠슨 황 최고경영자의 의회 증언과 같은 날 회사 행사에서 성장 계획이 흔들리지 않았다고 말했다(로이터·뉴스스쿼크). 2028회계연도 매출 성장률 75% 전망을 재확인했고, 고객사들이 베라 루빈·루빈 울트라·파인먼 세대를 겨냥해 기가와트 규모 설비를 여러 해에 걸쳐 계획하고 있다고 했다. 중국 고객 자리는 클라우드 기업들이 채우고 있어 경쟁력이 약해지지 않았다는 설명이다.\n\n남은 쟁점도 있다. 그는 미국 증권거래위원회(SEC) 조사에는 협조하겠지만 더 말할 수 없다고 했고, 미국 데이터센터 전력 확보는 2027년분은 대체로 계획대로지만 추가 작업이 필요하다고 했다. 자본 비용 상승으로 네오클라우드 기업들이 확장 계획을 재검토 중이라는 점, 메모리 값 상승분을 당분간 회사가 떠안고 2027년 초 출하분부터 서버 가격을 15% 넘게 올리는 계획(4분기 총이익률 71~72% → 2028회계연도 72~73% 회복 전망)도 함께 거론됐다. 분기 보고서(10-Q)는 곧 제출한다.",
+   "title": "Nvidia CFO says export curbs, leadership turmoil have not dented growth plans",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSXJzdnQ0MVZOS09XdFBaYzhxZ2tFNEpqYVpqa2FnMkp6Ql85dE00V2J1eGs2WWhCNEV3ZC1FRVhERDZ1dFpOSGU1Z2VrbUE0bGJtTHFja3ktcFJQQ2RyR1NMRU1aLW1OTTNXU21OQjVwS0w2emF1NlZjRkJJWW5Hd1VmYUExb3ZDTi1ySHVfRWdiSjZDdlE3MUlYLUxOMmptUjNHWFVHdFBKc3ViVTFGSFJSVHUwWTgyZU0yYkpuZXU?oc=5",
+   "published": "2026-12-02 00:23 KST",
+   "written": "2026-12-02 02:22 KST"
+  },
+  {
+   "id": "80a69c3b80f9",
+   "kind": "news",
+   "headline": "젠슨 황, 의회 비공개 청문회서 \"앨리스 황이 중국 스파이라고 생각 못 했다\" — 민감 정보 넘긴 적 없고 정부 경고 브리핑도 못 받아",
+   "bullets": [
+    "엔비디아 젠슨 황 최고경영자가 하원 외교위원회·중국특위 위원장단 앞 비공개 청문회에서, 싱가포르 메가스피드 전 임원 앨리스 황에게 회사 민감 정보를 준 적이 없다고 밝혔다.",
+    "그녀가 중국 정보기관 요원이라고 믿지 않았고, 미국 정부로부터 그녀에 대한 방어 목적 정보 브리핑도 받은 적이 없다고 했다.",
+    "사생활 잘못은 인정하고 사과했으며, 12월 3일에는 상원 은행위원회 공개 청문회에 다시 나간다."
+   ],
+   "summary": "젠슨 황은 1일(현지시간) 하원 외교위원회와 중국특별위원회 위원장·간사들 앞 비공개 청문회에 앞서 낸 서면 진술에서 이같이 밝혔다. 앨리스 황은 중국으로 칩을 밀수한 의혹을 받는 메가스피드의 전 임원이고, 젠슨 황과의 관계가 드러나며 11월 12일 사임했다가 트럼프 대통령의 지지로 복귀한 바 있다. 그는 \"사생활에서 심각한 실수를 했다\"며 회사에 혼란을 준 데 전적으로 책임지겠다고 했다.\n\n진술에서 그는 미국이 가장 앞선 칩을 먼저, 가장 많이 확보해야 한다면서도 일부 인공지능 칩의 중국 판매는 중국 자체 칩 개발 의지를 꺾어 미국에 이익이라는 기존 입장을 유지했다. 엔비디아가 국가안보 관련 법을 모두 지켰다고 본다고도 했다.\n\n남은 쟁점은 정부가 앨리스 황의 정보기관 연관성을 알고도 왜 경고하지 않았는지, 그리고 메가스피드가 짧은 기간에 최대 해외 구매처가 될 때 회사가 충분히 확인했는지다. 같은 날 워싱턴에서 열린 GTC DC에서는 우주용 데이터센터 서버와 개방형 모델 네모트론 4(울트라·슈퍼·라이트닝, 슈퍼는 2027년 초 출시)가 공개됐다.",
+   "title": "Nvidia's Huang says he did not believe Alice Huang was a Chinese spy during interactions",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTnRSUi1xaXZXS3IybDZiMTlDYW1Xb3I4MDE5S21JMHllSUhwRkg0aFpXNW5qTWcxNXJWQ01sVGtqazBoZ29hdkNSOXQ2UVJ2TG9ManIxUjE2UEZ4WW51blg3QTd2QVQ3ejd0RzhabUJmMG1DWUpFTGZqVno2eVRuUy1xT0ZjdGdGRTFoenJfaWJQbGJleUFZbk1sVDdSSEYtV1JUTkV4dzk1Y3FCUVNVYW9jNGwzd216?oc=5",
+   "published": "2026-12-01 23:07 KST",
+   "written": "2026-12-02 00:20 KST"
+  },
+  {
+   "id": "7dc188b55144",
+   "kind": "news",
+   "headline": "말레이시아, 미국에 '엔비디아 첨단 칩 수입 기업 명단 달라' 요청 — 구매자 기록 없어 새 수출 규정 집행 못 해",
+   "bullets": [
+    "조하리 압둘 가니 말레이시아 통상장관이 12월 1일 의회에서 엔비디아 첨단 칩을 들여오는 기업 이름을 미국이 넘겨 달라고 했다.",
+    "말레이시아 당국에 칩 구매자 기록이 없어, 미국이 새로 강화한 인공지능 칩 수출 규정을 자체적으로 집행할 수 없다는 이유다.",
+    "싱가포르 메가스피드와 연결된 말레이시아 법인들이 칩을 중국으로 빼돌렸다는 의혹 조사가 진행 중인 가운데 나온 요청이다."
+   ],
+   "summary": "미국은 최근 첨단 인공지능 칩 수출 통제를 넓혀 말레이시아·싱가포르·태국·인도네시아·브라질 기업도 최첨단 칩을 받으려면 미국 수출 허가를 받도록 했다. 말레이시아는 자국 데이터센터에 새 규정을 지키고 블랙리스트에 오른 메가스피드 법인들과 거래하지 말라고 이미 지시했다.\n\n안와르 이브라힘 총리는 미국 기업의 칩 생산 투자는 받아들이되, 중국 등 다른 나라의 투자·생산을 막는 조건에는 동의하지 않겠다고 따로 밝혔다. 미국이 명단을 넘길지, 말레이시아가 실제 단속에 나설지가 다음 확인할 부분이다.",
+   "title": "Malaysia asks US for names of firms importing advanced Nvidia chips",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSUFtYVZ2M1prS2VNVGpsNDM3aWtjWXVhdXJ1cUJjZmR2SVRfTDRfRGxvaHhpejRQY3gzWTlhSXVsS3pVNUFJNW1lWTFKRm5hSVlBWC0zUTFBZFZPcl9xMy1jcEI4M0Y0RUZwbjFzY0o5WHB6aXlBb09Id3BfZGlNaGtJSExSVHc0bUtDcVlzMXFJSlRXUnpDeHNjdTRoTFR6d0I5aXZvODRMYkV5UFNyRmtkczhfQQ?oc=5",
+   "published": "2026-12-01 17:49 KST",
+   "written": "2026-12-01 18:20 KST"
+  },
+  {
+   "id": "89a80ae16147",
+   "kind": "news",
+   "headline": "[후속] 메가스피드 내부 기록에 엔비디아 장비 거래 133억달러 — 알리바바 싱가포르 자회사·인스퍼 연계 업체와 계약(로이터 단독)",
+   "bullets": [
+    "로이터가 입수한 메가스피드 내부 기록에 2024~2025년 계약 승인 110건, 미국 대중 수출통제 대상인 엔비디아 인공지능 장비 관련 계약·거래 약 133억달러가 담겼다.",
+    "알리바바 소유 싱가포르 법인 '에이펙스 엔터프라이즈 솔루션'이 컴퓨팅 서비스 고객으로 반복 등장한다 — 2025년 3월 블랙웰 기반 모듈 615개에 21억2천만달러, 시스템 440대에 15억2천만달러 환불 가능 예치금.",
+    "말레이시아 자회사 스피드매트릭스는 중국 서버업체 인스퍼와 지분 관계가 있는 미국 에이브레스 시스템즈에서 대형 장비를 샀다. 엔비디아는 에이브레스에 팔 계획이 없다고 밝혔다."
+   ],
+   "summary": "미국은 11월 23일 칩 우회 반출 우려로 메가스피드와 알리바바 자회사 에이펙스를 수출 블랙리스트에 올렸다. 이번 로이터 보도는 그 거래 규모를 내부 기록으로 처음 드러냈다는 점이 새롭다. 다만 133억달러에는 예치금·계약 변경·대출·중복 거래가 섞여 있어 완료된 거래나 매출 총액은 아니다.\n\n로이터는 기록상 장비가 중국에 들어갔거나 중국 기업이 원격으로 접속했다는 증거는 찾지 못했다고 밝혔다. 중국은 근거 없는 모함이라고 했고, 메가스피드와 알리바바도 미국 규제 위반을 부인했다. 엔비디아는 의회 조사에 협조하고 있으며 에이브레스에 대한 실사를 진행 중이라고 했다. 남은 쟁점은 최종 사용자가 누구였는지와, 젠슨 황 최고경영자의 의회 출석에서 이 거래가 어떻게 다뤄지느냐다.",
+   "title": "EXCLUSIVE: Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcHF4NC1zb0E2aFFBRk9EbjBuNGZVRjd2S3FaMTB4WS1uNVdNeFVBREc4Q0h0QW4xRGhXOGVvN2tKbjY5Ull4dmZaQnJ5SWlBcElERVc1NDBsMGRiQnFHUUk3aXptazJUdnhsa20yYnFQLVRIOElWYVJBUGFiR2hTNlhvTDVSQ0E5UF8tRFZvaVVWcVBfMlJxN0FHbmJjS3JZN2ZnRzdNU1VzZGJJdWFmSk9PREpaa1B0U0dSa3h6WVc4VUVyOTBR?oc=5",
+   "published": "2026-12-01 17:30 KST",
+   "written": "2026-12-01 18:20 KST"
+  },
+  {
    "id": "3b4b031e9cbe",
    "kind": "news",
    "headline": "미 하원 \"트럼프 정부, 엔비디아·AMD AI 칩 약 88만개 중국 수출 승인\" — 텐센트 15만·알리바바 7.5만개",
@@ -1187,5 +1315,5 @@
    "written": "2026-10-13 11:47 KST"
   }
  ],
- "updated": "2026-11-20 18:30 KST"
+ "updated": "2026-12-02 08:20 KST"
 }

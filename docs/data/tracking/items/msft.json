@@ -3,6 +3,22 @@
  "slug": "msft",
  "items": [
   {
+   "id": "31718594743d",
+   "kind": "news",
+   "headline": "마이크로소프트 \"코파일럿 일일 사용자 1년 새 5배\" — 대신 365 장애 보상으로 상업용 클라우드 지표 1~2%p 깎인다",
+   "bullets": [
+    "마이크로소프트 상업 부문 최고경영자 저드슨 알토프가 투자자 행사에서 코파일럿 일일 활성 사용자가 전 분기 대비 50%, 전년 대비 5배 늘었다고 밝혔다.",
+    "5만 석 이상 대형 도입은 1년 새 8배로 늘었고, 폭스바겐은 30만 석을 도입한다.",
+    "최근 마이크로소프트 365 장애로 서비스 수준 약정을 보상하면서 이번 분기 365 상업용 클라우드 핵심 지표가 1~2%포인트 낮아질 것이라고 했다."
+   ],
+   "summary": "알토프는 기업들이 인공지능에 관심은 크지만 비용·보안·실제 사업 효과를 점점 더 따진다고 말했다. 코파일럿은 일상 요청엔 모델을 자동으로 고르고, 어려운 작업엔 오픈AI·앤트로픽 최신 모델을 골라 쓰고 사용량만큼 내는 구조다. 그는 기가옴 조사를 들어 코파일럿이 클로드·챗GPT 경쟁 제품보다 싸다고 주장했다.\n\n자체 MAI 모델과 업무 특화 소형 모델에도 투자한다. 알래스카항공과 항공기 정비 코드로 학습한 모델을 만들어 최신 대형 모델보다 싸고 결과도 좋았다는 사례를 들었다. 보안 쪽에선 '에이전트 365'가 이미 5천만 개 넘는 인공지능 에이전트를 관리하고 있다고 했다.\n\n365 장애는 네트워크 복원력 문제였고, 미국은 다음 날 개장 전에 복구됐지만 유럽·아시아 고객 피해가 더 컸다며 사과했다. 데이터센터 용량을 2년 안에 두 배로 늘리는 계획은 그대로라고 밝혔다.",
+   "title": "Microsoft’s Copilot Daily Users Surge 5-Fold as Outage Hits Cloud Metric",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNW5Xb0daNUZyc3Uwc0dMNmh5Z3ZWaW9fbDVPYjY5NkV5RWV6N1RHUzZOSXVsSmFZcjRvVW5jNFFRZXJ3S3NlRm96YUFVREhYS2VScEJwWGhfbXctT0hpZlQzVzYydm5hR3BoVlQtdDBjZE1sTG5oUU1odzJRM1BIS1hHX0ZnY1JzLTFQWEsxd2kyNHRXeHVkbnZublZVYTNJ?oc=5",
+   "published": "2026-12-02 05:12 KST",
+   "written": "2026-12-02 06:21 KST"
+  },
+  {
    "id": "b1810bcb16ab",
    "kind": "news",
    "headline": "네슬레, 마이크로소프트·보스턴다이내믹스와 공장 AI·로봇 협력 계약 — 전 세계 공장과 커피머신 등 제품에 적용",
@@ -545,5 +561,5 @@
    "written": "2026-10-10 13:16 KST"
   }
  ],
- "updated": "2026-11-20 18:30 KST"
+ "updated": "2026-12-02 06:21 KST"
 }

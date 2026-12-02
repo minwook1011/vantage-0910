@@ -3,6 +3,70 @@
  "slug": "amzn",
  "items": [
   {
+   "id": "81408b9d6743",
+   "kind": "news",
+   "headline": "아마존, 인공지능 과학 스타트업 릴라 사이언스와 최대 1억달러 신소재 개발 계약(로이터)",
+   "bullets": [
+    "아마존이 인공지능 스타트업 릴라 사이언스를 써서 새 소재를 찾는 최대 1억달러 규모 계약을 맺었다고 로이터가 1일 보도했다.",
+    "릴라는 인공지능이 실험을 직접 설계·수행하고 결과에서 배우는 자율 실험실(로봇 랩)을 만드는 회사다.",
+    "계약 세부 조건(소재 분야·기간·지급 방식)은 원문을 읽지 못해 확인하지 못했다."
+   ],
+   "summary": "로이터 원문은 차단돼 읽지 못했고, 제목과 다른 매체(IndexBox·Traders Union) 제목으로만 확인했다. 내용은 아마존이 릴라 사이언스의 인공지능·로봇 실험실을 활용해 신소재 발굴에 최대 1억달러를 쓴다는 것이다.\n\n릴라 사이언스는 바이오 투자사 플래그십 파이오니어링이 키운 회사로, 2025년 10월 엔비디아 벤처 부문 등에서 1억1500만달러를 추가 유치하며 기업가치 13억달러를 넘겼다. 금속·박막·촉매 같은 소재·제조 분야도 주요 연구 목표로 삼고 있다. AWS는 올해 4월 플래그십과 생명과학 협력을 발표한 바 있다.\n\n아마존이 데이터센터·배터리·칩 소재 같은 자체 수요에 이 연구를 쓰는지, 계약이 클라우드 사용과 묶여 있는지가 확인할 부분이다.",
+   "title": "Amazon taps AI startup Lila Sciences to find new materials in up to $100 million deal",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRXVCVUZpSjBqRVNRN1BFNTJVTVo0bHVhdUNkSlBYUEhjTUpPSXVJYWhMT0hkOXJOUTNQaEV3cVkyVXZPRGdlZWFLa3Z1YkthSlZaN3JMUml0MF9Nc0UwQ3lGOUtXUlBFLUxyeVJsX3NxbXctV0dZTUxpcTdJZXU3VEsxTV9fZEVlWUp2YUh6N2hxdUNnMFhaampHODVDd0R3ZWw4Q2NpbU1mY2pyWUlJbWpkbnljT0hW?oc=5",
+   "published": "2026-12-02 07:30 KST",
+   "written": "2026-12-02 08:20 KST"
+  },
+  {
+   "id": "64550bd5fb10",
+   "kind": "news",
+   "headline": "서비스나우·AWS, AI 에이전트 관리 협력 확대 — '컨트롤 타워'와 베드록 에이전트코어 연동",
+   "bullets": [
+    "서비스나우가 AWS와 협력을 넓혀, 여러 플랫폼에서 돌아가는 기업 AI 에이전트를 한곳에서 감시·관리할 수 있게 한다.",
+    "서비스나우의 'AI 컨트롤 타워'와 아마존 베드록 에이전트코어를 통합하는 방식이다.",
+    "계약 금액이나 매출 기여는 공개하지 않았다."
+   ],
+   "summary": "기업들이 AI 에이전트를 시험 단계에서 실제 업무로 넓히면서, 여러 환경에 흩어진 에이전트의 운영 감독·보안·규제 준수를 한곳에서 관리하는 수요가 커지고 있다. 서비스나우는 업무 흐름 관리 강점에 AI 거버넌스 서비스 사용을 늘릴 기회로, AWS는 리인벤트에서 강조한 기업용 AI 소프트웨어 생태계를 넓히는 계기로 삼는다. 앞으로 실적에서 이 통합이 실제 사용량 증가로 이어지는지가 확인 포인트다.",
+   "title": "ServiceNow, Amazon Expand AI Agent Monitoring Partnership",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/ai/articles/servicenow-amazon-expand-ai-agent-183712772.html?.tsrc=rss",
+   "published": "2026-12-02 03:37 KST",
+   "written": "2026-12-02 04:20 KST"
+  },
+  {
+   "id": "957da274b5bf",
+   "kind": "news",
+   "headline": "아마존, 1조1000억 파라미터 오픈웨이트 모델 '에르고' 공개 — 전용 추론칩 '트레이니엄3SR'로 초당 2200토큰",
+   "bullets": [
+    "아마존이 리인벤트 2026에서 코딩·기업용 에이전트에 특화한 오픈웨이트 모델 '에르고'를 내놨다. 전체 1조1000억 파라미터 중 550억개만 쓰는 전문가 혼합 구조로, 가중치를 상용 이용까지 허용해 무료 공개했다.",
+    "함께 공개한 '트레이니엄3SR'은 프롬프트 읽기는 트레이니엄3, 답 생성은 칩 안 고속 메모리(SRAM) 칩에 맡기는 분업 구조다. 에르고 기준 초당 최대 2200토큰으로 트레이니엄3 단독(초당 400토큰 이상)보다 약 5배 빠르다.",
+    "차세대 트레이니엄4는 트레이니엄3 대비 연산 10배·메모리 대역폭 5배·메모리 용량 2배로 당초 목표를 넘어설 전망이며, 2027년 하반기 나온다."
+   ],
+   "summary": "아마존은 에르고가 코딩 벤치마크 7개 모두에서 미국 오픈웨이트 모델 1위, 전체 오픈웨이트 모델 중 1~2위라고 밝혔다. 딥시크·키미·큐원 등 중국 모델이 주도하는 오픈웨이트 시장에서 '미국 대표'를 내세운 셈이다. 최신 상용 모델과는 가성비로 맞선다. 소프트웨어 개발 과제 정답률은 앤트로픽 오퍼스5.5가 85.3%로 에르고(65.4%)보다 높지만, 과제당 시간은 약 3.5배, 비용은 약 10배 든다. 에르고는 과제당 평균 14.3분·1.41달러, 베드록 요금은 입력 100만 토큰당 1달러·출력 3달러다.\n\n트레이니엄3SR은 세레브라스의 웨이퍼 칩과 같은 방식(칩 안에 모델 가중치를 올려 메모리 병목을 없앰)이라 실시간 음성·즉시 코드 생성·에이전트 작업에서 세레브라스와 직접 겹친다. 발표 직후 세레브라스 주가는 장중 상승폭 일부를 반납했다(그래도 이날 19% 넘게 상승). 맷 가먼 AWS 최고경영자는 트레이니엄4의 칩 성능이 작년 예상보다 높고 전력 효율도 트레이니엄3의 2배라고 말했다. 남은 쟁점은 외부 판매·고객 확보 속도다.",
+   "title": "Amazon unveils new open-weight AI model 'Ergo' for agentic coding",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNzRuakdqbUJ3eV9jMlg5bVVwT0l6V2JzU1dUUTBqTVlfc09FVnFydWd5dTlOMXMxamF2T1N5SjhYTUVrYUJWdzltT3BwR2hxd0x3OTRVVTl2WW1hd0xvbFJPQ3otVFNHT3NMOFdsQWI2TnF0QVM1MEQyNzdKZWVkQUpQU0d4QlZKY3l4X3dKTFpsY1JXV3hKSGNuTjdtWWdndy1sSnVQc0kxUQ?oc=5",
+   "published": "2026-12-02 02:54 KST",
+   "written": "2026-12-02 04:20 KST"
+  },
+  {
+   "id": "40eb2582cdea",
+   "kind": "news",
+   "headline": "아마존, 130억달러 전환사채 발행 추진 — 인공지능 투자로 잉여현금 -424억달러",
+   "bullets": [
+    "아마존이 2030년 1월 만기 전환사채 130억달러를 사모로 발행한다. 인수단에 20억달러 추가 매입 선택권도 준다.",
+    "일부는 희석을 막는 캡드콜 거래에, 나머지는 설비투자·부채 상환 등 일반 용도에 쓴다.",
+    "9월까지 12개월 잉여현금흐름이 1년 전 +148억달러에서 -424억달러로 돌아섰다. 올해 현금 설비투자는 약 2,200억달러 예상."
+   ],
+   "summary": "아마존이 12월 1일 130억달러 규모 전환 선순위 채권 발행 계획을 냈다. 이자율과 전환 조건은 가격 결정 때 정한다. 발표 직후 프리마켓에서 주가가 약 1% 내렸다.\n\n배경은 인공지능 투자 속도다. 지난 12개월 유형자산 구입이 948억달러 늘면서 잉여현금흐름이 크게 마이너스로 돌아섰다. 빅테크가 인공지능 설비 자금을 현금만으로 대지 못하고 채권 시장을 찾는 흐름의 연장선이라, 앞으로 다른 대형 클라우드 기업의 조달 방식과 비교해 볼 만하다.",
+   "title": "Amazon Turns to a $13 Billion Convertible as AI Spending Outruns Cash Flow",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-turns-13-billion-convertible-164345597.html?.tsrc=rss",
+   "published": "2026-12-02 01:43 KST",
+   "written": "2026-12-02 02:22 KST"
+  },
+  {
    "id": "6d3ddcacc805",
    "kind": "news",
    "headline": "아마존 링, 집 안을 날아다니는 250달러 보안 드론·1,000달러 순찰 로봇 공개 — 아마존 주가 약 1.5% 상승",
@@ -466,5 +530,5 @@
    "written": "2026-10-10 13:48 KST"
   }
  ],
- "updated": "2026-11-11 07:50 KST"
+ "updated": "2026-12-02 08:20 KST"
 }
