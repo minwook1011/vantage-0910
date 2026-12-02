@@ -3,6 +3,22 @@
  "slug": "t-678e8450",
  "items": [
   {
+   "id": "fa336398c4f0",
+   "kind": "news",
+   "headline": "회원 700만 소개팅 앱 '아만다' 해킹 — 관리자 기능 취약점으로 익명 게시글 작성자·위치 기록·탈퇴 회원 정보까지 유출",
+   "bullets": [
+    "운영사 링크허브에 따르면 외부 공격자가 11월 25~29일 관리자 기능의 보안 취약점을 악용해 회원정보에 불법 접근했고, 회사는 30일 이를 파악했다.",
+    "휴대전화번호·이메일·생년월일·암호화된 비밀번호·기기 식별정보에 익명 게시판 글과 작성자 식별정보, 위치 기반 활동 기록까지 빠져나갔다.",
+    "전체 피해 인원은 공개하지 않았고, 본인인증 사진·매칭 이력 등 유출 여부는 조사 중이다."
+   ],
+   "summary": "2014년 출시된 아만다는 가입 심사 기반 소개팅 플랫폼으로, 올해 8월 자체 집계 누적 회원이 700만명을 넘는다. 유출 항목에는 성별·거주 지역·직업·학력·프로필 사진 주소, 로그인 기록과 인증값도 들어 있다. 탈퇴 회원의 이메일·전화번호·닉네임과 가입 심사 대기자의 연락처·생년월일도 포함됐다.\n\n익명 게시판 글과 작성자 식별정보가 함께 나가 사생활 침해 같은 2차 피해 우려가 크다. 회사는 주민등록번호·계좌번호·카드번호는 수집하지 않아 유출 대상이 아니라고 설명했다.\n\n링크허브는 공격 경로를 막고 전체 회원 로그인 인증값과 관리자·시스템 비밀번호를 바꿨으며, 한국인터넷진흥원(KISA) 신고와 경찰 수사 의뢰, 개인정보보호위원회 신고를 진행 중이다. 금융권에 이어 플랫폼 기업까지 해킹이 잇따르는 흐름이다.",
+   "title": "700만 회원 소개팅 앱 아만다 해킹…익명글·위치정보까지 유출",
+   "source": "IT조선",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGTTRIY01RQngxR2VLa1UzMnRWVE12OWozMU9JeUZMRFNSUEwtR0lVV2R1QUYwSmthWFF5WVZTZnBteVJ2UUdFZnNYdWM0UDlLMHdjZDRwZTdoSElrS0JGMmFSTXFqaklJUEM2aVR2Q2zSAXRBVV95cUxQNks5Y1V5RkVZYzNwZ3hZeDZNOEVnTFVZcVNVQ3JtaXJJMzRqSlU5MHpBQWxMWHZFZnZBRGRaRzM0clBvRmJ6WkJiaWdMV2lyRU5xb2JkSUtxQ1laR3ZsT0tHWDhjNUtSamlvSkJfOVdCOFZFLQ?oc=5",
+   "published": "2026-12-02 16:56 KST",
+   "written": "2026-12-02 18:24 KST"
+  },
+  {
    "id": "25bb5484389e",
    "kind": "news",
    "headline": "대학 해킹 피해 31곳 중 18곳서 6만8644개 계정 유출 — 인제대 2만4011개 최다, 주민번호까지",
@@ -1555,5 +1571,5 @@
    "written": "2026-10-26 20:55 KST"
   }
  ],
- "updated": "2026-12-02 16:22 KST"
+ "updated": "2026-12-02 18:24 KST"
 }

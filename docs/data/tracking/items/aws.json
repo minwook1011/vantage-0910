@@ -3,6 +3,22 @@
  "slug": "aws",
  "items": [
   {
+   "id": "85862f603d6c",
+   "kind": "news",
+   "headline": "일본 최대 금융그룹 MUFG, AWS를 주요 AI 공급사로 선정 — 전 직원 'AI 네이티브' 전환, 2,500석 콜센터도 AWS로",
+   "bullets": [
+    "AWS는 2일 미쓰비시UFJ금융그룹(MUFG)이 AI 네이티브 기업 전환을 위해 AWS를 주요 AI 공급사 중 하나로 골랐다고 발표했다. 일본 금융사로는 처음이다.",
+    "MUFG은행은 아마존 베드록을 API로 쓰는 환경과, 베드록을 통한 클로드 코드 개발 환경을 이미 구축했다.",
+    "2,500석 규모 콜센터에 아마존 커넥트를 도입하고, 미국·영국·일본을 잇는 글로벌 AWS 환경도 구축한다."
+   ],
+   "summary": "MUFG는 2017년부터 '클라우드 우선' 전략을 펴 왔고 이번에 AI까지 협력을 넓혔다. MUFG은행 글로벌 운영기획부는 AWS와 함께 베드록·넵튠·스트랜즈 에이전트로 지식 그래프 기반 AI 에이전트 구조를 만들었다. 수천 쪽 문서에서 업무 흐름을 스스로 뽑아 시각화해, 사례마다 직원 처리 업무량을 90% 줄이고 전문가 출장 비용도 크게 낮춘다는 설명이다.\n\n콜센터는 법인 고객부터 단계적으로 바꾸며, 실시간 상담원 보조와 자연어 질의 처리 같은 AI 고객 응대를 검토 중이다.\n\nMUFG는 40여 개국 약 2,300개 거점을 둔다. 2025년 미국에서 다지역 AWS 환경을 완성했고, 지금은 유럽·아시아 거점에서 신원 관리·보안 통제를 각국 규제에 맞춰 구축하고 있다. 일본 MUFG은행은 코드형 인프라 자동화를 넣은 새 클라우드 기반도 짓는다.",
+   "title": "MUFG 攜手 AWS 加快轉型為「AI 原生」金融集團 實現全員應用 AI 並加速生成式 AI 落地 | 國際現場 | 商情",
+   "source": "經濟日報",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wbXJlTTN2ZmtIaERNR1g4OTIyNG9wTDktZXhvelFPeUx5TGNQbGtoQWdPV2FfblZLSjNaMGwtZzRvRHlPME45WVJlcGVDa3JGYVZCLTJkQkJuc0E?oc=5",
+   "published": "2026-12-02 17:02 KST",
+   "written": "2026-12-02 18:24 KST"
+  },
+  {
    "id": "a975ee63a03d",
    "kind": "news",
    "headline": "AWS·오픈AI, 사이버보안 협력 확대 — 'GPT-6 사이버' 베드록 제공, 고객 테스트용 2,500만달러 크레딧",
@@ -115,5 +131,5 @@
    "written": "2026-10-21 04:48 KST"
   }
  ],
- "updated": "2026-12-02 02:22 KST"
+ "updated": "2026-12-02 18:24 KST"
 }
