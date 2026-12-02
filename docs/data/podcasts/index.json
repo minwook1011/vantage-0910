@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-02 12:23 KST",
+ "updated": "2026-12-02 16:29 KST",
  "episodes": [
+  {
+   "id": "2026-12-02-sixsigma-QO9mNz1XrjU",
+   "show": "sixsigma",
+   "show_name": "식스시그마 Six Sigma",
+   "title": "우주부터 핵융합까지 엔비디아가 공개한 16가지 | GTC 워싱턴",
+   "date": "2026-12-02",
+   "published": "2026-12-02 16:00 KST",
+   "link": "https://www.youtube.com/watch?v=QO9mNz1XrjU",
+   "youtube": "https://www.youtube.com/watch?v=QO9mNz1XrjU",
+   "audio": null,
+   "duration": "",
+   "desc": "엔비디아가 12월 1일 GTC 워싱턴에서 하루에 낸 발표 16개를 하나씩 짚고, 끝에 한 화면에 모았습니다. 스페이스X와 만든 우주용 랙, 세레브라스 협력, 미국 생산 최대 5,000억 달러, 데이터센터 공사를 6개월에서 14일로 줄이는 DSX POD, 그록 3 LPX, 네모트론 4, 그루트 2까지 부사장 4명의 무대 원음과 엔비디아 공식 자료 숫자로 담았습니다. [목차] 0:00 \"6개월 걸리던 공사를 14일로\" 0:48 1. 스페이스X와 우주 데이터센터(카이버 갤럭시) 2:08 2. 세레브라스 다년 협력 3:37 3. 미국 내 AI 인프라 생산 최대 5,000억 달러 6:08 4. AI 데이터센터 전력 인프라(DSX 전력 조절) 7:36 5. 베라 RTX 프로 서버 8:46 6. 에이전트 보안 오픈셸 9:57 7. 그록 3 LPX 사이버보안 11:47 8. 네모트론 4 슈퍼 12:36 9. 피지컬 AI·휴머노이드(그루트 2) 14:13 10. AI-RAN·5G·6G(에어리얼 센스) 14:33 11. 양자컴퓨팅 오류 정정 14:52 12. 온디바이스 AI·DGX 스파크 15:10 13. 핵융합 연구 쿠플라즈마 15:33 14. 헬스케어·신약·의료 로봇 15…",
+   "status": "done",
+   "found": "2026-12-02 16:23 KST",
+   "image": "https://i2.ytimg.com/vi/QO9mNz1XrjU/hqdefault.jpg",
+   "show_image": null,
+   "lang": "ko",
+   "title_ko": "우주 랙부터 핵융합까지 — 엔비디아가 GTC 워싱턴에서 하루에 낸 발표 16가지",
+   "desc_ko": "엔비디아가 12월 1일 워싱턴 GTC에서 Jensen Huang 없이 부사장들을 세워 내놓은 발표 16개를 하나씩 정리한 편이다. SpaceX와 만든 우주용 랙 Kyber Galaxy, Cerebras와의 추론 분업, 최대 5,000억 달러 미국 생산 계획, 공장에서 미리 조립해 14일 만에 가동하는 DSX POD를 먼저 다룬다. 이어 Groq 3 LPX 출하, 오픈 모델 Nemotron 4, 로봇 모델 GR00T 2, 양자·핵융합·의료·위성 소프트웨어까지 훑는다. 주가가 10월 고점에서 크게 빠진 상황에서 나온 발표라는 점도 함께 짚는다.",
+   "summary": {
+    "title_ko": "우주 랙부터 핵융합까지 — 엔비디아가 GTC 워싱턴에서 하루에 낸 발표 16가지",
+    "headline": "땅·전력이 모자라면 우주로, 답변 칩은 남과 나눠도 소프트웨어는 쥔다 — 엔비디아의 하루 16개 발표",
+    "image": "https://i.ytimg.com/vi/QO9mNz1XrjU/hqdefault.jpg",
+    "guest": "엔비디아 부사장들(Ian Buck 외) — GTC 워싱턴 D.C. 2026 무대 발표 — 식스시그마 해설",
+    "company": "엔비디아(NVIDIA) (AI 반도체 · 데이터센터)"
+   }
+  },
   {
    "id": "2026-12-02-sixsigma-45RIXYWmT_0",
    "show": "sixsigma",

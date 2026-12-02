@@ -1,0 +1,230 @@
+{
+ "id": "2026-12-02-sixsigma-QO9mNz1XrjU",
+ "title_ko": "우주 랙부터 핵융합까지 — 엔비디아가 GTC 워싱턴에서 하루에 낸 발표 16가지",
+ "guest": {
+  "name": "엔비디아 부사장들(Ian Buck 외)",
+  "role": "GTC 워싱턴 D.C. 2026 무대 발표 — 식스시그마 해설"
+ },
+ "guest_profile": [
+  {
+   "name": "이안 벅(Ian Buck)",
+   "title": "엔비디아 하이퍼스케일·HPC 담당 부사장",
+   "what": "엔비디아 데이터센터 가속 컴퓨팅 사업(하이퍼스케일·슈퍼컴퓨터)을 이끈다. 이번 GTC 워싱턴에서 로널드 레이건 빌딩 무대에 올라 우주 컴퓨팅·DSX POD·미국 생산 등 인프라 발표를 맡았다(엔비디아 블로그).",
+   "career": "스탠퍼드대 박사 과정에서 GPU로 범용 계산을 하는 프로그래밍 언어 Brook을 만들었고, 엔비디아에 합류해 GPU 범용 계산 플랫폼 CUDA 개발을 이끈 인물로 알려져 있다. 이후 엔비디아의 데이터센터·가속 컴퓨팅 사업을 총괄하는 자리로 올라왔다.",
+   "track": "펀드 운용자가 아니어서 투자 수익률은 해당 없음. 엔비디아는 이번 행사에서 CUDA가 20년 동안 누적 다운로드 9억 건, 개발자 1,100만 명을 넘었다고 밝혔다(엔비디아 블로그).",
+   "why": "엔비디아 데이터센터 로드맵을 직접 설명하는 사람이다. Jensen Huang이 의회 비공개 청문회 참석으로 기조연설을 하지 못한 자리에서 회사의 인프라 전략을 대신 전했다."
+  },
+  {
+   "name": "식스시그마(Six Sigma)",
+   "title": "한국어 유튜브 채널 진행자",
+   "what": "해외 기업 행사·실적 발표 원음과 공식 수치를 엮어 반도체·AI 인프라를 한국어로 해설하는 채널이다. 이번 편은 GTC 워싱턴 발표 영상을 16개 주제로 끊고 회사가 밝힌 숫자를 덧붙였다.",
+   "career": "진행자의 실명·경력은 채널에 공개돼 있지 않아 확인 못 함. 무대에 오른 다른 부사장 세 명의 이름도 영상에서 밝히지 않아 확인 못 함.",
+   "track": "공개된 투자 성과 없음.",
+   "why": "하루에 쏟아진 발표를 '돈이 되는 것'과 '무료 공개라 직접 매출이 없는 것'으로 나눠 짚어, 엔비디아가 어디서 돈을 벌려는지 보게 한다."
+  }
+ ],
+ "company": {
+  "name": "엔비디아(NVIDIA)",
+  "sector": "AI 반도체 · 데이터센터",
+  "what": "AI 가속기(GPU)와 랙 단위 시스템·소프트웨어 — 미국 나스닥 NVDA"
+ },
+ "topic": "GTC 워싱턴 2026: 우주 랙·Cerebras 협력·미국 생산·컨테이너 데이터센터 등 엔비디아 발표 16개",
+ "headline": "땅·전력이 모자라면 우주로, 답변 칩은 남과 나눠도 소프트웨어는 쥔다 — 엔비디아의 하루 16개 발표",
+ "tldr": [
+  "SpaceX와 우주용 랙 Kyber Galaxy 공개 — 지상 Vera Rubin NVL72와 같은 계산력을 3분의 1 크기에, 2027년 발사",
+  "Cerebras와 여러 해 협력 — 질문 읽기는 엔비디아 GB300, 답 만들기는 Cerebras CS-3, 일 나누기는 엔비디아 Dynamo",
+  "Foxconn 휴스턴이 랙 7개짜리 컨테이너 DSX POD를 2027년 초부터 생산 — 구축 6개월을 14일로",
+  "협력사와 미국 AI 인프라 최대 5,000억 달러 생산 — TSMC 2,650억·Micron 2,500억·TI 600억 달러 투자",
+  "Groq 3 LPX 본격 출하 — 보안 감시 판단을 1초에서 50밀리초로, Vera RTX Pro 서버 한 대가 CPU 서버 50대 몫",
+  "OpenShell·Nemotron 4·GR00T 2 등 상당수는 무료 공개 — 직접 매출보다 GPU 수요를 키우는 장치"
+ ],
+ "summary_md": "### 1. 인트로 — 젠슨 황 없는 GTC, 주가는 반 토막 뒤\n\n- 영상은 12월 1일 미국 워싱턴에서 열린 엔비디아 개발자 행사 GTC를 다룬다. 이번에는 Jensen Huang CEO가 무대에 서지 않았고, 부사장 네 명이 나와 하루 동안 **발표 16개**를 내놨다.\n- 진행자는 배경으로 주가를 먼저 짚는다. 엔비디아 주가는 10월 6일 239달러에서 11월 20일 126달러로 **47.5%** 빠졌고, GTC 당일에는 2.7% 올라 157달러에 마감했다고 전한다.\n\n[[chart:3]]\n\n### 2. 우주용 랙 Kyber Galaxy (SpaceX 협력)\n\n- 첫 발표는 SpaceX와 함께 GPU 72개짜리 Vera Rubin 랙을 우주용으로 다시 설계한 **Kyber Galaxy**다. 지상 랙은 무게 약 1.6톤, 높이 8피트로 로켓 발사의 충격과 진동을 견디도록 만든 물건이 아니어서, 이를 가볍고 작게 바꾸는 것이 과제였다고 발표자는 설명한다.\n- 결과물은 지상 랙과 같은 계산 능력을 3분의 1 크기에 담았고, 2027년 지구 저궤도로 올라간다. 진행자는 이를 부지와 전력이 모자란 땅 위 말고도 랙을 팔 자리를 새로 만드는 시도로 해석한다.\n\n### 3. Cerebras와의 추론 분업\n\n- 두 번째는 AI 답변용 칩 회사 Cerebras와의 여러 해짜리 협력이다. AI가 질문을 읽는 단계(프리필)는 엔비디아 GB300 NVL72가, 답을 한 글자씩 만드는 단계(디코드)는 Cerebras CS-3가 맡는다.\n- 둘 사이에서 일을 나누는 것은 엔비디아의 공개 소프트웨어 **Dynamo**다. 발표자는 소매·광고처럼 아주 빠른 판단이 필요한 곳을 쓰임새로 들었다. 진행자는 엔비디아가 답 만드는 단계는 경쟁 칩에 넘기면서도 질문 처리와 지휘 소프트웨어는 자기 손에 남겼다는 점을 강조한다.\n\n### 4. 미국 생산 최대 5,000억 달러\n\n- 엔비디아는 2025년에 밝힌 미국 내 AI 인프라 최대 5,000억 달러 생산 계획이 실제로 진행 중이라고 강조했다. 발표자는 TSMC가 애리조나 12개 시설에 **2,650억 달러**를 투입해 일자리 6,000개를 만들었다고 말했다.\n- Micron은 엔비디아 제품 수요에 맞춰 미국 생산을 넓히며 **2,500억 달러**를 넘게 투자하고, 앞으로 10년 안에 D램의 40%를 미국에서 만들 계획이다. 아이다호·버지니아·뉴욕에 공장 6곳을 짓는다. TI도 반도체 공장 7곳에 600억 달러 넘게 투자한다고 영상은 정리했다.\n\n[[chart:2]]\n\n### 5. 컨테이너 데이터센터 DSX POD\n\n- Foxconn 휴스턴 공장은 Vera Rubin 랙 7개를 컨테이너 하나에 담아 공장에서 배선·냉각·시험까지 끝내는 **DSX POD**를 2027년 초부터 만든다. 현장에서 짓고 배관·배선·검증하던 6개월을 14일로 줄인다는 것이 핵심이다.\n- 발표자는 휴스턴 공장이 한 달에 POD 70개 이상, 랙으로 500개, 전력으로 매달 100메가와트어치를 만들 수 있다고 말했다.\n\n[[chart:1]]\n\n### 6. 전력망과 함께 가는 데이터센터\n\n- 엔비디아 데이터센터 설계 DSX에는 전력망이 버거울 때 미룰 수 있는 작업을 늦추거나 멈춰 전기를 덜 쓰는 기능이 들어간다. 클라우드 회사 Nscale은 초기 시험에서 GPU 소비전력을 25% 줄였다고 영상은 전한다.\n- 발표자는 2022년 캘리포니아 폭염 때 전력회사 문자 한 통으로 2기가와트가 확보된 사례를 들며, 데이터센터도 전력망의 부담이 아니라 **전력망 자산**이 돼야 한다고 말했다. Constellation Energy·Engie·GE Vernova·Hitachi Energy가 함께한다.\n\n### 7. Vera RTX Pro 서버와 OpenShell\n\n- Vera RTX Pro 서버는 엔비디아 CPU Vera 2개와 Blackwell RTX GPU 8개를 넣은 서버로, AI 에이전트가 설계·시뮬레이션·데이터 분석 프로그램을 돌릴 때 쓰던 CPU 서버를 대신한다. 발표자는 한 대가 **CPU 서버 50대 몫**을 하면서 전력은 10% 정도만 쓴다고 했다. Cisco·Dell·HPE·Lenovo가 2027년 상반기부터 판다.\n- **OpenShell**은 AI 에이전트가 건드릴 수 있는 파일과 네트워크를 운영체제 단계에서 막는 공개 소프트웨어다. 발표자는 이를 에이전트의 '3점식 안전벨트'에 비유했고, 볼보처럼 업계에 무료로 풀었다고 했다. Anthropic은 기업이 자기 서버에서 돌리는 Claude 에이전트에 OpenShell을 붙였고, Palantir·ServiceNow·Oracle·IBM도 쓴다. 진행자는 무료라서 엔비디아에 직접 들어오는 매출은 없다고 짚는다.\n\n### 8. Groq 3 LPX — 빠른 응답 전용 랙\n\n- Groq 3 LPX는 언어 처리 칩 256개와 칩 안 메모리 128기가바이트를 한 랙에 담은 빠른 응답 전용 시스템으로, 이제 첫 생산 랙이 나가고 있다. CrowdStrike는 에이전트가 샌드박스 밖으로 나가 회사 정보를 흘리지 않는지 감시하는 모델을 LPX로 옮겨 판단 시간을 1초에서 **50밀리초**로 줄였다.\n- 발표자는 보안에서 1초는 기가바이트 단위 데이터를 잃을 수 있는 시간이라며, 모든 판단을 실시간으로 확인할 수 있게 된 점을 강조했다. Cisco·Cloudflare·Fortinet·Palo Alto Networks도 같은 방식으로 최대 20배 빨라졌다고 영상은 전한다.\n\n### 9. 오픈 모델 Nemotron 4와 로봇 GR00T 2\n\n- Nemotron은 엔비디아가 무료로 공개하는 AI 모델이고, 다음 판 Nemotron 4는 며칠, 머지않아 몇 주씩 혼자 일하는 코딩 에이전트에 맞췄다. 첫 모델 **Nemotron 4 Super**는 2027년 1분기에 나온다. 진행자는 모델이 무료인 만큼 엔비디아는 이 모델을 돌리는 GPU에서 돈을 번다고 설명한다.\n- 휴머노이드 로봇 동작 모델 **GR00T 2**는 추론 에이전트를 붙이자 장난감 세 종류 조립 성공률이 71~84%에서 97% 이상으로 올랐다. 시연 5번만으로 새 작업을 95% 성공률로 익힌다고 했다. Figure는 BMW 공장, LG전자는 미국 테네시 가전 공장에 엔비디아 로봇 칩 Jetson Thor를 단 로봇을 투입했다.\n\n### 10. 통신·양자·책상 위 AI·핵융합\n\n- Aerial Sense는 5G 기지국 신호로 레이더 없이 물체를 찾는 소프트웨어로, T-Mobile·Nokia·Dell이 LA 갤럭시 홈구장에서 상용 5G 시범 사업을 한다.\n- 양자컴퓨터 오류 정정 계산을 Groq 3 LPX로 돌려 정확도는 최대 5배, 속도는 약 14배 높이고 필요한 큐비트를 약 20% 줄였다. 책상 위 AI 컴퓨터 DGX Spark는 8대까지 묶을 수 있게 돼, 메타의 8,160억 파라미터 모델을 돌린다.\n- 핵융합 연구용 소프트웨어 **cuPlasma**는 플라즈마 3차원 시뮬레이션을 Rubin GPU 60개로 돌려, CPU 시스템 60대로 4개월 걸리던 계산을 4일 남짓으로 줄였다.\n\n### 11. 의료·위성·AI 위험 평가\n\n- 의료에서는 유전자 치료제 설계용 공개 모델 CodonFM 5B를 내놨고, 실험 로봇 회사 Medra는 PCR 실험 성공률을 한 번 만에 34%에서 78%로 올렸다. 미국 보건 연구기관 ARPA-H와 의료 로봇도 함께 만든다.\n- GeoNeMo는 위성 데이터를 땅으로 내려보내지 않고 궤도에서 바로 분석하게 하는 소프트웨어 묶음으로, Planet Labs가 산불 감지에 쓸 계획이다. 발표자는 산불을 30분 안에 찾으면 바로 진화할 확률이 98%이지만 1시간이면 10%로 떨어진다고 말했다.\n- 마지막으로 Microsoft와 만든 AI 위험 분류 기준 위에 평가 65개 이상을 모은 **Model Risk Bench**를 공개했다. 영상은 16개 발표를 한 줄씩 다시 요약하며 끝난다.",
+ "insights_md": "### 투자 관점\n\n- **돈이 되는 발표와 아닌 발표**: 하드웨어(Kyber Galaxy, DSX POD, Vera RTX Pro 서버, Groq 3 LPX)는 2027년부터 매출로 이어질 제품이고, OpenShell·Nemotron 4·GR00T 2·cuPlasma 같은 소프트웨어는 무료 공개다. 무료 쪽은 엔비디아 GPU 위에서 돌아가는 사용처를 넓혀 하드웨어 수요를 키우는 구조다.\n- **추론 시장의 분업 인정**: Cerebras와 손잡은 것은 답을 빠르게 만드는 디코드 단계에서 GPU만으로는 부족하다는 것을 엔비디아가 사실상 받아들였다는 신호로 읽힌다. 대신 일을 나누는 Dynamo와 프리필 GPU를 쥐고, 같은 역할을 하는 자체 **Groq 3 LPX**도 함께 판다.\n- 밸류체인: DSX POD는 Foxconn(홍하이)·Dell·HPE·Lenovo 같은 서버 조립사와 Vertiv·Schneider Electric·Eaton 같은 냉각·전력 설비 회사, 미국 생산은 TSMC·Micron·TI, 전력 조절은 Constellation Energy·GE Vernova·Hitachi(히타치 에너지)와 이어진다. 한국에서는 HBM을 대는 SK하이닉스·삼성전자, 로봇을 공장에 넣은 LG전자가 언급 대상이다.\n\n### 반론·리스크\n\n- 주가는 발표보다 경영·정치 변수에 더 크게 움직이고 있다. 대본 기준 10월 초 고점에서 11월 20일까지 **47.5%** 빠졌고, GTC 당일 반등도 정부 지분 검토 보도와 겹쳤다(외부 보도).\n- 우주 랙은 2027년 말 이후 발사에 달려 있어 단기 매출 영향은 작고, 대출 담보 GPU를 우주로 보내는 데 대한 대주단의 반발도 보도됐다.\n- **Cerebras**는 2025년 매출의 86%가 G42·MBZUAI 두 곳에 몰려 있어, 협력 효과가 엔비디아 실적에 숫자로 드러날지는 확인이 필요하다.\n\n### 체크포인트\n\n- 2027년 1분기: Nemotron 4 Super 공개, DSX POD 첫 출하(Foxconn 휴스턴).\n- 2027년 상반기: Vera RTX Pro 서버 판매 시작, Cerebras 분업 첫 상용 배치.\n- 2027년 하반기: Kyber Galaxy 첫 발사 일정.",
+ "deep_md": "### 1. 발표 팩트 체크\n\n대본에서 말한 것 → 외부 자료로 확인한 것\n\n- 발표자: 영상은 '부사장 네 명'이라고만 했다. 엔비디아 블로그로 확인된 인물은 하이퍼스케일·HPC 담당 부사장 Ian Buck이고, 나머지 발표자 이름은 확인 못 함. BigGo 보도에 따르면 Huang은 같은 날 오전 하원 비공개 청문회에 나가 기조연설을 하지 못했다.\n- **Kyber Galaxy**: Rubin GPU 72개와 Vera CPU 36개를 NVLink로 묶고, 지상 랙과 같은 계산 밀도를 약 3분의 1 공간에 담았다는 점이 The Decoder·BigGo로 확인된다. 케이블 없는 단일 기판 구조, 방사선 대비, 액체 냉각과 펼치는 방열판을 쓴다. 발사는 엔비디아가 2027년이라고 했고, Elon Musk는 8월에 2027년 4분기 발사·2028년 확대를 언급했다. 몇 대를 띄울지는 공개되지 않았다.\n- **Cerebras 협력**: 여러 해짜리 분업 계약이며 GB300이 요청 처리, CS-3가 답 생성을 맡는다는 내용이 BigGo로 확인된다. 금액은 공개되지 않았고, 발표 뒤 Cerebras 주가가 시간외에서 18% 넘게 올랐다. Cerebras는 이미 11월 AMD, 3월 AWS와도 같은 방식의 분업을 발표했다.\n- **DSX POD**: 10월 GTC 베를린에서 처음 공개된 랙 7개짜리 컨테이너 설계로, 17개 협력사와 2027년 초 공급 예정이다(Data Center Knowledge 등). Foxconn 휴스턴이 첫 생산지라는 점은 엔비디아 블로그로 확인되지만, 월 70개·100메가와트 생산 능력은 외부 자료로 확인 못 함.\n- **미국 투자**: Micron은 2025년 6월 약 2,000억 달러에서 2,500억 달러 이상으로 미국 투자 약속을 늘렸고, D램 40% 미국 생산은 장기 목표다. 아이다호 첫 공장은 2027년 하반기 가동 예정이다(Tom's Hardware·Mobile World Live).\n- **DGX Spark**: 엔비디아는 올해 초 GTC에서 4대까지 묶을 수 있다고 했는데(엔비디아 블로그), 이번 영상은 8대로 늘었다고 전한다. 8대 지원은 외부 자료로 따로 확인 못 함.\n\n### 2. 밸류체인과 관련 상장사\n\n- 추론 칩: Cerebras(나스닥 CBRS)는 5월 상장 때 55억 5,000만 달러를 모았고 공모가 기준 기업가치는 564억 달러였다. 엔비디아는 2025년 12월 Groq 기술을 200억 달러에 라이선스해 Groq 3 LPX를 만들었다. 같은 디코드 시장에 AMD-Cerebras 연합도 있다.\n- **Groq 3 LPX 공급망**: Foxconn이 올해 6,000랙, 2027년 1만 랙을 낼 계획이라는 대만 보도가 있다. 랙당 LP30 칩 256개(트레이 32개×8개)라는 구성은 The Register로 확인된다.\n\n[[chart:5]]\n\n- 우주: SpaceX(비상장)는 10월 GPU 구매용 400억 달러 대출을 맺었다. 위성 데이터 처리에는 Planet Labs(NYSE PL)가 언급됐다.\n- 한국·일본: HBM의 SK하이닉스·삼성전자, 미국 로봇 공장의 LG전자, 전력 설비의 히타치가 이번 발표와 직접 이어진다.\n\n### 3. 숫자의 맥락\n\n- Cerebras 매출은 2022년 2,460만 달러에서 2025년 5억 1,000만 달러로 늘었다(상장 신고서 보도). 엔비디아 분기 매출이 1,000억 달러를 넘는 것과 비교하면 작은 회사이고, 이번 협력은 엔비디아보다 Cerebras에 훨씬 큰 사건이다.\n\n[[chart:4]]\n\n- **CrowdStrike 50밀리초**: 엔비디아 블로그는 에이전트 보안 판단을 1초에서 50밀리초로 줄였다고 썼지만, CrowdStrike 고유 수치로 따로 밝힌 자료는 확인 못 함. 엔비디아는 LPX가 Blackwell NVL72 단독보다 메가와트당 처리량이 최대 35배라고 주장하나 이는 회사 측 수치다.\n- 엔비디아 블로그는 Vera Rubin이 이미 한 달에 1,000랙 넘게 출하된다고 밝혔다. Foxconn 휴스턴의 월 500랙(대본)은 이 출하량의 절반 규모에 해당한다.\n\n### 4. 반론과 리스크\n\n- **대주단 반발**: FT 보도를 인용한 The Decoder에 따르면 Musk 쪽 대주단은 대출 담보인 AI 칩을 우주로 보내는 데 안전장치를 요구하고 있다. 우주 랙 사업이 금융 구조에서 막힐 수 있다는 뜻이다.\n- 발표된 기능 상당수가 개발 중이고 확정된 납기 약속이 없다는 지적이 있다(The Decoder).\n- **경영·정치 변수**: CEO 사임과 복귀, 의회 청문회, 정부 지분 검토 보도가 주가를 더 크게 흔들고 있다. 제품 발표의 효과를 주가로 읽기 어려운 국면이다.\n- 매출 집중: Cerebras는 2025년 매출의 86%가 G42·MBZUAI에서 나왔다. 분업 모델이 고객을 넓힐지는 아직 숫자로 확인되지 않았다.\n\n### 5. 앞으로 볼 것\n\n- 12월 2~3일: 엔비디아 법무 책임자 증언과 상원 은행위원회의 Huang 공개 청문회 요청 — 경영 리스크의 방향.\n- 2027년 초: DSX POD 첫 출하와 Foxconn 휴스턴 실제 생산 속도, Nemotron 4 Super 공개.\n- 2027년 상반기: Vera RTX Pro 서버 판매, Cerebras 분업 첫 배치 규모와 계약 금액 공개 여부.\n- 2027년 하반기: Micron 아이다호 공장 가동, Kyber Galaxy 발사와 SpaceX 대출 조건 정리.",
+ "sources": [
+  {
+   "label": "엔비디아 블로그 — Ian Buck GTC 워싱턴 발표: Kyber Galaxy 2027 발사, Foxconn 휴스턴 DSX POD, 보안 판단 50ms, Vera Rubin 월 1,000랙",
+   "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/"
+  },
+  {
+   "label": "The Decoder — Kyber Galaxy 사양(GPU 72·CPU 36, 3분의 1 크기), 대주단의 우주 담보 반발",
+   "url": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/"
+  },
+  {
+   "label": "BigGo Finance — Cerebras 분업 협력, Huang 청문회 불참, Vera RTX Pro 2027 상반기, 주가 반응",
+   "url": "https://finance.biggo.com/news/13ec8492-e349-462d-857d-6a5494a647eb"
+  },
+  {
+   "label": "Data Center Knowledge — DSX POD: 랙 7개 컨테이너, 2027년 초 공급",
+   "url": "https://datacenterknowledge.com/ai-data-centers/nvidia-unveils-dsx-pod-for-faster-ai-data-center-builds"
+  },
+  {
+   "label": "Mobile World Live — Micron 미국 투자 약속 2,500억 달러로 확대",
+   "url": "https://www.mobileworldlive.com/ai-cloud/micron-ups-us-investment-pledge-to-250b/"
+  },
+  {
+   "label": "Tom's Hardware — Micron 아이다호 첫 공장 2027년 하반기 가동, 뉴욕·버지니아 계획",
+   "url": "https://www.tomshardware.com/pc-components/dram/micron-details-new-u-s-fab-projects-idaho-fab-1-comes-online-in-2h-2027-new-york-fabs-come-later-hbm-assembly-in-the-u-s"
+  },
+  {
+   "label": "The Next Web — Cerebras 상장: 55억 5,000만 달러 조달",
+   "url": "https://thenextweb.com/news/cerebras-ipo-5-55-billion-biggest-tech-2026"
+  },
+  {
+   "label": "SiliconANGLE — Cerebras 상장 신고서: 매출 성장과 고객 집중",
+   "url": "https://siliconangle.com/2026/04/17/ai-chip-developer-cerebras-systems-files-go-public-amid-rapid-revenue-growth/"
+  },
+  {
+   "label": "Unite.AI — Cerebras-AMD 분업 추론 발표(11월)",
+   "url": "https://www.unite.ai/?p=522527"
+  },
+  {
+   "label": "The Register — Groq 3 LPX 랙 구성(LP30 256개, 트레이 32개)",
+   "url": "https://www.theregister.com/2026/03/16/nvidia_lpx_groq_3/"
+  },
+  {
+   "label": "Wccftech — Foxconn Groq 3 LPX 랙 공급 계획(올해 6,000·2027년 1만)",
+   "url": "https://wccftech.com/nvidia-35x-ai-inferencing-leap-arrives-early-foxconn-fast-fowards-groq-3-lpx-racks/amp/"
+  },
+  {
+   "label": "Yahoo Finance(Motley Fool) — 엔비디아 Groq 200억 달러 라이선스 계약(2025.12)",
+   "url": "https://finance.yahoo.com/news/stock-market-today-dec-26-231227775.html"
+  },
+  {
+   "label": "엔비디아 블로그 — GTC 2026: DGX Spark 최대 4대 클러스터",
+   "url": "https://blogs.nvidia.com/blog/gtc-2026-news/"
+  }
+ ],
+ "charts": [
+  {
+   "at": "tldr",
+   "title": "발표 전과 후 — 걸리는 시간",
+   "sub": "일 · 6개월≈180일, 4개월≈120일로 환산",
+   "type": "hbar",
+   "unit": "일",
+   "labels": [
+    "데이터센터 구축(DSX POD)",
+    "핵융합 3D 시뮬레이션(cuPlasma)"
+   ],
+   "series": [
+    {
+     "name": "기존",
+     "values": [
+      180,
+      120
+     ]
+    },
+    {
+     "name": "엔비디아 발표",
+     "values": [
+      14,
+      4
+     ]
+    }
+   ],
+   "note": "구축은 약 13분의 1, 시뮬레이션은 약 30분의 1 — 회사 발표 수치",
+   "source": "식스시그마 영상(대본) · 엔비디아 GTC 발표"
+  },
+  {
+   "at": "summary",
+   "title": "미국 생산 계획에 들어간 투자",
+   "sub": "억 달러 · 회사별 미국 투자 약속",
+   "type": "hbar",
+   "unit": "억 달러",
+   "labels": [
+    "TSMC(애리조나 12개 시설)",
+    "Micron(공장 6곳·R&D)",
+    "TI(공장 7곳)"
+   ],
+   "series": [
+    {
+     "name": "투자",
+     "values": [
+      2650,
+      2500,
+      600
+     ]
+    }
+   ],
+   "note": "엔비디아는 협력사와 함께 미국에서 AI 인프라를 최대 5,000억 달러어치 생산한다고 밝혔다",
+   "source": "식스시그마 영상(대본) · 엔비디아 GTC 발표"
+  },
+  {
+   "at": "insights",
+   "title": "엔비디아 주가",
+   "sub": "달러 · 영상이 든 세 시점",
+   "type": "line",
+   "unit": "달러",
+   "labels": [
+    "10월 6일",
+    "11월 20일",
+    "12월 1일(GTC)"
+   ],
+   "series": [
+    {
+     "name": "종가",
+     "values": [
+      239,
+      126,
+      157
+     ]
+    }
+   ],
+   "note": "10월 초부터 47.5% 빠진 뒤 반등 중 — GTC 당일은 2.7% 상승",
+   "source": "식스시그마 영상(대본)"
+  },
+  {
+   "at": "deep",
+   "title": "Cerebras 연간 매출",
+   "sub": "억 달러",
+   "type": "bar",
+   "unit": "억 달러",
+   "labels": [
+    "2022",
+    "2024",
+    "2025"
+   ],
+   "series": [
+    {
+     "name": "매출",
+     "values": [
+      0.25,
+      2.9,
+      5.1
+     ]
+    }
+   ],
+   "note": "빠르게 늘었지만 2025년 매출의 86%가 G42·MBZUAI 두 곳",
+   "source": "Cerebras 상장 신고서 보도(The Next Web·SiliconANGLE)"
+  },
+  {
+   "at": "deep",
+   "title": "Foxconn의 Groq 3 LPX 랙 공급 계획",
+   "sub": "랙 · 연간",
+   "type": "bar",
+   "unit": "랙",
+   "labels": [
+    "2026",
+    "2027"
+   ],
+   "series": [
+    {
+     "name": "공급 계획",
+     "values": [
+      6000,
+      10000
+     ]
+    }
+   ],
+   "note": "대만 언론 보도 기준 계획치 — 회사 공식 확인 아님",
+   "source": "Wccftech(대만 보도 인용)"
+  }
+ ],
+ "tg": "엔비디아가 GTC 워싱턴에서 Jensen Huang 없이 발표 16개를 냈다. SpaceX와 만든 우주용 랙(2027년 발사), Cerebras와의 추론 분업, Foxconn 휴스턴의 컨테이너 데이터센터(구축 14일), 최대 5,000억 달러 미국 생산이 핵심이고, 소프트웨어 상당수는 무료로 풀어 GPU 수요를 키운다.",
+ "tg_body": "엔비디아는 12월 1일 GTC 워싱턴에서 Jensen Huang 없이 부사장들을 세워 발표 16개를 냈다. 주가는 10월 6일 239달러에서 11월 20일 126달러까지 47.5% 빠진 뒤였고, 당일 2.7% 올랐다.\n\nSpaceX와 만든 우주용 랙 Kyber Galaxy는 지상 Vera Rubin NVL72와 같은 계산력을 3분의 1 크기에 담아 2027년 발사한다. Cerebras와는 여러 해 협력을 맺어 질문 읽기는 GB300, 답 만들기는 CS-3, 일 나누기는 엔비디아 Dynamo가 맡는다.\n\n협력사와 미국 AI 인프라를 최대 5,000억 달러 생산하며 TSMC 2,650억·Micron 2,500억·TI 600억 달러를 투자한다. Foxconn 휴스턴은 랙 7개짜리 컨테이너 DSX POD를 2027년 초부터 만들어 구축 6개월을 14일로 줄인다.\n\nGroq 3 LPX는 본격 출하에 들어가 보안 감시 판단을 1초에서 50밀리초로 줄였다. Vera RTX Pro 서버 한 대는 CPU 서버 50대 몫을 한다. OpenShell·Nemotron 4·GR00T 2는 무료 공개라 직접 매출보다 GPU 수요를 키우는 역할이다.\n\n외부 자료로 보면 우주 랙은 대출 담보 GPU를 우주로 보내는 데 대한 대주단 반발이 있고, Cerebras는 2025년 매출의 86%가 두 고객에 몰려 있다. Foxconn 휴스턴 월 70개 생산 능력은 확인 못 했다.",
+ "youtube": "https://www.youtube.com/watch?v=QO9mNz1XrjU",
+ "image": "https://i.ytimg.com/vi/QO9mNz1XrjU/hqdefault.jpg",
+ "transcript_source": "youtube",
+ "no_transcript": false,
+ "written": "2026-12-02 16:45 KST"
+}
