@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-03 05:02 KST",
+ "updated": "2026-12-03 06:25 KST",
  "episodes": [
+  {
+   "id": "2026-12-03-dwarkesh-anthropic-openai-should-release-their-secret-int",
+   "show": "dwarkesh",
+   "show_name": "Dwarkesh Podcast",
+   "title": "Anthropic & OpenAI should release their secret internal models",
+   "date": "2026-12-03",
+   "published": "2026-12-03 04:23 KST",
+   "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
+   "audio": "https://api.substack.com/feed/podcast/227563037/a15bd71eb890f0948f07c812a593a50e.mp3",
+   "duration": "24:41",
+   "desc": "Read the essay here: www.dwarkesh.com/no-internal-external-gap (00:00:00) – Intro (00:01:06) – Too dangerous for the public, too dangerous for RSI (00:04:02) – By default, the gap between the best internal and external models will increase (00:06:55) – The real world is the only alignment eval we have (00:11:28) – The public can't wake up to models it never sees (00:14:51) – Labs should be utilities, not everything companies built on superintelligences no one else has access to (00:20:47) – Guaranteed access to superintelligence lowers the stakes of the race (00:22:27) – Labs can take unilater…",
+   "status": "skip",
+   "found": "2026-12-03 06:24 KST",
+   "image": "https://apple.dwarkesh-podcast.workers.dev/art/v1/c3Vic3RhY2s6cG9zdDoyMjc1NjMwMzc.jpg",
+   "show_image": "https://apple.dwarkesh-podcast.workers.dev/art/v1/show.jpg",
+   "title_ko": "Anthropic과 OpenAI는 내부 비공개 모델을 공개해야 한다 — Dwarkesh Patel 에세이",
+   "reason": "주제 무관 — AI 연구소의 모델 공개·정렬·정책 에세이 중심, 특정 기업 실적·시장·투자 판단 이야기 아님"
+  },
   {
    "id": "2026-12-02-understanding-KqFWfqMMOw8",
    "show": "understanding",
