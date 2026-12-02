@@ -754,6 +754,7 @@
   "trk:aws:132be39d0d0f",
   "trk:aws:1da0791ea3f9",
   "trk:aws:2acefb044502",
+  "trk:aws:3dc484beca65",
   "trk:aws:42cd05bc8595",
   "trk:aws:85862f603d6c",
   "trk:aws:a975ee63a03d",
@@ -852,6 +853,7 @@
   "trk:blog-ranto28:57d78d08e7cf",
   "trk:blog-ranto28:599eae228172",
   "trk:blog-ranto28:5ded2e1e85ea",
+  "trk:blog-ranto28:5fcaf4c3524f",
   "trk:blog-ranto28:60658e4a2f51",
   "trk:blog-ranto28:615114b3709f",
   "trk:blog-ranto28:66d275f30282",
@@ -1473,6 +1475,7 @@
   "trk:nvda:685205287522",
   "trk:nvda:694da163d8c5",
   "trk:nvda:69b4a57785de",
+  "trk:nvda:6b2984908935",
   "trk:nvda:72090d9cfbe9",
   "trk:nvda:7614f4ab801d",
   "trk:nvda:7da108fd0af6",
@@ -1503,6 +1506,7 @@
   "trk:nvda:be99c1764ac2",
   "trk:nvda:bea09dde4603",
   "trk:nvda:c4c3397f4c0f",
+  "trk:nvda:c944866747ca",
   "trk:nvda:cb6a01c14747",
   "trk:nvda:d69204c2349d",
   "trk:nvda:d72ed4298b08",
@@ -1551,6 +1555,7 @@
   "trk:open-ai:44740bbe7f83",
   "trk:open-ai:44b43cdaeec8",
   "trk:open-ai:48891f42538a",
+  "trk:open-ai:4c603dbf689c",
   "trk:open-ai:51d1203fc203",
   "trk:open-ai:52ebe84c5c4d",
   "trk:open-ai:543be7fd58cd",
@@ -1577,6 +1582,7 @@
   "trk:open-ai:93e20e0b9ef9",
   "trk:open-ai:978220cdb36e",
   "trk:open-ai:9be7aab1adfc",
+  "trk:open-ai:9bf80a28e3ca",
   "trk:open-ai:9d3dffd4f307",
   "trk:open-ai:9ea2c09d2dc8",
   "trk:open-ai:a23ec47e45ed",
@@ -1663,6 +1669,7 @@
   "trk:t-31ce370d:3cb3798ba07c",
   "trk:t-31ce370d:60ba6c762054",
   "trk:t-31ce370d:770912f93dbc",
+  "trk:t-31ce370d:a0c017472e55",
   "trk:t-31ce370d:a96ec9bfd3fd",
   "trk:t-31ce370d:d579be2ba652",
   "trk:t-31ce370d:d968293030c7",
@@ -2434,27 +2441,6 @@
   "weekly:2026-11-23"
  ],
  "msg": {
-  "trk:blog-techcrunch:5dcc285d510e": [
-   1774
-  ],
-  "trk:blog-techcrunch:12fc00fe768d": [
-   1775
-  ],
-  "trk:blog-techcrunch:b33d7dcfc78b": [
-   1776
-  ],
-  "trk:blog-techcrunch:ee79b92dc296": [
-   1777
-  ],
-  "trk:blog-techcrunch:b0107263f40d": [
-   1778
-  ],
-  "trk:blog-techcrunch:020a6ee5a4d3": [
-   1779
-  ],
-  "trk:blog-techcrunch:49640ea113d5": [
-   1780
-  ],
   "trk:blog-techcrunch:ad8d72be38be": [
    1781
   ],
@@ -4019,6 +4005,27 @@
   "digest:2026-12-03:us": [
    775,
    776
+  ],
+  "trk:aws:3dc484beca65": [
+   2124
+  ],
+  "trk:open-ai:4c603dbf689c": [
+   2125
+  ],
+  "trk:open-ai:9bf80a28e3ca": [
+   2126
+  ],
+  "trk:t-31ce370d:a0c017472e55": [
+   2127
+  ],
+  "trk:blog-ranto28:5fcaf4c3524f": [
+   2128
+  ],
+  "trk:nvda:6b2984908935": [
+   2129
+  ],
+  "trk:nvda:c944866747ca": [
+   2130
   ]
  },
  "topics": {},
