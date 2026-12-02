@@ -739,6 +739,7 @@
   "trk:amzn:f091ef1b9757",
   "trk:amzn:f599d38688e6",
   "trk:amzn:f728a1519228",
+  "trk:amzn:f7b0e39ecd81",
   "trk:aws:132be39d0d0f",
   "trk:aws:1da0791ea3f9",
   "trk:aws:2acefb044502",
@@ -1216,6 +1217,7 @@
   "trk:blog-travelingcompanion:86f3e8351f3e",
   "trk:blog-travelingcompanion:89f0c869eb08",
   "trk:blog-travelingcompanion:947a91b5014a",
+  "trk:blog-travelingcompanion:9b9801f6659c",
   "trk:blog-travelingcompanion:a81606da2908",
   "trk:blog-travelingcompanion:b64dbe9cbbb6",
   "trk:blog-travelingcompanion:b68a9cc0d870",
@@ -1362,6 +1364,7 @@
   "trk:meta:e091c4768e5d",
   "trk:michael-burry:c08bf2cc7bbc",
   "trk:michael-burry:c7b74a05c780",
+  "trk:michael-burry:f57dc3145cf4",
   "trk:msft:06b844a7706d",
   "trk:msft:12613c76496a",
   "trk:msft:1ab2dde144f1",
@@ -1702,6 +1705,7 @@
   "trk:t-678e8450:2178d2d65e64",
   "trk:t-678e8450:23d5a0404aad",
   "trk:t-678e8450:24984a56b40f",
+  "trk:t-678e8450:25bb5484389e",
   "trk:t-678e8450:26e3591eebde",
   "trk:t-678e8450:2b37a7b5cb9f",
   "trk:t-678e8450:2c0b0a8104cc",
@@ -1741,6 +1745,7 @@
   "trk:t-678e8450:89d27cd3ea00",
   "trk:t-678e8450:8c1744b2e8b9",
   "trk:t-678e8450:93c91d6a1cff",
+  "trk:t-678e8450:96cdee71182f",
   "trk:t-678e8450:9a3b5d8d8435",
   "trk:t-678e8450:9db66e50501e",
   "trk:t-678e8450:a319ea2c7df1",
@@ -1781,6 +1786,7 @@
   "trk:t-678e8450:f4abf42961de",
   "trk:t-678e8450:f7b05899c293",
   "trk:t-678e8450:f98389c2f97f",
+  "trk:t-678e8450:fb3ed2724266",
   "trk:t-678e8450:fbbff9fb35db",
   "trk:t-678e8450:fcd755fd0212",
   "trk:t-678e8450:fecebde2f76f",
@@ -1901,6 +1907,8 @@
   "trk:t-dbe684bf:c1be5e05fc6e",
   "trk:t-dbe684bf:df6d60e68cea",
   "trk:t-dbe684bf:e5cbac0a0716",
+  "trk:t-f05c5b60:05f7447e1bdf",
+  "trk:t-f05c5b60:0760d986ecae",
   "trk:t-f05c5b60:43bdc19fc157",
   "trk:t-f05c5b60:7613a0e8f575",
   "trk:t-f05c5b60:8cd0596c8070",
@@ -2389,31 +2397,6 @@
   "weekly:2026-11-23"
  ],
  "msg": {
-  "trk:t-759fd052:d129b1a5cb6b": [
-   1732
-  ],
-  "trk:yt--jklonfa:7791fa5f6721": [
-   1733
-  ],
-  "trk:t-678e8450:23d5a0404aad": [
-   1734
-  ],
-  "bond:2026-11-09": [
-   528,
-   529
-  ],
-  "trk:open-ai:176d53b79f83": [
-   1735
-  ],
-  "trk:yt--jklonfa:55d5b7fb8039": [
-   1736
-  ],
-  "trk:nvda:f171f2d9a0a5": [
-   1737
-  ],
-  "trk:yt--jklonfa:32b16c492e89": [
-   1738
-  ],
   "trk:open-ai:dba6ab351bbc": [
    1739
   ],
@@ -3976,6 +3959,30 @@
   ],
   "usdkrw:2026-12-02": [
    770
+  ],
+  "trk:amzn:f7b0e39ecd81": [
+   2082
+  ],
+  "trk:blog-travelingcompanion:9b9801f6659c": [
+   2083
+  ],
+  "trk:michael-burry:f57dc3145cf4": [
+   2084
+  ],
+  "trk:t-f05c5b60:05f7447e1bdf": [
+   2085
+  ],
+  "trk:t-f05c5b60:0760d986ecae": [
+   2086
+  ],
+  "trk:t-678e8450:25bb5484389e": [
+   2087
+  ],
+  "trk:t-678e8450:96cdee71182f": [
+   2088
+  ],
+  "trk:t-678e8450:fb3ed2724266": [
+   2089
   ]
  },
  "topics": {},
