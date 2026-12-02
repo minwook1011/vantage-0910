@@ -175,6 +175,7 @@
   "gpu:2026-12-01",
   "hc:6532:2026-10-02",
   "hc:6532:2026-11-04",
+  "hc:6532:2026-12-02",
   "ins:ins-20261026-ackman-2027-oil-disinflation-gse-asymmetry",
   "ins:ins-20261026-agent-bank-access-war",
   "ins:ins-20261026-burry-y2k-breadth-busted-stocks-rotation",
@@ -2399,9 +2400,6 @@
   "weekly:2026-11-23"
  ],
  "msg": {
-  "trk:meta:54c839ebb799": [
-   1741
-  ],
   "trk:t-759fd052:118717a506a5": [
    1742
   ],
@@ -3986,6 +3984,9 @@
   "digest:2026-12-02:asia": [
    771,
    772
+  ],
+  "hc:6532:2026-12-02": [
+   2091
   ]
  },
  "topics": {},
