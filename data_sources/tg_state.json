@@ -1331,6 +1331,7 @@
   "trk:howard-marks:783c303fb6bc",
   "trk:jp-ldp-policy:c72338d4f6c0",
   "trk:jp-ldp-policy:fc389703ed56",
+  "trk:jp-reduced-tax:5d17d4c3b684",
   "trk:meta:00c18b7ec6a6",
   "trk:meta:0231f8cdde23",
   "trk:meta:06b5b0b5a7a1",
@@ -1421,6 +1422,7 @@
   "trk:nvda:176af04d0ff9",
   "trk:nvda:185ec668e6ca",
   "trk:nvda:26cb168cd0cf",
+  "trk:nvda:29dea7894c03",
   "trk:nvda:2a6cd519197e",
   "trk:nvda:2b8c8ff16632",
   "trk:nvda:3004ce8dd320",
@@ -1764,6 +1766,7 @@
   "trk:t-678e8450:a5428e26fd43",
   "trk:t-678e8450:abce50538b5f",
   "trk:t-678e8450:b054cbf3c3a2",
+  "trk:t-678e8450:b50cfea5afb6",
   "trk:t-678e8450:b57535c7dcea",
   "trk:t-678e8450:b97d0add14bd",
   "trk:t-678e8450:b9ceef067cbd",
@@ -2409,15 +2412,6 @@
   "weekly:2026-11-23"
  ],
  "msg": {
-  "trk:blog-techcrunch:351f88e45621": [
-   1751
-  ],
-  "trk:blog-techcrunch:36d73380097d": [
-   1752
-  ],
-  "trk:blog-techcrunch:64ad91b9e628": [
-   1753
-  ],
   "pod:2026-11-10-sixsigma-VgMY44DUnOY": [
    1754
   ],
@@ -3996,6 +3990,15 @@
   ],
   "trk:jp-ldp-policy:fc389703ed56": [
    2100
+  ],
+  "trk:nvda:29dea7894c03": [
+   2101
+  ],
+  "trk:t-678e8450:b50cfea5afb6": [
+   2102
+  ],
+  "trk:jp-reduced-tax:5d17d4c3b684": [
+   2103
   ]
  },
  "topics": {},
