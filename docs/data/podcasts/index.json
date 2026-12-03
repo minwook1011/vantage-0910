@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 06:13 KST",
+ "updated": "2026-12-04 07:58 KST",
  "episodes": [
   {
    "id": "2026-12-04-riskrev-michael-saylor-why-quantum-poses-no-credible-thr",
@@ -15,7 +15,9 @@
    "status": "new",
    "found": "2026-12-04 06:12 KST",
    "image": "https://megaphone-images.spotifycdn.com/podcasts/6d687b50-ef4e-11f1-90a2-634c9470653c/image/a475fac6853e7a64ff46a1b1413dec80.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "show_image": "https://megaphone-images.spotifycdn.com/podcasts/ca19feda-9d80-11eb-b14a-370397312000/image/d97c0647b679fdf2b4fe26069b6b2fc1.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+   "show_image": "https://megaphone-images.spotifycdn.com/podcasts/ca19feda-9d80-11eb-b14a-370397312000/image/d97c0647b679fdf2b4fe26069b6b2fc1.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "title_ko": "Michael Saylor — 양자컴퓨터는 Bitcoin에 '실질적 위협이 아니다'",
+   "desc_ko": "Guy Adami가 Strategy 이사회 의장 Michael Saylor를 초대해, 양자컴퓨터가 Bitcoin 암호를 깰 수 있다는 우려 이후의 시장 혼란을 이야기한다. Saylor는 양자 위협이 현실적이지 않다고 주장하며 그 근거를 설명한다. Bitcoin 가격 흐름과 Strategy의 Bitcoin 보유 전략도 함께 다룬다."
   },
   {
    "id": "2026-12-03-understanding-UbCT4h98WSI",
@@ -50,7 +52,11 @@
    "status": "new",
    "found": "2026-12-04 06:12 KST",
    "image": "https://megaphone-images.spotifycdn.com/podcasts/41d5cf3e-eed5-11f1-987a-0b9344915f4e/image/68618914df581749da12c463d96b4f74.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "show_image": "https://megaphone-images.spotifycdn.com/podcasts/ef669774-cccd-11ed-889b-c36caad6646f/image/158efdddfb983d2678b3530d484e8aa2.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+   "show_image": "https://megaphone-images.spotifycdn.com/podcasts/ef669774-cccd-11ed-889b-c36caad6646f/image/158efdddfb983d2678b3530d484e8aa2.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "title_ko": "Michael Dell — 스스로 순풍을 만들고, 기술 사이클마다 Dell을 다시 만든다 (503회)",
+   "desc_ko": "Dell 창업자이자 CEO인 Michael Dell이 출연했다. 기숙사 방에서 IBM 컴퓨터 업그레이드 키트를 만들던 시절부터, AI 인프라 구축의 핵심 공급자이자 SpaceX의 파트너가 된 지금까지 여러 기술 사이클을 넘어온 과정을 이야기한다. 더 빠르고 싼 경쟁자가 올 것이라며 스스로 그 회사가 되겠다고 나선 Dell 내부의 AI 전환, 모든 업무 과정을 AI로 다시 설계하는 작업을 다룬다.",
+   "transcript_fails": 1,
+   "transcript_error": "유튜브 영상 없음·오디오 받아쓰기 메모리 부족(2026-12-04 1회째)"
   },
   {
    "id": "2026-12-03-mad-google-s-comeback-us-vs-china-what-happens-next",
@@ -66,7 +72,11 @@
    "status": "new",
    "found": "2026-12-03 21:54 KST",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/40657026/40657026-1768486187830-f8f544fbc7c46.jpg",
-   "show_image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/40657026/40657026-1768486187830-f8f544fbc7c46.jpg"
+   "show_image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/40657026/40657026-1768486187830-f8f544fbc7c46.jpg",
+   "title_ko": "Google의 반격, 미국과 중국, 그리고 AI의 다음 단계 | Nathan Lambert",
+   "desc_ko": "Matt Turck이 Trillium Labs 공동창업자이자 뉴스레터 Interconnects 필자인 Nathan Lambert와 최전선 AI 연구소 안에서 벌어지는 일을 짚는다. Google이 새 Gemini 모델로 돌아오고 Anthropic이 선두를 지키는 가운데, 실리콘밸리에서 도는 '급격한 도약(특이점)' 논쟁에 그는 회의적이다. Anthropic·OpenAI·Google DeepMind의 연구 문화 차이, 오픈 모델을 둘러싼 미국과 중국의 경쟁, 앞으로의 AI 발전 속도를 이야기한다.",
+   "transcript_fails": 1,
+   "transcript_error": "오디오 받아쓰기가 멈춤(2026-12-04 1회째)"
   },
   {
    "id": "2026-12-03-understanding-vDVF4oOBQ4o",
@@ -80,11 +90,14 @@
    "audio": null,
    "duration": "",
    "desc": "💡내용 요약 부동산 정책의 잘못된 전제 — 집값이 비정상적으로 높다는 인식에서 출발해 다주택자, 강남 부자, 전세제도 등을 가격 상승의 원인으로 지목해 왔다. 집값 상승의 근본 원인 — 투기세력보다 경제성장, 소득 증가, 유동성 확대가 부동산 가격을 끌어올리는 근본적인 요인이라는 주장. 집값 폭등의 착시효과 — 장기간 정체됐던 집값이 한꺼번에 상승하면서 실제보다 과도하게 오른 것처럼 느껴질 수 있다. 부동산 정책의 악순환 — 정부가 집값을 잡기 위해 무리한 규제를 반복하지만, 정책적 부작용과 정치적 부담만 커진다는 지적. 집값 상승을 둘러싼 관점 차이 — 경제성장에 따른 자연스러운 상승이라는 주장과 과도한 상승은 정책적으로 제어해야 한다는 반론. 부동산 정책의 방향 — 인위적인 가격 억제보다 꾸준한 주택 공급과 전월세 안정, 서민 주거 지원에 집중해야 한다는 제안. 📌핵심 주제 무리한 부동산 정책은 왜 반복되는가? 경제가 성장하는데 집값만 잡는 것이 가능할까? [AI로 영상을 요약한 내용입니다] 👉언더스탠딩 문의: understanding.officialmail@gmail.com 👉글로 읽는 \"언더스탠딩 텍스트\". https://contents.premium…",
-   "status": "new",
+   "status": "skip",
    "found": "2026-12-03 21:54 KST",
    "image": "https://i3.ytimg.com/vi/vDVF4oOBQ4o/hqdefault.jpg",
    "show_image": null,
-   "lang": "ko"
+   "lang": "ko",
+   "title_ko": "어떤 부동산 정책에도 집값은 올랐다, 조일수록 전월세만 더 뛰었다 (최병천 겸임교수 / 명지대 실물투자분석학과)",
+   "desc_ko": "명지대 최병천 겸임교수가 역대 부동산 정책이 집값을 잡지 못한 이유를 짚는다. 다주택자·전세제도를 원인으로 지목한 정책의 전제가 틀렸고, 경제성장·소득·유동성이 집값을 끌어올리는 근본 요인이라고 본다. 규제를 조일수록 전월세가 더 불안해졌다며, 가격 억제보다 꾸준한 공급과 서민 주거 지원에 집중하자고 제안한다.",
+   "reason": "주제 무관 — 주택 정책·부동산 시장 이야기(주식·산업 아님)"
   },
   {
    "id": "2026-12-03-sixsigma-_hT78NFKkrg",
@@ -98,11 +111,20 @@
    "audio": null,
    "duration": "",
    "desc": "코어위브 최고재무책임자 니틴 아그라왈은 12월 1일 UBS 테크·AI 컨퍼런스에서 엔비디아와 맺었던 용량 계약을 전부 거둬들여 다른 고객에게 넘겼고, 지금 엔비디아의 용량 보증은 없다고 답했습니다. 새 담보 대출은 고객 계약의 질을 근거로 기준금리+3.25%p(7~7.5%)에 내놨고, 2027년 계약분을 짓는 데 회사가 새로 구할 돈은 고객 선불금 90억 달러 등을 빼면 50억 달러 미만이라고 했습니다. 상장 때 수주잔고의 80%였던 고객 한 곳이 10% 아래로 내려간 것, 고금리 회사채 대신 선불금으로 돌아간 것, 빚을 다 갚은 GPU를 30~50% 비싸게 다시 빌려주는 것까지 아그라왈의 원음과 코어위브 공식 자료로 짚었습니다. [목차] 0:00 인트로: 엔비디아 용량 보증은 없다 0:52 새 담보 대출 금리 SOFR+3.25%p 3:10 엔비디아와의 관계, 63억 달러 계약 5:08 2027년 자금 계획, 새로 구할 돈 50억 달러 미만 8:24 수요와 고객 한 곳 비중 80%→10% 미만 10:27 회사채 대신 선불금 12:24 빚 다 갚은 GPU의 재계약 13:48 정리 [원본] 1. 코어위브 IR 웹캐스트 \"CoreWeave to Participat…",
-   "status": "new",
+   "status": "done",
    "found": "2026-12-03 21:54 KST",
    "image": "https://i4.ytimg.com/vi/_hT78NFKkrg/hqdefault.jpg",
    "show_image": null,
-   "lang": "ko"
+   "lang": "ko",
+   "title_ko": "회사채는 15%인데 새 대출은 7%대, Nvidia 보증 없이 CoreWeave가 돈을 빌리는 방법 | CFO UBS 대담",
+   "desc_ko": "CoreWeave 최고재무책임자 Nitin Agrawal이 12월 1일 UBS 테크·AI 컨퍼런스에서 한 답변을 정리했다. Nvidia와 맺었던 용량 계약을 다른 고객에게 모두 넘겨 지금은 Nvidia의 용량 보증이 없고, 새 담보 대출은 고객 계약의 질을 근거로 기준금리+3.25%p에 받았다. 2027년 계약분을 짓기 위해 새로 구할 돈은 고객 선불금을 빼면 50억 달러 미만이며, 고객 한 곳 비중은 상장 때 80%에서 10% 아래로 내려갔다.",
+   "summary": {
+    "title_ko": "회사채는 15%인데 새 대출은 7%대, Nvidia 보증 없이 CoreWeave가 돈을 빌리는 방법 | CFO UBS 대담",
+    "headline": "회사채는 15%대인데 새 담보 대출은 7%대 — CoreWeave는 Nvidia가 아니라 고객 계약과 선불금으로 빚을 갚겠다고 했다",
+    "image": "https://i.ytimg.com/vi/_hT78NFKkrg/hqdefault.jpg",
+    "guest": "니틴 아그라왈(Nitin Agrawal) — CoreWeave 최고재무책임자(CFO)",
+    "company": "CoreWeave (NASDAQ: CRWV) (AI 클라우드 · GPU 임대(네오클라우드))"
+   }
   },
   {
    "id": "2026-12-03-ontape-luke-gromen-it-s-a-knife-fight-in-a-phone-booth",
@@ -172,7 +194,9 @@
    "show_image": null,
    "lang": "ko",
    "title_ko": "에너지 시장의 반전, 내년엔 이게 더 귀해진다 (권효재 대표 / COR에너지인사이트)",
-   "desc_ko": "언더스탠딩 12월 3일 라이브 방송이다. COR에너지인사이트 권효재 대표가 출연해 최근 에너지 시장의 흐름이 바뀌는 지점과 내년에 더 희소해질 에너지 자원을 짚는다. 원문 소개글에는 협찬사 안내만 있어 구체적 내용은 대본을 받은 뒤 정리한다."
+   "desc_ko": "언더스탠딩 12월 3일 라이브 방송이다. COR에너지인사이트 권효재 대표가 출연해 최근 에너지 시장의 흐름이 바뀌는 지점과 내년에 더 희소해질 에너지 자원을 짚는다. 원문 소개글에는 협찬사 안내만 있어 구체적 내용은 대본을 받은 뒤 정리한다.",
+   "transcript_fails": 1,
+   "transcript_error": "라이브 영상 자막 아직 없음(2026-12-03 1회째)"
   },
   {
    "id": "2026-12-03-understanding-002uETAj9sY",
