@@ -1352,6 +1352,8 @@
   "trk:howard-marks:1ee9b3a2267b",
   "trk:howard-marks:783c303fb6bc",
   "trk:jp-ldp-policy:5e42716fc8ac",
+  "trk:jp-ldp-policy:928f5b14a5b1",
+  "trk:jp-ldp-policy:bcfb68a7cbe4",
   "trk:jp-ldp-policy:c72338d4f6c0",
   "trk:jp-ldp-policy:fc389703ed56",
   "trk:jp-reduced-tax:5d17d4c3b684",
@@ -1510,6 +1512,7 @@
   "trk:nvda:a8697eac921c",
   "trk:nvda:aa19da81fc59",
   "trk:nvda:aca50a466dfb",
+  "trk:nvda:b1b672acc8bb",
   "trk:nvda:b627da8fa8c9",
   "trk:nvda:b9aafe599c33",
   "trk:nvda:be99c1764ac2",
@@ -1823,6 +1826,7 @@
   "trk:t-678e8450:d80bf7c5941d",
   "trk:t-678e8450:d82c2ab55116",
   "trk:t-678e8450:da0abf6b019a",
+  "trk:t-678e8450:dd6fa738d4a6",
   "trk:t-678e8450:e5330bff4fd7",
   "trk:t-678e8450:e6c9fbe50c3e",
   "trk:t-678e8450:e6cf0710c151",
@@ -2453,18 +2457,6 @@
   "weekly:2026-11-23"
  ],
  "msg": {
-  "trk:blog-ranto28:07d8ba5c9741": [
-   1792
-  ],
-  "ins:ins-20261110-logan-houston-energy-real-rate-winter-hikes": [
-   1793
-  ],
-  "ins:ins-20261110-musk-starlink-software-si-training-stack-c-rewrite": [
-   1794
-  ],
-  "ins:ins-20261110-narayen-ai-choice-open-models-saas-erosion-test": [
-   1795
-  ],
   "ins:ins-20261110-rubio-economic-siege-over-strikes-hormuz-oil": [
    1796
   ],
@@ -4038,6 +4030,18 @@
   ],
   "pod:2026-12-03-sixsigma-ouLVzOtcEgg": [
    2139
+  ],
+  "trk:nvda:b1b672acc8bb": [
+   2140
+  ],
+  "trk:t-678e8450:dd6fa738d4a6": [
+   2141
+  ],
+  "trk:jp-ldp-policy:928f5b14a5b1": [
+   2142
+  ],
+  "trk:jp-ldp-policy:bcfb68a7cbe4": [
+   2143
   ]
  },
  "topics": {},
