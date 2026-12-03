@@ -447,6 +447,7 @@
   "nebius:2026-11-30",
   "nebius:2026-12-01",
   "nebius:2026-12-02",
+  "nebius:2026-12-03",
   "or:2026-10-06",
   "or:2026-10-07",
   "or:2026-10-08",
@@ -1386,6 +1387,7 @@
   "trk:meta:cc12a444557f",
   "trk:meta:cc86d4669999",
   "trk:meta:d9c783a92b95",
+  "trk:meta:dbe16310e924",
   "trk:meta:dc0370c3a5df",
   "trk:meta:e091c4768e5d",
   "trk:michael-burry:c08bf2cc7bbc",
@@ -1580,6 +1582,7 @@
   "trk:open-ai:8d979a417fbb",
   "trk:open-ai:8e730ae8289f",
   "trk:open-ai:9332895df833",
+  "trk:open-ai:93a7cd3ff0fe",
   "trk:open-ai:93e20e0b9ef9",
   "trk:open-ai:978220cdb36e",
   "trk:open-ai:9be7aab1adfc",
@@ -1631,6 +1634,7 @@
   "trk:open-ai:fedd0346a0f3",
   "trk:t-0a23e71f:077908a0702a",
   "trk:t-0a23e71f:07b774817a81",
+  "trk:t-0a23e71f:101ac6ba7982",
   "trk:t-0a23e71f:145d21e1e8e1",
   "trk:t-0a23e71f:1c65f205d90d",
   "trk:t-0a23e71f:1e2d9bdc06f8",
@@ -2442,18 +2446,6 @@
   "weekly:2026-11-23"
  ],
  "msg": {
-  "trk:blog-techcrunch:5dc0733d130a": [
-   1782
-  ],
-  "trk:x-dylan522p:e933589d81ff": [
-   1783
-  ],
-  "trk:x-rihardjarc:62997ecd0bf3": [
-   1784
-  ],
-  "trk:x-rihardjarc:dd6117548372": [
-   1785
-  ],
   "trk:googl:3ec641c7809a": [
    1786
   ],
@@ -4029,8 +4021,20 @@
    777,
    778,
    779
+  ],
+  "nebius:2026-12-03": [
+   780
+  ],
+  "trk:t-0a23e71f:101ac6ba7982": [
+   2131
+  ],
+  "trk:meta:dbe16310e924": [
+   2132
+  ],
+  "trk:open-ai:93a7cd3ff0fe": [
+   2133
   ]
  },
  "topics": {},
- "topic_fail_at": 1796250232.660735
+ "topic_fail_at": 1796260973.291994
 }
