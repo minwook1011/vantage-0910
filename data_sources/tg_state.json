@@ -1352,12 +1352,15 @@
   "trk:googl:fb79f95874bc",
   "trk:howard-marks:1ee9b3a2267b",
   "trk:howard-marks:783c303fb6bc",
+  "trk:jp-ldp-policy:17d86b40bb6c",
   "trk:jp-ldp-policy:5e42716fc8ac",
   "trk:jp-ldp-policy:928f5b14a5b1",
   "trk:jp-ldp-policy:bcfb68a7cbe4",
+  "trk:jp-ldp-policy:c377219443a0",
   "trk:jp-ldp-policy:c72338d4f6c0",
   "trk:jp-ldp-policy:fc389703ed56",
   "trk:jp-reduced-tax:5d17d4c3b684",
+  "trk:jp-reduced-tax:b462496ab501",
   "trk:meta:00c18b7ec6a6",
   "trk:meta:0231f8cdde23",
   "trk:meta:06b5b0b5a7a1",
@@ -1507,6 +1510,7 @@
   "trk:nvda:9f49931644ec",
   "trk:nvda:a1828143d241",
   "trk:nvda:a274916f435c",
+  "trk:nvda:a335e972e80e",
   "trk:nvda:a456d903b106",
   "trk:nvda:a47eae9a49db",
   "trk:nvda:a4b04b283bcf",
@@ -1574,6 +1578,7 @@
   "trk:open-ai:543be7fd58cd",
   "trk:open-ai:55567e213929",
   "trk:open-ai:58cd80f1e510",
+  "trk:open-ai:59c53554092a",
   "trk:open-ai:59cad97649a8",
   "trk:open-ai:5a68a3373e1e",
   "trk:open-ai:628bd45d43ab",
@@ -1595,6 +1600,7 @@
   "trk:open-ai:93a7cd3ff0fe",
   "trk:open-ai:93e20e0b9ef9",
   "trk:open-ai:978220cdb36e",
+  "trk:open-ai:98e17b6ee8b2",
   "trk:open-ai:9be7aab1adfc",
   "trk:open-ai:9bf80a28e3ca",
   "trk:open-ai:9d3dffd4f307",
@@ -1657,6 +1663,7 @@
   "trk:t-0a23e71f:43f8fe4d335a",
   "trk:t-0a23e71f:5311031fdb15",
   "trk:t-0a23e71f:5d30f0c1b0ee",
+  "trk:t-0a23e71f:6551f7f903b4",
   "trk:t-0a23e71f:69d546ffa025",
   "trk:t-0a23e71f:6bcfaa3a6a2c",
   "trk:t-0a23e71f:6de769b27b1e",
@@ -1775,6 +1782,7 @@
   "trk:t-678e8450:49dac311d988",
   "trk:t-678e8450:4bcf886b41e2",
   "trk:t-678e8450:4f82b6f2d483",
+  "trk:t-678e8450:53a6f75166b8",
   "trk:t-678e8450:548158c48d72",
   "trk:t-678e8450:55aa3df57a03",
   "trk:t-678e8450:566ad8e5ef85",
@@ -1788,6 +1796,7 @@
   "trk:t-678e8450:6e1b5caa473e",
   "trk:t-678e8450:71632655013c",
   "trk:t-678e8450:7255341c134e",
+  "trk:t-678e8450:7490647fc680",
   "trk:t-678e8450:754618ffc847",
   "trk:t-678e8450:75cfe7a01f7c",
   "trk:t-678e8450:782af3346485",
@@ -2459,33 +2468,6 @@
   "weekly:2026-11-23"
  ],
  "msg": {
-  "ins:ins-20261109-zelnick-gta6-preorders-guidance-held": [
-   1798
-  ],
-  "trk:meta:2ff7a3012647": [
-   1799
-  ],
-  "trk:t-759fd052:263f859fd838": [
-   1800
-  ],
-  "trk:yt--jklonfa:413e103e18d4": [
-   1801
-  ],
-  "nebius:2026-11-11": [
-   540
-  ],
-  "usdkrw:2026-11-11": [
-   541
-  ],
-  "trk:t-31ce370d:eba3798b2474": [
-   1802
-  ],
-  "trk:yt--jklonfa:9566fe21c5d1": [
-   1803
-  ],
-  "trk:nvda:85c8922e0712": [
-   1804
-  ],
   "or:2026-11-10": [
    542
   ],
@@ -4044,6 +4026,33 @@
   ],
   "usdkrw:2026-12-03": [
    783
+  ],
+  "trk:t-0a23e71f:6551f7f903b4": [
+   2144
+  ],
+  "trk:open-ai:59c53554092a": [
+   2145
+  ],
+  "trk:open-ai:98e17b6ee8b2": [
+   2146
+  ],
+  "trk:nvda:a335e972e80e": [
+   2147
+  ],
+  "trk:t-678e8450:53a6f75166b8": [
+   2148
+  ],
+  "trk:t-678e8450:7490647fc680": [
+   2149
+  ],
+  "trk:jp-ldp-policy:17d86b40bb6c": [
+   2150
+  ],
+  "trk:jp-ldp-policy:c377219443a0": [
+   2151
+  ],
+  "trk:jp-reduced-tax:b462496ab501": [
+   2152
   ]
  },
  "topics": {},
