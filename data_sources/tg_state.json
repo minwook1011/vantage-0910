@@ -175,6 +175,7 @@
   "gpu:2026-11-29",
   "gpu:2026-11-30",
   "gpu:2026-12-01",
+  "gpu:2026-12-02",
   "hc:6532:2026-10-02",
   "hc:6532:2026-11-04",
   "hc:6532:2026-12-02",
@@ -2457,9 +2458,6 @@
   "weekly:2026-11-23"
  ],
  "msg": {
-  "ins:ins-20261110-rubio-economic-siege-over-strikes-hormuz-oil": [
-   1796
-  ],
   "ins:ins-20261110-waller-insurance-cut-reversal-50bp-threshold": [
    1797
   ],
@@ -4042,6 +4040,9 @@
   ],
   "trk:jp-ldp-policy:bcfb68a7cbe4": [
    2143
+  ],
+  "gpu:2026-12-02": [
+   782
   ]
  },
  "topics": {},
