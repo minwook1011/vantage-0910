@@ -2447,6 +2447,7 @@
   "usdkrw:2026-11-30",
   "usdkrw:2026-12-01",
   "usdkrw:2026-12-02",
+  "usdkrw:2026-12-03",
   "weekly:2026-09-28",
   "weekly:2026-10-05",
   "weekly:2026-10-12",
@@ -2458,9 +2459,6 @@
   "weekly:2026-11-23"
  ],
  "msg": {
-  "ins:ins-20261110-waller-insurance-cut-reversal-50bp-threshold": [
-   1797
-  ],
   "ins:ins-20261109-zelnick-gta6-preorders-guidance-held": [
    1798
   ],
@@ -4043,6 +4041,9 @@
   ],
   "gpu:2026-12-02": [
    782
+  ],
+  "usdkrw:2026-12-03": [
+   783
   ]
  },
  "topics": {},
