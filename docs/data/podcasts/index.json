@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-03 12:24 KST",
+ "updated": "2026-12-03 16:31 KST",
  "episodes": [
+  {
+   "id": "2026-12-03-sixsigma-0NLusG-8LgI",
+   "show": "sixsigma",
+   "show_name": "식스시그마 Six Sigma",
+   "title": "엔비디아 GPU 200만 개 더 사는 아마존, 자체 칩 트레이니엄3과 새 모델 에르고를 내놓은 이유 | AWS 리인벤트 2026",
+   "date": "2026-12-03",
+   "published": "2026-12-03 16:00 KST",
+   "link": "https://www.youtube.com/watch?v=0NLusG-8LgI",
+   "youtube": "https://www.youtube.com/watch?v=0NLusG-8LgI",
+   "audio": null,
+   "duration": "",
+   "desc": "AWS 최고경영자 맷 가먼은 리인벤트 2026 기조연설에서 기업이 AI 에이전트를 실제 업무에 못 들이는 가장 큰 이유로 비용을 꼽았고, 아마존은 자기 칩 트레이니엄3에서 도는 새 모델 에르고를 클로드 오퍼스 5.5의 10분의 1 과제 비용에 내놨습니다. 지난 12개월 현금이 424억 달러 모자란 아마존이 AI 설비를 무엇으로 돌려받으려는지 가먼·디샌티스·올트먼의 원음으로 짚었습니다. [목차] 0:00 가먼 \"비용 걱정이 가장 큰 걸림돌\" 1:09 1장 수요: GPU 200만 개 더, 베드록 7배, 올트먼 \"이만큼일 줄 몰랐다\" 2:42 2장 비용의 답: 아마존 새 모델 에르고, 출력 100만 토큰당 3달러 5:27 3장 칩: 트레이니엄3, GB300보다 1달러당 토큰 두 배 6:29 닫기 [원본] 1. AWS Events, CEO Keynote | AWS re:Invent 2026 (2026.12.01) https://www.youtube.com/watch?v=QIuhcK_r9MQ 2. Amazon, Amazon.com Announces Third Quarter Results (2026.10.29) https://ir.aboutamazon.com/news-…",
+   "status": "done",
+   "found": "2026-12-03 16:25 KST",
+   "image": "https://i1.ytimg.com/vi/0NLusG-8LgI/hqdefault.jpg",
+   "show_image": null,
+   "lang": "ko",
+   "title_ko": "엔비디아 GPU 200만 개 더 사는 Amazon, 자체 칩 Trainium3와 새 모델 Ergo를 내놓은 이유 (AWS re:Invent 2026)",
+   "desc_ko": "AWS CEO Matt Garman은 re:Invent 2026 기조연설에서 기업이 AI 에이전트를 실제 업무에 못 들이는 가장 큰 이유로 비용을 꼽았습니다. Amazon은 엔비디아 GPU를 2년간 200만 개 더 사들이는 한편, 자체 칩 Trainium3 위에서 도는 새 모델 Ergo를 출력 100만 토큰당 3달러에 내놨습니다. Amazon은 Ergo가 Claude Opus 5.5보다 같은 과제를 3.5배 빨리, 10분의 1 비용에 끝낸다고 주장합니다. 최근 12개월 잉여현금흐름이 -424억 달러인 Amazon이 AI 설비를 어떻게 돌려받으려는지 Garman·DeSantis·Altman의 발언으로 짚습니다.",
+   "summary": {
+    "title_ko": "엔비디아 GPU 200만 개 더 사는 Amazon, 자체 칩 Trainium3와 새 모델 Ergo를 내놓은 이유 (AWS re:Invent 2026)",
+    "headline": "수요는 넘치는데 기업은 비용 때문에 멈췄다 — Amazon의 답은 Trainium3 위에서 도는 출력 100만 토큰당 3달러짜리 Ergo",
+    "image": "https://i.ytimg.com/vi/0NLusG-8LgI/hqdefault.jpg",
+    "guest": "맷 가먼(Matt Garman)·피터 디샌티스(Peter DeSantis) — AWS CEO·Amazon 수석부사장 — re:Invent 2026 기조연설(식스시그마 해설)",
+    "company": "Amazon(AWS) (클라우드 · AI 칩 · AI 모델)"
+   }
+  },
   {
    "id": "2026-12-03-sixsigma-ouLVzOtcEgg",
    "show": "sixsigma",
