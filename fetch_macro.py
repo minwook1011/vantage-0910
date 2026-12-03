@@ -95,42 +95,69 @@ def fetch_fred(series_id):
                 print(f"  [skip] FRED {series_id} -> {e}")
     return []
 
+def _treasury_archive_name(year):
+    """2026-12 재무부 사이트 개편 후 아카이브 CSV 이름(구 daily-treasury-rates.csv 경로는 404)."""
+    if year >= 2024:
+        return f"par-yield-curve-rates-{year}.csv"
+    if year >= 2020:
+        return "par-yield-curve-rates-2020-2023.csv"
+    if year >= 2010:
+        return "par-yield-curve-rates-2010-2019.csv"
+    if year >= 2000:
+        return "par-yield-curve-rates-2000-2009.csv"
+    return "par-yield-curve-rates-1990-1999.csv"
+
+
 def fetch_treasury_10y(start_year=2017, end_year=2026):
-    """미 재무부 일별 국채수익률 CSV에서 10년물을 월별(각 월의 최신 관측치)로. FRED 대체(무키)."""
+    """미 재무부 일별 국채수익률 CSV에서 10년물을 월별(각 월의 최신 관측치)로. FRED 대체(무키).
+    구 CSV 경로가 실패하면 개편된 아카이브 CSV(daily-treasury-rate-archives)로 대체한다."""
     import csv as _csv, io as _io
+    base = "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/"
     monthly = {}
+    cache = {}
     for year in range(start_year, end_year + 1):
-        url = ("https://home.treasury.gov/resource-center/data-chart-center/interest-rates/"
-               f"daily-treasury-rates.csv/{year}/all?type=daily_treasury_yield_curve"
-               f"&field_tdr_date_value={year}&page&_format=csv")
-        for attempt in range(2):
-            _throttle()
+        urls = [base + f"daily-treasury-rates.csv/{year}/all?type=daily_treasury_yield_curve"
+                       f"&field_tdr_date_value={year}&page&_format=csv",
+                base + "daily-treasury-rate-archives/" + _treasury_archive_name(year)]
+        last_err = None
+        for url in urls:
             try:
-                req = urllib.request.Request(url, headers={"User-Agent": UA})
-                with urllib.request.urlopen(req, timeout=25) as r:
-                    rows = list(_csv.reader(_io.StringIO(r.read().decode("utf-8", "replace"))))
+                if url not in cache:
+                    _throttle()
+                    req = urllib.request.Request(url, headers={"User-Agent": UA})
+                    with urllib.request.urlopen(req, timeout=25) as r:
+                        cache[url] = list(_csv.reader(_io.StringIO(r.read().decode("utf-8", "replace"))))
+                rows = cache[url]
                 if not rows:
-                    break
-                idx = next((j for j, h in enumerate(rows[0]) if h.strip() == "10 Yr"), None)
+                    continue
+                idx = next((j for j, h in enumerate(rows[0]) if h.strip().lower() == "10 yr"), None)
                 if idx is None:
-                    break
-                for row in rows[1:]:  # CSV는 최신이 위 → 각 월 첫 등장 = 월 마지막 영업일
+                    continue
+                found = False
+                for row in rows[1:]:
                     if len(row) <= idx or not row[idx].strip():
                         continue
                     try:
                         mm, dd, yy = row[0].strip().split("/")
+                        if len(yy) == 2:  # 2010-2019 아카이브는 연도 2자리
+                            yy = f"20{yy}"
+                        if int(yy) != year:
+                            continue
                         key = f"{yy}-{int(mm):02d}"
-                        if key not in monthly:
-                            monthly[key] = (f"{yy}-{int(mm):02d}-01", float(row[idx]))
+                        day = int(dd)
+                        if key not in monthly or day > monthly[key][2]:  # 각 월의 마지막 영업일 값
+                            monthly[key] = (f"{yy}-{int(mm):02d}-01", float(row[idx]), day)
+                        found = True
                     except Exception:
                         continue
-                break
+                if found:
+                    last_err = None
+                    break
             except Exception as e:
-                if attempt == 0:
-                    time.sleep(1.0)
-                else:
-                    print(f"  [skip] Treasury {year} -> {e}")
-    return [{"date": d, "value": v} for d, v in (monthly[k] for k in sorted(monthly))]
+                last_err = e
+        if last_err is not None:
+            print(f"  [skip] Treasury {year} -> {last_err}")
+    return [{"date": m[0], "value": m[1]} for m in (monthly[k] for k in sorted(monthly))]
 
 
 def fetch_bls_series(series_map, start_year=2017, end_year=2026):

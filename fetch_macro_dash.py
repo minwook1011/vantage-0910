@@ -172,22 +172,54 @@ TENORS = {"1 Mo": "1M", "3 Mo": "3M", "6 Mo": "6M", "1 Yr": "1Y", "2 Yr": "2Y", 
           "7 Yr": "7Y", "10 Yr": "10Y", "20 Yr": "20Y", "30 Yr": "30Y"}
 
 
+TREASURY_BASE = "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+
+
+def treasury_archive_name(yr):
+    """2026-12 재무부 사이트 개편 후 연도별/기간별 아카이브 CSV 이름(구 daily-treasury-rates.csv 경로는 404)."""
+    if yr >= 2024:
+        return f"par-yield-curve-rates-{yr}.csv"
+    if yr >= 2020:
+        return "par-yield-curve-rates-2020-2023.csv"
+    if yr >= 2010:
+        return "par-yield-curve-rates-2010-2019.csv"
+    if yr >= 2000:
+        return "par-yield-curve-rates-2000-2009.csv"
+    return "par-yield-curve-rates-1990-1999.csv"
+
+
 def fetch_treasury(years=10):
     rows = {}
+    archive_cache = {}
     for yr in range(TODAY.year - years + 1, TODAY.year + 1):
         url = ("https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/"
                f"{yr}/all?type=daily_treasury_yield_curve&field_tdr_date_value={yr}&page&_format=csv")
         try:
-            text = get(url).decode("utf-8", "ignore")
+            text = get(url, tries=1).decode("utf-8", "ignore")
         except Exception as e:
-            log(f"  [skip] treasury {yr}: {e}")
-            continue
-        for r in csv.DictReader(io.StringIO(text)):
+            name = treasury_archive_name(yr)
             try:
-                d = datetime.strptime(r["Date"], "%m/%d/%Y").strftime("%Y-%m-%d")
-            except (KeyError, ValueError):
+                if name not in archive_cache:
+                    archive_cache[name] = get(f"{TREASURY_BASE}/daily-treasury-rate-archives/{name}").decode("utf-8", "ignore")
+                text = archive_cache[name]
+            except Exception as e2:
+                log(f"  [skip] treasury {yr}: {e} / archive: {e2}")
                 continue
-            rows[d] = {TENORS[k]: float(v) for k, v in r.items() if k in TENORS and v not in ("", None)}
+        tenors_lc = {k.lower(): v for k, v in TENORS.items()}
+        for raw in csv.DictReader(io.StringIO(text)):
+            r = {(k or "").strip().lower(): v for k, v in raw.items()}  # 아카이브마다 머리글 대소문자가 다름
+            ds = (r.get("date") or "").strip()
+            dt = None
+            for fmt in ("%m/%d/%Y", "%m/%d/%y"):
+                try:
+                    dt = datetime.strptime(ds, fmt)
+                    break
+                except ValueError:
+                    continue
+            if dt is None or dt.year != yr:
+                continue
+            d = dt.strftime("%Y-%m-%d")
+            rows[d] = {tenors_lc[k]: float(v) for k, v in r.items() if k in tenors_lc and v not in ("", None)}
         time.sleep(0.4)
     dates = sorted(rows)
     return dates, rows
