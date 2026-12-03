@@ -63,8 +63,10 @@ def load_raw(p):
 def merge(old, new):
     by = {p[0]: p[1] for p in old or []}
     for p in new:
-        if p.get("value") is not None:
-            by[p["date"][:10]] = round(float(p["value"]), 4)
+        # 커넥터 응답이 {"date","value"} 또는 items_columns 순서의 [date, value] 쌍 — 둘 다 받는다
+        d, v = (p[0], p[1]) if isinstance(p, (list, tuple)) else (p.get("date"), p.get("value"))
+        if d and v is not None:
+            by[str(d)[:10]] = round(float(v), 4)
     return [[d, by[d]] for d in sorted(by)]
 
 
