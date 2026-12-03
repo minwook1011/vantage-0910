@@ -757,6 +757,7 @@
   "trk:amzn:ab47943ddaeb",
   "trk:amzn:b4bbc44cab36",
   "trk:amzn:bbaaad7e7083",
+  "trk:amzn:c2af57a1c655",
   "trk:amzn:d9727523023a",
   "trk:amzn:e0a5e8769f47",
   "trk:amzn:e12bd02ce29b",
@@ -835,6 +836,7 @@
   "trk:blog-pillion21:d7b2ece66888",
   "trk:blog-pillion21:f137e9cf6fc6",
   "trk:blog-ranto28:02a57e1d3b20",
+  "trk:blog-ranto28:0453e3318114",
   "trk:blog-ranto28:07d8ba5c9741",
   "trk:blog-ranto28:080e0c381328",
   "trk:blog-ranto28:08abd9056eb8",
@@ -891,6 +893,7 @@
   "trk:blog-ranto28:c3cde40df3d3",
   "trk:blog-ranto28:c4a8c67785dc",
   "trk:blog-ranto28:c6a22a73fdf9",
+  "trk:blog-ranto28:c6d36230ac31",
   "trk:blog-ranto28:c6f0ab0d76a6",
   "trk:blog-ranto28:c8ccb94e4a1b",
   "trk:blog-ranto28:ccaaba87f4fc",
@@ -1313,6 +1316,7 @@
   "trk:googl:255d2eb70000",
   "trk:googl:287d82e4cee5",
   "trk:googl:2f8a7afdb341",
+  "trk:googl:301ee7abbe0f",
   "trk:googl:38e312e8be5c",
   "trk:googl:3ec641c7809a",
   "trk:googl:433f0086cb3b",
@@ -1363,6 +1367,7 @@
   "trk:howard-marks:783c303fb6bc",
   "trk:jp-ldp-policy:17d86b40bb6c",
   "trk:jp-ldp-policy:5e42716fc8ac",
+  "trk:jp-ldp-policy:8316cda574be",
   "trk:jp-ldp-policy:928f5b14a5b1",
   "trk:jp-ldp-policy:bcfb68a7cbe4",
   "trk:jp-ldp-policy:c377219443a0",
@@ -1449,6 +1454,7 @@
   "trk:msft:f728a1519228",
   "trk:msft:fe68fd111cf1",
   "trk:msft:ffe78311896b",
+  "trk:nbis:0de431349b40",
   "trk:nbis:41874701b44e",
   "trk:nbis:72429f93efe2",
   "trk:nbis:b80e18503959",
@@ -1459,6 +1465,7 @@
   "trk:nvda:077e28222bb9",
   "trk:nvda:07e335172c47",
   "trk:nvda:09ceb6f822a6",
+  "trk:nvda:0a3f348656f1",
   "trk:nvda:0dd0ced0b032",
   "trk:nvda:0e9665e6feb9",
   "trk:nvda:176af04d0ff9",
@@ -1818,6 +1825,7 @@
   "trk:t-678e8450:880e1c57f561",
   "trk:t-678e8450:89d27cd3ea00",
   "trk:t-678e8450:8c1744b2e8b9",
+  "trk:t-678e8450:9153c6adca15",
   "trk:t-678e8450:93c91d6a1cff",
   "trk:t-678e8450:96cdee71182f",
   "trk:t-678e8450:9a3b5d8d8435",
@@ -2007,6 +2015,7 @@
   "trk:x-rihardjarc:71ba74b0ba0b",
   "trk:x-rihardjarc:74d00d8318a8",
   "trk:x-rihardjarc:820036a56f6e",
+  "trk:x-rihardjarc:837367dcd523",
   "trk:x-rihardjarc:996bdc07e046",
   "trk:x-rihardjarc:9ddd1f393fe4",
   "trk:x-rihardjarc:a051405e3639",
@@ -2384,6 +2393,7 @@
   "trk:yt-kyrxne0q:4fdaea80a66e",
   "trk:yt-kyrxne0q:560419f88e15",
   "trk:yt-kyrxne0q:67892a4c10ad",
+  "trk:yt-kyrxne0q:6c61c0d57819",
   "trk:yt-kyrxne0q:72bc2fda7324",
   "trk:yt-kyrxne0q:746d21f55c96",
   "trk:yt-kyrxne0q:76a8b7e27ad7",
@@ -2391,6 +2401,7 @@
   "trk:yt-kyrxne0q:9705d73b4031",
   "trk:yt-kyrxne0q:9e7d586d4d8e",
   "trk:yt-kyrxne0q:a2d0942990d5",
+  "trk:yt-kyrxne0q:a6a288177417",
   "trk:yt-kyrxne0q:bb6b5b0fa092",
   "trk:yt-kyrxne0q:bf899918defd",
   "trk:yt-kyrxne0q:c252050ee7ad",
@@ -2405,6 +2416,7 @@
   "trk:yt-wy-8burq:29f62a72bcd5",
   "trk:yt-wy-8burq:2cd6819447bb",
   "trk:yt-wy-8burq:4aba858c29dd",
+  "trk:yt-wy-8burq:521f37b1c6f3",
   "trk:yt-wy-8burq:69b92e80501e",
   "trk:yt-wy-8burq:6b85e4260b4c",
   "trk:yt-wy-8burq:726543ddfa3d",
@@ -2477,42 +2489,6 @@
   "weekly:2026-11-23"
  ],
  "msg": {
-  "trk:ax:854afe1958e7": [
-   1813
-  ],
-  "trk:t-0a23e71f:8ced1de6ed4f": [
-   1814
-  ],
-  "trk:open-ai:eeb81d625596": [
-   1815
-  ],
-  "trk:yt--jklonfa:c4959c909be1": [
-   1816
-  ],
-  "trk:yt--jklonfa:6eba1765542f": [
-   1817
-  ],
-  "trk:t-678e8450:31b26aff29a2": [
-   1818
-  ],
-  "trk:blog-travelingcompanion:f53ceee6c63c": [
-   1819
-  ],
-  "trk:yt--jklonfa:17bf340d11cb": [
-   1820
-  ],
-  "trk:yt--jklonfa:821959bb22e0": [
-   1821
-  ],
-  "trk:yt--jklonfa:095e342a1c7b": [
-   1822
-  ],
-  "trk:nvda:2b8c8ff16632": [
-   1823
-  ],
-  "trk:ax:a914cfc2ad44": [
-   1824
-  ],
   "trk:yt--jklonfa:8ed7522ca328": [
    1825
   ],
@@ -4065,6 +4041,42 @@
    788,
    789,
    790
+  ],
+  "trk:nbis:0de431349b40": [
+   2159
+  ],
+  "trk:amzn:c2af57a1c655": [
+   2160
+  ],
+  "trk:googl:301ee7abbe0f": [
+   2161
+  ],
+  "trk:blog-ranto28:0453e3318114": [
+   2162
+  ],
+  "trk:blog-ranto28:c6d36230ac31": [
+   2163
+  ],
+  "trk:yt-wy-8burq:521f37b1c6f3": [
+   2164
+  ],
+  "trk:yt-kyrxne0q:a6a288177417": [
+   2165
+  ],
+  "trk:yt-kyrxne0q:6c61c0d57819": [
+   2166
+  ],
+  "trk:nvda:0a3f348656f1": [
+   2167
+  ],
+  "trk:t-678e8450:9153c6adca15": [
+   2168
+  ],
+  "trk:x-rihardjarc:837367dcd523": [
+   2169
+  ],
+  "trk:jp-ldp-policy:8316cda574be": [
+   2170
   ]
  },
  "topics": {},
