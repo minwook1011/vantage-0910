@@ -117,6 +117,7 @@
   "digest:2026-12-01:us",
   "digest:2026-12-02:asia",
   "digest:2026-12-02:us",
+  "digest:2026-12-03:asia",
   "digest:2026-12-03:us",
   "gpu:2026-10-06",
   "gpu:2026-10-07",
@@ -2469,9 +2470,6 @@
   "weekly:2026-11-23"
  ],
  "msg": {
-  "pod:2026-11-11-sixsigma-V3kZf4KbRnE": [
-   1805
-  ],
   "pod:2026-11-11-dumbmoney-w_okya-nJoA": [
    1806
   ],
@@ -4054,6 +4052,10 @@
   ],
   "pod:2026-12-03-sixsigma-0NLusG-8LgI": [
    2153
+  ],
+  "digest:2026-12-03:asia": [
+   784,
+   785
   ]
  },
  "topics": {},
