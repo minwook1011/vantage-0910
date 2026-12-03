@@ -3,6 +3,22 @@
  "slug": "open-ai",
  "items": [
   {
+   "id": "93a7cd3ff0fe",
+   "kind": "news",
+   "headline": "오픈AI·스페이스X, '그록 빌드'(옛 커서)에 오픈AI 모델 계속 공급 합의 — 8월 공급 중단 방침 뒤집어",
+   "bullets": [
+    "오픈AI와 스페이스X가 12월 2일, 코딩 도구 '그록 빌드'(옛 커서) 개발자에게 오픈AI 모델을 제공하기로 합의했다(로이터).",
+    "오픈AI는 스페이스X가 8월 커서를 600억달러에 인수하자 공급을 끊겠다고 했었는데, 이를 되돌린 것이다.",
+    "그록 빌드 이용자는 '아스트라'·'솔 6.2' 등 GPT-6 계열 모델을 고를 수 있게 됐다. 계약 조건은 공개되지 않았다."
+   ],
+   "summary": "스페이스X는 11월 30일 커서를 기존 그록 빌드에 합쳐, 커서는 그록 빌드 데스크톱 앱이 되고 기존 터미널 도구는 보조 도구가 됐다. 통합하면서 앤트로픽·구글 모델과 직접 돌리는 모델 지원도 내세웠다.\n\n오픈AI는 이번 합의로 기업·개발자 접근을 넓히되, 모델과 그 출력물을 어떻게 쓰는지에 대한 기술적 보호 장치를 강화했다고 밝혔다. 오픈AI가 공급 중단을 예고했던 배경에는 머스크 측의 '증류'(경쟁사 모델 출력을 학습에 쓰는 것) 우려가 있었다.\n\n남은 쟁점은 요금이다. 10월 나온 스페이스X의 'X 구독'은 커서·그록·X 프리미엄을 묶으면서 그록 모델을 우대하고 경쟁사 모델은 따로 과금하는 구조여서, 오픈AI 모델이 실제로 얼마나 쓰일지는 가격 정책에 달려 있다.",
+   "title": "OpenAI, SpaceX reach deal to bring OpenAI models to Grok Build",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ2JNMHI1Z0dMaWxIY0xYXzQwdlpEWElGZGpRY3RMWnVMZU1HNGdxTFlsbFV0bWNVQVNFdTV3cmdwQVh0LTRhQ0dtaDJ1a1FhUGxzb09nUVhNWk9BTE1RVFlJLWZ1UmZkTGhEWDZHSEJqdlNVMWQ5VzZhazI5blpjcTJZZzVrU0pfREhPcXJwazRNTXJiN2U1eVpWOEJHTXNHb3A4MUszajFJdTJtREdXMXV3dXE?oc=5",
+   "published": "2026-12-03 09:04 KST",
+   "written": "2026-12-03 10:21 KST"
+  },
+  {
    "id": "4c603dbf689c",
    "kind": "news",
    "headline": "오픈AI, 인공지능 에이전트 스타트업 '카우보이 랩스' 인수 협상(디인포메이션 단독)",
@@ -1683,5 +1699,5 @@
    "written": "2026-10-10 14:48 KST"
   }
  ],
- "updated": "2026-12-03 08:13 KST"
+ "updated": "2026-12-03 10:21 KST"
 }
