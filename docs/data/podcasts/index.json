@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-04 07:58 KST",
+ "updated": "2026-12-04 09:59 KST",
  "episodes": [
+  {
+   "id": "2026-12-04-synopsis-dialogue-who-wins-in-ai-jensen-s-return-buffett",
+   "show": "synopsis",
+   "show_name": "The Synopsis",
+   "title": "Dialogue. Who Wins in AI, Jensen's Return & Buffett's Legacy",
+   "date": "2026-12-04",
+   "published": "2026-12-04 07:00 KST",
+   "link": "https://5f85ab06-2c89-4625-a5f9-f4b3a3300053.libsyn.com/dialogue-who-wins-in-ai-jensens-return-buffetts-legacy",
+   "audio": "https://traffic.libsyn.com/clean/secure/5f85ab06-2c89-4625-a5f9-f4b3a3300053/Dialogue._Buffett_Nvidia_Antrhopic_David_Orr_Takeaways.mp4?dest-id=4092573",
+   "duration": "58:34",
+   "desc": "In this episode of The Synopsis we talk about the passing of the greatest investor of all time, Warren Buffett. Then we comment on key takeaways from the David Orr interview and talk about the end state of AI with Anthropic. ~*~* ~*~ Drew Cohen Capital Learn more about advisory services offered through Davidson Kahn Capital Management here: https://www.drewcohencapital.com/ Speedwell Research For full access to Speedwell Research's in-depth reports and stock updates, become a member here: https://speedwellresearch.com/subscribe/ Fiscal.AI Free trial and *15% off* of a Fiscal.AI subscription th…",
+   "status": "new",
+   "found": "2026-12-04 08:02 KST",
+   "image": "http://assets.libsyn.com/show/481071?height=250&width=250&overlay=true",
+   "show_image": "https://static.libsyn.com/p/assets/5/2/d/7/52d76b8b82d0390516c3140a3186d450/The_Synopsis_Podcast_Logo-20260225-5hcpjhqhg8.png",
+   "title_ko": "대화편 — AI의 승자는 누구인가, Jensen의 귀환과 Buffett이 남긴 것",
+   "desc_ko": "The Synopsis의 진행자들이 Warren Buffett의 별세를 계기로 그가 남긴 투자 유산을 되짚는다. 이어 앞선 David Orr 인터뷰에서 얻은 핵심 교훈을 정리하고, Anthropic을 중심으로 AI 산업이 최종적으로 어떤 모습이 될지, 누가 승자가 될지를 이야기한다. Nvidia와 Jensen Huang에 대한 논의도 함께 다룬다."
+  },
   {
    "id": "2026-12-04-riskrev-michael-saylor-why-quantum-poses-no-credible-thr",
    "show": "riskrev",
@@ -49,14 +67,21 @@
    "audio": "https://traffic.megaphone.fm/CLS4793797903.mp3",
    "duration": "1:46:17",
    "desc": "My guest today is Michael Dell, the founder and CEO of Dell. Few people have successfully navigated as many technology cycles as Michael. His first product was an upgrade kit for IBM computers, which he built in his dorm room, and today Dell is a major force behind the AI buildout and a key partner to SpaceX. Dell is also turning that technology on itself. Michael warned his team that a faster, cheaper competitor was coming, so they set out to become that company first. They're reimagining every process with AI, in what he calls a race with no finish line. Software projects that once took 100 …",
-   "status": "new",
+   "status": "done",
    "found": "2026-12-04 06:12 KST",
    "image": "https://megaphone-images.spotifycdn.com/podcasts/41d5cf3e-eed5-11f1-987a-0b9344915f4e/image/68618914df581749da12c463d96b4f74.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "show_image": "https://megaphone-images.spotifycdn.com/podcasts/ef669774-cccd-11ed-889b-c36caad6646f/image/158efdddfb983d2678b3530d484e8aa2.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "title_ko": "Michael Dell — 스스로 순풍을 만들고, 기술 사이클마다 Dell을 다시 만든다 (503회)",
    "desc_ko": "Dell 창업자이자 CEO인 Michael Dell이 출연했다. 기숙사 방에서 IBM 컴퓨터 업그레이드 키트를 만들던 시절부터, AI 인프라 구축의 핵심 공급자이자 SpaceX의 파트너가 된 지금까지 여러 기술 사이클을 넘어온 과정을 이야기한다. 더 빠르고 싼 경쟁자가 올 것이라며 스스로 그 회사가 되겠다고 나선 Dell 내부의 AI 전환, 모든 업무 과정을 AI로 다시 설계하는 작업을 다룬다.",
    "transcript_fails": 1,
-   "transcript_error": "유튜브 영상 없음·오디오 받아쓰기 메모리 부족(2026-12-04 1회째)"
+   "transcript_error": "유튜브 영상 없음·오디오 받아쓰기 메모리 부족(2026-12-04 1회째)",
+   "summary": {
+    "title_ko": "Michael Dell — 스스로 순풍을 만들고, 기술 사이클마다 Dell을 다시 만든다 (503회)",
+    "headline": "월가가 겁먹은 지금도 수주잔고는 1,323억 달러 — 마이클 델은 기업 AI 도입이 오히려 '너무 느리다'고 본다",
+    "image": null,
+    "guest": "마이클 델(Michael Dell) — Dell Technologies 창업자·회장 겸 CEO",
+    "company": "Dell Technologies (NYSE: DELL) (AI 서버 · 데이터센터 인프라 · PC)"
+   }
   },
   {
    "id": "2026-12-03-mad-google-s-comeback-us-vs-china-what-happens-next",
@@ -69,14 +94,21 @@
    "audio": "https://anchor.fm/s/f2ee4948/podcast/play/130577017/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-3%2F438269452-44100-2-149f8bc862e4d8.mp3",
    "duration": "01:10:17",
    "desc": "Google is back with Gemini Neon, Anthropic is pacing the frontier, and Silicon Valley is debating an imminent AI singularity—yet Nathan Lambert argues we aren’t heading for a hard takeoff. In this episode of The MAD Podcast, Matt Turck sits down with Nathan Lambert—Co-founder and Executive Director of Trillium Labs, author of the Interconnects newsletter, and author of Reinforcement Learning from Human Feedback—to unpack what is actually happening inside frontier AI labs. They break down how research culture separates Anthropic, OpenAI, and Google DeepMind, why \"trust us, we're the good guys\" …",
-   "status": "new",
+   "status": "done",
    "found": "2026-12-03 21:54 KST",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/40657026/40657026-1768486187830-f8f544fbc7c46.jpg",
    "show_image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/40657026/40657026-1768486187830-f8f544fbc7c46.jpg",
    "title_ko": "Google의 반격, 미국과 중국, 그리고 AI의 다음 단계 | Nathan Lambert",
    "desc_ko": "Matt Turck이 Trillium Labs 공동창업자이자 뉴스레터 Interconnects 필자인 Nathan Lambert와 최전선 AI 연구소 안에서 벌어지는 일을 짚는다. Google이 새 Gemini 모델로 돌아오고 Anthropic이 선두를 지키는 가운데, 실리콘밸리에서 도는 '급격한 도약(특이점)' 논쟁에 그는 회의적이다. Anthropic·OpenAI·Google DeepMind의 연구 문화 차이, 오픈 모델을 둘러싼 미국과 중국의 경쟁, 앞으로의 AI 발전 속도를 이야기한다.",
    "transcript_fails": 1,
-   "transcript_error": "오디오 받아쓰기가 멈춤(2026-12-04 1회째)"
+   "transcript_error": "오디오 받아쓰기가 멈춤(2026-12-04 1회째)",
+   "summary": {
+    "title_ko": "Google의 반격, 미국과 중국, 그리고 AI의 다음 단계 | Nathan Lambert",
+    "headline": "Google은 조직을 고쳐 몇 달 만에 돌아왔고, 공개 모델은 GPU가 남아돌기 전까지 싸지지 않는다 — 램버트가 보는 AI 판도",
+    "image": "https://i.ytimg.com/vi/CZufeDYMVvA/hqdefault.jpg",
+    "guest": "네이선 램버트(Nathan Lambert) — 비영리 AI 연구소 Trillium Labs 상임이사, 뉴스레터 Interconnects 필자",
+    "company": "Trillium Labs (비상장 · 비영리) (AI 연구 · 공개 사후학습)"
+   }
   },
   {
    "id": "2026-12-03-understanding-vDVF4oOBQ4o",
@@ -195,8 +227,8 @@
    "lang": "ko",
    "title_ko": "에너지 시장의 반전, 내년엔 이게 더 귀해진다 (권효재 대표 / COR에너지인사이트)",
    "desc_ko": "언더스탠딩 12월 3일 라이브 방송이다. COR에너지인사이트 권효재 대표가 출연해 최근 에너지 시장의 흐름이 바뀌는 지점과 내년에 더 희소해질 에너지 자원을 짚는다. 원문 소개글에는 협찬사 안내만 있어 구체적 내용은 대본을 받은 뒤 정리한다.",
-   "transcript_fails": 1,
-   "transcript_error": "라이브 영상 자막 아직 없음(2026-12-03 1회째)"
+   "transcript_fails": 2,
+   "transcript_error": "라이브 영상 자막 아직 없음(2026-12-04 2회째)"
   },
   {
    "id": "2026-12-03-understanding-002uETAj9sY",
