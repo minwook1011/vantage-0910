@@ -454,6 +454,7 @@
   "nebius:2026-12-01",
   "nebius:2026-12-02",
   "nebius:2026-12-03",
+  "nebius:2026-12-04",
   "or:2026-10-06",
   "or:2026-10-07",
   "or:2026-10-08",
@@ -703,6 +704,8 @@
   "pod:2026-12-02-sixsigma-uQ5EKghsDwE",
   "pod:2026-12-02-understanding-xCr0vNYvfp4",
   "pod:2026-12-02-understanding-y6aQM4ouvHQ",
+  "pod:2026-12-03-ilb-michael-dell-making-your-own-tailwinds-and-reinv",
+  "pod:2026-12-03-mad-google-s-comeback-us-vs-china-what-happens-next",
   "pod:2026-12-03-nopriors-why-agi-misses-the-real-manufacturing-problem-wi",
   "pod:2026-12-03-oddlots-ezra-klein-on-bottlenecks-and-the-ai-boom",
   "pod:2026-12-03-ontape-luke-gromen-it-s-a-knife-fight-in-a-phone-booth",
@@ -830,6 +833,7 @@
   "trk:blog-egzion:bd950faa1160",
   "trk:blog-egzion:c655645f1442",
   "trk:blog-egzion:d2fb145cffff",
+  "trk:blog-egzion:ebc8d90fc801",
   "trk:blog-egzion:ecfaad854cad",
   "trk:blog-pillion21:7c05d4b9b9f9",
   "trk:blog-pillion21:7f48eba5bd5c",
@@ -1369,6 +1373,7 @@
   "trk:howard-marks:783c303fb6bc",
   "trk:jp-ldp-policy:17d86b40bb6c",
   "trk:jp-ldp-policy:5e42716fc8ac",
+  "trk:jp-ldp-policy:6f698cfc5388",
   "trk:jp-ldp-policy:8316cda574be",
   "trk:jp-ldp-policy:928f5b14a5b1",
   "trk:jp-ldp-policy:bcfb68a7cbe4",
@@ -1490,6 +1495,7 @@
   "trk:nvda:4313d0fb7780",
   "trk:nvda:4523c59ca9b9",
   "trk:nvda:4dda0bba522d",
+  "trk:nvda:4fe5801d9869",
   "trk:nvda:5056c798478b",
   "trk:nvda:5061d7fd7be6",
   "trk:nvda:528f67e065b6",
@@ -1536,6 +1542,7 @@
   "trk:nvda:aa19da81fc59",
   "trk:nvda:aca50a466dfb",
   "trk:nvda:b1b672acc8bb",
+  "trk:nvda:b23cc0a8713e",
   "trk:nvda:b627da8fa8c9",
   "trk:nvda:b9aafe599c33",
   "trk:nvda:be99c1764ac2",
@@ -1832,6 +1839,7 @@
   "trk:t-678e8450:96cdee71182f",
   "trk:t-678e8450:9a3b5d8d8435",
   "trk:t-678e8450:9db66e50501e",
+  "trk:t-678e8450:9e355d5e783d",
   "trk:t-678e8450:a319ea2c7df1",
   "trk:t-678e8450:a3a29fd261a2",
   "trk:t-678e8450:a477e7691b3a",
@@ -1991,6 +1999,7 @@
   "trk:t-dbe684bf:5345a3302da6",
   "trk:t-dbe684bf:5953cda2c5f9",
   "trk:t-dbe684bf:63a173bf189c",
+  "trk:t-dbe684bf:859a29e26497",
   "trk:t-dbe684bf:c1be5e05fc6e",
   "trk:t-dbe684bf:df6d60e68cea",
   "trk:t-dbe684bf:e5cbac0a0716",
@@ -2480,6 +2489,7 @@
   "usdkrw:2026-12-01",
   "usdkrw:2026-12-02",
   "usdkrw:2026-12-03",
+  "usdkrw:2026-12-04",
   "weekly:2026-09-28",
   "weekly:2026-10-05",
   "weekly:2026-10-12",
@@ -2491,37 +2501,6 @@
   "weekly:2026-11-23"
  ],
  "msg": {
-  "trk:t-678e8450:798a990a6cce": [
-   1827
-  ],
-  "trk:t-678e8450:fcd755fd0212": [
-   1828
-  ],
-  "pod:2026-11-11-sixsigma-M0YWF1PnOWU": [
-   1829
-  ],
-  "trk:open-ai:a497a903670d": [
-   1830
-  ],
-  "trk:t-759fd052:fe0fa17f5736": [
-   1831
-  ],
-  "trk:nvda:6045c5d4e5a1": [
-   1832
-  ],
-  "gpu:2026-11-10": [
-   543
-  ],
-  "trk:t-678e8450:93c91d6a1cff": [
-   1833
-  ],
-  "trk:t-0a23e71f:927a3d1bf685": [
-   1834
-  ],
-  "digest:2026-11-11:asia": [
-   544,
-   545
-  ],
   "trk:t-759fd052:129cd297c248": [
    1835
   ],
@@ -4081,8 +4060,38 @@
    792,
    793,
    794
+  ],
+  "nebius:2026-12-04": [
+   795
+  ],
+  "pod:2026-12-03-ilb-michael-dell-making-your-own-tailwinds-and-reinv": [
+   2171
+  ],
+  "pod:2026-12-03-mad-google-s-comeback-us-vs-china-what-happens-next": [
+   2172
+  ],
+  "usdkrw:2026-12-04": [
+   796
+  ],
+  "trk:blog-egzion:ebc8d90fc801": [
+   2173
+  ],
+  "trk:nvda:4fe5801d9869": [
+   2174
+  ],
+  "trk:nvda:b23cc0a8713e": [
+   2175
+  ],
+  "trk:t-dbe684bf:859a29e26497": [
+   2176
+  ],
+  "trk:t-678e8450:9e355d5e783d": [
+   2177
+  ],
+  "trk:jp-ldp-policy:6f698cfc5388": [
+   2178
   ]
  },
  "topics": {},
- "topic_fail_at": 1796338772.633825
+ "topic_fail_at": 1796346632.572781
 }
