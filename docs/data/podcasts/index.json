@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 09:59 KST",
+ "updated": "2026-12-04 10:09 KST",
  "episodes": [
   {
    "id": "2026-12-04-synopsis-dialogue-who-wins-in-ai-jensen-s-return-buffett",
@@ -77,10 +77,10 @@
    "transcript_error": "유튜브 영상 없음·오디오 받아쓰기 메모리 부족(2026-12-04 1회째)",
    "summary": {
     "title_ko": "Michael Dell — 스스로 순풍을 만들고, 기술 사이클마다 Dell을 다시 만든다 (503회)",
-    "headline": "월가가 겁먹은 지금도 수주잔고는 1,323억 달러 — 마이클 델은 기업 AI 도입이 오히려 '너무 느리다'고 본다",
+    "headline": "Michael Dell: 기업 AI 확산은 놀랄 만큼 느리다 — 막는 건 기술이 아니라 사람과 리더십",
     "image": null,
-    "guest": "마이클 델(Michael Dell) — Dell Technologies 창업자·회장 겸 CEO",
-    "company": "Dell Technologies (NYSE: DELL) (AI 서버 · 데이터센터 인프라 · PC)"
+    "guest": "마이클 델(Michael Dell) — Dell Technologies 창업자 · 회장 겸 CEO",
+    "company": "Dell Technologies (NYSE: DELL) (AI 서버 · 스토리지 · PC)"
    }
   },
   {
@@ -104,10 +104,10 @@
    "transcript_error": "오디오 받아쓰기가 멈춤(2026-12-04 1회째)",
    "summary": {
     "title_ko": "Google의 반격, 미국과 중국, 그리고 AI의 다음 단계 | Nathan Lambert",
-    "headline": "Google은 조직을 고쳐 몇 달 만에 돌아왔고, 공개 모델은 GPU가 남아돌기 전까지 싸지지 않는다 — 램버트가 보는 AI 판도",
-    "image": "https://i.ytimg.com/vi/CZufeDYMVvA/hqdefault.jpg",
-    "guest": "네이선 램버트(Nathan Lambert) — 비영리 AI 연구소 Trillium Labs 상임이사, 뉴스레터 Interconnects 필자",
-    "company": "Trillium Labs (비상장 · 비영리) (AI 연구 · 공개 사후학습)"
+    "headline": "Lambert: 모델 만들기는 마법이 아니라 조직의 문제 — Google이 돌아왔고, 소프트웨어만의 특이점은 오지 않는다",
+    "image": null,
+    "guest": "네이선 램버트(Nathan Lambert) — 비영리 AI 연구소 Trillium Labs 공동 창업자 · 뉴스레터 Interconnects 필자",
+    "company": "AI 연구소 경쟁 · 오픈 웨이트 모델 · 미·중 반도체 규제 (AI 모델 · 오픈소스 · 반도체 수출 규제)"
    }
   },
   {
@@ -220,15 +220,16 @@
    "audio": null,
    "duration": "",
    "desc": "제작 지원 (주) 고래사 / 듀오 주식회사 / 어슈런스(주) / 한화자산운용(주) / 한국언론진흥재단 ▶ https://www.musinsa.com/curator/shop/GyVEuRcF *본 링크는 무신사 큐레이터 활동의 일환으로 링크를 통해 구매가 발생할 경우 일정 수수료를 제공 받습니다",
-   "status": "new",
+   "status": "skip",
    "found": "2026-12-03 20:21 KST",
    "image": "https://i2.ytimg.com/vi/-pDtJp5Sgno/hqdefault.jpg",
    "show_image": null,
    "lang": "ko",
    "title_ko": "에너지 시장의 반전, 내년엔 이게 더 귀해진다 (권효재 대표 / COR에너지인사이트)",
    "desc_ko": "언더스탠딩 12월 3일 라이브 방송이다. COR에너지인사이트 권효재 대표가 출연해 최근 에너지 시장의 흐름이 바뀌는 지점과 내년에 더 희소해질 에너지 자원을 짚는다. 원문 소개글에는 협찬사 안내만 있어 구체적 내용은 대본을 받은 뒤 정리한다.",
-   "transcript_fails": 2,
-   "transcript_error": "라이브 영상 자막 아직 없음(2026-12-04 2회째)"
+   "transcript_fails": 3,
+   "transcript_error": "회원 전용 영상으로 전환(2026-12-04 3회째)",
+   "reason": "대본 없음 — 회원 전용 영상으로 바뀌어 자막을 받을 수 없고, 소개글에도 내용이 없어 요약하지 않음"
   },
   {
    "id": "2026-12-03-understanding-002uETAj9sY",
