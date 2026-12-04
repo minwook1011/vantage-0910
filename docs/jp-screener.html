@@ -12,7 +12,6 @@
 <link rel="stylesheet" href="theme.css?v=20261004B">
 <link rel="stylesheet" href="jp-screener.css?v=20261022A">
 <link rel="stylesheet" href="jp-report.css?v=20261023A">
-<link rel="stylesheet" href="theme-scan.css?v=20261204A">
 </head>
 <body>
 <header id="topnav"></header>
@@ -25,7 +24,6 @@
       <div class="useg" id="useg" role="group" aria-label="종목 유니버스">
         <button data-u="con" aria-pressed="true"><b>소비재</b><span>389 · 카테고리별</span></button>
         <button data-u="maj" aria-pressed="false"><b>주요 기업</b><span>시총 상위 200 + 닛케이225</span></button>
-        <button data-view="scan" aria-pressed="false"><b>테마 스캔</b><span>미·한·일 · 평일 09:40</span></button>
       </div>
     </div>
     <div class="addreq" id="addreq">
@@ -136,17 +134,6 @@
   </div>
 </div>
 
-<section id="themescan" hidden aria-label="테마 스캔">
-  <div class="ts-bar">
-    <h2>오늘의 테마 스캔</h2>
-    <p>거래대금 상위 200 · +5% 이상 → 산업 테마로 묶음 · 미국 전 거래일 / 한국·일본 장중 09:40</p>
-    <select id="ts-date" aria-label="날짜"></select>
-    <span id="ts-info">불러오는 중…</span>
-    <a id="ts-open" href="#" target="_blank" rel="noopener">새 창으로 보기 ↗</a>
-  </div>
-  <iframe id="ts-frame" title="테마 스캔" loading="lazy"></iframe>
-</section>
-
 <div class="scrim" id="scrim"></div>
 <aside class="panel" id="panel" role="dialog" aria-modal="true" tabindex="-1"><div class="pin" id="pin"></div></aside>
 <script src="data/jp/screener-data.js?v=20261007C"></script>
@@ -155,6 +142,5 @@
 <script src="jp-report.js?v=20261023A"></script>
 <script src="jp-screener.js?v=20261030A"></script>
 <script src="theme.js?v=20261104R"></script>
-<script src="theme-scan.js?v=20261204A"></script>
 </body>
 </html>
