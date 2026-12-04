@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<style>
+/* 테마 스캔: 회색 바탕·검정 띠·진한 노랑 강조(시황 타임라인과 같은 팔레트) */
+:root{color-scheme:light dark;
+--bg:light-dark(#e9e9e6,#121212);--panel:light-dark(#f6f6f4,#1b1b1b);--ink:light-dark(#111111,#ececec);
+--ink2:light-dark(#3a3a3a,#c9c9c9);--mute:light-dark(#6b6b6b,#9a9a9a);--line:light-dark(#cfcfcb,#333333);
+--head:light-dark(#111111,#000000);--headink:#f2f2f2;--yel:light-dark(#d99a00,#f2c200);--yelsoft:light-dark(#ffe58a,#3a3000);
+--yelink:light-dark(#111111,#ffe58a);--rule:light-dark(#111111,#e6e6e6);--up:light-dark(#c62828,#ff6b6b);
+--f-body:"Noto Sans KR",system-ui,-apple-system,"Malgun Gothic",sans-serif;--f-num:"IBM Plex Mono",ui-monospace,Consolas,monospace}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--f-body);overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1020px;margin:0 auto}
+.top{background:var(--head);color:var(--headink);padding:26px max(5vw,16px) 0}
+.top h1{margin:0;font-size:clamp(28px,4.2vw,40px);line-height:1.1;letter-spacing:-.02em;font-weight:900}
+.top h1 b{color:var(--yel)}
+.meta{margin:8px 0 0;color:#bdbdbd;font-size:14px}
+.tabs{display:flex;gap:4px;margin-top:18px;overflow-x:auto;scrollbar-width:none}
+.tabs button{flex:none;font:700 15px var(--f-body);min-height:46px;padding:0 20px;border:0;border-radius:8px 8px 0 0;background:#2a2a2a;color:#cfcfcf;cursor:pointer;display:flex;gap:8px;align-items:center}
+.tabs button small{font:600 12px var(--f-num);color:#9a9a9a}
+.tabs button[aria-selected=true]{background:var(--bg);color:var(--ink)}
+.tabs button[aria-selected=true] small{color:var(--mute)}
+.tabs button:focus-visible,.th a:focus-visible,summary:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+main{padding:18px max(5vw,16px) 40px}
+.cond{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:14px;color:var(--ink2)}
+.cond b{font-family:var(--f-num);font-weight:600;color:var(--ink)}
+.legend{display:flex;flex-wrap:wrap;gap:6px;margin-left:auto}
+.bd{display:inline-block;font:600 12px var(--f-num);padding:1px 7px;border-radius:4px;white-space:nowrap;border:1.5px solid transparent;line-height:1.6}
+.bd.p20{background:var(--yel);color:#111;border-color:var(--yel)}
+.bd.p10{border-color:var(--yel);color:var(--ink)}
+.bd.jmp{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.bd.new{border:1.5px dashed var(--ink2);color:var(--ink2)}
+.sum{margin:14px 0 0;background:var(--yelsoft);color:var(--yelink);padding:14px 16px;border-radius:8px}
+.sum h2{margin:0 0 6px;font-size:14px;font-weight:900;letter-spacing:.02em}
+.sum ul{margin:0;padding-left:18px}
+.sum li{font-weight:600;font-size:15.5px;margin:3px 0}
+.th{display:flex;gap:6px;flex-wrap:wrap;margin:16px 0 4px}
+.th a{text-decoration:none;font-size:13.5px;padding:5px 11px;border:1px solid var(--line);border-radius:999px;background:var(--panel)}
+.th a span{font-family:var(--f-num);color:var(--mute);margin-left:5px;font-size:12px}
+section.theme{padding:24px 0 26px}
+.par{font-size:13px;color:var(--mute);font-weight:500}
+.theme h3{margin:3px 0 0;font-size:clamp(21px,3vw,27px);line-height:1.2;letter-spacing:-.02em;font-weight:900}
+.theme h3 .cnt{font:600 13px var(--f-num);color:var(--mute);margin-left:8px;letter-spacing:0;vertical-align:middle}
+.hl{margin:8px 0 0;font-weight:700;font-size:16.5px}
+.hl span{background:linear-gradient(transparent 58%,var(--yelsoft) 58%);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.why{margin:8px 0 0;color:var(--ink2);font-size:15.5px;max-width:68ch}
+.lk{margin-top:6px;font-size:13px;color:var(--mute);display:flex;flex-wrap:wrap;gap:4px 12px}
+.lk a{text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.lk a:hover{text-decoration-color:var(--yel)}
+.uv{font:600 11.5px var(--f-body);padding:1px 7px;border-radius:4px;border:1px dashed var(--mute);color:var(--mute);margin-left:6px;vertical-align:2px}
+.tbl{margin-top:12px;overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:8px}
+table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:560px}
+th{font:600 12px var(--f-body);color:var(--mute);text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:9px 12px;border-bottom:1px dashed var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+td.n{font-family:var(--f-num);text-align:right;white-space:nowrap}
+th.n{text-align:right}
+td.pct{color:var(--up);font-weight:600}
+.nm b{font-weight:700}
+.nm code{font:500 12px var(--f-num);color:var(--mute);margin-left:6px}
+.nm .bds{display:inline-flex;gap:4px;margin-left:6px;vertical-align:1px;flex-wrap:wrap}
+.note{display:block;color:var(--ink2);font-size:13.5px;margin-top:2px}
+hr.cut{border:0;height:6px;background:var(--rule);margin:0;position:relative}
+hr.cut::after{content:"";position:absolute;left:0;top:0;width:64px;height:6px;background:var(--yel)}
+.singles h3{font-size:22px}
+.sg{margin:12px 0 0;display:grid;gap:10px}
+.sg>div{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 14px}
+.sg .t{font-weight:700}
+.sg .t .pct{font-family:var(--f-num);color:var(--up);margin-left:8px}
+.sg p{margin:4px 0 0;color:var(--ink2);font-size:15px}
+.empty{color:var(--mute);padding:20px 0}
+footer{padding:20px max(5vw,16px) 36px;color:var(--mute);font-size:13px;border-top:1px solid var(--line)}
+footer p{margin:4px 0}
+.voices{margin-top:10px;border-left:3px solid var(--yel);padding:2px 0 2px 12px}
+.voices h4{margin:0 0 4px;font-size:12.5px;color:var(--mute);font-weight:700}
+.voices ul{list-style:none;margin:0;padding:0;display:grid;gap:5px}
+.voices li{font-size:14.5px;color:var(--ink2);line-height:1.55}
+.voices li b{color:var(--ink);font-weight:700;margin-right:4px}
+.voices li a{text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.vs{display:inline-block;font:600 11px var(--f-body);padding:0 6px;border-radius:4px;background:var(--ink);color:var(--bg);margin-right:6px;vertical-align:1px}
+/* 사이트 안에 넣을 때(?embed=1): 머리 띠 축소, 사이트 다크 톤 */
+html.embed .top{padding-top:14px}
+html.embed .top h1{font-size:22px}
+[hidden]{display:none!important}
+@media(max-width:600px){.legend{margin-left:0}.top{padding-top:20px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<h1>{{H1}}</h1>
+<p class="meta">{{META}}</p>
+<div class="tabs" role="tablist">{{TABS}}</div>
+</div></header>
+<main><div class="wrap">
+{{PANELS}}
+</div></main>
+<footer><div class="wrap">
+{{FOOT}}
+</div></footer>
+<script>
+{
+const q=new URLSearchParams(location.search);
+if(q.get('theme')) document.documentElement.dataset.theme=q.get('theme');
+if(q.get('embed')) document.documentElement.classList.add('embed');
+const tabs=[...document.querySelectorAll('.tabs button')];
+function show(id,push){tabs.forEach(b=>{const on=b.dataset.t===id;b.setAttribute('aria-selected',on);document.getElementById('p-'+b.dataset.t).hidden=!on;});if(push)history.replaceState(null,'','#'+id);}
+tabs.forEach(b=>b.addEventListener('click',()=>show(b.dataset.t,true)));
+const h=location.hash.slice(1);show(tabs.some(b=>b.dataset.t===h)?h:tabs[0].dataset.t,false);
+document.querySelectorAll('.th a').forEach(a=>a.addEventListener('click',e=>{const s=document.getElementById(a.getAttribute('href').slice(1));if(!s)return;e.preventDefault();s.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});}));
+}
+</script>
+</body>
+</html>
