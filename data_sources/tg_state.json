@@ -180,6 +180,7 @@
   "gpu:2026-11-30",
   "gpu:2026-12-01",
   "gpu:2026-12-02",
+  "gpu:2026-12-03",
   "hc:6532:2026-10-02",
   "hc:6532:2026-11-04",
   "hc:6532:2026-12-02",
@@ -924,6 +925,7 @@
   "trk:blog-ranto28:fe500feb8f2a",
   "trk:blog-semianalysis:0fcfcbc692f8",
   "trk:blog-semianalysis:3fd25aa5f7e6",
+  "trk:blog-semianalysis:565589e14993",
   "trk:blog-semianalysis:721a7766d834",
   "trk:blog-semianalysis:8db88878295e",
   "trk:blog-semianalysis:bb237709ef90",
@@ -1389,7 +1391,9 @@
   "trk:jp-ldp-policy:c72338d4f6c0",
   "trk:jp-ldp-policy:fc389703ed56",
   "trk:jp-reduced-tax:5d17d4c3b684",
+  "trk:jp-reduced-tax:8d9109050760",
   "trk:jp-reduced-tax:b462496ab501",
+  "trk:jp-reduced-tax:e63eaa931a2e",
   "trk:meta:00c18b7ec6a6",
   "trk:meta:0231f8cdde23",
   "trk:meta:06b5b0b5a7a1",
@@ -2515,18 +2519,6 @@
   "weekly:2026-11-23"
  ],
  "msg": {
-  "pod:2026-11-11-ilb-zach-reitano-building-ro-and-why-healthcare-shou": [
-   1849
-  ],
-  "trk:ymtc:5956ec8a1e82": [
-   1850
-  ],
-  "trk:t-678e8450:eb0dd4d699b7": [
-   1851
-  ],
-  "jpm:2026-11-11 19:56 KST": [
-   546
-  ],
   "pod:2026-11-11-sixsigma--tHD38Yh7ko": [
    1852
   ],
@@ -4105,6 +4097,18 @@
   "bond:2026-12-02": [
    798,
    799
+  ],
+  "gpu:2026-12-03": [
+   800
+  ],
+  "trk:blog-semianalysis:565589e14993": [
+   2191
+  ],
+  "trk:jp-reduced-tax:e63eaa931a2e": [
+   2192
+  ],
+  "trk:jp-reduced-tax:8d9109050760": [
+   2193
   ]
  },
  "topics": {},
