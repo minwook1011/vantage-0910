@@ -1,0 +1,236 @@
+{
+ "id": "2026-12-04-riskrev-michael-saylor-why-quantum-poses-no-credible-thr",
+ "title_ko": "Michael Saylor — 양자컴퓨터는 Bitcoin에 '실질적 위협이 아니다'",
+ "guest": {
+  "name": "마이클 세일러(Michael Saylor)",
+  "role": "Strategy(옛 MicroStrategy) 이사회 의장 — 세계 최대 Bitcoin 보유 상장사"
+ },
+ "guest_profile": [
+  {
+   "name": "마이클 세일러(Michael Saylor)",
+   "title": "Strategy 이사회 의장(Executive Chairman)",
+   "what": "Bitcoin을 재무 자산으로 쌓는 상장사 Strategy(MSTR)를 이끈다. 보통주·전환사채·우선주를 발행해 Bitcoin을 사고, 최근에는 Bitcoin을 담보로 고정 배당을 주는 '디지털 신용' 상품 STRC를 키우고 있다. 회사 8-K 기준 2026년 7월 말 보유량은 843,775개다.",
+   "career": "MIT를 졸업하고 1989년 기업용 분석 소프트웨어 회사 MicroStrategy를 공동 창업했다. 2000년 닷컴 붕괴 때 회계 정정으로 SEC와 합의하는 등 큰 부침을 겪었다. 2020년 회사 현금으로 Bitcoin을 사기 시작해 소프트웨어 회사를 Bitcoin 보유 회사로 바꿨고, 2022년 CEO에서 물러나 의장을 맡았다. 회사 이름은 2025년 Strategy로 바뀌었다.",
+   "track": "회사는 Bitcoin 순매수로 주당 Bitcoin 보유량을 늘리는 것을 목표로 삼는다. 이번 방송 시점 Bitcoin 가격은 STRC 출시 무렵(약 11만 5천 달러, 진행자 언급)의 절반 수준이다. 공개된 개인 투자 수익률은 확인 못 함.",
+   "why": "양자·AI 암호 해독 공포로 Bitcoin이 2년 만의 최저가로 떨어진 바로 그날, 가장 많은 Bitcoin을 가진 회사의 수장이 직접 대응 논리와 신용 상품 운용 원칙을 설명했다."
+  },
+  {
+   "name": "가이 아다미(Guy Adami)",
+   "title": "RiskReversal Media 진행자 · CNBC Fast Money 패널(전)",
+   "what": "RiskReversal Media에서 시장 인터뷰 방송을 진행한다. 이번 편의 진행자다.",
+   "career": "월가 트레이더 출신으로 CNBC 'Fast Money'의 원년 패널로 오래 출연했다. 방송 말미에 Saylor와 친구 사이라고 밝혔다.",
+   "track": "공개된 운용 수익률은 확인 못 함.",
+   "why": "시장 참여자 시각에서 STRC 성과와 Bitcoin 하락의 모순을 직접 묻는다."
+  }
+ ],
+ "company": {
+  "name": "Strategy(MSTR) · Bitcoin",
+  "sector": "디지털 자산 · 사이버보안 · 신용",
+  "what": "Bitcoin 재무 전략 회사와 Bitcoin 담보 우선주(STRC)"
+ },
+ "topic": "NSA 암호 경고로 인한 Bitcoin 급락, 양자 위협에 대한 Saylor의 반론, 약세장에서 다듬은 STRC 운용 원칙",
+ "headline": "Saylor: 깨진 암호는 없다 — 시장은 공포에 '크립토'를 팔고 AI·보안을 샀을 뿐, STRC는 약세장의 시험을 통과 중",
+ "tldr": [
+  "Saylor: 실재하는 양자컴퓨터도, 알려진 암호 해독도 없다 — 이번 급락은 공포가 퍼져 '크립토'를 팔고 AI·보안주를 산 거래",
+  "진짜 위협은 암호가 아니라 피싱·사회공학과 기존 소프트웨어 허점 — 서둘러 업그레이드하면 오히려 새 보안 구멍이 생긴다",
+  "STRC 1년 총수익 14.4%(Saylor 주장) — 약세장에서 일배당·달러 준비금·100달러 아래 매입으로 변동성을 줄였다",
+  "Strategy는 달러 준비금으로 약 3.5년치 배당을 확보했고, STRC 잔액은 105억 → 72억 달러로 줄였다",
+  "남은 채굴량 약 88만 개 vs Strategy 보유 약 85만 개 — 채굴사가 AI로 옮겨 가며 판 물량이 끝나면 공급 충격이 온다는 주장",
+  "역풍: 금리 하락 기대 무산, 규제 법안 정체, SpaceX·Anthropic 등 초대형 IPO의 자금 흡수"
+ ],
+ "summary_md": "### 1. 오늘 무슨 일이 있었나 — Saylor의 진단\n- 진행자 Guy Adami는 NSA가 암호 체계가 깨질 수 있다는 경고를 낸 직후 Bitcoin이 급락한 날 녹화했다고 밝혔다. Saylor가 X에 올린 글(Bitcoin은 암호를 업그레이드할 수 있고, 실제 공격은 공개된 적 없다)로 대화를 시작했다.\n- Saylor의 설명은 이렇다. 1년쯤 양자컴퓨터 마케팅이 이어지다 잦아들었고, 이어 Anthropic의 조 단위 상장이 'AI가 정말 강하다'는 인식을 굳혔다. 이후 FAA 시스템 장애, FBI·재무부·은행·Binance 해킹 등 굵직한 사고가 잇따랐다. 그는 이 사고들이 모두 **기존 소프트웨어의 허점**을 AI로 찾아낸 것이지 암호를 깬 사례는 아니라고 강조했다.\n- 여기에 AI의 수학 성과(Navier-Stokes 관련, Anthropic의 소수 관련 성과)가 겹쳤다. NSA가 '양자내성암호로 전환을 서두르라'고 하자 빅테크가 지지 성명을 내고, X의 관심 끌기 계정과 Cloudflare CEO가 불을 키웠다는 것이다.\n- 결론: 사람들은 무엇을 팔지 고민하다 이름에 **'크립토'가 붙은 자산**을 팔고, AI와 사이버보안 종목을 샀다. 보안이 더 약한 지역 은행은 유동성이 없어 팔지 않았다는 게 그의 지적이다. 그는 이번 흐름을 Anthropic과 Cloudflare에 유리한 **공포 마케팅**에 가깝다고 봤다.\n\n### 2. Bitcoin은 오히려 더 안전하다\n- Saylor는 크립토 업계가 하드웨어 보안키 같은 다중 인증을 일상적으로 쓰는 반면, 전통 은행은 아직 전화로 생년월일을 물어 송금을 확인한다고 꼬집었다.\n- 진짜 위협은 암호 해독이 아니라 **피싱과 사회공학**이라고 했다. '양자컴퓨터가 당신 키를 깬다, 이 링크로 업데이트하라'는 식이다. 화재경보를 울려 사람들이 빠져나가게 한 뒤 은행을 터는 강도에 비유했다.\n- 예전 ESG 시절 'Bitcoin이 에너지를 너무 쓴다'는 논란이 정치권 관심과 함께 커졌다가 사라졌듯, 이번 공포도 지나갈 것으로 봤다. 다만 공포에 질린 군중을 정면으로 막아설 수는 없으니 짓밟히지 않게 피하는 게 먼저라고 했다.\n\n### 3. Bitcoin Security Consortium — 서두르지 않는 업그레이드\n- Strategy는 양자 이후 시대를 준비하는 독립 개발자·연구자를 돕는 **Bitcoin Security Consortium** 설립에 참여했다. BlackRock·Coinbase·Fidelity·Galaxy·Blockstream 등 업계 주요 참여자가 함께한다고 했다.\n- 그는 장기적으로 하드웨어·소프트웨어·암호 라이브러리가 좋아지는 건 당연하다고 했다. 그러나 공포에 떠밀려 서둘러 바꾸면 더 약한 라이브러리를 들이거나 새 허점을 만들 수 있다며, 이를 **의원성 개입**(치료가 병을 만드는 것)에 빗댔다. 위협을 확인한 뒤 공학적으로 대응하자는 입장이다.\n\n### 4. 시간 지평 — 주식은 7년, 신용은 3개월\n- 원칙은 단순하다고 했다. MSTR 주식은 7년에 걸쳐 **주당 Bitcoin을 두 배로** 늘리는 것이 목표이고, 투자 기간이 4년보다 짧다면 주식을 갖지 말라고 했다.\n- 신용 상품 STRC의 목표 기간은 3개월이다. 3개월 미 국채 금리(약 4.1~4.2%)처럼 크립토 경제의 3개월 기준 금리가 되는 것이 목표라고 했다. 은퇴자가 100달러에 사서 12주 안에 100달러에 나올 수 있도록 회사 대차대조표 전체로 지키겠다는 약속이다. 10만 달러를 넣으면 연 1만 2천 달러를 받는 **세금 이연 배당**이라고 설명했다.\n\n### 5. STRC는 약세장에서 어떻게 버텼나\n- Saylor는 최근 1년 STRC 총수익이 14.4%라고 했다. S&P500·나스닥·금·Bitcoin·채권·부동산을 모두 앞섰고, 매그니피센트 7 중에는 Apple만 STRC를 이겼다는 주장이다. 국채 3~3.5%를 빼면 다른 우선주와 회사채는 거의 0이거나 손실이었다고 했다. Bitcoin보다는 45%포인트 앞섰다고 덧붙였다.\n\n[[chart:1]]\n\n- 처음 설계는 4.5~5배 **초과 담보**였다. 자본 구조의 선순위 20%에서 연 10~12% 배당을 주는 구조다. 그런데 약세장이 18개월 내내 이어지자 네 가지를 배웠다고 했다.\n  - 배당 주기: 월 1달러 → 격주 50센트 → 매일 약 3센트로 바꿔 배당락 변동을 없앴다.\n  - 달러 준비금: 99% Bitcoin이 아니라 75% Bitcoin·25% 달러 같은 '스테인리스강' 구조가 필요했다. 지금은 45억~50억 달러, 약 3년 반치 배당을 쌓았다.\n  - 100달러 위에서 발행할 뿐 아니라 **100달러 아래에서 되사는** 매입 프로그램을 도입했다.\n  - 필요하면 Bitcoin을 팔 수 있다는 것도 시장에 보여 줬다.\n- STRC는 액면에서 6~8번 밀렸다가 매번 회복했다. 70억 달러 남짓한 신용을 지키려고 80억~100억 달러를 조달했다고 했다. 잔액은 105억 달러에서 72억 달러로 줄었지만, 크기보다 신뢰가 중요하다는 입장이다.\n\n[[chart:2]]\n\n- STRC에 이르기까지의 시행착오도 소개했다. 선순위 채권, 자산담보 대출(Silvergate 파산으로 중단), 세계 최대 규모 전환사채 발행을 거쳤다. 이어 2025년 1월부터 STRK·STRF·STRD 우선주를 냈지만 기관용이라 복잡했다. 개인이 원하는 건 '10% 주는 은행 계좌'라는 결론에 이르렀고, STRC는 16번째 시도였다고 했다.\n\n### 6. 공급 충격과 정책·자본시장의 역풍\n- Adami는 Strategy 보유량을 약 85만 2,500개, 앞으로 채굴될 물량을 약 88만 개로 들었다. Saylor는 지난 3년간 채굴량을 사실상 전부 사들였다고 했다. 2140년까지 남은 채굴량을 Strategy와 Strive·Metaplanet 같은 회사들이 사들이는 것도 무리가 아니라고 봤다.\n\n[[chart:3]]\n\n- 올해 역풍 하나는 채굴사들이 **AI 컴퓨트 사업**으로 옮겨 가며 보유 Bitcoin을 판 것이다. 다만 그 물량은 한 번만 팔 수 있어, 이후에는 가격에 민감한 보유자에게서 사야 하니 가격이 오를 수밖에 없다는 주장이다.\n- 정책 면에서는 행정부 출범 초 6개월은 순풍이었다고 했다. 이후 GENIUS 법은 기대에 못 미쳤고 CLARITY 법은 멈췄으며, 관심이 중동 전쟁·무역전쟁·정치 지형 변화로 옮겨 갔다. Warsh 연준 체제에서 금리가 100bp 내릴 거라던 기대와 달리 오히려 **100bp 이상 올랐다**고 했다.\n- 자본시장에서는 SpaceX(약 800억 달러)·Anthropic(800억~1,000억 달러) 같은 초대형 IPO가 돈을 빨아들였다는 진단이다. 공모주 첫날 10~20% 상승을 노린 자금이 Bitcoin ETF·리츠·채권 ETF를 팔고 이동했고, 다음은 OpenAI 상장이라고 했다. 그는 이런 단기 변동성 덕에 MSTR 주식이 아침 10분 만에 20억 달러 거래될 만큼 유동성은 넘친다고 덧붙였다.",
+ "insights_md": "### 투자 관점\n- **Strategy(MSTR)·STRC**: Saylor의 메시지는 둘로 나뉜다. 보통주는 7년 이상 보는 Bitcoin 레버리지 상품이고, STRC는 회사가 액면 100달러를 지키겠다고 약속한 고정 배당 상품이다. 약세장에서 회사는 달러 준비금과 매입으로 STRC를 지켰다. 대신 Bitcoin 일부 매도와 보통주 희석이라는 비용을 치렀다(8-K로 확인).\n- **사이버보안·AI**: Saylor가 '공포의 수혜주'로 지목한 쪽은 **Cloudflare(NET)**와 Anthropic(ANT)이다. 양자내성암호 전환이 앞당겨지면 Cloudflare, Palo Alto Networks(PANW), CrowdStrike(CRWD), 하드웨어 보안 모듈 업체들의 수요가 늘 수 있다.\n- **크립토 생태계**: Coinbase(COIN), Galaxy(GLXY), BlackRock(IBIT 운용)이 컨소시엄에 참여한다고 했다. 일본의 Metaplanet(3350)은 Saylor가 언급한 같은 유형의 Bitcoin 보유 회사다.\n- **채굴사의 AI 전환**: 채굴사들이 Bitcoin을 팔아 AI 데이터센터로 옮겨 간다는 Saylor의 지적은 IREN, Core Scientific, Riot 같은 채굴사의 사업 전환 흐름과 맞닿아 있다. 이 매도 압력이 언제 끝나는지가 Bitcoin 수급의 변수다.\n\n### 반론과 리스크\n- STRC 수익률 14.4%와 'Bitcoin 대비 45%포인트'는 Saylor 본인의 계산이다. 이번 검색에서 같은 기간·같은 기준의 독립 검증은 확인 못 함.\n- 배당 재원은 결국 Bitcoin 가격과 자본시장 조달에 달려 있다. 약세장이 길어지면 달러 준비금이 줄고 Bitcoin 매도가 늘어 보통주 주주의 몫이 줄어든다.\n\n- 양자 공포가 '사실'보다 '심리'라는 Saylor의 진단이 맞더라도, 그가 말했듯 공포가 가라앉기 전까지는 가격이 이를 반영하지 않을 수 있다.\n\n### 체크포인트\n- 매주 8-K의 달러 준비금 잔액과 STRC 매입액, STRC가 100달러 근처에 머무는지, NSA·NIST의 추가 지침, Bitcoin 개선 제안(BIP)의 양자 대응 일정.",
+ "deep_md": "### 1. 사실 확인 — NSA 경고와 시장 반응\n- **NSA 경고**: 대본에서는 'NSA가 경고했다'고만 했다. 외부 자료로 보면 NSA는 2026년 12월 2일 국가안보 시스템 운영자들에게 양자내성암호로 즉시 옮기라고 권고했다. 근거로는 프런티어 AI 회사들의 비공개 수학적 발견을 들었다. 다만 NSA·CISA·백악관 사이버국 공동 성명은 이 발견이 '즉각적이고 광범위한 위협'은 아니라고 덧붙였다(CoinDesk).\n- **Bitcoin 급락**: 12월 3일 Bitcoin은 하룻밤 새 약 14% 빠져 5만 1천 달러 안팎까지 내려갔다. 2024년 8월 이후 최저다. 크립토 시장 전체로는 하루 만에 약 1천억 달러가 증발했다는 보도도 있다.\n\n[[chart:4]]\n\n- **경고가 무엇을 가리켰나**: 경고문은 어떤 암호 체계가 위험한지 밝히지 않았다. Bitcoin 암호가 뚫렸다는 증거도, 공식 전환 일정의 변경도 없었다. 영국 NCSC의 Ollie Whitehouse는 해당 연구가 현실적으로 불가능한 수준의 연산력을 가정했다고 지적했다. Saylor의 '실재하는 위협은 없다'는 주장과 대체로 맞는다. 반면 하드웨어에 박힌 암호는 바꾸기 어렵다는 반론도 함께 나왔다(cryptonews).\n- **Cloudflare**: Saylor가 '불을 붙였다'고 한 Cloudflare CEO Matthew Prince는 11월 말 자사 양자내성암호 투자가 사실상 '포스트 AI 암호'일 수 있다고 썼다. Cloudflare는 2026년 4월 인증까지 포함해 **2029년 완전 양자내성** 목표를 내놓았다. 당시 이미 사람 트래픽의 절반 이상에 양자내성 키 교환을 쓰고 있었다. 양자내성암호는 무료·기본 제공이라 직접 매출 효과는 크지 않다는 분석도 있다(TIKR).\n\n### 2. Strategy와 STRC — 공시로 확인한 것\n- **배당 구조**: 대본의 '일배당'은 8-K로 확인된다. Strategy는 2026년 11월 1일부터 STRC 배당을 매일 지급하기로 했고(주주 찬성 99.3%), 11월 배당률은 연 12.00%였다. 대본의 '12% 배당'과 일치한다.\n- **달러 준비금**: 대본은 45억~50억 달러라고 했다. 8-K 기준으로는 10월 4일 48.8억 달러, 10월 18일 48.3억 달러다. 같은 기간 일반 현금은 8.3억 달러에서 4.5억 달러로 줄었고, 한 주에만 1.93억 달러를 STRC 매입에 썼다. Saylor가 말한 **100달러 아래 매입**이 실제 현금 소진으로 이어지고 있다는 뜻이다.\n\n[[chart:5]]\n\n- **보유량**: 대본의 '약 85만 2,500개'(11월 말, 진행자 언급)는 이번 검색에서 확인하지 못했다. 8-K로는 7월 30일 843,775개, 8월 840,447개가 확인된다. 8월에는 STRC 매입 재원을 위해 1,690개를 1.086억 달러에 판 기록도 있다. 'Bitcoin을 팔 수 있다는 걸 보여 줬다'는 Saylor 말의 실체다.\n\n### 3. 밸류체인과 관련 상장사\n- **Bitcoin 보유·신용**: Strategy(MSTR), Metaplanet(3350, 일본), Strive. 한국에는 직접 비교할 상장 Bitcoin 보유사가 뚜렷하지 않다(확인 못 함).\n- **거래·수탁**: Coinbase(COIN), Galaxy(GLXY), BlackRock(BLK, IBIT 운용).\n- **보안**: Cloudflare(NET), CrowdStrike(CRWD), Palo Alto Networks(PANW). 양자내성 전환이 앞당겨지면 수요가 커질 수 있는 쪽이다.\n\n### 4. 반론과 리스크\n- STRC의 안정성은 Bitcoin 가격에 대한 초과 담보에서 나온다. Bitcoin이 STRC 출시 무렵의 절반으로 떨어지면서 담보 배율도 그만큼 낮아졌다. 이번 검색에서 최신 담보 배율은 확인 못 함.\n- 준비금으로 배당을 버티는 동안 매입·배당에 현금이 계속 나간다. 약세가 3년 넘게 이어지면 Bitcoin 매도나 **보통주 희석**이 커질 수밖에 없다.\n- 양자 위협은 '지금 당장'이 아닐 뿐 장기적으로는 실재한다. Bitcoin은 프로토콜을 바꾸려면 넓은 합의가 필요해 다른 시스템보다 전환이 느릴 수 있다. Saylor가 '서두르지 말자'고 한 대목은 신중함으로 읽히지만, 반대로 보면 전환 지연의 위험이기도 하다.\n- Saylor가 든 정책 역풍(금리 상승, 규제 법안 정체)과 IPO 자금 흡수는 이번 검색에서 수치로 따로 검증하지 못했다. 특히 'SpaceX 800억 달러 조달'은 확인 못 함. Anthropic의 공모 규모는 보도마다 813억~1,070억 달러로 엇갈려, 그의 '800억~1,000억 달러'와는 대체로 맞는다.\n\n### 5. 앞으로 볼 것\n- Strategy 주간 8-K: 달러 준비금, STRC 잔액·매입, Bitcoin 매수·매도.\n- 12월 STRC 배당률 공시와 STRC 가격이 액면 100달러 근처로 돌아오는지.\n- NSA·NIST의 추가 지침과 Bitcoin 개발자들의 양자 대응 제안 진척.\n- 다음 초대형 IPO(OpenAI 등) 일정 — Saylor가 꼽은 자금 흡수 요인.",
+ "sources": [
+  {
+   "label": "CoinDesk — NSA·Cloudflare 경고 속 Bitcoin 2024년 이후 최저(2026-12-03)",
+   "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears"
+  },
+  {
+   "label": "CoinDesk — NSA·CISA·백악관 공동 성명 '즉각적 위협 아님'",
+   "url": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk"
+  },
+  {
+   "label": "Pasquale Pillitteri — Bitcoin 하룻밤 14% 급락, 5만 1천 달러",
+   "url": "https://pasqualepillitteri.it/en/news/38962/bitcoin-crashes-51000-nsa-cryptography-warning"
+  },
+  {
+   "label": "cryptonews — 경고문이 어떤 시스템인지 밝히지 않았다는 지적·NCSC 반론",
+   "url": "https://cryptonews.net/news/bitcoin/33845943/"
+  },
+  {
+   "label": "Forbes — 양자컴퓨팅은 Bitcoin의 실존적 위협인가",
+   "url": "https://www.forbes.com/sites/ninabambysheva/2026/12/03/is-quantum-computing-really-an-existential-threat-to-bitcoin/"
+  },
+  {
+   "label": "FinanceFeeds — Saylor·CZ, 양자 공포에 반박",
+   "url": "https://financefeeds.com/saylor-and-cz-push-back-against-quantum-fears-as-bitcoin-falls-toward-50000/"
+  },
+  {
+   "label": "TIKR — Cloudflare CEO '포스트 AI 암호' 발언과 밸류에이션",
+   "url": "https://www.tikr.com/blog/cloudflares-ceo-says-its-post-quantum-encryption-may-really-be-post-ai-cryptography"
+  },
+  {
+   "label": "SiliconANGLE — Cloudflare 2029년 완전 양자내성 목표",
+   "url": "https://siliconangle.com/2026/04/07/cloudflare-fast-tracks-post-quantum-rollout-new-research-puts-encryption-notice/"
+  },
+  {
+   "label": "SEC 8-K — Strategy 달러 준비금 48.3억 달러·STRC 매입(2026-10-19)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526424688/mstr-20261019.htm"
+  },
+  {
+   "label": "SEC 8-K — Strategy 주간 공시(2026-10-05)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526413164/mstr-20261005.htm"
+  },
+  {
+   "label": "SEC 8-K — Strategy 2분기 실적 발표, Bitcoin 843,775개",
+   "url": "https://www.sec.gov/Archives/edgar/data/1050446/000162828026051027/mstr-20260730x8kxex991.htm"
+  },
+  {
+   "label": "SEC 8-K — Strategy 8월 공시(보유 840,447개, 1,690개 매도)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526361845/mstr-20260824.htm"
+  },
+  {
+   "label": "SEC 8-K — STRC 11월 배당률 12%·일배당",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526423400/mstr-20261015.htm"
+  },
+  {
+   "label": "Crypto Briefing — STRC 첫 일배당 지급, 주주 99.3% 찬성",
+   "url": "https://cryptobriefing.com/strategy-stretch-preferred-daily-dividend/"
+  },
+  {
+   "label": "Wikipedia — Michael Saylor 경력",
+   "url": "https://en.wikipedia.org/wiki/Michael_Saylor"
+  },
+  {
+   "label": "Yahoo Finance — Anthropic 상장 첫날, 공모 규모 보도",
+   "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-begin-trading-110-per-164129490.html"
+  }
+ ],
+ "charts": [
+  {
+   "at": "tldr",
+   "title": "최근 1년 총수익률 — Saylor가 든 비교",
+   "sub": "% · 방송 시점 기준 1년",
+   "type": "bar",
+   "unit": "%",
+   "labels": [
+    "STRC",
+    "미 단기 국채"
+   ],
+   "series": [
+    {
+     "name": "1년 총수익",
+     "values": [
+      14.4,
+      3.5
+     ]
+    }
+   ],
+   "note": "Saylor 본인 계산 — 독립 검증은 확인 못 함. 같은 기간 Bitcoin보다는 45%포인트 앞섰다고 주장",
+   "source": "대본(Michael Saylor 발언)"
+  },
+  {
+   "at": "summary",
+   "title": "STRC 발행 잔액",
+   "sub": "억 달러 · 최대치 vs 방송 시점",
+   "type": "bar",
+   "unit": "억 달러",
+   "labels": [
+    "최대",
+    "현재"
+   ],
+   "series": [
+    {
+     "name": "잔액",
+     "values": [
+      105,
+      72
+     ]
+    }
+   ],
+   "note": "약세장에서 100달러 아래 매입으로 잔액을 3분의 1가량 줄였다",
+   "source": "대본(Michael Saylor 발언)"
+  },
+  {
+   "at": "summary",
+   "title": "Strategy 보유량 vs 앞으로 채굴될 Bitcoin",
+   "sub": "만 개 · 방송 시점",
+   "type": "hbar",
+   "unit": "만 개",
+   "labels": [
+    "Strategy 보유",
+    "남은 채굴량(2140년까지)"
+   ],
+   "series": [
+    {
+     "name": "Bitcoin",
+     "values": [
+      85.25,
+      88
+     ]
+    }
+   ],
+   "note": "Saylor는 남은 채굴량을 모두 사들이는 것도 무리가 아니라고 주장 — 진행자 수치이며 12월 보유량은 공시로 확인 못 함",
+   "source": "대본(Guy Adami 발언)"
+  },
+  {
+   "at": "deep",
+   "title": "NSA 경고 직후 Bitcoin 가격",
+   "sub": "달러 · 2026년 12월 2~3일",
+   "type": "bar",
+   "unit": "달러",
+   "labels": [
+    "급락 전(추정)",
+    "12월 3일"
+   ],
+   "series": [
+    {
+     "name": "Bitcoin",
+     "values": [
+      59300,
+      51000
+     ]
+    }
+   ],
+   "note": "급락 전 가격은 '14% 하락해 5만 1천 달러'에서 역산한 추정치",
+   "source": "Pasquale Pillitteri"
+  },
+  {
+   "at": "deep",
+   "title": "Strategy 달러 준비금과 일반 현금",
+   "sub": "억 달러 · 2026년 10월",
+   "type": "bar",
+   "unit": "억 달러",
+   "labels": [
+    "10월 4일",
+    "10월 18일"
+   ],
+   "series": [
+    {
+     "name": "달러 준비금",
+     "values": [
+      48.8,
+      48.3
+     ]
+    },
+    {
+     "name": "일반 현금",
+     "values": [
+      8.33,
+      4.47
+     ]
+    }
+   ],
+   "note": "준비금은 유지하고 일반 현금으로 STRC를 되샀다 — 2주 새 현금 절반가량 소진",
+   "source": "SEC 8-K(Strategy)"
+  }
+ ],
+ "tg": "Saylor: 실재하는 양자컴퓨터도 암호 해독도 없다 — 이번 급락은 공포에 '크립토'를 팔고 AI·보안을 산 거래.\n진짜 위협은 피싱과 기존 소프트웨어 허점 — 서둘러 업그레이드하면 오히려 위험하다.\nSTRC 1년 총수익 14.4%(본인 주장) — 일배당·달러 준비금·액면 아래 매입으로 약세장을 버텼다.",
+ "tg_body": "Strategy 의장 Michael Saylor는 NSA의 암호 경고로 Bitcoin이 급락한 날 출연했다. 그는 실재하는 양자컴퓨터도, 알려진 암호 해독도 없다고 했다. AI 해킹 사고와 정부 경고가 겹치며 공포가 퍼졌고, 사람들이 이름에 크립토가 붙은 자산을 팔고 AI·보안주를 샀다는 진단이다.\n\n진짜 위협은 피싱과 기존 소프트웨어의 허점이며, 크립토 업계 보안이 은행보다 오히려 엄격하다고 했다. Strategy는 BlackRock·Coinbase 등과 Bitcoin 보안 컨소시엄에 참여하지만, 서두른 업그레이드가 더 위험하다고 강조했다.\n\n주식은 7년간 주당 Bitcoin 두 배, 신용 상품 STRC는 3개월 안에 액면 100달러 회복이 목표다. 약세장에서 배당을 매일 주는 방식으로 바꾸고, 약 3.5년치 달러 준비금을 쌓고, 액면 아래에서 되사들였다. 그 결과 STRC 1년 총수익이 14.4%라고 주장했다.\n\n역풍으로는 금리 하락 기대 무산, 규제 법안 정체, SpaceX·Anthropic 초대형 IPO의 자금 흡수를 꼽았다.\n\n외부 자료로 보면 Bitcoin은 12월 3일 하룻밤 14% 빠져 약 5만 1천 달러로 2024년 8월 이후 최저였다. NSA 공동 성명은 즉각적 위협은 아니라고 했고, 8-K상 달러 준비금은 10월 중순 48억 달러다.",
+ "youtube": "https://www.youtube.com/watch?v=6Oz7QR4vlTE",
+ "image": "https://i.ytimg.com/vi/6Oz7QR4vlTE/hqdefault.jpg",
+ "transcript_source": "youtube",
+ "no_transcript": false,
+ "written": "2026-12-04 11:45 KST"
+}

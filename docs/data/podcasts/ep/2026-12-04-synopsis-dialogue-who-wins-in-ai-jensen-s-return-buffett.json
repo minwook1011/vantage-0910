@@ -1,0 +1,203 @@
+{
+ "id": "2026-12-04-synopsis-dialogue-who-wins-in-ai-jensen-s-return-buffett",
+ "title_ko": "대화편 — AI의 승자는 누구인가, Jensen의 귀환과 Buffett이 남긴 것",
+ "guest": {
+  "name": "드루 코헨(Drew Cohen) · 알렉스(Alex)",
+  "role": "Speedwell Research 진행자 2인 — 기업 리서치 보고서를 쓰는 리서치 회사"
+ },
+ "guest_profile": [
+  {
+   "name": "드루 코헨(Drew Cohen)",
+   "title": "Speedwell Research 설립자 · Drew Cohen Capital 운용",
+   "what": "헤지펀드·자산운용사를 위한 장문 기업 분석 보고서를 내는 Speedwell Research를 이끈다. 방송 소개글에 따르면 Davidson Kahn Capital Management를 통해 Drew Cohen Capital이라는 이름으로 투자 자문 서비스도 한다.",
+   "career": "Speedwell Research와 유튜브·뉴스레터에서 Copart, AppLovin, Shift4 같은 기업을 수십~수백 시간씩 파고드는 심층 보고서로 알려졌다. 이번 방송에서도 Copart의 2003~2015년 실적 발표 대본을 전부 읽었다고 말할 만큼 깊은 리서치를 하는 쪽이다. 포트폴리오는 15~20종목 안팎의 집중형이라고 방송에서 밝혔다.",
+   "track": "공개된 운용 수익률은 확인 못 함. 평가는 주로 리서치 보고서의 깊이에 대한 것이다.",
+   "why": "집중 투자·심층 리서치를 하는 사람이 '리서치를 어디까지 해야 하나', 'AI 모델 회사가 좋은 사업이 될 수 있나'를 스스로 반박하며 따져 본다는 점이 들을 만하다."
+  },
+  {
+   "name": "알렉스(Alex)",
+   "title": "Speedwell Research · The Synopsis 공동 진행자",
+   "what": "The Synopsis 대화편에서 Drew Cohen과 짝을 이뤄 반대 입장을 맡는 공동 진행자다. 전체 이름은 이번 검색으로 확인하지 못했다.",
+   "career": "방송에서 스스로 Claude를 매일 쓰는 소규모 사업자라고 소개했다. 투자 전략에 대해 '돈을 꾸준히 불릴 수 있다면 방식은 따지지 않는다'는 실용적 입장을 취한다.",
+   "track": "공개된 운용 기록 없음(확인 못 함).",
+   "why": "사용자 입장에서 Claude에 대한 충성도와 전환 비용을 직접 이야기해, Drew의 회의론과 균형을 맞춘다."
+  }
+ ],
+ "company": {
+  "name": "Berkshire Hathaway · Nvidia · Anthropic",
+  "sector": "가치투자 · AI 반도체 · AI 모델",
+  "what": "Buffett 별세, Jensen Huang 복귀, 상장 직후 Anthropic의 장기 사업모델"
+ },
+ "topic": "Buffett 별세를 계기로 본 투자 철학, 리서치 깊이와 포지션 크기의 관계, Jensen Huang 복귀의 의미, Anthropic 상장 후 장기 경제성",
+ "headline": "Speedwell 2인: Anthropic의 80%대 매출총이익률은 '지능 격차'가 유지될 때만 정당화된다 — 장기 승패는 50 대 50",
+ "tldr": [
+  "Drew Cohen: Anthropic의 높은 마진은 최전선 지능 격차가 유지될 때만 가능 — 모델을 갈아 끼우는 층(Apple 비서·기업 하네스)이 생기면 압박",
+  "Jensen Huang 복귀는 '경영자가 중요하다'는 시장의 답 — 다만 의회 압박·수출 통제·지배구조 리스크는 남았다는 평가",
+  "AI 설비투자는 창업자가 지배하는 빅테크가 이끌어 쉽게 멈추지 않는다 — 위험은 부채와 계약에 기댄 네오클라우드 쪽",
+  "Buffett 별세: 24시간 거래·예측시장 시대에 '장기 보유' 목소리를 대신할 사람이 없다는 아쉬움",
+  "리서치 깊이와 포지션 크기는 짝을 이룬다 — 종목 500개인 펀드와 15~20개 집중 펀드는 같은 게임이 아니다",
+  "결론은 열려 있다: Drew는 Anthropic이 좋은 사업으로 남을 확률을 50 대 50으로 봤다"
+ ],
+ "summary_md": "### 1. Warren Buffett 별세 — 무엇을 잃었나\n- 녹화 10~20분 전에 부고를 들었다며 방송을 시작했다. 진행자들은 Buffett이 100세는 넘길 줄 알았다고 했다. 둘 다 40차례 안팎의 주주총회 영상을 여러 번 들었다며, 그 내용을 투자의 **기본 물리 법칙**에 빗댔다. 이후 어떤 투자자도 그 틀을 크게 넘어서지 못했다는 것이다.\n- Drew가 가장 아쉬워한 것은 균형추의 상실이다. 나스닥·NYSE가 하루 23시간 거래를 추진하고, 앱과 SNS가 매매를 부추기고, 예측시장에서 무엇이든 베팅할 수 있는 시대다. 그 속에서 Buffett과 Munger는 **장기 보유**의 가치를 말하며, 자본시장이 원래 기업에 돈을 대고 장기 가치를 만드는 곳이라고 일깨우는 목소리였다.\n- Silicon Valley Bank 사태 때 시장을 진정시킨 것처럼, 위기 때 모두가 귀 기울이는 목소리를 이을 사람이 보이지 않는다고 했다. 후계자 Greg Abel도 아직 그 역할은 아니라는 평가다.\n- 막대한 부를 가지고도 같은 집에 살며 소박하게 지낸 점, 큰 추문 없이 생을 마친 점을 들어 **투자자이자 멘토**였다고 회고했다.\n\n### 2. David Orr 인터뷰 회고 — 리서치 깊이와 포지션 크기\n- Drew가 앞서 인터뷰한 헤지펀드 매니저 David Orr는 롱 약 200개·숏 약 300개, 모두 500개 안팎의 포지션을 굴린다. 어떤 종목은 한 시간도 안 보고 들어가지만, 비중이 아주 작아 성립하는 방식이다.\n- Drew는 이 사례로 투자를 하나의 **스펙트럼**으로 설명했다. 베팅 수가 많을수록 종목당 리서치는 얕아지고, 집중할수록 깊어져야 한다. 다만 리서치로 걷어낼 수 있는 위험에는 한계가 있다. Buffett이 펀드의 40%를 넣은 American Express도 위험이 0은 아니었다는 것이다.\n- 자기 반성도 덧붙였다. 마지막 100시간의 리서치가 결론을 바꾼 일은 드물었고(Alibaba 정도가 예외), Copart 실적 발표 대본 수백 쪽을 다 읽은 건 **수확 체감** 구간이었다고 했다. 그래도 깊이 판 덕에 Copart의 ACV 인수를 보고 2005년 Motor Auction Group 인수를 떠올릴 수 있었다며, 이런 장점도 인정했다.\n- Stanley Druckenmiller의 '먼저 투자하고 나중에 조사하라'는 말은 오해받는다고 했다. 조사 없이 사라는 뜻이 아니라, 조금 조사한 뒤 소액으로 시작하라는 뜻이라는 것이다. Drew의 결론은 큰 위험이 안 보이고 밸류에이션이 낮으면 **스타터 포지션**을 잡고 리서치하면서 키우는 방식이다.\n\n### 3. 투자와 투기의 경계 논쟁\n- Alex는 '돈을 꾸준히 불리고 크게 잃지 않으면 전략은 따지지 않는다'는 입장이다. Millennium 같은 **포드형 헤지펀드**가 서로 다른 전략의 매니저 수백 명에게 자금을 나누는 구조를 예로 들었다.\n- Drew는 밈코인으로 5년간 연 50%를 낸 사람에게 돈을 맡기겠느냐고 되물었다. Alex는 전략을 이해하지 못하니 맡기지 않겠다고 답했다. Drew는 이 답이 결국 '진짜 투자'라는 경계가 행동 속에 이미 있다는 증거라고 맞섰다.\n- 딥밸류(넷넷) 전략도 도마에 올랐다. Drew는 싸게 산 나쁜 사업은 촉매가 없으면 가치가 계속 깎인다며, Buffett이 원래 Berkshire의 섬유 사업에 재투자하지 않은 이유와 같다고 했다.\n\n### 4. Jensen Huang 복귀 — 경영자는 중요했다\n- 지난주 '경영자가 바뀌어도 Nvidia의 경쟁력은 유지된다'는 쪽이었던 Alex는 복귀 후 주가 급등을 보고 시장이 경영자를 매우 중요하게 본다는 점을 인정했다.\n- 남은 리스크로는 민주당이 장악한 의회의 압박, 현 행정부와의 밀착에 따른 **수출 통제** 강화 가능성, 지배구조 문제를 들었다. 그래도 투자자에게는 순플러스라는 데 둘 다 동의했다.\n- Drew는 Huang이 예전 같은 'AI 스타'의 흡인력을 일부 잃었고, 악수로 맺은 거래들이 많아 사내 분위기도 달라졌다고 봤다. 경쟁사들이 Nvidia GPU를 대체할 이유도 더 생겼다는 평가다.\n- 그래도 AI 설비투자는 이어진다고 봤다. Meta·Google·Anthropic·OpenAI는 AGI를 존재의 문제로 여기고, 다수가 창업자 지배 기업이라 쉽게 투자를 줄이지 않는다는 것이다. 위험은 부채와 장기 계약에 기댄 **네오클라우드**다. 상대방이 계약을 지키지 않으면 버티기 어렵다. Nvidia를 포함해 이익률이 사상 최고인 기업들의 '정상 이익'이 얼마인지도 아직 덜 따져졌다고 했다.\n\n### 5. Anthropic 상장 이후 — 좋은 사업이 될 수 있나\n- Anthropic은 지난주 상장 뒤 위아래로 20%씩 출렁였다. Drew의 핵심 의문은 장기 사업모델이다. 지금은 컴퓨트를 사서 최고 모델과 묶어 재판매하며 **80% 이상의 매출총이익률**을 낸다. 이는 최전선 지능의 격차가 크고 AI를 도입하기 어려운 동안에만 성립한다는 게 그의 진단이다.\n\n[[chart:1]]\n\n- 위협 요인으로는 여러 모델을 갈아 끼우는 **인터페이스 계층**을 들었다. Apple이 사진·메일·앱 권한을 모두 가진 자체 AI 비서를 내놓고 모델을 골라 쓰면 모델 회사의 소비자 사업은 순식간에 나빠진다는 것이다. 이를 'Apple의 결정타'라 불렀다. 대기업도 한 공급사에 데이터를 맡기기 싫어 자체 하네스를 만들 것이고, 중간 계층이 있는 API 사업은 특히 약하다고 봤다.\n- 해법은 **수직화**다. 코딩처럼 습관과 프로젝트가 쌓이는 제품, 사이버보안, 소기업 회계·재무 같은 분야로 들어가야 해자가 생긴다는 것이다.\n- Alex는 반대편에 섰다. ChatGPT에서 Claude로 옮긴 뒤 한 번도 돌아가지 않았고, 진행 중인 프로젝트가 쌓여 이제는 옮기기 어렵다고 했다. AI가 기대의 10~50%만 실현돼도 Google·OpenAI·Anthropic·Meta 네 곳이 모두 돈을 벌 수 있다는 주장이다.\n- Drew는 가격 민감도가 아직 낮을 뿐이라고 반박했다. **월 20달러 요금**은 보조금에 가깝다. AI 비용이 월 5,000달러(연 6만 달러)로 커지면, 일주일 들여 오픈 모델로 옮겨 비용을 절반으로 줄일 유인이 생긴다. 본인도 Meta의 인수가 막혀 Manus가 문을 닫았을 때 작업을 몇 시간 만에 옮겼다고 했다.\n- 소프트웨어 비유도 나왔다. Drew는 매출총이익률이 높아도 영업이익은 낮을 수 있다며 Salesforce를 예로 들었다.\n\n[[chart:2]]\n\n- 항공사처럼 산업은 커져도 사업은 평범할 수 있다는 것이 Drew의 경계다. 결론은 Anthropic이 수익성을 키우는 좋은 사업이 될지, 가치가 다른 곳으로 샐지 **50 대 50**이라는 것이었다.",
+ "insights_md": "### 투자 관점\n- **Anthropic(ANT)**: 쟁점은 성장률이 아니라 마진의 지속성이다. 진행자들은 매출총이익률이 지능 격차와 사용자 전환 비용에 달려 있다고 봤다. 그래서 코딩 도구 사용량, 기업 고객의 멀티 모델 채택, Apple의 AI 비서 전략이 핵심 변수다.\n- **Nvidia(NVDA)**: Huang 복귀는 단기 호재였다. 그러나 진행자들이 짚은 의회·수출 통제·지배구조 리스크는 12월 3일 상원 청문회로 현실이 됐다. 공급망으로 이어지는 **SK하이닉스·삼성전자**(HBM), Advantest(테스트 장비)도 같은 흐름의 영향을 받는다.\n- **하이퍼스케일러 대 네오클라우드**: Alphabet·Microsoft·Amazon·Meta는 현금흐름으로 투자를 대지만, CoreWeave(CRWV)·Nebius(NBIS) 같은 곳은 부채와 장기 계약에 기댄다. 투자 사이클이 꺾일 때 먼저 흔들릴 곳은 후자라는 시각이다.\n- **Apple(AAPL)**: Drew가 꼽은 잠재적 '결정타' 보유자다. 기기 권한과 사용자 신뢰를 쥐고 여러 모델을 골라 쓸 수 있는 위치라는 것이다. 이 주장이 맞다면 가치는 모델이 아니라 **인터페이스 소유자**에게 쏠린다.\n- **Berkshire Hathaway(BRK.B)**: Buffett 별세로 Greg Abel 체제의 자본 배분이 시험대에 오른다. 진행자들은 Buffett을 이을 '시장의 목소리'가 없다는 점을 아쉬워했다.\n\n- **리서치 방법론**: Drew의 '스타터 포지션 후 확대'는 개인 투자자에게도 쓸 만한 틀이다. 리서치 진척도에 맞춰 비중을 키우면, 초기 판단이 틀렸을 때 손실을 제한하면서 확신이 쌓일수록 비중을 늘릴 수 있다.\n\n### 반론과 체크포인트\n- Alex의 반론처럼 수요가 공급을 넘는 동안에는 비슷한 제품끼리도 가격 경쟁이 약하다. 클라우드 3강이 함께 돈을 번 선례도 있다. 반대로 Drew의 항공사 비유처럼, 산업이 커져도 공급자가 많으면 이익은 고객에게 넘어갈 수 있다.\n- 체크포인트: Anthropic의 첫 분기 실적(매출총이익률·컴퓨트 약정 이행), 기업 고객 중 모델 여러 개를 함께 쓰는 비중, Apple의 AI 비서 공개 내용, Nvidia 이사회 조사와 의회 대응.",
+ "deep_md": "### 1. 사실 확인 — 대본에서 말한 것과 외부 자료\n- **Buffett 별세**: 대본은 녹화 직전 부고를 들었다고만 했다. 외부 보도로 확인하면 Berkshire Hathaway가 2026년 12월 1일(화) 96세로 별세했다고 발표했다. 회사는 추모 글과 영상을 받는 전용 주소도 열었다.\n- **Jensen Huang 사임과 복귀**: 대본은 '돌아왔다'는 사실만 다뤘다. 외부 자료로 보면 Huang은 11월 12일 사장·CEO·이사직에서 즉시 물러났고, CFO Colette Kress가 임시 CEO를 맡았다. 그날 주가는 장중 최대 14% 넘게 빠졌다가 7~10% 하락으로 마감했다. 이사회는 11월 23일 미국 정부 고위 관계자의 의견을 들은 뒤 국가안보 위험이 없다고 보고 그를 복직시켰고, 그날 주가는 31% 올랐다(CNBC). 12월 3일에는 상원 은행위원회에서 3시간가량 여야 모두의 날 선 질문을 받았다. 진행자들이 우려한 **의회 압박**이 일주일 만에 현실이 된 셈이다.\n- **Anthropic 상장**: 대본은 '지난주 상장, 위아래 20%'라고만 했다. 외부 자료로는 11월 19일 나스닥에 티커 ANT로 상장했다. 공모가는 희망 범위(70~78달러)를 넘긴 83달러였고, 시초가 111.5달러, 첫날 종가 97.17달러(+17%)였다. 첫날 종가 기준 완전희석 시가총액은 약 1.76조 달러다(CNN).\n\n[[chart:3]]\n\n### 2. 숫자의 맥락 — '80%대 매출총이익률'은 맞나\n- Drew가 말한 '80% 이상 매출총이익률'은 S-1/A 수치와 대체로 맞는다. 정정 신고서에 따르면 2026년 1~9월 매출은 332억 달러로 1년 전 25억 달러에서 크게 늘었고, 3분기 매출만 170억 달러다.\n- 매출총이익률은 회사가 직접 밝힌 비율이 아니라 분석가들이 매출원가로 역산한 값이다. 1~9월 약 85.5%, 1년 전 약 29.4%로 추산된다. 이 수치에는 연구개발비 192억 달러가 빠져 있어 '전부 포함한 마진'은 아니다. 대규모 **컴퓨트 약정**도 앞으로의 원가 부담 요인이다.\n\n[[chart:4]]\n\n- 즉 Drew의 논리(마진은 지능 격차의 대가)를 외부 수치로 보면, 1년 사이 마진이 급격히 개선된 것은 가격 결정력이 컸다는 뜻이다. 동시에 이 마진이 경쟁에 따라 얼마나 빨리 되돌려질 수 있는지가 핵심 질문으로 남는다.\n\n### 3. 밸류체인과 관련 상장사\n- **모델·인터페이스**: Anthropic(ANT), Alphabet(GOOGL), Microsoft(MSFT, OpenAI 지분), Meta(META), Apple(AAPL). Drew 주장대로라면 기기와 운영체제를 쥔 Apple과 Google이 협상력을 갖는다.\n- **컴퓨트 공급**: Nvidia(NVDA), Broadcom(AVGO), AMD. 한국은 HBM을 공급하는 **SK하이닉스**·삼성전자, 일본은 Advantest·Tokyo Electron이 이어진다.\n- **인프라 임대**: CoreWeave(CRWV), Nebius(NBIS)처럼 부채로 GPU를 사서 장기 계약으로 빌려주는 네오클라우드. 진행자들이 가장 위험하다고 본 고리다. 이들의 매출은 소수 대형 고객 계약에 몰려 있어, 모델 회사들의 수익성이 흔들리면 계약 이행 위험이 곧바로 신용 위험으로 번진다.\n- **Copart(CPRT)**: 대본에서 Drew가 리서치 사례로 든 중고차 경매 회사다. 진행자는 경쟁사 ACV 인수를 언급했지만, 이번 검색에서 인수 조건과 진행 상황은 확인 못 함.\n\n### 4. 반론과 리스크\n- Drew의 'Apple 결정타'는 아직 가설이다. 이번 검색에서 Apple이 여러 모델을 갈아 끼우는 비서를 낸다는 확정 발표는 확인 못 함.\n- 반대로 Alex 주장처럼 Anthropic 매출이 1년 만에 10배 넘게 늘었다는 사실은 수요가 공급을 넘고 있다는 증거다. 이 국면에서는 마진 압박이 늦게 올 수 있다.\n- Huang 문제는 아직 끝나지 않았다. 보도에 따르면 정부와 회사 자체 조사가 이어지고 있어, **지배구조 할인**이 다시 붙을 수 있다. 사임 당시 이사회는 전 Synopsys CEO Harvey Jones를 첫 이사회 의장으로 앉혔는데, 이는 CEO 1인에 대한 의존을 줄이려는 장치로 읽힌다. 복귀 후에도 이 견제 구조가 유지될지가 관건이다.\n- 상장 직후 Anthropic 주가의 큰 출렁임도 리스크다. 보도에 따르면 첫 주에 70달러대까지 밀렸다가 100달러 위로 반등했다. 대형 IPO가 잇따르며 수급이 몰리는 국면이라, 주가가 사업 가치보다 자금 흐름에 더 크게 흔들릴 수 있다.\n- 진행자들의 '하이퍼스케일러 투자는 멈추지 않는다'는 주장도 전제가 있다. 현금흐름이 버텨 줘야 한다는 것이다. 데이터센터 인허가 규제로 건설이 늦어지면 공급망 전체에 **공백 구간**이 생길 수 있다고 Drew 스스로도 단서를 달았다.\n\n### 5. 앞으로 볼 것\n- Anthropic 상장 후 첫 분기 실적: 매출총이익률 추이, 컴퓨트 약정 이행 속도.\n- Apple의 AI 비서 발표와 외부 모델 연동 방식.\n- Nvidia 이사회 조사 결과와 의회의 추가 조치(수출 통제 법안 등).\n- 네오클라우드의 차입 조건과 고객 계약 갱신 여부.",
+ "sources": [
+  {
+   "label": "Cleveland19 — Berkshire Hathaway, Buffett 96세 별세 발표(2026-12-01)",
+   "url": "https://www.cleveland19.com/2026/12/01/billionaire-investor-warren-buffett-dies-96/"
+  },
+  {
+   "label": "TheWrap — Huang 사임 당일 Nvidia 주가 7% 넘게 하락(2026-11-12)",
+   "url": "https://www.thewrap.com/industry-news/business/nvidia-ceo-jensen-huang-resignation-stock-reaction/"
+  },
+  {
+   "label": "TechCrunch — Huang 사임, CFO Colette Kress 임시 CEO 선임",
+   "url": "https://techcrunch.com/2026/11/12/nvidias-jensen-huang-resigns-chipmaker-names-cfo-colette-kress-as-interim-ceo/amp"
+  },
+  {
+   "label": "CNBC — Huang 복직, 주가 31% 급등(2026-11-23)",
+   "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html"
+  },
+  {
+   "label": "NVIDIA 보도자료 — 이사회, Huang 사장·CEO·이사 복직",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+  },
+  {
+   "label": "CNBC — Huang 상원 은행위원회 청문회 요점(2026-12-03)",
+   "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
+  },
+  {
+   "label": "CBS News — Anthropic 공모가 83달러·시초가 111.5달러·첫날 17% 상승",
+   "url": "https://www.cbsnews.com/news/anthropic-ipo-nasdaq-debut-claude-ai/"
+  },
+  {
+   "label": "CNN — Anthropic 첫날 종가 기준 시가총액 1.76조 달러",
+   "url": "https://www.cnn.com/2026/11/19/business/live-news/anthropic-ipo"
+  },
+  {
+   "label": "SEC — Anthropic S-1/A(2026년 1~9월 매출 332억 달러)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/anthropicpbc-sx1ax1.htm"
+  },
+  {
+   "label": "FourWeekMBA — S-1 기반 매출총이익률 추산 85.5%(전년 29.4%)",
+   "url": "https://fourweekmba.com/ai-anthropic-s-1-85-5-gross-margin-up-from-29-4-a-year-ago/"
+  },
+  {
+   "label": "Wolf Financial — 매출총이익률은 역산값이며 R&D 제외라는 지적",
+   "url": "https://wolf.financial/blog/anthropic-gross-margin"
+  },
+  {
+   "label": "Finviz — Huang 사임, Harvey Jones 첫 이사회 의장 선임",
+   "url": "https://finviz.com/news/421844/nvidia-shares-fall-10-as-jensen-huang-resigns-after-33-years-colette-kress-named-interim-ceo"
+  },
+  {
+   "label": "BigGo Finance — Anthropic 상장 첫 주 115→74달러 후 100달러 위 반등",
+   "url": "https://finance.biggo.com/news/4f0e0241-2bad-425a-ac26-efef01e5809f"
+  },
+  {
+   "label": "Apple Podcasts — The Synopsis(Speedwell Research) 방송 소개",
+   "url": "https://podcasts.apple.com/us/podcast/id1699073398"
+  }
+ ],
+ "charts": [
+  {
+   "at": "tldr",
+   "title": "Anthropic 1~9월 매출",
+   "sub": "억 달러 · 2025년 vs 2026년 1~9월",
+   "type": "bar",
+   "unit": "억 달러",
+   "labels": [
+    "2025년 1~9월",
+    "2026년 1~9월"
+   ],
+   "series": [
+    {
+     "name": "매출",
+     "values": [
+      25,
+      332
+     ]
+    }
+   ],
+   "note": "1년 새 13배 — Drew가 말한 '높은 마진'은 이 폭발적 수요 위에서 나왔다",
+   "source": "SEC — Anthropic S-1/A"
+  },
+  {
+   "at": "summary",
+   "title": "Salesforce 영업이익률 (방송 속 예시)",
+   "sub": "% · Drew가 방송에서 든 수치",
+   "type": "bar",
+   "unit": "%",
+   "labels": [
+    "2022",
+    "2023",
+    "현재"
+   ],
+   "series": [
+    {
+     "name": "영업이익률",
+     "values": [
+      2,
+      3,
+      20
+     ]
+    }
+   ],
+   "note": "매출총이익률이 75% 안팎이어도 영업이익률은 한 자릿수일 수 있다는 예시 — 대본 수치이며 회계연도 기준은 확인 못 함",
+   "source": "대본(Drew Cohen 발언)"
+  },
+  {
+   "at": "deep",
+   "title": "Anthropic 상장 첫날 주가",
+   "sub": "달러 · 2026년 11월 19일",
+   "type": "bar",
+   "unit": "달러",
+   "labels": [
+    "공모가",
+    "시초가",
+    "첫날 종가"
+   ],
+   "series": [
+    {
+     "name": "주가",
+     "values": [
+      83,
+      111.5,
+      97.17
+     ]
+    }
+   ],
+   "note": "시초가에서 종가까지 13% 밀렸다 — 대본의 '위아래 20%' 변동성이 첫날부터 나타났다",
+   "source": "CBS News"
+  },
+  {
+   "at": "deep",
+   "title": "Anthropic 매출총이익률(분석가 추산)",
+   "sub": "% · 1~9월, 매출원가 역산",
+   "type": "bar",
+   "unit": "%",
+   "labels": [
+    "2025년",
+    "2026년"
+   ],
+   "series": [
+    {
+     "name": "매출총이익률",
+     "values": [
+      29.4,
+      85.5
+     ]
+    }
+   ],
+   "note": "회사 공시 비율이 아니라 추산값(R&D 제외) — Drew의 '80% 이상'과 맞지만 지속성은 별개 문제",
+   "source": "FourWeekMBA(S-1 기반 추산)"
+  }
+ ],
+ "tg": "Speedwell 2인: Anthropic의 80%대 마진은 최전선 지능 격차가 유지될 때만 정당화된다.\nJensen Huang 복귀는 '경영자가 중요하다'는 시장의 답 — 의회·수출 통제 리스크는 남았다.\nAI 설비투자는 창업자 지배 빅테크가 이끌어 쉽게 멈추지 않는다 — 위험은 부채에 기댄 네오클라우드.",
+ "tg_body": "Speedwell Research의 두 진행자는 Warren Buffett의 별세 소식으로 방송을 시작했다. 23시간 거래와 예측시장의 시대에 장기 투자를 일깨우던 목소리를 이을 사람이 없다는 아쉬움을 나눴다.\n\n500개 종목을 굴리는 헤지펀드 매니저 인터뷰를 돌아보며, 리서치 깊이와 포지션 크기는 짝을 이룬다고 정리했다. Drew는 마지막 100시간의 리서치는 대개 수확 체감이라며 스타터 포지션 후 확대를 권했다.\n\nJensen Huang 복귀에 대해서는 시장이 경영자를 중요하게 본다는 증거라고 했다. 다만 의회 압박과 수출 통제 리스크는 남았다고 봤다. AI 설비투자는 창업자 지배 빅테크가 이끌어 이어지겠지만, 부채에 기댄 네오클라우드는 위험하다는 진단이다.\n\nAnthropic에 대해 Drew는 80%대 매출총이익률이 지능 격차가 유지될 때만 가능하다고 했다. Apple 비서처럼 모델을 갈아 끼우는 계층이 생기면 압박받는다는 것이다. Alex는 Claude의 전환 비용과 충성도를 들어 반박했고, Drew의 결론은 50 대 50이었다.\n\n외부 자료로 보면 Anthropic의 2026년 1~9월 매출은 332억 달러, 추산 매출총이익률은 약 85%다. Huang은 12월 3일 상원 청문회에서 여야의 강한 질문을 받았다.",
+ "youtube": "https://www.youtube.com/watch?v=exBImcDPDGQ",
+ "image": "https://i.ytimg.com/vi/exBImcDPDGQ/hqdefault.jpg",
+ "transcript_source": "youtube",
+ "no_transcript": false,
+ "written": "2026-12-04 11:30 KST"
+}
