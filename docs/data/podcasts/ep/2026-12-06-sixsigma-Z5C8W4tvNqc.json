@@ -1,0 +1,241 @@
+{
+ "id": "2026-12-06-sixsigma-Z5C8W4tvNqc",
+ "title_ko": "Bill Gates \"AI가 사기단보다 더 잘 속인다\" — 안전장치 뗀 공개 AI 모델 확산 (Axios AI+ 대담)",
+ "guest": {
+  "name": "빌 게이츠(Bill Gates)",
+  "role": "Microsoft 공동창업자 · Gates Foundation 의장 — 진행 Ina Fried(Axios)"
+ },
+ "guest_profile": [
+  {
+   "name": "빌 게이츠(Bill Gates)",
+   "title": "Microsoft 공동창업자, Gates Foundation 의장",
+   "what": "Gates Foundation을 이끌며 세계 보건·개발 사업과 AI 정책 발언에 집중한다. 최근에는 의회에 공개서한을 보내 최첨단 AI 모델의 출시 전 안전성 평가를 요구했다.",
+   "career": "1975년 Paul Allen과 Microsoft를 세워 2000년까지 CEO를 맡았다. 2008년 일상 경영에서 물러났고 2020년 Microsoft 이사회에서도 나왔다. 2000년 부부 재단으로 시작한 Gates Foundation이 지금 주된 활동 무대다. 2023년부터 AI의 위험과 기회에 대한 글과 발언을 꾸준히 내고 있다.",
+   "track": "투자 펀드를 운용하는 사람이 아니어서 공개된 수익률 없음. 이번 대담 주제와 관련해서는 2023년 'AI 위험은 관리 가능'에서 2026년 '사이버·생물 분야는 위험 문턱을 넘었다'로 판단을 바꿨다는 점이 기록으로 남아 있다(Axios·Bloomberg 보도).",
+   "why": "운영체제 시대부터 보안 사고를 직접 겪은 회사를 만든 사람이고, 지금도 Microsoft와 AI 업계 양쪽 정보를 가까이서 듣는다. 규제 논의에서 그의 제안은 워싱턴에서 무게가 실린다."
+  },
+  {
+   "name": "이나 프리드(Ina Fried)",
+   "title": "Axios 수석 기술 담당 기자",
+   "what": "Axios의 AI 뉴스레터 'AI+'를 쓰고 Axios AI+ 서밋 대담을 진행한다.",
+   "career": "CNET, 이후 AllThingsD·Re/code에서 기술 기자로 일한 뒤 Axios 창간 무렵 합류했다.",
+   "track": "기자라 투자 성과 기록은 해당 없음.",
+   "why": "Gates의 이전 발언(2023년, 2026년 8월)과 비교해 질문해, 그의 판단이 어떻게 바뀌었는지를 끌어냈다."
+  }
+ ],
+ "company": {
+  "name": "AI 사이버보안 · 공개 가중치 모델 생태계",
+  "sector": "사이버보안 · 생성형 AI 정책",
+  "what": "안전장치를 뗀 공개 AI 모델이 해킹·사기에 쓰이는 문제와, 능력이 높은 모델의 배포를 어떻게 제한할지에 대한 논쟁"
+ },
+ "topic": "Bill Gates가 Axios AI+ 서밋에서 말한 AI 사이버 위험 — 안전장치 제거된 중국 공개 모델 사본, 매주 이어질 사이버 사건, 능력 문턱 위 모델의 감시 플랫폼 의무화 제안",
+ "headline": "Gates \"몇 년간 큰 사이버 사건 없는 주는 없을 것\" — 능력 높은 공개 모델은 감시되는 플랫폼에서만 쓰게 하자고 제안",
+ "tldr": [
+  "Gates는 지난 1년 사이 사이버·생물 분야에서 위험 문턱을 넘은 모델이 나왔는데 정책 대응이 없었다고 비판",
+  "안전장치를 뗀 중국 공개 모델 사본이 공격 도구에 들어가, 평범하던 나라의 해킹 실력이 최상위를 넘었다는 주장",
+  "해법: 코딩·생물 능력이 문턱 위인 모델은 GitHub·Hugging Face 같은 감시 플랫폼에서만 개조·배포",
+  "AI 사회공학 공격이 캄보디아 사기 단지보다 낫고, 암호화폐 현금화로 고객 확인이 무력해졌다고 경고",
+  "FBI IC3 기준 미국 인터넷 범죄 피해액은 2025년 209억 달러로 4년 새 약 3배(외부 자료)",
+  "보안주 최근 분기 매출 증가율 Palo Alto 39%·CrowdStrike 28% — CrowdStrike는 Zscaler 인수 발표(외부 자료)"
+ ],
+ "summary_md": "### 1. 들어가며 — 'AI가 암호를 깼다'는 소문 뒤에 나온 경고\n- 이 영상은 Bill Gates가 12월 3일 미국 샌프란시스코에서 열린 Axios AI+ 서밋 무대에서 한 대담을 한국어 해설과 함께 정리했다. 진행은 Axios 기술 담당 기자 Ina Fried가 맡았다.\n- 해설은 먼저 배경을 깐다. 지난주 'AI가 인터넷 암호를 깼다'는 소문이 돌았지만 **사실로 확인되지 않았다**. 그렇다면 AI 해킹은 걱정할 일이 아니냐는 물음에 Gates는 아니라고 답한다는 것이 영상의 출발점이다.\n- Gates는 2023년에는 AI 위험이 실재하지만 관리할 수 있다고 봤고, 올해 8월에는 대응 속도에 따라 AI가 심한 불공정을 낳을 수 있다고 경고했다. Fried는 그 뒤 몇 달 사이 걱정이 줄었는지를 물었다.\n- 영상은 대담 원본과 Axios 기사, 그리고 GitHub의 Llama 저장소와 Hugging Face 모델 목록 화면을 함께 보여 주며, 누구나 내려받을 수 있는 **공개 가중치 모델**이 얼마나 흔한지를 시각적으로 짚는다.\n\n### 2. 걱정은 더 커졌다 — 사이버와 생물 분야\n- Gates는 걱정이 '극단적'이라고 답했다. 지난 1년 사이 **사이버와 생물 분야**에서 위험 문턱을 넘은 모델이 나왔다는 판단이다.\n- 그는 정책 대응이 강하게 나올 줄 알았다고 했다. 위험할 만큼 좋은 모델이 나오면 접근을 제한한다는 것이 업계의 오랜 약속이었는데, 실제로는 전혀 그렇게 되지 않아 놀랐다는 것이다.\n- '끄는 스위치를 두면 되지 않느냐'는 주장에도 반대했다. 사이버 공격을 감시하는 일 자체가 AI로 넘어가고, 금융·전력망 같은 **사회 기반 시설이 AI로 운영**되는 세상에서는 스위치를 내리는 순간 병원과 사이버 방어도 함께 멈춘다는 이유다.\n- 그래서 매주 눈에 띄게 볼 변화는 성공한 사이버 공격의 급증이며, 이는 먼 미래가 아니라 지금 일어나는 일이라고 했다.\n\n### 3. 공개 모델 자체가 아니라 '안전장치 제거'가 문제\n- Fried는 Gates가 강력한 공개 모델에 비판적인 이유를 물었다. 공개 모델은 안전장치를 떼기 쉽고, 누가 무엇을 하는지 보기 어렵다는 점이다.\n- Gates는 무료 모델에도, 고쳐 쓸 수 있는 모델에도 반대하지 않는다고 분명히 했다. 반대하는 것은 모델을 **'어두운 구석'으로 복사해** 감시와 안전장치를 없애도록 개조하는 일이다.\n- 대안으로 GitHub, GitLab, Hugging Face 같은 플랫폼, 또는 나라마다 따로 둔 플랫폼에 무료 모델을 올려 자유롭게 고쳐 쓰게 하되, 개조할 때마다 생물 테러 같은 위험 기능이 켜졌는지 확인하자고 했다.\n- 기준은 능력이다. 코딩과 생물 능력이 **일정 문턱 아래**인 모델은 지금처럼 가중치를 공개하고 개인 기기에서 돌려도 된다. 문턱 위 모델만 감시되는 플랫폼에서 쓰게 하자는 것이다. 개인 기기에서 돌리는 쓰임은 불편해진다는 점도 인정했다.\n- Fried가 이것이 예전 Windows 대 Linux 같은 오픈소스 논쟁과는 다르지 않느냐고 묻자, Gates는 문제의 본질이 '공개냐 아니냐'가 아니라 **개조 이후 감시가 가능하냐**에 있다고 선을 그었다.\n\n### 4. 이미 벌어진 일 — 중국 공개 모델과 공격 도구\n- 이미 공개된 모델 가운데 풀지 말았어야 할 것이 있느냐는 질문에, Gates는 1년 전에 이 체계를 만들었으면 훨씬 나았을 것이라고 답했다.\n- 그의 설명으로는 여러 **중국 공개 모델의 사본**이 개조 과정에서 안전장치가 제거된 채 공격용 작업 틀에 들어갔다. 이런 틀은 원래 보안 점검용으로 선량하게 만들어졌지만 일반 공격 도구로 바꾸기는 아주 쉽다고 했다.\n- 그 결과 해킹 실력이 평범하던 나라들이 예전 **최상위 해킹 국가 수준**을 넘어섰다는 것이 Gates의 주장이다.\n- 그는 어느 모델, 어느 나라인지 구체적으로 밝히지는 않았다. 공격 능력이 소수 강대국의 전유물에서 누구나 빌려 쓰는 도구로 바뀌었다는 것이 요지다.\n\n### 5. 캄보디아 사기 단지보다 AI가 더 잘 속인다\n- 상업적 범죄도 같은 흐름이라고 했다. 캄보디아의 사기 단지에서 노인에게 연애 편지를 보내는 식의 사기를 예로 들며, \"AI 기반 사회공학 공격이 캄보디아 단지의 사람보다 훨씬 낫다\"고 말했다.\n- 여기에 **암호화폐로 현금화**할 수 있어 고객 확인과 거래 차단 같은 장치가 사실상 무력해졌다고 덧붙였다.\n- 앞으로 몇 년 동안 큰 사이버 사건이 뉴스에 나오지 않는 주가 있다면 놀랄 것이라는 말이 이 대담의 제목이 됐다.\n\n[[chart:1]]\n\n### 6. 해법 — 문턱, 가중치 보안, 미중 협력\n- 지금 공개된 모델만으로도 코딩 능력이 충분해 많은 일을 할 수 있으니, **빨리 뚜껑을 덮을수록** 좋다고 했다. 은행 계좌를 뒤섞는 수준의 공격은 새 모델로 가능해지지 않게 막아야 한다는 것이다.\n- 최첨단 AI 회사는 가중치가 빠져나가지 않도록 보안을 아주 강하게 해야 하고, 미국과 중국 정부가 함께 **공격 능력을 제한**해야 한다고 했다.\n- 지금 무엇을 요구해야 하느냐는 질문에는 사이버 사건이 이어지면서 사람들이 조금씩 깨어날 것이라고 답했다. 실리콘밸리 일부는 자유방임을 외치지만, 워싱턴 안에서는 재무부와 국방부(영상 속 표현은 '전쟁부')가 조심하자는 쪽이라고 전했다.\n- Anthropic과 OpenAI가 내놓은 속도 조절 제안은 '아주 빠름'을 '빠름' 정도로 늦출 뿐이라며 책임 있는 안이라고 평가했다. 그는 앞으로 워싱턴에 자주 가서 설득하겠다고 했다.\n\n### 7. 해설의 정리\n- 해설은 Gates가 지금 걱정해야 할 근거로 두 가지를 들었다고 정리했다. 안전장치를 뗀 중국 공개 모델 사본이 이미 해킹 도구로 쓰인다는 것, 그래서 평범하던 나라의 해킹 실력이 최상위를 넘었다는 것이다.\n- 해법은 능력이 높은 모델을 **감시되는 플랫폼**에서만 쓰게 하자는 제안으로 요약했다.\n",
+ "insights_md": "### 투자 관점\n- Gates 발언의 시장 쪽 의미는 두 갈래다. 공격이 늘수록 **보안 지출은 방어적 필수 비용**이 되고, 공개 모델을 감시 플랫폼에 묶자는 규제가 현실이 되면 모델 배포 방식이 바뀐다.\n- 미국 보안주는 이미 숫자로 수요를 보여 준다. 최근 분기 매출 증가율은 Palo Alto Networks 39%, CrowdStrike 28%, Zscaler 20%, Fortinet 20%다. CrowdStrike는 11월 23일 Zscaler를 **439억 달러 주식 교환**으로 인수한다고 발표했고, Palo Alto는 11월 18일 공개 가중치 모델의 후속 학습·추론 플랫폼 Applied Compute를 45억 달러에 사기로 했다.\n\n[[chart:3]]\n\n- 한국·일본에서는 안랩(053800)이 3년간 AI에 1,000억 원 투자를 내걸었고, Trend Micro(4704)는 AI 악용 공격 대응에 최대 100억 엔 규모 지원책을 냈다. 실적 영향은 확인 못 함.\n- 공개 모델 생태계 쪽은 Hugging Face, Meta(Llama), Alibaba(Qwen)가 직접 당사자다. Gates가 제안한 '감시되는 호스팅'은 플랫폼 사업자에게 **책임과 비용**을 함께 지운다. 반대로 감시·검증 기능을 파는 보안 회사에는 새 시장이 될 수 있다.\n\n### 반론·리스크\n- Gates가 말한 '중국 모델 사본이 공격에 쓰였다'는 내용은 대담에서 구체적 사례가 나오지 않았다. 외부 자료로 개별 사건을 확인하지 못했다.\n- 공개 모델 규제는 오픈소스 진영의 반발이 크고, 이미 퍼진 가중치는 회수할 수 없다. **규제 실효성**이 가장 큰 의문이다.\n- 보안주는 수요가 강해도 주가가 따로 움직인다. Fortinet은 3분기 실적 뒤 서비스 매출 둔화로 하루 20% 넘게 빠졌다는 보도가 있다. **수요와 주가는 별개**로 봐야 한다.\n\n### 체크포인트\n- 2027년 봄 나올 FBI IC3 2026년 보고서의 피해액과 AI 관련 항목\n- 미 의회·행정부의 **최첨단 모델 사전 평가** 입법 여부\n- CrowdStrike·Zscaler 합병 승인 일정과 AI 에이전트 보안 매출(Falcon Guardian 등)\n",
+ "deep_md": "### 1. 팩트 체크\n- 대본에서 말한 것: 12월 3일 Axios AI+ 서밋, 진행 Ina Fried. 안전장치를 뗀 중국 공개 모델 사본이 공격 틀에 쓰인다, 앞으로 몇 년간 매주 큰 사이버 사건이 나올 것이다, 능력 문턱 위 모델은 감시 플랫폼에서만 쓰게 하자.\n- 외부 자료로 확인한 것: Axios 단독 기사(12월 4일)와 RealClearPolitics·Anadolu 보도가 행사 날짜와 '매주 사이버 사건' 발언, 능력 문턱 제안을 같은 내용으로 전했다. Fox News 보도에 따르면 Gates는 의회에 보낸 공개서한에서 **최첨단 모델 출시 전 안전성 평가 제출** 의무화와 사이버·생물 위험에 대한 중국과의 협력을 요구했다.\n- Gates가 8월 경고했다는 대목은 Bloomberg(BNN 게재, 8월 26일) 보도로 확인된다. 당시 그는 AI 정책 구상을 중국 시진핑 주석과 논의하고 싶다고 했다.\n- 'Anthropic과 OpenAI의 제안'은 11월 30일 각 사가 따로 낸 최첨단 AI 속도 조절안으로 보인다. Anthropic은 입법·독립 평가·능력 향상 속도 제한을, OpenAI는 **능력 문턱별 정부·제3자 시험**을 중심에 뒀다. Gates가 정확히 어느 문서를 가리켰는지는 확인 못 함.\n- '중국 모델 사본이 공격에 쓰였다'는 구체 사건, 'AI가 암호를 깼다'는 소문의 출처는 확인 못 함.\n\n### 2. 밸류체인과 관련 상장사\n- 방어 쪽(수요 수혜 후보): CrowdStrike(CRWD)는 최근 분기 연간 반복 매출(ARR) 62억 6천만 달러, 27% 증가였고 AI 에이전트 보안 제품 Falcon Guardian의 ARR이 1억 달러를 넘었다. Palo Alto Networks(PANW)는 차세대 보안 ARR이 **97억 3천만 달러, 66% 증가**했다. Zscaler(ZS)는 ARR 38억 8천만 달러로 21% 늘었고 CrowdStrike에 인수된다. Fortinet(FTNT)은 3분기 매출 20억 8천만 달러, 청구액 29% 증가였다.\n- 한국·일본: 안랩(053800)은 2035년 매출 1조 원 목표를 제시했다. 지니언스(263860) 등 국내 보안주도 같은 테마로 묶이지만 개별 실적은 확인하지 않았다. 일본은 Trend Micro(4704)가 대표 종목으로, 일본 보도에 따르면 올해 1~9월 일본에서 확인된 사이버 공격이 607건으로 2025년 한 해(594건)를 이미 넘었다. Digital Arts(2326)도 관련 종목으로 거론된다. 일본 공격 건수 증가는 **현지 보안 수요**의 근거가 된다.\n- 공개 모델 쪽: Meta(META)의 Llama, Alibaba(BABA·9988)의 Qwen이 핵심이다. Hugging Face는 비상장이다. Palo Alto가 **공개 가중치 모델 후속 학습 플랫폼**을 인수한 것은 보안 회사가 모델 개조 단계까지 들어가려 한다는 신호로 읽힌다.\n\n### 3. 숫자의 맥락\n- FBI IC3에 신고된 미국 인터넷 범죄 피해액은 2021년 69억 달러에서 2025년 **208억 7,700만 달러**로 4년 새 약 3배가 됐다. 2025년 신고 건수는 **100만 8,597건**으로 처음 100만 건을 넘었다. 피해 신고는 실제보다 적다는 것이 FBI의 설명이다.\n- 항목별로는 투자 사기 86억 달러, 그중 암호화폐 투자 사기 72억 달러, 기업 이메일 사칭(BEC) 30억 달러, 기술지원 사칭 21억 달러다. Gates가 말한 '연애 편지형 사기와 암호화폐 현금화'가 **가장 큰 피해 항목**에 해당한다.\n\n[[chart:4]]\n\n- 캄보디아 사기 단지 규모: 2023년 유엔 보고서는 캄보디아에서 약 10만 명, 동남아 전체 20만 명 넘게 사기 작업에 동원됐다고 추정했다. Amnesty International은 캄보디아에서 86곳의 단지를 확인했다.\n- 공개 모델 다운로드: ATOM 보고서(2026년 3월 기준)에 따르면 Hugging Face 누적 다운로드는 Qwen 9억 4,210만, Llama 4억 7,600만으로 **중국 모델이 2배 가까이** 많다. 중국 모델은 2025년 여름 미국 모델을 앞질렀다.\n\n[[chart:2]]\n\n### 4. 반론과 리스크\n- 공개 모델 진영은 다운로드는 품질이나 실제 사용량을 뜻하지 않고, 공개 가중치가 오히려 방어 연구를 돕는다고 반박한다. Hugging Face 스스로 다운로드 수가 시장 점유율이 아니라고 밝혔다.\n- 이미 퍼진 가중치는 회수할 수 없고, 해외 서버에 올라간 모델은 미국 규제가 닿지 않는다. 감시 플랫폼 제안의 **실효성과 집행 범위**가 불분명하다.\n- IC3 집계에서 'AI 관련' 피해는 따로 크지 않게 잡힌다(보도 기준 약 8억 9,300만 달러). AI가 피해 증가의 주원인인지는 아직 숫자로 가르기 어렵다.\n- 보안주는 수요가 강해도 밸류에이션과 개별 실적에 따라 크게 흔들린다.\n\n### 5. 앞으로 볼 것\n- FBI IC3 2026년 보고서(보통 4월 공개): 피해액 증가율과 AI 활용 범죄 항목\n- 미 의회의 최첨단 모델 사전 평가 입법, Anthropic·OpenAI 속도 조절안의 후속 조치\n- 미중 AI 위험 대화가 실제로 열리는지\n- CrowdStrike 2027 회계연도 4분기 ARR 전망(67억 1천만 달러대) 달성과 Zscaler 합병 승인\n- Hugging Face 등 플랫폼의 모델 개조 감시 정책 변화\n",
+ "sources": [
+  {
+   "label": "Axios — Exclusive: Bill Gates warns of years of weekly cyberattacks(2026.12.04)",
+   "url": "https://www.axios.com/2026/12/04/ai-risks-bill-gates-microsoft-cyberattacks"
+  },
+  {
+   "label": "Axios 공식 유튜브 — Bill Gates 대담 원본 영상(2026.12.03, 진행 Ina Fried)",
+   "url": "https://www.youtube.com/watch?v=S8OS296soAk"
+  },
+  {
+   "label": "RealClearPolitics — Gates '매주 큰 사이버 사건' 발언 영상·요약",
+   "url": "https://www.realclearpolitics.com/technology/video/bill-gates-i-would-be-stunned-if-there-isnt-a-significant-cyber-event-every-week-2026-12-04"
+  },
+  {
+   "label": "Fox News — Gates 의회 공개서한(출시 전 안전성 평가, 중국 협력)",
+   "url": "https://foxnews.com/politics/bill-gates-urges-congress-make-ai-its-chief-priority"
+  },
+  {
+   "label": "BNN Bloomberg — Gates, AI 정책 구상을 시진핑과 논의 희망(2026.08.26)",
+   "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/08/26/bill-gates-alarmed-by-ai-has-policy-ideas-he-wants-to-discuss-with-chinas-xi/"
+  },
+  {
+   "label": "SecurityWeek — FBI IC3 2025년 피해액 208억 7,700만 달러, 항목별 피해",
+   "url": "https://www.securityweek.com/fbi-cybercrime-losses-neared-21-billion-in-2025/"
+  },
+  {
+   "label": "FBI IC3 — 연례 인터넷 범죄 보고서(연도별 피해액)",
+   "url": "https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf"
+  },
+  {
+   "label": "Tom's Hardware — IC3 2025년 AI 관련 피해 약 8억 9,300만 달러",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/usd21-billion-stolen-from-more-than-1-million-americans-due-to-cybercrime-in-2025-usd11-billion-come-from-stolen-crypto-usd8-6-billion-taken-from-investment-scams-while-ai-related-attacks-cost-usd893-million"
+  },
+  {
+   "label": "ATOM Report(arXiv) — 공개 모델 생태계, Hugging Face 누적 다운로드(Qwen·Llama)",
+   "url": "https://arxiv.org/html/2604.07190v2"
+  },
+  {
+   "label": "TheNextWeb — Hugging Face 'State of Open Models' 다운로드 집계와 한계",
+   "url": "https://thenextweb.com/news/alibaba-qwen-downloads-hugging-face-open-models"
+  },
+  {
+   "label": "Grafa — CrowdStrike 2027 회계연도 3분기 실적(매출 15억 8천만 달러, ARR 62억 6천만 달러)",
+   "url": "https://grafa.com/en/news/united-states/crowdstrike-q3-fy2027-revenue-arr-earnings-results"
+  },
+  {
+   "label": "SEC EDGAR — Palo Alto Networks 2027 회계연도 1분기 실적 보도자료",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001327567/000132756726000030/ex991q127earningsrelease.htm"
+  },
+  {
+   "label": "Pulse 2.0 — Zscaler 2027 회계연도 1분기 실적(매출 9억 4,930만 달러, ARR 38억 8천만 달러)",
+   "url": "https://pulse2.com/zscaler-reports-record-cash-flow-as-revenue-and-arr-grow-more-than-20/"
+  },
+  {
+   "label": "SecurityBrief — Fortinet 2026년 3분기 실적과 연간 전망 상향",
+   "url": "https://securitybrief.com.au/story/fortinet-lifts-full-year-outlook-after-strong-third-quarter"
+  },
+  {
+   "label": "Neoteo — Anthropic·OpenAI 최첨단 AI 속도 조절안 비교(2026.11.30)",
+   "url": "https://www.neoteo.com/en/anthropic-and-openai-propose-different-ways-to-slow-frontier-ai"
+  },
+  {
+   "label": "Al Jazeera — 유엔, 동남아 사기 단지 강제 동원 추정(캄보디아 약 10만 명)",
+   "url": "https://www.aljazeera.com/news/2023/8/29/un-says-thousands-trafficked-into-southeast-asia-online-scam-centres"
+  },
+  {
+   "label": "Amnesty International — 캄보디아 사기 단지 조사(86곳 확인)",
+   "url": "https://www.amnesty.org/en/latest/research/2026/10/cambodia-scam-security-firms/"
+  },
+  {
+   "label": "전파디지털 — Trend Micro AI 악용 공격 대응 100억 엔 지원, 일본 공격 건수",
+   "url": "https://dempa-digital.com/?p=728210"
+  },
+  {
+   "label": "헤럴드경제 — 안랩 AI 투자 1,000억 원·2035년 매출 1조 원 목표",
+   "url": "https://mbiz.heraldcorp.com/article/10912138"
+  },
+  {
+   "label": "Help Net Security — CrowdStrike, Zscaler를 기업가치 439억 달러 주식 교환으로 인수 발표(2026.11.23)",
+   "url": "https://helpnetsecurity.com/2026/11/23/crowdstrike-zscaler-43-9-billion-acquisition"
+  },
+  {
+   "label": "CSO Online — Palo Alto Networks, Applied Compute 45억 달러 인수(2026.11.18)",
+   "url": "https://csoonline.com/article/4250669/palo-alto-networks-bets-4-5b-on-enterprise-ai-with-applied-compute-acquisition.html"
+  }
+ ],
+ "charts": [
+  {
+   "at": "tldr",
+   "title": "미국 인터넷 범죄 신고 피해액",
+   "sub": "억 달러 · 연간, FBI IC3 신고 기준",
+   "type": "bar",
+   "unit": "억 달러",
+   "labels": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "series": [
+    {
+     "name": "신고 피해액",
+     "values": [
+      69,
+      103,
+      125,
+      166,
+      209
+     ]
+    }
+   ],
+   "note": "4년 새 약 3배 — Gates가 말한 '매주 사이버 사건'의 바탕. 신고되지 않은 피해는 빠져 있다",
+   "source": "FBI IC3 연례 보고서"
+  },
+  {
+   "at": "deep",
+   "title": "Hugging Face 누적 다운로드 — 중국 Qwen vs 미국 Llama",
+   "sub": "백만 회 · 2026년 3월 기준 누적",
+   "type": "hbar",
+   "unit": "백만 회",
+   "labels": [
+    "Qwen(Alibaba)",
+    "Llama(Meta)"
+   ],
+   "series": [
+    {
+     "name": "누적 다운로드",
+     "values": [
+      942.1,
+      476.0
+     ]
+    }
+   ],
+   "note": "중국 모델이 2배 가까이 — 다운로드는 Hugging Face 안의 활동만 세며 품질·점유율과 같지 않다",
+   "source": "ATOM Report(arXiv 2604.07190)"
+  },
+  {
+   "at": "insights",
+   "title": "미국 보안 4사 최근 분기 매출 증가율",
+   "sub": "% · 전년 같은 분기 대비, 2026년 10월 말 끝난 분기(Fortinet은 9월 말)",
+   "type": "hbar",
+   "unit": "%",
+   "labels": [
+    "Palo Alto Networks",
+    "CrowdStrike",
+    "Zscaler",
+    "Fortinet"
+   ],
+   "series": [
+    {
+     "name": "매출 증가율",
+     "values": [
+      39,
+      28,
+      20,
+      20
+     ]
+    }
+   ],
+   "note": "네 회사 모두 20% 이상 성장 — Palo Alto는 인수 효과가 섞여 있을 수 있다",
+   "source": "각 사 분기 실적 보도자료(2026년 10~11월)"
+  },
+  {
+   "at": "deep",
+   "title": "2025년 미국 인터넷 범죄 피해 — 주요 항목",
+   "sub": "억 달러 · FBI IC3 신고 기준",
+   "type": "hbar",
+   "unit": "억 달러",
+   "labels": [
+    "투자 사기 전체",
+    "암호화폐 투자 사기",
+    "기업 이메일 사칭(BEC)",
+    "기술지원 사칭"
+   ],
+   "series": [
+    {
+     "name": "피해액",
+     "values": [
+      86,
+      72,
+      30,
+      21
+     ]
+    }
+   ],
+   "note": "암호화폐 투자 사기는 투자 사기 전체에 포함된 하위 항목 — 사람을 속이는 사기가 가장 크다",
+   "source": "SecurityWeek(FBI IC3 2025 보고서 인용)"
+  }
+ ],
+ "tg": "Bill Gates: 몇 년간 큰 사이버 사건이 없는 주는 없을 것.\n안전장치 뗀 중국 공개 모델 사본이 이미 공격 도구로 쓰인다는 주장.\n해법: 코딩·생물 능력 높은 모델은 감시되는 플랫폼에서만 개조·배포.\nFBI 집계 미국 인터넷 범죄 피해액은 2025년 209억 달러.",
+ "tg_body": "Bill Gates가 12월 3일 Axios AI+ 서밋에서 AI 사이버 위험이 지금 벌어지는 일이라고 경고했다. 지난 1년 사이 사이버·생물 분야에서 위험 문턱을 넘은 모델이 나왔는데, 접근을 제한하겠다던 약속과 달리 정책 대응은 없었다고 했다.\n\n그는 여러 중국 공개 모델의 사본이 안전장치를 뗀 채 공격 도구에 들어갔고, 그 결과 해킹 실력이 평범하던 나라가 최상위 수준을 넘었다고 주장했다. AI 사회공학 공격은 캄보디아 사기 단지보다 낫고, 암호화폐로 현금화가 쉬워졌다고도 했다.\n\n해법으로는 공개 모델 자체가 아니라 안전장치 제거를 막자고 했다. 코딩·생물 능력이 문턱 위인 모델은 GitHub·Hugging Face 같은 감시 플랫폼에서만 개조하게 하고, 미국과 중국이 공격 능력 제한에 협력해야 한다는 것이다. 앞으로 몇 년간 큰 사이버 사건이 없는 주는 없을 것이라고 내다봤다.\n\n외부 자료로 보면 FBI IC3 기준 미국 인터넷 범죄 피해액은 2025년 209억 달러로 4년 새 약 3배가 됐다. 보안주 최근 분기 매출은 Palo Alto 39%, CrowdStrike 28% 늘었다. 다만 중국 모델이 공격에 쓰였다는 구체 사례는 대담에서 나오지 않았다.",
+ "youtube": "https://www.youtube.com/watch?v=Z5C8W4tvNqc",
+ "image": "https://i.ytimg.com/vi/Z5C8W4tvNqc/hqdefault.jpg",
+ "transcript_source": "youtube",
+ "no_transcript": false,
+ "written": "2026-12-07 08:30 KST"
+}
