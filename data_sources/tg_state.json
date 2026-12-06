@@ -2528,6 +2528,7 @@
   "usdkrw:2026-12-03",
   "usdkrw:2026-12-04",
   "usdkrw:2026-12-05",
+  "usdkrw:2026-12-07",
   "weekly:2026-09-28",
   "weekly:2026-10-05",
   "weekly:2026-10-12",
@@ -2539,9 +2540,6 @@
   "weekly:2026-11-23"
  ],
  "msg": {
-  "pod:2026-11-12-ontape-guy-adami-the-market-is-pricing-in-great-expecta": [
-   1871
-  ],
   "cds:2026-11-11": [
    549,
    550,
@@ -4133,6 +4131,9 @@
   "digest:2026-12-07:us": [
    817,
    818
+  ],
+  "usdkrw:2026-12-07": [
+   819
   ]
  },
  "topics": {},
