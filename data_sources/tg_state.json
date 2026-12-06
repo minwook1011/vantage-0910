@@ -125,6 +125,7 @@
   "digest:2026-12-03:us",
   "digest:2026-12-04:asia",
   "digest:2026-12-04:us",
+  "digest:2026-12-07:us",
   "gpu:2026-10-06",
   "gpu:2026-10-07",
   "gpu:2026-10-08",
@@ -2538,9 +2539,6 @@
   "weekly:2026-11-23"
  ],
  "msg": {
-  "trk:t-678e8450:6e1b5caa473e": [
-   1870
-  ],
   "pod:2026-11-12-ontape-guy-adami-the-market-is-pricing-in-great-expecta": [
    1871
   ],
@@ -4131,6 +4129,10 @@
   ],
   "pod:2026-12-04-sixsigma-hjrNmNfiA98": [
    2201
+  ],
+  "digest:2026-12-07:us": [
+   817,
+   818
   ]
  },
  "topics": {},
