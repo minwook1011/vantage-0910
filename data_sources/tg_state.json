@@ -798,6 +798,7 @@
   "trk:amzn:c2af57a1c655",
   "trk:amzn:cabcd606164d",
   "trk:amzn:d9727523023a",
+  "trk:amzn:dc5f0c5d7954",
   "trk:amzn:e0a5e8769f47",
   "trk:amzn:e12bd02ce29b",
   "trk:amzn:ee4cb48ba1d5",
@@ -1422,10 +1423,12 @@
   "trk:jp-ldp-policy:6f698cfc5388",
   "trk:jp-ldp-policy:8316cda574be",
   "trk:jp-ldp-policy:928f5b14a5b1",
+  "trk:jp-ldp-policy:aad26d72ca68",
   "trk:jp-ldp-policy:bcfb68a7cbe4",
   "trk:jp-ldp-policy:c377219443a0",
   "trk:jp-ldp-policy:c72338d4f6c0",
   "trk:jp-ldp-policy:fc389703ed56",
+  "trk:jp-reduced-tax:4679d49c1592",
   "trk:jp-reduced-tax:5d17d4c3b684",
   "trk:jp-reduced-tax:8d9109050760",
   "trk:jp-reduced-tax:b462496ab501",
@@ -1603,6 +1606,7 @@
   "trk:nvda:c944866747ca",
   "trk:nvda:cb6a01c14747",
   "trk:nvda:d69204c2349d",
+  "trk:nvda:d72b1b7fd610",
   "trk:nvda:d72ed4298b08",
   "trk:nvda:dbee4179f51d",
   "trk:nvda:e5546ac9f17d",
@@ -1659,6 +1663,7 @@
   "trk:open-ai:59cad97649a8",
   "trk:open-ai:5a68a3373e1e",
   "trk:open-ai:6100b42eafdc",
+  "trk:open-ai:61146f9326f1",
   "trk:open-ai:628bd45d43ab",
   "trk:open-ai:65ed9cfb14ae",
   "trk:open-ai:67de3853d1e7",
@@ -1747,6 +1752,7 @@
   "trk:t-0a23e71f:6bcfaa3a6a2c",
   "trk:t-0a23e71f:6de769b27b1e",
   "trk:t-0a23e71f:70937aa15a5c",
+  "trk:t-0a23e71f:7e3f7ad4013a",
   "trk:t-0a23e71f:8ced1de6ed4f",
   "trk:t-0a23e71f:927a3d1bf685",
   "trk:t-0a23e71f:972aa63b4ebc",
@@ -2569,24 +2575,6 @@
   "weekly:2026-11-30"
  ],
  "msg": {
-  "trk:blog-techcrunch:31f46a6b7f62": [
-   1894
-  ],
-  "trk:blog-techcrunch:c6460e47f434": [
-   1895
-  ],
-  "trk:blog-techcrunch:f63c367a3657": [
-   1896
-  ],
-  "trk:blog-techcrunch:cd5f8d6b8407": [
-   1897
-  ],
-  "trk:blog-techcrunch:128891bc1eb9": [
-   1898
-  ],
-  "trk:t-678e8450:b57535c7dcea": [
-   1899
-  ],
   "trk:t-678e8450:d82c2ab55116": [
    1900
   ],
@@ -4162,6 +4150,24 @@
   ],
   "pod:2026-12-07-acquired-lego": [
    2225
+  ],
+  "trk:t-0a23e71f:7e3f7ad4013a": [
+   2226
+  ],
+  "trk:amzn:dc5f0c5d7954": [
+   2227
+  ],
+  "trk:open-ai:61146f9326f1": [
+   2228
+  ],
+  "trk:nvda:d72b1b7fd610": [
+   2229
+  ],
+  "trk:jp-ldp-policy:aad26d72ca68": [
+   2230
+  ],
+  "trk:jp-reduced-tax:4679d49c1592": [
+   2231
   ]
  },
  "topics": {},
