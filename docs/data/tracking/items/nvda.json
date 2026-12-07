@@ -3,6 +3,22 @@
  "slug": "nvda",
  "items": [
   {
+   "id": "d72b1b7fd610",
+   "kind": "news",
+   "headline": "대만 경제부, 미국과 함께 AI 서버 중국 불법 우회수출 조사 — 이미 여러 건 사법 수사 착수, 수출통제 확대 검토",
+   "bullets": [
+    "대만 경제부가 6일 밤 제3국을 거친 고성능 AI 서버의 중국 불법 우회수출에 대응하려고 미국 당국과 협력하고 있다고 밝혔다.",
+    "의심 사례 여러 건이 이미 사법 수사에 들어갔다고 했지만 세부 내용은 공개하지 않았다.",
+    "대만은 수출통제 조치를 넓히는 방안을 검토하고 업계와 준법 강화를 논의하기로 했다."
+   ],
+   "summary": "이번 발표는 엔비디아 젠슨 황 최고경영자가 지난주 미국 의회에서 첨단 AI 칩의 중국 유출 의혹으로 질의를 받은 직후 나왔다. 엔비디아는 수출통제 위반 가능성을 점검하고 있고, 대만에서 나간 일부 통제 품목 출하를 미국 규정에 맞는지 재검토 중이라고 밝힌 바 있다.\n\n대만 경제부는 제3국을 거친 불법 우회수출에 대해 '매우 우려한다'고 했고, 올해 기업 대상 수출규정 설명회를 18차례 열었다고 덧붙였다. 대만 검찰은 지난 8월 엔비디아와 슈퍼마이크로 직원을 포함한 9명을 AI 서버 불법 수출 혐의로 기소한 적이 있다.\n\n대만은 엔비디아 첨단 AI 칩 대부분이 생산되는 곳이라, 조사와 통제 강화가 서버 조립·출하 일정에 어떤 영향을 줄지가 남은 쟁점이다. 엔비디아 주가는 지난 금요일 7.81% 내린 138.81달러로 마감했다.",
+   "title": "Nvidia’s China Chip Troubles Deepen as Taiwan Teams Up With US to Probe Suspected Illegal AI Server Shipments: ‘Highly Concerned’",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-china-chip-troubles-deepen-055505851.html?.tsrc=rss",
+   "published": "2026-12-07 14:55 KST",
+   "written": "2026-12-07 16:29 KST"
+  },
+  {
    "id": "292d42761f3e",
    "kind": "news",
    "headline": "미 의회, 엔비디아 칩 중국 유입 따진다 — 러트닉 상무장관 17일 상원 청문회서 집중 질의 예고",
@@ -1587,5 +1603,5 @@
    "written": "2026-10-13 11:47 KST"
   }
  ],
- "updated": "2026-12-07 14:28 KST"
+ "updated": "2026-12-07 16:29 KST"
 }
