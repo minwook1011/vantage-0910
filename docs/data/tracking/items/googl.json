@@ -3,6 +3,22 @@
  "slug": "googl",
  "items": [
   {
+   "id": "c9b66041cc84",
+   "kind": "news",
+   "headline": "알파벳 윙, 도어대시와 드론 배달 미국 7개 도시로 확대 — 최단 4분 배송, 캔자스시티는 2027년",
+   "bullets": [
+    "알파벳의 드론 배달 자회사 윙이 음식 배달 플랫폼 도어대시와의 협력을 미국 7개 도시로 넓힌다(월스트리트저널 단독 보도).",
+    "배송 시간은 빠르면 4분이다.",
+    "캔자스시티에는 2027년 도입 예정이라 이번 확대는 대부분 내년부터 실제 운영이 시작된다."
+   ],
+   "summary": "윙과 도어대시는 2024년 3월 버지니아주 크리스천스버그에서 미국 드론 배달을 처음 시작했고, 이후 댈러스·포트워스, 애틀랜타, 샬럿 지역으로 넓혀 왔다. 이번 발표는 그 협력을 한 번에 7개 도시로 늘리는 것이다.\n\n윙은 따로 월마트와도 2027년까지 미국 4,000만 명 이상에게 드론 배달을 하겠다는 확장 계획을 진행 중이다. 도어대시 확대까지 더해지면 윙은 소매와 음식 배달 양쪽에서 배달 물량을 키우게 된다. 다만 7개 도시 이름과 도시별 시작 시점, 거래 조건은 공개된 보도에서 확인되지 않았다.",
+   "title": "Market Chatter: Alphabet's Wing and DoorDash Expand Drone Delivery Partnership to More US Cities",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/articles/market-chatter-alphabet-apos-wing-115640455.html?.tsrc=rss",
+   "published": "2026-12-07 20:56 KST",
+   "written": "2026-12-07 22:29 KST"
+  },
+  {
    "id": "b5d02440ad4e",
    "kind": "news",
    "headline": "구글, 제미나이 4 네온 캐시 문제 고쳐 입력 토큰 10억 개당 비용 1,129달러→445달러 — 세미애널리시스 추산",
@@ -865,5 +881,5 @@
    "written": "2026-10-10 13:16 KST"
   }
  ],
- "updated": "2026-12-07 20:21 KST"
+ "updated": "2026-12-07 22:29 KST"
 }
