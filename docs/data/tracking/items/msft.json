@@ -3,6 +3,38 @@
  "slug": "msft",
  "items": [
   {
+   "id": "635988ee8ebe",
+   "kind": "news",
+   "headline": "엔비디아·오픈AI·마이크로소프트, AI 에이전트끼리 데이터 주고받게 하는 컨소시엄 결성 — 노션도 창립 멤버(블룸버그)",
+   "bullets": [
+    "세 회사가 서로 다른 AI 에이전트 사이에서 데이터와 맥락(기억·스킬·플러그인)을 옮길 수 있게 하는 표준 컨소시엄을 만든다.",
+    "생산성 스타트업 노션이 창립 그룹에 합류하고, 다른 회사에도 참여나 호환 API 채택을 공개 요청했다.",
+    "노션은 지난달 AI 에이전트가 만든 데이터가 사람 사용자보다 많아졌다고 밝혔고, 마이크로소프트는 이 시점을 이번 10년 말로 예상한다."
+   ],
+   "summary": "에이전트가 며칠~몇 달씩 걸리는 일을 맡으면서 쌓이는 데이터가 커지자, 사용자가 지시사항을 매번 다시 올리지 않도록 에이전트 간 정보 전달 표준을 넓히자는 취지다. 블룸버그가 확인한 서한에 따르면 새 표준과 기존 표준을 함께 지원한다.\n\n이반 자오 노션 창업자는 에이전트가 읽고 쓰는 스킬·기억·플러그인이 아직 제대로 호환되지 않는다고 말했다. 엔비디아는 마이크로소프트와 함께 하는 공개 모델 위험 프레임워크 작업과 함께 이번 활동에 참여한다고 밝혔다. 세 회사는 논평 요청에 바로 답하지 않았다.",
+   "title": "Nvidia, OpenAI, Microsoft Reportedly Form New Consortium To Make AI Agents Work Better",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdWlvM2d5M1Yzbk1FNlk4ZkR4OXBwWVpFR0RhNlFCQlNPdkl5SGQwUDVXUzJMTVVtQ3BKRF9BbzJiQkU5cmcyYXZTSDdzWm4waEl1YURabFBkbmpEeXJkYnlXbUdLdFhFdkxXakZuMTE1QjhJUDFPQl9nY1ZjcXBHcUNTUW9FcFY0NkNQTXk3MnRlRG1xQnhBZmpXZEtmZ09NZVdhZHNR?oc=5",
+   "published": "2026-12-08 03:36 KST",
+   "written": "2026-12-08 04:22 KST"
+  },
+  {
+   "id": "0c09ade0c4b1",
+   "kind": "news",
+   "headline": "스티펠 \"오픈AI 성장 둔화로 애저 12월 분기 성장률 최대 2%포인트(약 5억달러) 깎일 수 있다\" — 목표 49~50%는 지킬 것",
+   "bullets": [
+    "스티펠의 브래드 리백은 오픈AI 성장 정체가 마이크로소프트 애저의 12월 분기 매출을 약 5억달러, 성장률로 최대 2%포인트 줄일 수 있다고 추산했다.",
+    "마이크로소프트가 오픈AI 매출의 약 20%를 가져간다는 가정에 기반한 계산이며, 이 비율은 두 회사가 확인한 적 없다.",
+    "그래도 애저가 49~50% 성장 목표를 못 맞출 것으로 보진 않았다. 마이크로소프트 주가는 7일 2% 오른 459달러."
+   ],
+   "summary": "계기는 오픈AI가 11월 말 연환산 매출 약 500억달러로 두 달간 제자리였고 내부 4분기 전망보다 20% 가까이 낮았다는 월스트리트저널 보도다. 마이크로소프트 주가는 지난 금요일 3.66% 떨어지는 등 한 달간 약 19% 하락했다.\n\n별도로 11월 마이크로소프트 365 장애에 따른 고객 크레딧도 주요 클라우드 지표를 1~2%포인트 깎을 수 있다. 두 악재가 한 분기에 겹치면 49% 목표 대비 여유가 크지 않아, 1월 애저 실적 발표가 확인 지점이다.",
+   "title": "Microsoft Stocks Rise 2% as Stifel Sizes OpenAI Drag on Azure",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM2pMa25IczBLSmZGR1Rmajk5di1GbTlWLVpsbXBPTm9HcFN1dXd0TmV1RE5kWlloQ3ZtbXIwcWpoRnlVLTlvaWlkZTc4bnIyclRrbng5aEhmRllUbVNRQnBpTVphVEZHSWxNSjBMRkNtNWdYX3hkOVN2czRIS1JuS1pCQWd3RGhvVDdhQUZTY0VaNnFoMFlZSXdmOA?oc=5",
+   "published": "2026-12-08 03:05 KST",
+   "written": "2026-12-08 04:22 KST"
+  },
+  {
    "id": "4dc95d702090",
    "kind": "news",
    "headline": "스노우플레이크, 마이크로소프트 애저에 5년간 수십억달러 쓰기로 — 기존 10억달러 약정에서 확대",
@@ -577,5 +609,5 @@
    "written": "2026-10-10 13:16 KST"
   }
  ],
- "updated": "2026-12-03 06:19 KST"
+ "updated": "2026-12-08 04:22 KST"
 }
