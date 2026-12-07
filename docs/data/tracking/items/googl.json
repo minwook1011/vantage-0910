@@ -3,6 +3,22 @@
  "slug": "googl",
  "items": [
   {
+   "id": "8619d55a71e1",
+   "kind": "news",
+   "headline": "미국 대법원, 인텔·구글의 특허청 '특허 무효심판 재량 각하' 정책 위헌 소송 상고 기각",
+   "bullets": [
+    "미국 연방대법원이 인텔·구글이 미국 특허상표청의 특허 재심사(무효심판) 개시 정책에 낸 상고를 받아들이지 않았다(로이터, 12월 7일).",
+    "두 회사는 특허청장이 무효심판 개시를 폭넓은 재량으로 거부할 수 있게 한 정책이 부당하다고 다퉜지만, 2월 연방순회항소법원에서 졌다.",
+    "이번 기각으로 특허청 정책이 그대로 유지돼, 특허 소송을 당한 빅테크가 특허청에서 상대 특허를 무효로 돌리기는 계속 어려워진다."
+   ],
+   "summary": "이번 사건은 인텔이 특허청장을 상대로 낸 소송(대법원 사건번호 26-73)으로, 구글도 함께 했다. 특허청은 같은 특허를 두고 법원 소송이 진행 중이거나 특허가 오래 유지돼 왔다는 등의 이유로 무효심판 개시를 재량으로 거부해 왔고, 두 회사는 이 재량이 법적 근거 없이 너무 넓다고 주장했다.\n\n대법원은 앞서 10월 19일에도 구글이 버타무브와의 특허 분쟁에서 특허청의 '정착된 기대' 정책을 다툰 상고를 기각했다. 상고 기각은 정책이 합법이라는 판단은 아니지만, 하급심 판결이 확정되면서 특허청이 무효심판을 덜 열어 주는 흐름이 유지된다.\n\n특허를 많이 침해 소송당하는 대형 기술기업은 비용이 싼 특허청 무효심판 대신 법원 소송으로 다퉈야 하는 경우가 늘어날 수 있다. 판결문 세부 내용은 로이터 본문을 읽지 못해 제목과 관련 보도로만 정리했다.",
+   "title": "US Supreme Court rejects Intel, Google challenge to US agency's patent-review policy",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPb2EwSE1UdEwzOWFCb0lJZWk3dmY1RzgyWERLa1RmQ2s3RVZZMV9IaVVRVXVQVXBDdTkxN1huYkJzT2R3R3pCU3RiRFhaenBHN2tEeVMtU0l3bEJzb3NPczRqeHBHR1d0ZlU4aXg0S0tXaTFycEZWQkNNdXl2eTRLTUxpajhGTVRNemNIcjZmSmNfamtGSmJ5MWZfS2VXM2V4Yk0zSUR0YmpmZmxRM2FvY0ZSTUhHM09tRGVoNWtKcDhRYzBmeS1PVy1KRTBJdVo2ZmFnR1BuRQ?oc=5",
+   "published": "2026-12-07 23:52 KST",
+   "written": "2026-12-08 00:22 KST"
+  },
+  {
    "id": "c9b66041cc84",
    "kind": "news",
    "headline": "알파벳 윙, 도어대시와 드론 배달 미국 7개 도시로 확대 — 최단 4분 배송, 캔자스시티는 2027년",
@@ -881,5 +897,5 @@
    "written": "2026-10-10 13:16 KST"
   }
  ],
- "updated": "2026-12-07 22:29 KST"
+ "updated": "2026-12-08 00:22 KST"
 }
