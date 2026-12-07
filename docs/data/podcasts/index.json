@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 18:39 KST",
+ "updated": "2026-12-07 19:40 KST",
  "episodes": [
   {
    "id": "2026-12-07-ca-powering-the-future-at-ls-power-darpan-kapadia-e",
@@ -12,12 +12,19 @@
    "audio": "https://traffic.libsyn.com/secure/tedseides/CA_-_EP.534_Darpan_Kapadia_-_AUDIO_V1.mp3?dest-id=482814",
    "duration": "57:44",
    "desc": "Darpan Kapadia is COO of LS Power, a leading development, investment, and operating company focused on North American power generation, electric transmission, and energy infrastructure. LS has raised $20 billion in private equity assets, currently operates 14GW of power generation across 132 gas-fired and renewable projects, and has built 780 miles of high-voltage transmission lines with another 400 miles in construction or development. Our conversation covers the surge in electricity demand, the challenges of expanding power supply, and the investment opportunities created by complexity and i…",
-   "status": "new",
+   "status": "done",
    "found": "2026-12-07 18:25 KST",
    "image": "https://static.libsyn.com/p/assets/0/5/9/c/059cfddee7f529a25f2e77a3093c12a1/Apple_Cover_Art_-_Darpan_Kapadia.jpg",
    "show_image": "https://static.libsyn.com/p/assets/f/b/7/6/fb76e1c8bfb69e8dd959afa2a1bf1c87/CA_Square_logo_light_background_6.26.24.jpg",
    "title_ko": "Darpan Kapadia — LS Power가 보는 전력 수요 급증과 투자 기회 (531회)",
-   "desc_ko": "LS Power의 최고운영책임자(COO) Darpan Kapadia가 출연했다. LS Power는 북미 발전·송전·에너지 인프라를 개발하고 투자·운영하는 회사로, 사모 자금 200억 달러를 모았고 가스·재생에너지 132개 사업에서 14GW를 운영한다. 고압 송전선 780마일을 지었고 400마일을 더 짓거나 개발하고 있다. 대화는 전력 수요 급증, 공급 확대의 어려움, 그리고 복잡함과 비효율이 만드는 투자 기회를 다룬다."
+   "desc_ko": "LS Power의 최고운영책임자(COO) Darpan Kapadia가 출연했다. LS Power는 북미 발전·송전·에너지 인프라를 개발하고 투자·운영하는 회사로, 사모 자금 200억 달러를 모았고 가스·재생에너지 132개 사업에서 14GW를 운영한다. 고압 송전선 780마일을 지었고 400마일을 더 짓거나 개발하고 있다. 대화는 전력 수요 급증, 공급 확대의 어려움, 그리고 복잡함과 비효율이 만드는 투자 기회를 다룬다.",
+   "summary": {
+    "title_ko": "Darpan Kapadia — LS Power가 보는 전력 수요 급증과 투자 기회 (531회)",
+    "headline": "데이터센터는 2년이면 서는데 발전소는 5년 넘게 걸린다 — 공급 병목이 기존 발전 자산의 가치를 받친다",
+    "image": null,
+    "guest": "다르판 카파디아(Darpan Kapadia) — LS Power COO — 북미 발전·송전 인프라 개발·투자·운영사",
+    "company": "LS Power (전력 인프라 · 사모펀드)"
+   }
   },
   {
    "id": "2026-12-07-oddlots-why-everyone-is-sounding-the-alarm-about-post-qu",
@@ -30,12 +37,19 @@
    "audio": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/286e821c-2407-41ff-888c-b51900416d42/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
    "duration": "49:38",
    "desc": "There is a lot of handwringing over the future of cryptography and cybersecurity. For months now, AI companies have been finding bugs and vulnerabilities that threaten lots of systems we use to protect sensitive data. Then, last week, the NSA released a report that said AI labs had warned them that “recent discoveries” could “impact the security of some cryptographic systems” that government agencies use. The report — and its recommendation to prepare for so-called post-quantum cryptography — sent lots of people scrambling to secure their cybersecurity protocols. It also led to a rare joint st…",
-   "status": "new",
+   "status": "done",
    "found": "2026-12-07 18:25 KST",
    "image": "https://omny.fm/shows/odd-lots/why-everyone-is-sounding-the-alarm-about-post-quantum-cryptography/image.jpg?t=1681324767&size=wideShare",
    "show_image": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/982f5071-765c-403d-969d-ae27003a8d83/image.jpg?t=1681322812&size=Large",
    "title_ko": "왜 모두가 양자내성 암호에 경보를 울리나",
-   "desc_ko": "AI 기업들이 데이터 보호 시스템의 버그와 취약점을 잇달아 찾아내면서 암호·사이버보안의 미래에 대한 걱정이 커지고 있다. 지난주 미국 국가안보국(NSA)은 AI 연구소들로부터 '최근 발견'이 일부 정부 암호 체계의 안전에 영향을 줄 수 있다는 경고를 받았다는 보고서를 냈다. 보고서가 양자내성 암호로의 전환 준비를 권고하자 여러 기관이 보안 프로토콜 점검에 나섰다. 이번 편은 이 경고가 무엇을 뜻하는지, 시장과 산업에 어떤 의미가 있는지 짚는다."
+   "desc_ko": "AI 기업들이 데이터 보호 시스템의 버그와 취약점을 잇달아 찾아내면서 암호·사이버보안의 미래에 대한 걱정이 커지고 있다. 지난주 미국 국가안보국(NSA)은 AI 연구소들로부터 '최근 발견'이 일부 정부 암호 체계의 안전에 영향을 줄 수 있다는 경고를 받았다는 보고서를 냈다. 보고서가 양자내성 암호로의 전환 준비를 권고하자 여러 기관이 보안 프로토콜 점검에 나섰다. 이번 편은 이 경고가 무엇을 뜻하는지, 시장과 산업에 어떤 의미가 있는지 짚는다.",
+   "summary": {
+    "title_ko": "왜 모두가 양자내성 암호에 경보를 울리나",
+    "headline": "지금 양자컴퓨터로는 못 깨지만, 지금 훔친 데이터는 나중에 풀린다 — 탈중앙 비트코인이 가장 바꾸기 어렵다",
+    "image": null,
+    "guest": "고리안 알라기치(Gorjan Alagic) — 메릴랜드대 QuICS·UMIACS 연구과학자 — 양자 알고리즘·양자 안전 암호 연구",
+    "company": "양자내성 암호(PQC) · 비트코인 (사이버보안 · 양자컴퓨팅 · 크립토)"
+   }
   },
   {
    "id": "2026-12-07-understanding-cl7sBvL6aA0",
