@@ -1428,6 +1428,7 @@
   "trk:jp-reduced-tax:5d17d4c3b684",
   "trk:jp-reduced-tax:8d9109050760",
   "trk:jp-reduced-tax:b462496ab501",
+  "trk:jp-reduced-tax:b5ddc6ad345c",
   "trk:jp-reduced-tax:e63eaa931a2e",
   "trk:meta:00c18b7ec6a6",
   "trk:meta:0231f8cdde23",
@@ -1527,6 +1528,7 @@
   "trk:nvda:185ec668e6ca",
   "trk:nvda:26cb168cd0cf",
   "trk:nvda:26e450a6c626",
+  "trk:nvda:292d42761f3e",
   "trk:nvda:29bdd71e9121",
   "trk:nvda:29dea7894c03",
   "trk:nvda:2a6cd519197e",
@@ -1658,6 +1660,7 @@
   "trk:open-ai:6100b42eafdc",
   "trk:open-ai:628bd45d43ab",
   "trk:open-ai:65ed9cfb14ae",
+  "trk:open-ai:67de3853d1e7",
   "trk:open-ai:6b76263b9736",
   "trk:open-ai:70231e74ee43",
   "trk:open-ai:7521108539a7",
@@ -1883,6 +1886,7 @@
   "trk:t-678e8450:7d2ba7d8129d",
   "trk:t-678e8450:7ea210b3f392",
   "trk:t-678e8450:805d5a97b06f",
+  "trk:t-678e8450:81f5c6f6d8d4",
   "trk:t-678e8450:84e84e23752d",
   "trk:t-678e8450:880e1c57f561",
   "trk:t-678e8450:89d27cd3ea00",
@@ -2064,7 +2068,9 @@
   "trk:t-f05c5b60:05f7447e1bdf",
   "trk:t-f05c5b60:0760d986ecae",
   "trk:t-f05c5b60:43bdc19fc157",
+  "trk:t-f05c5b60:6eb521a3ed9c",
   "trk:t-f05c5b60:7613a0e8f575",
+  "trk:t-f05c5b60:8acc01dd0192",
   "trk:t-f05c5b60:8cd0596c8070",
   "trk:t-f05c5b60:9f967296b1fb",
   "trk:t-f05c5b60:e5f22b90119f",
@@ -2562,24 +2568,6 @@
   "weekly:2026-11-30"
  ],
  "msg": {
-  "trk:blog-techcrunch:55aa3cc585ec": [
-   1887
-  ],
-  "trk:blog-techcrunch:487454da8094": [
-   1888
-  ],
-  "trk:blog-techcrunch:8e0fcd42207b": [
-   1889
-  ],
-  "trk:blog-techcrunch:b04d14db3200": [
-   1890
-  ],
-  "trk:blog-techcrunch:5392acd75ed9": [
-   1891
-  ],
-  "trk:blog-techcrunch:c1379ecef55e": [
-   1892
-  ],
   "trk:blog-techcrunch:0bbb9f31dc1a": [
    1893
   ],
@@ -4155,6 +4143,24 @@
   ],
   "gpu:2026-12-06": [
    826
+  ],
+  "trk:open-ai:67de3853d1e7": [
+   2219
+  ],
+  "trk:nvda:292d42761f3e": [
+   2220
+  ],
+  "trk:t-f05c5b60:8acc01dd0192": [
+   2221
+  ],
+  "trk:t-f05c5b60:6eb521a3ed9c": [
+   2222
+  ],
+  "trk:t-678e8450:81f5c6f6d8d4": [
+   2223
+  ],
+  "trk:jp-reduced-tax:b5ddc6ad345c": [
+   2224
   ]
  },
  "topics": {},
