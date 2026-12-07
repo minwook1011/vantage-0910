@@ -805,6 +805,7 @@
   "trk:amzn:bbaaad7e7083",
   "trk:amzn:c2af57a1c655",
   "trk:amzn:cabcd606164d",
+  "trk:amzn:cb89cc10d0b6",
   "trk:amzn:d9727523023a",
   "trk:amzn:dc5f0c5d7954",
   "trk:amzn:e0a5e8769f47",
@@ -1498,6 +1499,7 @@
   "trk:michael-burry:c7b74a05c780",
   "trk:michael-burry:f57dc3145cf4",
   "trk:msft:06b844a7706d",
+  "trk:msft:0c09ade0c4b1",
   "trk:msft:12613c76496a",
   "trk:msft:1ab2dde144f1",
   "trk:msft:1f10d06697ba",
@@ -1508,6 +1510,7 @@
   "trk:msft:4dc95d702090",
   "trk:msft:4fc72832a301",
   "trk:msft:5bba3a188602",
+  "trk:msft:635988ee8ebe",
   "trk:msft:63f2e4fcda5c",
   "trk:msft:669b89551e21",
   "trk:msft:71454855cbe6",
@@ -1619,6 +1622,7 @@
   "trk:nvda:aca50a466dfb",
   "trk:nvda:b1b672acc8bb",
   "trk:nvda:b23cc0a8713e",
+  "trk:nvda:b4aac05b3b40",
   "trk:nvda:b627da8fa8c9",
   "trk:nvda:b9aafe599c33",
   "trk:nvda:be99c1764ac2",
@@ -1803,6 +1807,7 @@
   "trk:t-31ce370d:d968293030c7",
   "trk:t-31ce370d:eba3798b2474",
   "trk:t-3f524a5b:1ca17d947542",
+  "trk:t-3f524a5b:2edbf8b48ae1",
   "trk:t-3f524a5b:348b0c7490ee",
   "trk:t-3f524a5b:365100c81e58",
   "trk:t-3f524a5b:390ae7817e3e",
@@ -1866,6 +1871,7 @@
   "trk:t-678e8450:041b4199fa8e",
   "trk:t-678e8450:055e8cc7dc45",
   "trk:t-678e8450:0755f183b638",
+  "trk:t-678e8450:07e70dfcfe4b",
   "trk:t-678e8450:0a1163169df2",
   "trk:t-678e8450:0abb8139379c",
   "trk:t-678e8450:0b0e54066438",
@@ -2602,25 +2608,6 @@
   "weekly:2026-11-30"
  ],
  "msg": {
-  "trk:yt--jklonfa:af48c0bcf944": [
-   1926
-  ],
-  "trk:cathie-wood:c29514e97406": [
-   1927
-  ],
-  "trk:t-678e8450:49dac311d988": [
-   1928
-  ],
-  "pod:2026-11-12-understanding-v6xGK-8Oo80": [
-   1929
-  ],
-  "jpm:2026-11-12 19:55 KST": [
-   562
-  ],
-  "bond:2026-11-11": [
-   563,
-   564
-  ],
   "macro:2026-11-12": [
    565,
    566,
@@ -4196,8 +4183,26 @@
   ],
   "trk:t-678e8450:19a321b1ce42": [
    2255
+  ],
+  "trk:amzn:cb89cc10d0b6": [
+   2256
+  ],
+  "trk:msft:635988ee8ebe": [
+   2257
+  ],
+  "trk:msft:0c09ade0c4b1": [
+   2258
+  ],
+  "trk:t-3f524a5b:2edbf8b48ae1": [
+   2259
+  ],
+  "trk:nvda:b4aac05b3b40": [
+   2260
+  ],
+  "trk:t-678e8450:07e70dfcfe4b": [
+   2261
   ]
  },
  "topics": {},
- "topic_fail_at": 1796664063.332989
+ "topic_fail_at": 1796677475.711814
 }
