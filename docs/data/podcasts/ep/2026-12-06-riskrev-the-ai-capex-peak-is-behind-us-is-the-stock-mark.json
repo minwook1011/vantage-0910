@@ -1,0 +1,221 @@
+{
+ "id": "2026-12-06-riskrev-the-ai-capex-peak-is-behind-us-is-the-stock-mark",
+ "title_ko": "AI 설비투자 정점은 지났다 — 다음은 주식시장인가",
+ "guest": {
+  "name": "댄 네이선(Dan Nathan) · 가이 아다미(Guy Adami)",
+  "role": "RiskReversal Media 공동 진행자 · CNBC Fast Money 패널"
+ },
+ "guest_profile": [
+  {
+   "name": "댄 네이선(Dan Nathan)",
+   "title": "RiskReversal Media 공동창업자 · CNBC Fast Money 패널",
+   "what": "투자 미디어 RiskReversal Media를 함께 세워 On The Tape·Okay, Computer·MRKT Call 등 팟캐스트를 진행하고, CNBC Fast Money에 고정 출연한다. 금융회사 대상 자문도 한다.",
+   "career": "약 25년 동안 주식·옵션 트레이더로 일했다. SAC Capital·Cheyne·Exis Capital 등 헤지펀드와 Merrill Lynch 주식파생상품 부문을 거쳐 개인 트레이딩을 했다. 2009년부터 CNBC Options Action, 2011년부터 Fast Money 패널로 출연했고, 2011년 RiskReversal.com을 공동 창업했다.",
+   "track": "공개된 운용 수익률 없음. 헤지펀드 트레이더 경력과 CNBC 장기 출연으로 시장 해설가로서 인지도가 높다.",
+   "why": "옵션 트레이더 출신이라 가격 흐름·변동성 신호를 중심으로 시장을 읽는다. AI 거래에 대해 꾸준히 회의적 시각을 밝혀 와, 강세론 일색인 논의의 반대편을 들을 수 있다."
+  },
+  {
+   "name": "가이 아다미(Guy Adami)",
+   "title": "CNBC Fast Money 원년 패널 · Private Advisor Group 자문 담당 이사",
+   "what": "Private Advisor Group에서 자문가 지원(Advisor Advocacy) 책임자로 일하며 RiskReversal 팟캐스트를 공동 진행한다.",
+   "career": "CNBC Fast Money 첫 방송부터 출연한 원년 멤버다. 그 밖의 세부 경력은 확인 못 함.",
+   "track": "공개된 운용 수익률 없음.",
+   "why": "이번 편에서 로테이션 장세의 지속 가능성, 75% 마진의 영속성에 대한 반론을 맡았다. 이번 주 Michael Saylor 인터뷰를 직접 진행했다."
+  }
+ ],
+ "company": {
+  "name": "AI 설비투자 사이클 · Nvidia",
+  "sector": "반도체 · 클라우드 · 거시",
+  "what": "Huang 청문회, OpenAI 매출 부진 보도, GPU 공급 과잉 신호 속에서 AI 설비투자 성장률 정점과 주식시장 영향을 점검"
+ },
+ "topic": "Huang 청문회 뒤 Nvidia·반도체 급락, OpenAI 매출 부진, GPU 재임대 보도 — AI 설비투자 성장 정점과 시장 로테이션",
+ "headline": "\"시장은 선반영이 아니라 냄새 맡는 중\" — 2027년 설비투자 성장 급둔화, 수익 회수가 2030년 뒤로 밀리면 증시 위험",
+ "tldr": [
+  "녹화일(12/4) 장중 Nvidia -7%, SOX -5% — Huang 청문회 뒤 'Nvidia 저점(125달러) 위태' 경고",
+  "Apollo: 하이퍼스케일러 설비투자 2026년 1조→2030년 2조 달러 컨센서스지만 2027년 성장 급둔화",
+  "OpenAI 연환산 매출 약 500억 달러로 기대보다 20% 낮다는 보도가 나스닥을 누르는 '닻'",
+  "AI 스타트업의 GPU 재임대 보도 — 진행자들은 OpenAI·Anthropic 컴퓨팅 약정 축소를 예상",
+  "방어주 로테이션은 진행 중이지만 지속 불가·경기 후반 신호라는 Guy Adami의 판단",
+  "반대편: 보안주 연초 대비 Palo Alto +150%, CrowdStrike +127% — 비트코인은 5만 달러선 위협"
+ ],
+ "summary_md": "### 1. 녹화 시점의 시장 — 금요일 정오, 반도체가 다시 무너지다\n- Dan Nathan과 Guy Adami가 12월 4일(금) 정오에 녹화한 주간 정리 편이다. 녹화 시점 S&P 500은 1%, 나스닥 100은 2% 빠졌고, 필라델피아 반도체지수(SOX)는 4.5~5%, **Nvidia는 7%** 하락 중이었다.\n- 두 사람은 이번 주 이슈를 Jensen Huang의 의회 공개 청문회(목요일, 이틀 전 비공개 세션에 이어), 칩 공급 과잉 우려, Nvidia 경쟁 심화, OpenAI의 연환산 매출이 기대보다 20% 낮다는 보도, 그리고 암호화폐 급락으로 정리하고 시작한다.\n\n[[chart:2]]\n\n### 2. Huang 청문회 — '인물 숭배'의 렌즈로 보게 된 시장\n- Guy는 이번엔 시장을 주식의 렌즈가 아니라 **한 사람에 대한 의존**이라는 렌즈로 볼 수밖에 없게 됐다고 말한다. 세계에서 가장 중요한 회사의 CEO가 그 회사가 가진 지정학·국가안보상 무게를 제대로 이해하지 못하는 모습을 보였다는 것이 그의 평가다.\n- 그는 이런 모습이 그동안 문제로 제기돼 온 **순환 금융**(Nvidia가 투자한 회사가 다시 Nvidia 칩을 사는 구조)에 대한 의심까지 키운다고 본다. Jon Stewart가 한 사람과 대만이라는 한 나라에 대한 세계의 의존을 다룬 코너도 언급하며, 이런 이야기가 시장 밖 대중에게까지 퍼졌다는 점을 짚는다.\n- Dan은 New York Times·Washington Post의 상위 기사가 3주째 Nvidia와 Huang 이야기라며, 데이터센터·AI가 중간선거의 큰 쟁점이었던 지 한 달 만이라고 덧붙인다.\n\n### 3. Nvidia 주가 — 저점이 위태롭다\n- Dan은 2주 전 금요일 Nvidia가 대량 거래 속에 15% 빠져 여러 해 만의 저점에서 마감했고, 다음 주 월요일 Huang 복귀 소식에 30% 올랐다가 다시 140달러 아래로 밀렸다고 정리한다. 당시 저점은 125달러, 반등 고점은 170달러였다.\n- 그는 그 금요일 저점이 위태롭다고 보고, 나스닥 100이 그날 저점을 깨면 기술주 전반이 크게 흔들릴 것이라고 경고한다. 성장 측면에서는 싱가포르·말레이시아·**한국** 같은 반도체 의존 경제에 타격이 갈 수 있다며, SK하이닉스 미국 상장 이후 DRAM ETF의 흐름을 경고 신호로 든다.\n\n[[chart:5]]\n\n### 4. OpenAI라는 닻\n- Dan은 비상장인 OpenAI가 지금 시장에 **닻처럼** 매달려 있다고 표현한다. 상장을 앞두고 연환산 매출이 기대(약 700억 달러)에 못 미치는 500억 달러 수준이라는 이야기가 다시 새어 나왔고, 이것이 이날 나스닥 하락의 원인이라는 것이 그의 해석이다. Anthropic에 뒤처졌다는 점도 함께 거론한다.\n- Guy는 S&P 500이 지금까지 버텨 준 덕에 투자자들이 안심해 왔지만, 표면 아래에서는 이미 손상이 진행 중이고 결국 기반이 무너지는 건 시간문제라고 본다.\n\n### 5. 기술적 위치와 '로테이션'\n- Dan은 S&P 500이 200일 이동평균선(약 7,370) 부근에 걸려 있다고 짚는다. 늦봄·여름의 붕괴 기준선인 7,400을 깼다가 6,900까지 밀린 뒤 다시 7,350 근처로 돌아온 상태다.\n- 그는 Apollo의 Torsten Slok 자료를 인용해, SpaceX와 Anthropic까지 포함하면 기술주가 사모펀드 노출의 36%, S&P 500의 48%를 차지해 **비기술 자산 보유**가 몇 안 되는 분산 수단이 됐다고 소개한다. 실제로 필수소비재 등 방어주가 강하고 동일가중 S&P(RSP)가 시총가중 지수를 이기고 있다.\n- Guy는 로테이션이 일어나고 있는 건 맞지만 **지속 가능하지 않다**고 답한다. 방어주가 이치에 맞지 않는 밸류에이션까지 올라가고 있고, 시장이 방어적으로 돌아서는 것은 역사적으로 경기 후반의 행태라는 이유다.\n\n### 6. 정점을 지난 AI 설비투자, 남아도는 GPU\n- Dan은 청문회가 초당적이었다는 점을 강조하며, Huang이 6개월 안에 물러날지에 대해 '그렇다' 쪽에 걸겠다고 말한다. 다만 핵심은 Huang 개인보다 Nvidia가 투자·보증·구매 형태로 약속한 **수백억 달러 규모의 의무**를 이행할 수 있느냐라고 본다. 칩이 그렇게 부족하다면 왜 중국에 배정하느냐는 상원의원들의 질문, 75% 매출총이익률을 누리는 Nvidia에 대한 고객사의 불만도 거론한다.\n- 이어 Apollo 자료를 다시 인용한다. 컨센서스는 하이퍼스케일러 설비투자가 2026년 약 1조 달러에서 2030년 약 2조 달러로 늘 것으로 보지만, **2027년 성장률은 급격히 둔화**한다. 3분기 실적에서 설비투자 가이던스를 올린 곳은 Meta 한 곳(소폭)뿐이었고, 1월 말 실적에서 가이던스를 낮추면 잉여현금흐름 개선이 아니라 수요 둔화로 읽힐 것이라는 게 Dan의 경고다.\n- The Information 보도도 소개한다. 일부 AI 스타트업이 쓰지 않는 GPU 용량을 조용히 재임대하고, 서버 판매자는 재고 처리에 나섰다는 내용이다. Dan은 OpenAI·Anthropic이 수천억 달러의 컴퓨팅 약정을 결국 줄여야 할 것이라고 본다.\n\n[[chart:1]]\n\n### 7. 시장은 '선반영'이 아니라 '냄새 맡는 중'\n- Dan은 지금의 약세가 2027년 위험을 이미 반영한 것이라는 시각에 반대한다. 투자 효과를 보여 주는 지표가 나오지 않고 수익 회수가 2030년 이후로 밀리면 주식시장이 크게 흔들릴 것이라는 이유다.\n- Guy도 시장은 아직 **냄새를 맡는 단계**지 가격에 반영한 단계가 아니라고 동의한다. 25년여 전 광섬유 구축 붐처럼 돌아보면 '그때 무슨 생각이었나'를 묻게 될 것이고, 일정 수준이면 충분한 칩이 나오면서 75% 마진은 영원하지 않을 것이라고 본다. Huang이 AI를 전기에 비유했듯, 전기도 결국 범용재가 됐다는 반박이다.\n- 다음 주 수요일 장 마감 뒤 Broadcom 실적(옵션 시장이 반영한 변동 폭 약 8%), AWS re:Invent의 Trainium 신형 칩, AMD·Google TPU 등 자체 칩 경쟁, 실망스러웠던 Marvell 실적도 거론된다. Guy는 Marvell이 올해 95달러에서 330달러까지 갔다가 반 토막 났다며 연간 상승분을 다 반납할 수도 있다고 본다.\n\n### 8. 비트코인 급락과 Michael Saylor\n- 수요일 밤 AI·양자컴퓨팅이 암호를 깰 수 있다는 이야기가 돌면서 비트코인이 5만 700달러 부근까지 밀렸다. Dan은 5만 달러가 깨지면 4만, 그다음 지지선은 3만 달러라고 본다.\n- Guy가 목요일 진행한 Michael Saylor 인터뷰를 소개한다. Saylor는 신뢰할 만한 양자컴퓨터도, 실제 암호 위협도 없는데 공포가 퍼지면서 사람들이 이름에 '크립토'가 붙은 자산을 팔고 AI·보안주를 산다고 진단했다. 반대편에서 **보안주는 급등**해 연초 대비 Palo Alto 150%, CrowdStrike 127%(Zscaler 인수 제안), Cloudflare 70% 올랐다.\n\n### 9. 고용과 연준\n- 금요일 고용지표는 예상보다 나빴고 10년물 금리는 8.5bp 내려 5% 안팎이었다. Dan은 CME FedWatch 기준 12월 9일 회의에서 **25bp 인상** 확률이 95%라고 전한다.\n- Guy는 노동시장 둔화 신호와 강한 구매관리자지수(PMI)가 엇갈려 연준의 판단이 어렵고, 어떤 결정을 해도 우아한 출구는 없다고 본다. 마지막으로 Dan은 FT 기사를 인용해 Anthropic 내부 AI 사용 비용이 인건비를 넘었고 직원 1인당 매출이 660만 달러로 1년 새 140만 달러에서 뛰었다며, 이것이 강세론의 핵심이지만 2027년에 다른 산업으로 번지진 않을 것이라고 정리한다.\n",
+ "insights_md": "### 투자 관점\n- 이번 편의 줄기는 'AI 설비투자의 **성장률 정점**'이다. 투자 금액이 줄지 않아도 증가율이 꺾이면 장비·칩 공급사의 실적 기대가 먼저 흔들린다. UBS는 하이퍼스케일러 설비투자 증가율이 2026년 76%에서 2027년 25%, 2028년 6%로 꺾일 것으로 본다.\n- 직접 영향권은 Nvidia·Broadcom·Marvell·AMD(칩), Micron·SK하이닉스(000660)·삼성전자(005930)(메모리), CoreWeave·Nebius 같은 네오클라우드다. 일본에선 Advantest(6857)·Tokyo Electron(8035)이 같은 사이클을 탄다. 두 진행자는 한국·대만·싱가포르 등 반도체 의존 경제를 특히 위험하다고 봤다.\n- 반대편 수혜는 **보안주**다. 양자·AI 해킹 공포가 비트코인을 누르는 동안 보안주는 급등했다. 다만 이미 연초 대비 두세 배가 된 만큼 기대가 상당 부분 반영됐다.\n- 금리도 변수다. 10년물이 5% 안팎이고 연준이 인상 쪽으로 기운 상황에서는 **조달 비용**이 데이터센터·네오클라우드의 수익성을 직접 깎는다. Apollo가 경고한 '금융 비용 상승에 따른 지출 축소' 경로와 맞물린다.\n\n[[chart:3]]\n\n### 반론·리스크\n- 설비투자 전망은 기관마다 극단적으로 갈린다. J.P. Morgan은 5대 하이퍼스케일러 설비투자가 2027년 1조 1,250억 달러로 2026년(7,920억 달러)보다 약 42% 늘 것으로 본다. Amazon도 2027년에 '의미 있게 더' 쓰겠다고 했다. 둔화론이 틀릴 수 있다.\n- 두 진행자는 원래 AI 거래에 회의적인 시각을 꾸준히 밝혀 왔다. 이번 편도 반대 의견 없이 **약세 논리**만 다뤘다는 점을 감안해야 한다.\n\n### 체크포인트\n- 12월 9일 연준 결정, 12월 중순 Broadcom·Micron 실적, 1월 말 하이퍼스케일러 4분기 실적의 2027년 설비투자 가이던스, OpenAI 상장 일정과 매출 지표.\n",
+ "deep_md": "### 1. 출연자·주장 팩트 체크\n- 대본에서 말한 것: 목요일 Huang 공개 청문회, 2주 전 Nvidia 15% 급락 뒤 Huang 복귀로 30% 반등, OpenAI 연환산 매출 약 500억 달러로 기대보다 20% 낮음, 일부 AI 개발사의 GPU 재임대, 12월 9일 25bp 인상 확률 95%.\n- 외부 자료로 확인한 것: CNBC에 따르면 청문회는 12월 3일 상원 은행위원회에서 약 3시간 반 진행됐고, Huang은 Nvidia 칩이 든 컴퓨터가 중국으로 **밀수됐다고 처음 공개 인정**했다. Nvidia는 11월 Huang 사임과 CFO Colette Kress의 임시 CEO 선임을 발표했다가, 이후 이사회가 Huang을 CEO로 복귀시켰다고 발표했다(회사 보도자료). 복귀 날짜와 30% 반등 폭은 외부 자료로 확인 못 함.\n- OpenAI: WSJ는 12월 3일 OpenAI의 11월 말 연환산 매출이 약 500억 달러로 두 달 전과 비슷하고, 내부 4분기 전망보다 **20% 가까이 낮다**고 보도했다. 회사는 기업 부문 매출이 3분기에 두 배가 됐다고 반박했다. FT는 Anthropic이 클라우드 파트너 경유 매출을 연환산에 넣고 OpenAI는 넣지 않아 직접 비교가 어렵다고 지적했다.\n- GPU 재임대: The Information 보도(12월 3일 전후)로 확인되지만, 익명 중개업체 말에 기댄 것이고 회사 이름·물량·가격은 나오지 않았다. 다년 GPU 임대료가 내려가고 있다는 내용도 같은 출처다.\n- 연준: ABC 보도 기준 12월 3일 FedWatch의 25bp 인상 확률은 91.5%(50bp 8.5%)였다. 방송의 95%는 고용지표 발표 뒤 수치로 보이며 따로 확인 못 함.\n\n### 2. 설비투자 '정점'의 숫자\n- Apollo의 Torsten Slok은 12월 3일 Daily Spark에서 컨센서스가 하이퍼스케일러 설비투자를 2026년 약 1조 달러에서 2030년 약 2조 달러로 보지만, **2027년 성장률이 급격히 둔화**한다고 썼다. 2조 달러는 Slok 본인 전망이 아니라 컨센서스다.\n\n[[chart:4]]\n\n- 은행별 2027년 증가율 전망은 UBS 약 25%, Goldman Sachs 약 17%, BofA 약 15%로 둔화 쪽이 다수다. 반면 J.P. Morgan은 약 42% 증가를 예상한다. 범위(AI 전용인지 전체 설비투자인지)가 달라 숫자를 바로 비교하긴 어렵다.\n- Slok은 9월에도 하이퍼스케일러 신용이 영업현금흐름이 6,000억 달러에서 2조 달러로 세 배가 된다는 **단 하나의 가정**에 기대고 있다고 경고했다.\n\n- 방송에서 Meta만 3분기에 설비투자 가이던스를 소폭 올렸다고 한 대목은 이 둔화론과 맞닿는다. 다만 Amazon은 같은 시기 2027년 지출 확대를 예고해, 회사별로 방향이 갈린다는 점이 **1월 실적 시즌**의 관전 포인트다.\n\n### 3. 밸류체인과 관련 상장사\n- 칩: Nvidia(청문회·경영 리스크), Broadcom(맞춤형 칩·12월 실적), Marvell(실적 실망), AMD. 자체 칩 경쟁은 Amazon Trainium, Google TPU.\n- 메모리: Micron, SK하이닉스(000660), 삼성전자(005930), SanDisk. 장비·테스트: Advantest(6857), Tokyo Electron(8035).\n- 보안(반대편 수혜): Palo Alto Networks, CrowdStrike, Zscaler, Cloudflare. 한국 안랩(053800), 일본 Trend Micro(4704).\n- 한국 쪽 노출: 두 진행자가 지목한 'DRAM ETF'는 SK하이닉스 미국 상장 이후 메모리 사이클을 그대로 따라간다. 반도체가 수출의 큰 몫을 차지하는 한국 경제에 **성장률 경로**로 영향이 번질 수 있다는 것이 방송의 주장이다(구체 수치는 제시되지 않음).\n- 암호화폐: Strategy(MSTR)는 비트코인 가격에 직접 연동된다.\n\n### 4. 반론과 리스크\n- **강세 쪽 반론**: Amazon은 3분기 실적에서 2027년 설비투자를 2026년(약 2,200억 달러)보다 의미 있게 늘리겠다고 했고, AWS 수주잔고는 5,780억 달러로 두 배 넘게 늘었다. 수요 둔화의 직접 증거는 아직 실적 숫자에 나오지 않았다.\n- GPU 재임대 보도의 한계: 회사명·규모가 없어 '공급 과잉'으로 단정하기 어렵다. 같은 보도에서 Anthropic은 오히려 SpaceX AI 부문의 남는 용량을 사들였다.\n- 진행자 성향: Nathan은 AI 회의론자 Ed Zitron을 같은 주에 출연시켰고, 스스로 견해가 알려져 있다고 밝혔다. 두 사람의 결론은 **의견**이며, 주가 저점·Huang 거취 예측은 근거가 제시되지 않았다.\n\n### 5. 앞으로 볼 것\n- 12월 9일 FOMC 결과와 10년물 금리 5% 선.\n- 12월 중순 Broadcom 실적(옵션 내재 변동 약 8%)과 Micron 실적의 수요 코멘트.\n- Nvidia 분기 보고서 제출·경영진 거취 후속 보도, 의회 추가 조사 여부.\n- 1월 말 Microsoft·Alphabet·Meta·Amazon 실적에서 **2027년 설비투자 가이던스**.\n- OpenAI 상장 일정과 다음 매출 지표, GPU 임대료 추이.\n",
+ "sources": [
+  {
+   "label": "Apollo Daily Spark — Peak Growth in AI Capex May Be Behind Us(2026.12.03, Torsten Slok)",
+   "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/peak-growth-in-ai-capex-may-be-behind-us"
+  },
+  {
+   "label": "Apollo Daily Spark — Hyperscaler credit rests on one consensus assumption",
+   "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/hyperscaler-credit-rests-on-one-consensus-assumption"
+  },
+  {
+   "label": "CNBC — Jensen Huang 상원 청문회 정리(2026.12.03)",
+   "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+  },
+  {
+   "label": "Nvidia 보도자료 — CEO 교체(Kress 임시 CEO) 발표",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition"
+  },
+  {
+   "label": "Nvidia 보도자료 — 이사회, Huang CEO 복귀 결정",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+  },
+  {
+   "label": "FourWeekMBA(WSJ 인용) — OpenAI 연환산 매출 500억 달러, 계획보다 20% 낮아",
+   "url": "https://fourweekmba.com/ai-openais-run-rate-stalls-at-50b-20-below-plan-wsj/"
+  },
+  {
+   "label": "Gizmodo(The Information 인용) — AI 개발사들의 남는 컴퓨팅 재판매",
+   "url": "https://gizmodo.com/some-ai-devs-are-realizing-they-rented-way-too-much-compute-want-to-resell-it-2000848922"
+  },
+  {
+   "label": "AOL/Yahoo Finance — 하이퍼스케일러 설비투자 성장 둔화 전망(UBS·Goldman·BofA)",
+   "url": "https://www.aol.com/finance/600-billion-wave-ai-capex-113110460.html"
+  },
+  {
+   "label": "FourWeekMBA — 2027년 설비투자 2조 달러? 기관별 전망(J.P. Morgan 등)",
+   "url": "https://fourweekmba.com/ai-is-2027-ais-2-trillion-capex-year-what-the-guidance-says/"
+  },
+  {
+   "label": "247 Wall St — 12월 금리 인상 확률(FedWatch)",
+   "url": "https://247wallst.com/investing/2026/11/07/odds-of-a-december-rate-hike-jump-to-77-after-a-blowout-jobs-report/"
+  },
+  {
+   "label": "Constellation Research — AWS 3분기 39% 성장·수주잔고",
+   "url": "https://www.constellationr.com/insights/news/aws-q3-revenue-growth-surges-39-capex-stings-amazons-cash-flow"
+  },
+  {
+   "label": "CNBC — Dan Nathan 프로필",
+   "url": "https://www.cnbc.com/dan-nathan/"
+  }
+ ],
+ "charts": [
+  {
+   "at": "tldr",
+   "title": "하이퍼스케일러 설비투자 증가율 전망 — 정점은 2026년",
+   "sub": "% · 전년 대비, UBS 추정",
+   "type": "bar",
+   "unit": "%",
+   "labels": [
+    "2026",
+    "2027",
+    "2028"
+   ],
+   "series": [
+    {
+     "name": "설비투자 증가율",
+     "values": [
+      76,
+      25,
+      6
+     ]
+    }
+   ],
+   "note": "금액은 계속 늘어도 증가율은 3분의 1로 — 방송이 말한 '정점'은 이 증가율이다(추정치)",
+   "source": "UBS(AOL/Yahoo Finance 보도)"
+  },
+  {
+   "at": "summary",
+   "title": "녹화 시점(12/4 정오) 장중 등락률",
+   "sub": "% · 방송에서 말한 수치",
+   "type": "hbar",
+   "unit": "%",
+   "labels": [
+    "S&P 500",
+    "나스닥 100",
+    "SOX(반도체)",
+    "Nvidia"
+   ],
+   "series": [
+    {
+     "name": "등락률",
+     "values": [
+      -1,
+      -2,
+      -5,
+      -7
+     ]
+    }
+   ],
+   "note": "지수는 1% 빠졌지만 반도체·Nvidia에 하락이 집중 — 장중 수치라 종가와 다르다",
+   "source": "RiskReversal Pod 방송"
+  },
+  {
+   "at": "insights",
+   "title": "보안주 연초 대비 상승률",
+   "sub": "% · 방송 녹화 시점",
+   "type": "hbar",
+   "unit": "%",
+   "labels": [
+    "Palo Alto Networks",
+    "CrowdStrike",
+    "Cloudflare"
+   ],
+   "series": [
+    {
+     "name": "연초 대비",
+     "values": [
+      150,
+      127,
+      70
+     ]
+    }
+   ],
+   "note": "AI·양자 해킹 공포가 비트코인엔 악재, 보안주엔 호재로 작용",
+   "source": "RiskReversal Pod 방송"
+  },
+  {
+   "at": "deep",
+   "title": "하이퍼스케일러 설비투자 컨센서스",
+   "sub": "조 달러 · 2026년 vs 2030년",
+   "type": "bar",
+   "unit": "조 달러",
+   "labels": [
+    "2026",
+    "2030(컨센서스)"
+   ],
+   "series": [
+    {
+     "name": "설비투자",
+     "values": [
+      1.0,
+      2.0
+     ]
+    }
+   ],
+   "note": "4년간 두 배지만 증가는 앞쪽에 몰려 있다 — Slok 본인 전망이 아닌 시장 컨센서스",
+   "source": "Apollo Daily Spark(2026.12.03)"
+  },
+  {
+   "at": "summary",
+   "title": "Nvidia 최근 2주 주가 궤적",
+   "sub": "달러 · 방송에서 말한 수치",
+   "type": "bar",
+   "unit": "달러",
+   "labels": [
+    "2주 전 저점",
+    "복귀 반등 고점",
+    "녹화 시점"
+   ],
+   "series": [
+    {
+     "name": "주가",
+     "values": [
+      125,
+      170,
+      140
+     ]
+    }
+   ],
+   "note": "반등분 대부분을 반납 — Dan은 125달러 저점 이탈 시 기술주 전반 급락을 경고",
+   "source": "RiskReversal Pod 방송"
+  }
+ ],
+ "tg": "Huang 청문회 뒤 Nvidia -7%, 반도체지수 -5% — '125달러 저점 위태'.\nApollo: 하이퍼스케일러 설비투자 2027년 성장 급둔화.\nOpenAI 연환산 매출 500억 달러, 기대보다 20% 낮다는 보도.\n시장은 아직 선반영이 아니라 냄새 맡는 단계라는 진단.",
+ "tg_body": "Dan Nathan과 Guy Adami는 12월 4일 정오 녹화에서 Nvidia가 7%, 반도체지수가 5% 빠진 장을 정리했다. Guy는 Huang의 의회 청문회가 세계에서 가장 중요한 회사가 한 사람에게 얼마나 의존하는지 드러냈다고 봤고, Dan은 2주 전 125달러 저점이 위태롭다고 경고했다.\n\nDan은 비상장 OpenAI가 시장의 닻이 됐다고 했다. 연환산 매출이 기대보다 20% 낮은 500억 달러 수준이라는 보도가 이날 나스닥을 눌렀다는 것이다. 방어주로의 로테이션은 진행 중이지만 Guy는 지속 불가능한 경기 후반 신호로 봤다.\n\nApollo 자료로는 하이퍼스케일러 설비투자가 2026년 1조 달러에서 2030년 2조 달러로 늘지만 2027년 성장이 급격히 둔화한다. AI 스타트업의 GPU 재임대 보도도 소개하며, 두 사람은 시장이 아직 선반영이 아니라 냄새를 맡는 단계라고 했다.\n\n외부 자료로 WSJ의 OpenAI 매출 보도와 The Information의 GPU 재임대 보도는 확인되지만, 후자는 회사명·규모가 없다. Amazon은 2027년 설비투자를 더 늘리겠다고 해 둔화론과 엇갈린다.",
+ "transcript_source": "audio",
+ "no_transcript": false,
+ "written": "2026-12-07 12:10 KST"
+}
