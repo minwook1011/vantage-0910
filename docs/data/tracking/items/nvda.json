@@ -3,6 +3,22 @@
  "slug": "nvda",
  "items": [
   {
+   "id": "0e8acf54a4de",
+   "kind": "news",
+   "headline": "미 법무부, 메가스피드 대신 엔비디아 칩 중국 빼돌린 혐의로 중국 전자업체 CEO 기소 — 메가스피드가 밀수 도왔다고 처음 명시",
+   "bullets": [
+    "미국 법무부가 8일(현지시간) 공개한 추가 기소장에서 중국 전자업체 CEO 샤오수웨이(Sam Shao)를 새 피고로 넣었다. 메가스피드를 대신해 엔비디아 칩이 든 서버 구매 자금을 대고 중국 운송을 조율한 혐의다.",
+    "수출통제 위반·밀수·정부 사기 공모 3개 혐의로, 최고 형량을 합치면 징역 30년이다. 샤오는 중국에 있는 것으로 보이며 신병은 확보되지 않았다.",
+    "기소장은 메가스피드를 '정상 클라우드 업체를 표방하지만 엔비디아 기술의 중국 유출을 돕는 회사'로 적었다. 트럼프 행정부가 메가스피드의 밀수 관여를 가장 분명하게 주장한 문서다."
+   ],
+   "summary": "이번 기소는 지난 3월 슈퍼마이크로 공동창업자 왈리 랴오와 스티븐 창을 25억달러어치 엔비디아 기술 우회 수출 혐의로 기소한 사건에 피고를 추가한 것이다. 랴오는 무죄를 주장하며 재판을 기다리고 있고, 창과 샤오는 도피 중이다. 중개인 1명은 10월 유죄를 인정했다. 기소장에는 샤오의 회사가 메가스피드·중국군과 연관돼 있다고 적혀 있다.\n\n검찰은 피고들이 재고 실사를 통과하려고 가짜 서버를 세워 두고, 중간 회사를 내세워 실제 고객을 숨겼다고 본다. 랴오가 슈퍼마이크로 준법팀에 의심 주문 심사를 서두르라고 압박한 정황도 담겼다. 기소장은 엔비디아 젠슨 황 CEO와 관계가 알려진 전 메가스피드 대표 앨리스 황을 이름으로 언급하거나 혐의를 두지 않았지만, 그와 비슷한 'Owner-1'이 여러 번 나온다.\n\n블랜치 법무장관은 지난 주말 황 CEO가 법을 어긴 증거는 없다고 했다. 엔비디아는 2025년 6월 메가스피드를 판매 금지 목록에 올렸다. 황 CEO는 10일 하원 정보위 비공개 브리핑에 나갈 예정이라, 칩 유출을 막을 통제 장치에 대한 의회 질의가 이어질 전망이다.",
+   "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOanN1LWF4TzltU0tsRW1LaG5OcHNrOXN2dVlMcG8ta2JRS3NjalVSTk1Bc0xFS09sTVRPSVAyYUc5X2xxZkxaTGlfZzY5VndRZzlSYWVsOU1XeVVBRnhfUDFkekRtclVmSlJLTzN0YVZKaS1XeDFnWHBKZnUzS3JGTHNSRmxCM0V2Yzh3UDZVSkdfR2VyeE5UR3Vya1NhN1JJNFRRSmk2MExXWDg?oc=5",
+   "published": "2026-12-09 01:32 KST",
+   "written": "2026-12-09 02:30 KST"
+  },
+  {
    "id": "1e9650e2a2cb",
    "kind": "news",
    "headline": "[후속] 젠슨 황, 10일(목) 하원 정보위 비공개 브리핑 출석 — 법무책임자 '메가스피드 판매 제한 당국에 안 알려' 증언 이후",
@@ -1715,5 +1731,5 @@
    "written": "2026-10-13 11:47 KST"
   }
  ],
- "updated": "2026-12-09 00:30 KST"
+ "updated": "2026-12-09 02:30 KST"
 }

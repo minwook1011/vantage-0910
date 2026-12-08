@@ -3,6 +3,22 @@
  "slug": "meta",
  "items": [
   {
+   "id": "f7eb2aee6203",
+   "kind": "news",
+   "headline": "메타, 소형 모델 '뮤즈 엠버 1.1' 공개 — 가격 30% 내리고 성능지수 41로 클로드 하이쿠(37) 앞서",
+   "bullets": [
+    "메타가 8일 가장 작은 AI 모델 성능을 올린 '뮤즈 엠버 1.1'을 내놓으며 가격을 30% 내렸다. 첫 엠버를 낸 지 약 한 달 만이다.",
+    "메타가 공개한 수치로는 아티피셜 애널리시스 지능지수가 36에서 41로 올라 앤트로픽 클로드 하이쿠(37), 오픈AI GPT-6 루나(28)를 앞섰다. 작업 한 건당 비용은 약 0.14달러에서 0.08달러로 줄었다.",
+    "12월 15일까지 무료이고, 이후 입력 토큰 100만 개당 0.07달러·출력 0.35달러를 받는다. 긴 프롬프트 추가 요금도 없앴다."
+   ],
+   "summary": "엠버는 메타가 AI 에이전트를 만드는 개발자를 겨냥해 내놓은 저가 모델로, 앤트로픽·오픈AI의 소형 모델과 직접 경쟁한다. 1.1 버전은 메타의 코딩 에이전트 '뮤즈 코드', 개발자 API, 구글 클라우드·오픈코드 같은 플랫폼에서 쓸 수 있다. 성능·비용 비교는 메타가 낸 숫자라 독립 검증은 아직 없다.\n\nAI 이용 단가는 모델이 좋아질수록 떨어지는 흐름이다. 앤트로픽도 클로드 오퍼스 5.5가 이전 모델보다 작업당 비용을 약 40% 줄였다고 밝혔다. 메타는 소비자용 접점도 넓히고 있어, 지난주 점심 주문·미용실 예약을 대신해 주는 299달러짜리 휴대용 기기 '뮤즈 참'을 팔기 시작했고 스마트워치 등 뮤즈 기반 기기도 검토 중이다.",
+   "title": "Meta takes on OpenAI and Anthropic with a smarter, cheaper Muse Ember",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWC1OU1BNbzhlR1Zkc1U0bklnTFYxcFJ6aWswM2Jad0Rqc2plU0ZyNllPckw0QjlRbVJtb0NsRnpRd21yR2Z1amV4emt6MHoyUVo4ZWdsUFpBdXpTLWIxVGRvWUliUGtvMnJfOHJfYVJscmFjS3BtdHpNclRELTVLOGl6Ry1sWVpISGZQWDVaaFFfejZzWnpEbVdQY3E1YUItNDA2TzhtVWtpeFdrM2FvYmw2TlpnTjFtekV3bmx2S2ZVUHBBZks4?oc=5",
+   "published": "2026-12-09 02:07 KST",
+   "written": "2026-12-09 02:30 KST"
+  },
+  {
    "id": "41dd96cb936e",
    "kind": "news",
    "headline": "메타, 데이터센터 사업에 지방 공무원 비밀유지계약 요구 중단 — 마이크로소프트·아마존 이어 동참",
@@ -705,5 +721,5 @@
    "written": "2026-10-10 13:48 KST"
   }
  ],
- "updated": "2026-12-09 00:30 KST"
+ "updated": "2026-12-09 02:30 KST"
 }
