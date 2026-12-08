@@ -537,6 +537,7 @@
   "or:2026-12-04",
   "or:2026-12-05",
   "or:2026-12-06",
+  "or:2026-12-07",
   "pod:2026-10-05-ca-building-the-total-portfolio-at-ontario-teachers",
   "pod:2026-10-06-ilb-andrew-huberman-the-frontier-of-neurotechnology",
   "pod:2026-10-08-ca-real-estate-credit-over-yield-at-invesco-charlie",
@@ -2617,11 +2618,6 @@
   "weekly:2026-11-30"
  ],
  "msg": {
-  "cds:2026-11-13": [
-   581,
-   582,
-   583
-  ],
   "nebius:2026-11-14": [
    584
   ],
@@ -4206,8 +4202,11 @@
   ],
   "nebius:2026-12-08": [
    839
+  ],
+  "or:2026-12-07": [
+   840
   ]
  },
  "topics": {},
- "topic_fail_at": 1796686201.46389
+ "topic_fail_at": 1796690880.049994
 }
