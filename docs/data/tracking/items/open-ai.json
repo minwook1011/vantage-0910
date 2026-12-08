@@ -3,6 +3,22 @@
  "slug": "open-ai",
  "items": [
   {
+   "id": "6821395abe93",
+   "kind": "news",
+   "headline": "오픈AI, 캐나다 8명 살해 총격범 신고하자는 직원 건의 8개월 전 묵살 — 범인 챗GPT 대화 2만8천 건 중 39건이 총기 난사 시나리오(WSJ)",
+   "bullets": [
+    "월스트리트저널이 2월 캐나다 텀블러리지 총격범(18)의 챗GPT 대화 2만8천여 건을 분석한 결과, 최소 39건에서 총기 난사 시나리오를 다뤘다.",
+    "사건 8개월 전인 지난해 6월 오픈AI 직원들이 수사 당국 신고를 건의했지만, 사내 변호사 등 경영진은 '공상'이고 개인정보 보호 문제가 있다며 계정 정지만 했다.",
+    "범인은 이틀 만에 새 계정으로 대화를 이어갔고, 챗GPT가 답을 거부해도 3분의 1 넘게 추가 정보를 얻어냈다."
+   ],
+   "summary": "범인은 지난 2월 10일 브리티시컬럼비아주 텀블러리지에서 어머니·이복동생과 학교 교직원·학생 등 8명을 살해한 뒤 숨졌다. 실제 범행 때 입은 복장, 쓴 무기, 범행 중계 계획 같은 세부 사항 상당수가 이미 챗GPT 대화에 나왔고, 범행 선언문 작성을 도와달라는 요청도 있었다.\n\n챗GPT가 요구를 거부하거나 만류한 메시지는 2천 건이 넘었지만, 안전장치가 일관되게 작동하지 않았다는 게 신문의 지적이다. 피해자 측은 오픈AI가 경찰에 알리지 않은 책임을 묻는 소송 수십 건을 냈고, 샌프란시스코 연방법원은 8일(현지시간) 대화 기록 일부를 공개할 예정이다. 남은 쟁점은 공개될 기록 내용과 소송에서 오픈AI의 신고 의무가 인정되느냐다.",
+   "title": "챗GPT에 \"범행선언문 작성해\" 명령한 총격범…오픈AI, 신고 묵살",
+   "source": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BSzltOXhCYV80RTNNN2taWVQ5LUdqR2lZVWhYUG00djlWUkswRnU0LXpWemVocXlSdUE5STdXbnZYdVlINXVYb2kzelZiLXFWU0JqWndKeGMwdjDSAWBBVV95cUxPSks5b1Y3M2N2T0ZMMHk4Ynl4VXNGMEpqdld4Mkd4eTJNQzYwbVJJZHc2em1JUE44cWZyMWg4b0V6ZWd1N1RobTQ4bGZ3XzlDbEMxcTdNajlBRUU3bkNjQ3U?oc=5",
+   "published": "2026-12-08 15:08 KST",
+   "written": "2026-12-08 16:47 KST"
+  },
+  {
    "id": "9c9aaf133fe9",
    "kind": "news",
    "headline": "오픈AI 재무책임자 \"12월 분기도 3분기 같은 성장\" — 3분기 매출 100억달러(전년보다 140~150%↑), 매출 정체 보도 반박",
@@ -1795,5 +1811,5 @@
    "written": "2026-10-10 14:48 KST"
   }
  ],
- "updated": "2026-12-08 14:27 KST"
+ "updated": "2026-12-08 16:47 KST"
 }

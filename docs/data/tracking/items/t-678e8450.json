@@ -3,6 +3,54 @@
  "slug": "t-678e8450",
  "items": [
   {
+   "id": "db43c53e0df7",
+   "kind": "news",
+   "headline": "인터넷진흥원, 랜섬웨어에 잠긴 의료기관 영상 250만 장(1.91테라바이트) 자체 도구로 전량 복구 — 올해 복구 지원으로 피해 162억7천만원 예방",
+   "bullets": [
+    "한국인터넷진흥원이 경찰청·한국사회보장정보원과 함께 랜섬웨어에 감염된 의료기관 한 곳의 의료 영상 약 250만 장을 모두 되살렸다.",
+    "랜섬웨어의 암호화 구조에서 복구할 수 있는 기술적 조건을 찾아내 도구를 만들었다. 이 기관은 약 56억원 손실을 막은 것으로 추산된다.",
+    "올해 2월 랜섬웨어대응팀을 만든 뒤 복구 도구 3종을 개발했고, 제조업체 2곳을 포함한 3곳의 피해 예방액은 162억7천만원이다."
+   ],
+   "summary": "진흥원은 지난 10월 경찰청·사회보장정보원의 협조 요청을 받아 분석에 들어갔다. 피해는 CT·MRI·엑스레이 영상을 저장·전송하는 의료영상 시스템이 감염된 사고였다.\n\n최근 국내 병의원을 겨냥한 연쇄 랜섬웨어 공격이 이어지는 가운데 나온 첫 대규모 복구 사례다. 진흥원은 돈을 내도 복구가 보장되지 않는다며 섣불리 협상하지 말고 신고하라고 당부했고, 분석에 AI를 써서 대응 시간을 줄이는 작업도 하고 있다.",
+   "title": "KISA, 랜섬웨어에 막힌 의료 영상 250만장 전량 복구",
+   "source": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4UUZGZjdBRy1BS0p3Yll6MlkyZDVPcXlfNktkdEJRdFZpRlY1ak1fVTlZRE1ma3pLdnVNRnRCVGs5czJTaWw3a00yWEo3dzRQX2JpdVdyUTdBR3ZEdFVpctIBeEFVX3lxTFA0OXRZMm1PQ1I4NFJzWXhWTU9ZMmR1Ukh0OWVHZ0EzVUJ4bFhiQTY3TmVGeV82al9vQmdLa3Q1R2pCYUNlSmhndDhmR3RudlJuamVwNFNmSFJxRzFiVmIwUGNvdjVKSmtOWnBRamZzTGxudV9iRS1DRA?oc=5",
+   "published": "2026-12-08 15:38 KST",
+   "written": "2026-12-08 16:47 KST"
+  },
+  {
+   "id": "434d6c93d984",
+   "kind": "news",
+   "headline": "한국예탁결제원도 해킹 당해 고객·직원 정보 유출 정황 — 증권사 연쇄 해킹이 자본시장 핵심 기관까지, 유출 규모는 아직 몰라",
+   "bullets": [
+    "예탁결제원이 8일 오전 11시 17분께 이상 징후를 파악해 해당 IP를 차단했고, 고객과 직원 정보가 빠져나간 정황을 확인했다.",
+    "유출 건수와 범위는 아직 파악 중이다. 투자자예탁금은 별도 기관에 맡겨져 있어 실제 자산 피해로 이어지진 않을 것으로 보인다.",
+    "경찰은 개인정보가 샌 삼성증권(서울청)·NH투자증권(경기남부청) 사건 내사에 들어갔다."
+   ],
+   "summary": "예탁결제원은 주식·채권의 발행·결제와 배당·이자 지급, 투자자 주식 보관, 해외주식 결제, 펀드 거래망을 맡는 기관이다. 이상 징후 뒤 홈페이지 접속도 막았다.\n\n증권업계 해킹은 10월 대신증권을 시작으로 미래에셋·삼성·NH투자증권으로 번졌고, 이들 증권사 유출 규모만 10만 명 가까이다. 한국거래소와 금융투자협회도 공격받아 일부 회원 정보가 샜다. 삼성증권 유출 항목엔 주민등록번호·여권번호와 암호화된 계좌 비밀번호, 홈트레이딩시스템 아이디가 들어 있었고 회사는 2차 피해 시 전액 보상하겠다고 했다. 기존 금융권 AI 해킹과 같은 범행으로 확인되면 국가수사본부도 수사에 합류한다. 예탁결제원은 지난달 81억원 규모 AI 기반 보안관제센터 운영 사업을 긴급 입찰에 부친 상태였다.",
+   "title": "[단독] 예탁결제원도 해킹 공격...\"정보 유출 규모 파악中\"",
+   "source": "파이낸셜뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CVGFkZXR0aVBJLUlvOEJCNFFMNHZvTEF2R21BSS1JTXlURjc3ZjA5ZGlhR2hCUEVoaDBCMnpLbWxESUN1LWZ6UzNHT3FmdjdQSEozalkwcE9RQQ?oc=5",
+   "published": "2026-12-08 15:07 KST",
+   "written": "2026-12-08 16:47 KST"
+  },
+  {
+   "id": "7cbe441bbef9",
+   "kind": "news",
+   "headline": "호주 울워스, 지난주 고객 데이터 유출에 이어 추가 시스템도 해킹 — 호주·뉴질랜드 온라인 쇼핑·적립 서비스 일시 중단, 주가 3%↓",
+   "bullets": [
+    "울워스그룹이 사이버 범죄자가 지난주 공개한 데이터 유출 외에 다른 시스템에도 무단 접근했다며 새 보안 사고를 밝혔다.",
+    "호주·뉴질랜드 슈퍼마켓의 온라인 쇼핑과 '에브리데이 리워즈' 적립 서비스를 일시 중단했고, 주가는 3% 떨어졌다.",
+    "앞서 4일엔 약 1,400만 명분 고객·회원 기록이 담긴 데이터베이스가 뚫려 이름·생년월일·주소·연락처·적립카드 번호가 유출됐다고 공개했다."
+   ],
+   "summary": "4일 공개 때만 해도 뉴질랜드 고객은 영향이 없다고 했지만, 이번 추가 침입으로 뉴질랜드 온라인 쇼핑까지 멈췄다. 당시 회사는 신용카드 정보와 비밀번호는 유출되지 않았다고 했고, 호주 사이버보안센터와 개인정보 감독기관에 신고한 뒤 해외 보안 전문업체를 투입했다.\n\n연말 대목을 앞두고 온라인 매출 차질이 커질 수 있다. 같은 달 경쟁사 콜스도 사이버 사고를 공개했으나 고객 정보 유출 증거는 없다고 밝혔고, 두 사건의 연관성은 아직 확인되지 않았다.",
+   "title": "Australian Shares End Flat; Woolworths Group Hit With Fresh Cybersecurity Incident",
+   "source": "Yahoo Finance Australia",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOG1mMTJ4M1gtQ1llempWLWl3OWVYUUlwY1kyc2xhanc2NE9WVk50c3VvNkVZbVpQemN6SnV5YjRaTlRKUzRnUDF1dEl6TXpTakx6b3o5QlhzRGVVcExidURCd2dxSXZYdkpOWUF1UVB3YTBVeURNcE1ucnZIdVpBdUNfZ2V6QmFlNkhIMWt4NA?oc=5",
+   "published": "2026-12-08 14:29 KST",
+   "written": "2026-12-08 16:47 KST"
+  },
+  {
    "id": "6dca783b72c1",
    "kind": "news",
    "headline": "안랩 내년 보안 전망 — AI 해킹도구 '아르텍스' 공격 100% 자동화, 올해 공개 취약점 10만7천 건으로 작년의 2.2배",
@@ -2003,5 +2051,5 @@
    "written": "2026-10-26 20:55 KST"
   }
  ],
- "updated": "2026-12-08 14:27 KST"
+ "updated": "2026-12-08 16:47 KST"
 }

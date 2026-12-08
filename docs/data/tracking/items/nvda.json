@@ -3,6 +3,22 @@
  "slug": "nvda",
  "items": [
   {
+   "id": "7bd9aea44144",
+   "kind": "news",
+   "headline": "엔비디아 AI 칩 중국 밀수 경로, 동남아에서 유럽으로 이동 — 영국·프랑스·독일·덴마크서 사서 홍콩 거쳐 반입(FT)",
+   "bullets": [
+    "파이낸셜타임스에 따르면 미국이 동남아 불법 칩 거래를 단속하자 중국 밀수업자들이 최근 몇 달 영국·프랑스·독일·덴마크를 새 조달 거점으로 삼았다.",
+    "유럽 고객은 아시아 고객만큼 심사를 받지 않아 승인이 쉽다. 유럽으로 칩을 보낸 뒤 홍콩을 거쳐 중국으로 들이는 방식으로, 미국 수출통제 위반이다.",
+    "유럽 경로는 물량이 적고 불안정해 중국 내 고성능 칩 가격이 6개월 새 두 배로 뛰었고, 수출 금지된 RTX 5090은 5개월 새 2만→5만 위안(150%↑)이 됐다."
+   ],
+   "summary": "유럽 경유 판매는 지난해 말 시작됐지만 최근 몇 달 눈에 띄게 늘었다. 예전 동남아 경로는 대형 AI 학습 서버를 통째로 옮겼다면, 지금은 주로 칩 단품이라 중국 안에서 다시 조립해야 한다.\n\n중국은 H200과 RTX Pro 5500도 구하기 어렵다. 미국은 올해 초부터 허가를 받으면 H200 판매를 허용했지만, 베이징이 수입을 막고 화웨이 등 국산 칩을 쓰라고 해서다. 바이트댄스·알리바바·디디·미호요가 H200의 주요 잠재 구매자로 꼽힌다. 칩 부족으로 중국 GPU 임대료와 암시장 가격은 사상 최고다. 영국·프랑스 당국은 논평을 거부했고, 독일 세관은 동향을 주시, 덴마크 당국은 규정 준수를 감독하고 있다고 밝혔다.",
+   "title": "輝達 AI 晶片走私路線大洗牌 改道歐洲轉運至中國 靠一招避審查",
+   "source": "經濟日報",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIN3BDclRTY25vb041TzVKdkNfT2theTNMTzhGQVUyMGNxQUZ6MkdMVG1aSmJlUjZZUzMzbDlNYnFUZ3FNZlBBOU91dkRrajVpTDhhWWJjSm83UdIBX0FVX3lxTFBlNDZjZnZ0M1dQX0ZGSWJkVXp6TjVmRDhydGVobEhuN2hEdUdRQ3FjZWNJZnJyVXE4S0w4a25ibVc5dDhEWmU2a0o4ZlF6UjJ4akstYUpsMEtOaUp5VnI0?oc=5",
+   "published": "2026-12-08 15:09 KST",
+   "written": "2026-12-08 16:47 KST"
+  },
+  {
    "id": "646105f1ac02",
    "kind": "news",
    "headline": "엔비디아 일부 이사, 미뤄진 분기보고서 제출 더 늦추자는 입장 — 9일(수) 시한 앞두고 재무팀은 마무리 서둘러(세마포)",
@@ -1667,5 +1683,5 @@
    "written": "2026-10-13 11:47 KST"
   }
  ],
- "updated": "2026-12-08 12:37 KST"
+ "updated": "2026-12-08 16:47 KST"
 }
