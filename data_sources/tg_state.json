@@ -1366,6 +1366,7 @@
   "trk:cxmt:33e0a3d72ae5",
   "trk:cxmt:4bcf54de2403",
   "trk:cxmt:6e14f32073c5",
+  "trk:cxmt:8fda7809e991",
   "trk:cxmt:973959d59830",
   "trk:cxmt:b77ae9c44ff7",
   "trk:cxmt:b81080a369e0",
@@ -1507,6 +1508,7 @@
   "trk:meta:dc0370c3a5df",
   "trk:meta:e091c4768e5d",
   "trk:michael-burry:01eda5174274",
+  "trk:michael-burry:50a8a7c4c49b",
   "trk:michael-burry:c08bf2cc7bbc",
   "trk:michael-burry:c7b74a05c780",
   "trk:michael-burry:f57dc3145cf4",
@@ -1609,6 +1611,7 @@
   "trk:nvda:6b2984908935",
   "trk:nvda:72090d9cfbe9",
   "trk:nvda:7614f4ab801d",
+  "trk:nvda:7bd9aea44144",
   "trk:nvda:7da108fd0af6",
   "trk:nvda:7dc188b55144",
   "trk:nvda:7e95781dcb26",
@@ -1706,6 +1709,7 @@
   "trk:open-ai:628bd45d43ab",
   "trk:open-ai:65ed9cfb14ae",
   "trk:open-ai:67de3853d1e7",
+  "trk:open-ai:6821395abe93",
   "trk:open-ai:6b76263b9736",
   "trk:open-ai:70231e74ee43",
   "trk:open-ai:7521108539a7",
@@ -1913,6 +1917,7 @@
   "trk:t-678e8450:37c427c4dcfa",
   "trk:t-678e8450:3bcdef5f8904",
   "trk:t-678e8450:3ed448167a4a",
+  "trk:t-678e8450:434d6c93d984",
   "trk:t-678e8450:4517861bc86d",
   "trk:t-678e8450:49dac311d988",
   "trk:t-678e8450:4bcf886b41e2",
@@ -1940,6 +1945,7 @@
   "trk:t-678e8450:782af3346485",
   "trk:t-678e8450:798a990a6cce",
   "trk:t-678e8450:7bf5aabd01fb",
+  "trk:t-678e8450:7cbe441bbef9",
   "trk:t-678e8450:7d2ba7d8129d",
   "trk:t-678e8450:7ea210b3f392",
   "trk:t-678e8450:805d5a97b06f",
@@ -1984,6 +1990,7 @@
   "trk:t-678e8450:d82c2ab55116",
   "trk:t-678e8450:d9d61aca8faa",
   "trk:t-678e8450:da0abf6b019a",
+  "trk:t-678e8450:db43c53e0df7",
   "trk:t-678e8450:dd6fa738d4a6",
   "trk:t-678e8450:e5330bff4fd7",
   "trk:t-678e8450:e5a68ac169ee",
@@ -2636,32 +2643,6 @@
   "weekly:2026-11-30"
  ],
  "msg": {
-  "cds:2026-11-16": [
-   607,
-   608,
-   609
-  ],
-  "or:2026-11-16": [
-   610
-  ],
-  "gpu:2026-11-16": [
-   611
-  ],
-  "bond:2026-11-16": [
-   612,
-   613
-  ],
-  "macro:2026-11-17": [
-   614,
-   615,
-   616
-  ],
-  "nebius:2026-11-18": [
-   617
-  ],
-  "usdkrw:2026-11-18": [
-   618
-  ],
   "cds:2026-11-17": [
    619,
    620,
@@ -4220,6 +4201,27 @@
   ],
   "gpu:2026-12-07": [
    844
+  ],
+  "trk:open-ai:6821395abe93": [
+   2283
+  ],
+  "trk:cxmt:8fda7809e991": [
+   2284
+  ],
+  "trk:nvda:7bd9aea44144": [
+   2285
+  ],
+  "trk:michael-burry:50a8a7c4c49b": [
+   2286
+  ],
+  "trk:t-678e8450:db43c53e0df7": [
+   2287
+  ],
+  "trk:t-678e8450:434d6c93d984": [
+   2288
+  ],
+  "trk:t-678e8450:7cbe441bbef9": [
+   2289
   ]
  },
  "topics": {},
