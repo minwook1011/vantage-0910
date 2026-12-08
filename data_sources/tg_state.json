@@ -1477,6 +1477,7 @@
   "trk:jp-reduced-tax:4679d49c1592",
   "trk:jp-reduced-tax:5d17d4c3b684",
   "trk:jp-reduced-tax:8d9109050760",
+  "trk:jp-reduced-tax:96ec29a52a9d",
   "trk:jp-reduced-tax:b462496ab501",
   "trk:jp-reduced-tax:b5ddc6ad345c",
   "trk:jp-reduced-tax:e63eaa931a2e",
@@ -1485,6 +1486,7 @@
   "trk:meta:06b5b0b5a7a1",
   "trk:meta:0b70d2d47b9d",
   "trk:meta:1efac10938d6",
+  "trk:meta:2044fd43d8f2",
   "trk:meta:2361b03f8f5e",
   "trk:meta:23f098c5a86c",
   "trk:meta:2415cb0214d1",
@@ -1527,6 +1529,7 @@
   "trk:michael-burry:c08bf2cc7bbc",
   "trk:michael-burry:c7b74a05c780",
   "trk:michael-burry:f57dc3145cf4",
+  "trk:msft:02d43af45964",
   "trk:msft:06b844a7706d",
   "trk:msft:0c09ade0c4b1",
   "trk:msft:12613c76496a",
@@ -2055,6 +2058,7 @@
   "trk:t-759fd052:25f779bfe028",
   "trk:t-759fd052:263f859fd838",
   "trk:t-759fd052:27ecb1561f7e",
+  "trk:t-759fd052:2d8e91d74383",
   "trk:t-759fd052:34932413f09c",
   "trk:t-759fd052:35c61d8180e0",
   "trk:t-759fd052:35e7600f6e97",
@@ -2663,18 +2667,6 @@
   "weekly:2026-11-30"
  ],
  "msg": {
-  "trk:msft:b1810bcb16ab": [
-   1930
-  ],
-  "trk:t-759fd052:00cbde9e1372": [
-   1931
-  ],
-  "trk:t-31ce370d:60ba6c762054": [
-   1932
-  ],
-  "trk:blog-ranto28:8e1c804e270b": [
-   1933
-  ],
   "trk:blog-ranto28:9589fff85c57": [
    1934
   ],
@@ -4231,6 +4223,18 @@
   ],
   "jpm:2026-12-08 21:36 KST": [
    850
+  ],
+  "trk:msft:02d43af45964": [
+   2307
+  ],
+  "trk:meta:2044fd43d8f2": [
+   2308
+  ],
+  "trk:t-759fd052:2d8e91d74383": [
+   2309
+  ],
+  "trk:jp-reduced-tax:96ec29a52a9d": [
+   2310
   ]
  },
  "topics": {},
