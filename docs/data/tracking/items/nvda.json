@@ -3,6 +3,22 @@
  "slug": "nvda",
  "items": [
   {
+   "id": "f3d3bda3355b",
+   "kind": "news",
+   "headline": "미 법무부, 엔비디아 칩 중국 밀반출 혐의로 메가스피드 대리인 중국 기업인 추가 기소 — 25억달러어치 서버 사건 확대",
+   "bullets": [
+    "미 법무부가 8일 싱가포르 메가스피드의 대리인 역할을 한 중국 전자업체 CEO 슈웨이 샤오를 엔비디아 GPU 서버 중국 밀반출 공모 혐의로 추가 기소했다.",
+    "3월 이미 기소된 슈퍼마이크로 공동창업자 이샨 랴오·대만 사무소장 뤼창 창의 약 25억달러 서버 밀반출 사건에 샤오와 중개인 팅웨이 선이 더해졌다.",
+    "기소장엔 메가스피드 전 CEO '개인 1'(앨리스 황으로 전해짐)과의 사업 관계 정황이 담겼고, 중국 고객 중엔 중국군 연계 기술 대기업도 있다."
+   ],
+   "summary": "샤오는 중국 미사일·레이더 부품 개발회사 등 여러 기업을 운영한다. 메가스피드와 고객사를 위한 엔비디아 GPU 서버 조달 자금을 대고, 실제 공급처를 숨기려고 자기 회사들을 내세워 중국 반출을 조율한 혐의다. 블랜치 법무장관은 샤오가 자기 회사들을 위장 수단으로 썼다고 밝혔다.\n\n샤오와 창은 도주 중이고, 랴오는 무죄를 주장하며 재판을 앞두고 있다. 선은 유죄를 인정하고 수사에 협조하고 있다. 수출통제개혁법 위반 공모는 최대 징역 20년, 밀수 공모·정부 사취 공모는 각각 최대 5년이다.\n\n엔비디아 이사회는 11월 젠슨 황 CEO와 앨리스 황의 관계를 두고 조사에 들어갔고, 의회도 칩 중국 유입을 따지는 청문회를 예고한 상태다. 수사가 메가스피드 쪽으로 넓어지면서 엔비디아 지배구조 이슈와 수출통제 부담이 함께 커지는 흐름이다.",
+   "title": "Nvidia Chip-Smuggling Case Widens as U.S. Charges Chinese Executive",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNT2xWekxhbmpEN0UzaG5IaTRBd3BKaWpLenhod05kWUczM3VoTVVSOVZuQjVjY1dHaXA5VkFaNFg0Tl9yd0swaC1SWUhuRGR4bEdjd0dwY0NLa0RQZ2ttWGhfMW1JOW9lT1NJQjdDdmY2YjdLaWw2cERWRElxd2VJRklBWExWanhVRFdZR0pObFhjMk1nTDI2a3BiMDRTZHdhNEZvSjhKRUI4QzZrTGNWWA?oc=5",
+   "published": "2026-12-09 07:17 KST",
+   "written": "2026-12-09 08:39 KST"
+  },
+  {
    "id": "0e8acf54a4de",
    "kind": "news",
    "headline": "미 법무부, 메가스피드 대신 엔비디아 칩 중국 빼돌린 혐의로 중국 전자업체 CEO 기소 — 메가스피드가 밀수 도왔다고 처음 명시",
@@ -1731,5 +1747,5 @@
    "written": "2026-10-13 11:47 KST"
   }
  ],
- "updated": "2026-12-09 02:30 KST"
+ "updated": "2026-12-09 08:39 KST"
 }

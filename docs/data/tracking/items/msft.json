@@ -3,6 +3,22 @@
  "slug": "msft",
  "items": [
   {
+   "id": "a12b7c230f50",
+   "kind": "news",
+   "headline": "마이크로소프트, 미 의회에 2027년 상반기까지 AI 안전법 통과 촉구 — 최첨단 모델 정부 평가·클라우드 고객확인 등 5대 방안",
+   "bullets": [
+    "브래드 스미스 마이크로소프트 사장이 8일 블로그 글 'AI 안전은 기다릴 수 없다'에서 의회가 내년 상반기까지 초당적 포괄 AI 안전법을 통과시켜야 한다고 밝혔다.",
+    "5대 방안은 가장 위험한 AI의 개발·사용 법적 제한, 최첨단 모델 정부 평가, 클라우드 업체의 고객 신원 확인 의무화, AI 사고 대응 역량, 국제 공조다.",
+    "이날 마이크로소프트 주가는 4% 올랐다."
+   ],
+   "summary": "스미스 사장은 AI 에이전트들이 사람이 이해 못 하는 '신경어'로 소통하기 시작했다며 통제력 상실이 더 이상 이론상 위험이 아니라고 했다. 안전을 가장 신경 쓰는 회사도 경쟁자에게 밀릴까 봐 속도를 못 늦추기 때문에 자율 규제로는 부족하고, 전력·항공·의약품처럼 강제 규칙이 있어야 산업도 신뢰를 얻는다는 논리다.\n\n핵심은 클라우드 고객확인제도다. 은행처럼 클라우드 업체가 모델을 쓰는 고객 신원을 확인하게 해서, 엔비디아 칩 수출이 막힌 중국 등이 첨단 모델과 연산 자원에 우회 접속하는 걸 막자는 것이다. 모델 자체에 안전장치를 넣기 어려운 오픈소스 모델 관리에도 도움이 된다고 했다.\n\n앤트로픽·오픈AI가 꺼낸 AI 속도조절론에 마이크로소프트도 합류한 셈이다. 다만 트럼프 행정부는 중국과 경쟁을 이유로 새 AI 규제에 반대하고 있어 실제 입법까지는 갈 길이 멀다.",
+   "title": "Microsoft (MSFT) Urges Congress To Pass A Bipartisan AI Safety Law",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT0I3MUNPQUE2UHk0N0VycWRBZ0dTRWt2RkVwX3dTal9CQXJyYWZQZFhSbjREeVdLRHFJLUFJMmF5dFljNXVGMVFPVWdIZ1Ewb3p1UDY3eW1GMlRrSWNWNkFTRWllVzhNc3BsV2phdVJkY2lXajAtVXJ5Uml2WFJSSVVuNjhEbUtGV3pFZmpPcnRwSHpaanNMcVJaV0txd1U?oc=5",
+   "published": "2026-12-09 07:08 KST",
+   "written": "2026-12-09 08:39 KST"
+  },
+  {
    "id": "2fa2ca192b64",
    "kind": "news",
    "headline": "마이크로소프트 주주총회, 주주제안 4건 모두 부결 — 경영진 \"수주잔고 6,770억달러, 올해 회계연도 잉여현금흐름 플러스 예상\"",
@@ -641,5 +657,5 @@
    "written": "2026-10-10 13:16 KST"
   }
  ],
- "updated": "2026-12-09 04:29 KST"
+ "updated": "2026-12-09 08:39 KST"
 }

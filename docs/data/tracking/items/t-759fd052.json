@@ -3,6 +3,22 @@
  "slug": "t-759fd052",
  "items": [
   {
+   "id": "4a53ec8616c6",
+   "kind": "news",
+   "headline": "앤트로픽, 클로드로 암호 해독 연구 금지하는 새 이용 정책 — 표준·양자내성 암호 공격 모두 차단",
+   "bullets": [
+    "앤트로픽이 8일 클로드로 널리 쓰이는 암호를 해독하거나 그 기반 수학 문제를 푸는 행위를 막는 새 이용 정책을 공지했다.",
+    "표준 암호 알고리즘, 양자컴퓨터 대비 암호, 보안 통신 규약에 대한 공격이 금지되며 오퍼스 5.5·페이블 5.2·미토스 5.2 등 최신 모델에 적용된다.",
+    "앱에 암호 기능 넣기, 암호와 무관한 양자 알고리즘, 암호 코드 버그 찾기는 계속 허용된다."
+   ],
+   "summary": "이번 조치는 앤트로픽과 오픈AI가 5일 공동 성명에서 미공개 모델 시험 중 기존 인터넷 암호 체계의 약점을 찾았다고 밝힌 지 사흘 만이다. 그 뒤 암호가 뚫리면 비트코인 체계가 흔들린다는 우려로 가상화폐가 급락했다. 앤트로픽 쪽은 AI의 수학·암호 능력이 빨리 좋아지는 만큼 안전장치도 따라가야 하고, 강력한 AI를 방어하는 쪽 손에 쥐여 주는 게 목표라고 설명했다.\n\n같은 날 미 국가안보국(NSA)은 AI 기업들에 암호 해독 연구를 멈추라고 요청했다는 보도를 부인했다. 연구 속도를 늦추는 게 아니라 연구소들과 함께 외국 정보기관의 표적화에 대응하고 있다는 입장이다. 앞서 로이터는 암호 연구 인력의 보안 인가 의무화, 상업용 AI 이용자의 취약점 탐색 능력 제한 등이 검토된다고 전했다. 정부 규제가 실제로 어떤 형태로 나올지가 남은 쟁점이다.",
+   "title": "Anthropic Limits Claude's Ability to Crack Cryptography",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYzEya0FlOWtuLTZObUtvcTFHNjN6ZGRoQzQwSWxFLUprTXBuWEJISE1zaUs0aGpaa2hMemZGZlM2Rk9NVzhsMWVJMmRaVTlSNDZKV2hOT21YQndUTzVkRVpNS2F2YnNsejNHTWVLbnJueThDLXZTSU1ZZ2xyWnhHTEtkbkpvMUtnbFVQbVUySFpvMVh0SnJRMmhZZWQ1d25neWVIMA?oc=5",
+   "published": "2026-12-09 07:18 KST",
+   "written": "2026-12-09 08:39 KST"
+  },
+  {
    "id": "210c84775c79",
    "kind": "news",
    "headline": "앤트로픽, 클로드를 실사용 암호 기술 무력화 연구에 못 쓰게 막는다 — 오픈AI와 암호 취약점 발견 공동 발표 사흘 만",
@@ -1793,5 +1809,5 @@
    "written": "2026-10-10 13:50 KST"
   }
  ],
- "updated": "2026-12-09 04:29 KST"
+ "updated": "2026-12-09 08:39 KST"
 }
