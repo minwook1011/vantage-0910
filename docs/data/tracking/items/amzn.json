@@ -3,6 +3,22 @@
  "slug": "amzn",
  "items": [
   {
+   "id": "f81bcf9847f7",
+   "kind": "news",
+   "headline": "EU, 아마존 AWS·마이크로소프트 애저를 디지털시장법 '게이트키퍼'로 지정 — 클라우드 첫 사례",
+   "bullets": [
+    "유럽연합 집행위원회가 8일 아마존웹서비스(AWS)와 마이크로소프트 애저를 디지털시장법상 '게이트키퍼(문지기 플랫폼)'로 지정했다.",
+    "두 서비스는 유럽 클라우드 시장 1·2위로, 매출·이용자 수 같은 정량 기준엔 못 미쳤지만 기업과 고객을 잇는 핵심 관문이라는 이유로 지정됐다.",
+    "지정되면 자사 우대 금지·상호운용성 같은 의무를 지고, 통상 6개월 안에 맞춰야 한다."
+   ],
+   "summary": "집행위는 지난 6월 25일 AWS와 애저가 디지털시장법 적용 대상이 돼야 한다는 예비 판단을 내리고 두 회사에 반론 기회를 줬다. 이번 결정은 그 절차를 마친 최종 지정으로, 클라우드 서비스가 이 법의 게이트키퍼로 묶인 건 처음이다(로이터·블룸버그·월스트리트저널).\n\n집행위는 유럽 기업 절반 이상이 클라우드에 의존하고 클라우드가 AI의 전제 조건이 됐다며, 경쟁이 공정해야 한다는 입장이었다. 정량 기준을 넘지 않았는데도 질적 판단으로 지정한 점이 특징이다.\n\n남은 쟁점은 두 회사가 어떤 의무를 언제까지 이행해야 하는지, 그리고 소송으로 다툴지다.",
+   "title": "Amazon, Microsoft ordered to comply with EU’s Big Tech gatekeeper rules",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa25VNVRiQ25vMXkzUjBYMVZXZTBXZ3RVdzlUMVJJWU41anljSExhSlpvWlk2bEstcjFHNWM2STFqVV81Y1hnUzRJVnpTWDlDcDVCNmpma1dGLW81MjhIbmVXYUxaTUJmRzV0clpWQW5QQUVGX0Frem16WXg3Y0ZrbG1NcGRqYThIMXNpRmJCN0xrbUxhakdNZE1IZHpwLURCUHBwSDhYN0Q2a1JT?oc=5",
+   "published": "2026-12-08 17:06 KST",
+   "written": "2026-12-08 18:30 KST"
+  },
+  {
    "id": "383f71a14116",
    "kind": "news",
    "headline": "아마존, 영국 최대 데이터센터 티사이드 부지 유력 — 구글·오픈AI와 경쟁, 이르면 다음 주 말 발표(ITV)",
@@ -674,5 +690,5 @@
    "written": "2026-10-10 13:48 KST"
   }
  ],
- "updated": "2026-12-08 10:43 KST"
+ "updated": "2026-12-08 18:30 KST"
 }
