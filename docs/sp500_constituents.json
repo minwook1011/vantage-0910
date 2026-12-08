@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-08",
  "count": 503,
  "map": {
   "MMM": {
@@ -29,10 +29,6 @@
   "AMD": {
    "name": "Advanced Micro Devices",
    "sector": "Information Technology"
-  },
-  "AES": {
-   "name": "AES Corporation",
-   "sector": "Utilities"
   },
   "AFL": {
    "name": "Aflac",
@@ -249,10 +245,6 @@
   "BBY": {
    "name": "Best Buy",
    "sector": "Consumer Discretionary"
-  },
-  "TECH": {
-   "name": "Bio-Techne",
-   "sector": "Health Care"
   },
   "BIIB": {
    "name": "Biogen",
@@ -1578,6 +1570,10 @@
    "name": "Robinhood Markets",
    "sector": "Financials"
   },
+  "RKT": {
+   "name": "Rocket Companies",
+   "sector": "Financials"
+  },
   "ROK": {
    "name": "Rockwell Automation",
    "sector": "Industrials"
@@ -1633,6 +1629,10 @@
   "NOW": {
    "name": "ServiceNow",
    "sector": "Information Technology"
+  },
+  "SN": {
+   "name": "SharkNinja",
+   "sector": "Consumer Discretionary"
   },
   "SHW": {
    "name": "Sherwin-Williams",
