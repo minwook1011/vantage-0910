@@ -1321,6 +1321,7 @@
   "trk:blog-travelingcompanion:446e081224db",
   "trk:blog-travelingcompanion:52de02fdf119",
   "trk:blog-travelingcompanion:722f049d5c70",
+  "trk:blog-travelingcompanion:7c6759ef3ef3",
   "trk:blog-travelingcompanion:7ddbbc10dc5b",
   "trk:blog-travelingcompanion:86f3e8351f3e",
   "trk:blog-travelingcompanion:89f0c869eb08",
@@ -1346,6 +1347,7 @@
   "trk:cathie-wood:803bffad254c",
   "trk:cathie-wood:94ca33bdda3d",
   "trk:cathie-wood:a5e8d81e64b8",
+  "trk:cathie-wood:ab1bf3a7fc6e",
   "trk:cathie-wood:c29514e97406",
   "trk:cathie-wood:c4dae11c1b2d",
   "trk:cathie-wood:d61186d281c2",
@@ -1454,6 +1456,7 @@
   "trk:jp-ldp-policy:c72338d4f6c0",
   "trk:jp-ldp-policy:d70be49dc357",
   "trk:jp-ldp-policy:fc389703ed56",
+  "trk:jp-reduced-tax:3a3fc692dae2",
   "trk:jp-reduced-tax:4679d49c1592",
   "trk:jp-reduced-tax:5d17d4c3b684",
   "trk:jp-reduced-tax:8d9109050760",
@@ -1722,6 +1725,7 @@
   "trk:open-ai:98e17b6ee8b2",
   "trk:open-ai:9be7aab1adfc",
   "trk:open-ai:9bf80a28e3ca",
+  "trk:open-ai:9c9aaf133fe9",
   "trk:open-ai:9d3dffd4f307",
   "trk:open-ai:9ea2c09d2dc8",
   "trk:open-ai:a23ec47e45ed",
@@ -1816,6 +1820,7 @@
   "trk:t-31ce370d:d579be2ba652",
   "trk:t-31ce370d:d968293030c7",
   "trk:t-31ce370d:eba3798b2474",
+  "trk:t-3f524a5b:1be0b5bd8e85",
   "trk:t-3f524a5b:1ca17d947542",
   "trk:t-3f524a5b:2edbf8b48ae1",
   "trk:t-3f524a5b:348b0c7490ee",
@@ -1918,9 +1923,11 @@
   "trk:t-678e8450:5716d2802232",
   "trk:t-678e8450:5754ef7c3bb4",
   "trk:t-678e8450:57eb5a427034",
+  "trk:t-678e8450:5d9cd213588c",
   "trk:t-678e8450:692149035b80",
   "trk:t-678e8450:6a31cf43afff",
   "trk:t-678e8450:6adb1a23e531",
+  "trk:t-678e8450:6dca783b72c1",
   "trk:t-678e8450:6dd38a208edf",
   "trk:t-678e8450:6e1b5caa473e",
   "trk:t-678e8450:71632655013c",
@@ -1928,6 +1935,7 @@
   "trk:t-678e8450:7490647fc680",
   "trk:t-678e8450:754618ffc847",
   "trk:t-678e8450:75cfe7a01f7c",
+  "trk:t-678e8450:763eae4239fc",
   "trk:t-678e8450:782af3346485",
   "trk:t-678e8450:798a990a6cce",
   "trk:t-678e8450:7bf5aabd01fb",
@@ -1973,6 +1981,7 @@
   "trk:t-678e8450:d77f201b9ebe",
   "trk:t-678e8450:d80bf7c5941d",
   "trk:t-678e8450:d82c2ab55116",
+  "trk:t-678e8450:d9d61aca8faa",
   "trk:t-678e8450:da0abf6b019a",
   "trk:t-678e8450:dd6fa738d4a6",
   "trk:t-678e8450:e5330bff4fd7",
@@ -2626,38 +2635,6 @@
   "weekly:2026-11-30"
  ],
  "msg": {
-  "gpu:2026-11-14": [
-   592
-  ],
-  "nebius:2026-11-16": [
-   593
-  ],
-  "or:2026-11-15|weekly:2026-11-09": [
-   594,
-   595,
-   596
-  ],
-  "usdkrw:2026-11-16": [
-   597
-  ],
-  "gpu:2026-11-15": [
-   598
-  ],
-  "jpm:2026-11-16 19:57 KST": [
-   599
-  ],
-  "bond:2026-11-13": [
-   600,
-   601
-  ],
-  "macro:2026-11-16": [
-   602,
-   603,
-   604
-  ],
-  "usdkrw:2026-11-17": [
-   605
-  ],
   "nebius:2026-11-17": [
    606
   ],
@@ -4215,8 +4192,35 @@
   ],
   "trk:jp-ldp-policy:61367b7f40c6": [
    2273
+  ],
+  "trk:t-3f524a5b:1be0b5bd8e85": [
+   2274
+  ],
+  "trk:open-ai:9c9aaf133fe9": [
+   2275
+  ],
+  "trk:blog-travelingcompanion:7c6759ef3ef3": [
+   2276
+  ],
+  "trk:cathie-wood:ab1bf3a7fc6e": [
+   2277
+  ],
+  "trk:t-678e8450:6dca783b72c1": [
+   2278
+  ],
+  "trk:t-678e8450:d9d61aca8faa": [
+   2279
+  ],
+  "trk:t-678e8450:5d9cd213588c": [
+   2280
+  ],
+  "trk:t-678e8450:763eae4239fc": [
+   2281
+  ],
+  "trk:jp-reduced-tax:3a3fc692dae2": [
+   2282
   ]
  },
  "topics": {},
- "topic_fail_at": 1796701155.156053
+ "topic_fail_at": 1796707693.557486
 }
