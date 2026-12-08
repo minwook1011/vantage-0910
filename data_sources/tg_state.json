@@ -1444,6 +1444,7 @@
   "trk:jp-ldp-policy:0ea1dd3e7f84",
   "trk:jp-ldp-policy:17d86b40bb6c",
   "trk:jp-ldp-policy:5e42716fc8ac",
+  "trk:jp-ldp-policy:61367b7f40c6",
   "trk:jp-ldp-policy:6f698cfc5388",
   "trk:jp-ldp-policy:8316cda574be",
   "trk:jp-ldp-policy:928f5b14a5b1",
@@ -1595,6 +1596,7 @@
   "trk:nvda:6045c5d4e5a1",
   "trk:nvda:61fc234353ae",
   "trk:nvda:62883f46866d",
+  "trk:nvda:646105f1ac02",
   "trk:nvda:66ce1d695765",
   "trk:nvda:685039c54a98",
   "trk:nvda:685205287522",
@@ -1940,6 +1942,7 @@
   "trk:t-678e8450:9153c6adca15",
   "trk:t-678e8450:91f15768b4cd",
   "trk:t-678e8450:93c91d6a1cff",
+  "trk:t-678e8450:93f1f3d19d8f",
   "trk:t-678e8450:96cdee71182f",
   "trk:t-678e8450:9a3b5d8d8435",
   "trk:t-678e8450:9db66e50501e",
@@ -2623,15 +2626,6 @@
   "weekly:2026-11-30"
  ],
  "msg": {
-  "macro_week:2026-11-15": [
-   589
-  ],
-  "or:2026-11-14": [
-   590
-  ],
-  "usdkrw:2026-11-14": [
-   591
-  ],
   "gpu:2026-11-14": [
    592
   ],
@@ -4212,8 +4206,17 @@
    841,
    842,
    843
+  ],
+  "trk:nvda:646105f1ac02": [
+   2271
+  ],
+  "trk:t-678e8450:93f1f3d19d8f": [
+   2272
+  ],
+  "trk:jp-ldp-policy:61367b7f40c6": [
+   2273
   ]
  },
  "topics": {},
- "topic_fail_at": 1796697541.138908
+ "topic_fail_at": 1796701155.156053
 }
