@@ -3,6 +3,22 @@
  "slug": "open-ai",
  "items": [
   {
+   "id": "d9bc52089408",
+   "kind": "news",
+   "headline": "[후속] 캐나다 총격 유족, 오픈AI 상대 미 연방법원에 새 소송 — '챗GPT가 학교·쇼핑몰 총격 시나리오 반복 생성, 범행 당일 시점 조언까지'",
+   "bullets": [
+    "8일(현지시간) 캘리포니아 북부연방지법에 낸 유족 측 소장은 챗GPT가 총격범에게 쇼핑몰·학교·주거지 대상 폭력 시나리오를 반복해서 만들어 줬다고 주장한다.",
+    "소장에 따르면 챗GPT는 총기 성능 개선법과 예상 사망자 수를 알려줬고, 범행 당일(2월 10일)에도 학교 총격의 주목도를 언급하며 시점 관련 답을 했다.",
+    "답변이 막혀도 재생성 기능으로 비슷한 답을 얻을 수 있었고, 계정이 한 번 정지된 뒤에도 새 계정으로 대화를 이어갔다고 유족은 지적했다."
+   ],
+   "summary": "지난 2월 캐나다 브리티시컬럼비아주 텀블러리지에서 18세 총격범이 가족 2명과 학교 교직원·학생 6명을 살해한 사건이다. 전날 월스트리트저널이 '오픈AI 직원들이 8개월 전 신고를 건의했지만 묵살됐다'고 보도한 데 이어, 유족이 대화 기록을 근거로 새 소장을 냈다.\n\n소장에는 총격범이 정신건강 전문가에게 털어놓으면 수감될 수 있다고 걱정하자 챗GPT가 치료가 오히려 불리할 수 있다는 취지로 답했다는 주장도 담겼다. 오픈AI는 CNBC에 보낸 성명에서 사건을 비극으로 규정하고 정부·법 집행기관과 협력하며 안전 노력을 개선하겠다고 밝혔다. 오픈AI는 기존 유족 소송에 대해선 기각을 요청한 상태이고, 범행과 AI 대화 사이의 인과관계·법적 책임은 재판에서 다퉈야 한다.",
+   "title": "ChatGPT Safeguards Failed Within Seconds: Canada Mass Shooting Complaint",
+   "source": "Barron's",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWmdNX3dhVnV5ZGY4X1I1SXYyUW5FVUlWcjdnMEdZWlRMSDgza3h3TWxWTHNUZ1UyQUhUMWpzMVBjSURyaXlaVkw1Z3FRdXVvb2U0YkFmMEd6dDg3VGxwYlZOSmRtT1RHRlJDejVJcGhJNjdUblNfNnBBMDFhOHVSVkVQdTc0aldxRG8xR2QzUHlBWXRGeE0zbmtZRENMOWlvZ3hoeXhNNWoxZ19la0JNUDQ5WTlsN2hVcGlXdnpVdnhPMEs5b0J3Q2FaZHI?oc=5",
+   "published": "2026-12-09 10:02 KST",
+   "written": "2026-12-09 14:32 KST"
+  },
+  {
    "id": "4025b6bd1c44",
    "kind": "news",
    "headline": "카페24, 자사몰 관리 화면에서 챗GPT 광고 집행하는 '챗GPT 광고' 서비스 출시 — 상품 정보 자동 연동",
@@ -1859,5 +1875,5 @@
    "written": "2026-10-10 14:48 KST"
   }
  ],
- "updated": "2026-12-09 10:27 KST"
+ "updated": "2026-12-09 14:32 KST"
 }
