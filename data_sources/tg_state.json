@@ -843,6 +843,7 @@
   "trk:amzn:f728a1519228",
   "trk:amzn:f7b0e39ecd81",
   "trk:amzn:f81bcf9847f7",
+  "trk:aws:0c54c439fab9",
   "trk:aws:132be39d0d0f",
   "trk:aws:1da0791ea3f9",
   "trk:aws:2acefb044502",
@@ -1014,6 +1015,7 @@
   "trk:blog-ssh-fedinsight:04c7d22f1700",
   "trk:blog-ssh-fedinsight:0760a0131972",
   "trk:blog-ssh-fedinsight:0b870189cb53",
+  "trk:blog-ssh-fedinsight:128c5b0a8f91",
   "trk:blog-ssh-fedinsight:17d267f4277e",
   "trk:blog-ssh-fedinsight:1a377ce6d48a",
   "trk:blog-ssh-fedinsight:1c4f5d4a9d22",
@@ -1448,6 +1450,7 @@
   "trk:googl:8a3eddda7769",
   "trk:googl:91f1db2d36b4",
   "trk:googl:9b271069ca77",
+  "trk:googl:a80ad3b93941",
   "trk:googl:aa8cf104769e",
   "trk:googl:ae0947c1b47d",
   "trk:googl:ae943b7879d4",
@@ -1489,6 +1492,7 @@
   "trk:jp-ldp-policy:c377219443a0",
   "trk:jp-ldp-policy:c72338d4f6c0",
   "trk:jp-ldp-policy:d70be49dc357",
+  "trk:jp-ldp-policy:d7aea9b74ed3",
   "trk:jp-ldp-policy:e45f4b0cc17e",
   "trk:jp-ldp-policy:fc389703ed56",
   "trk:jp-reduced-tax:3a3fc692dae2",
@@ -1614,6 +1618,7 @@
   "trk:nvda:0e9665e6feb9",
   "trk:nvda:176af04d0ff9",
   "trk:nvda:185ec668e6ca",
+  "trk:nvda:1a27e78f183a",
   "trk:nvda:1e9650e2a2cb",
   "trk:nvda:26cb168cd0cf",
   "trk:nvda:26e450a6c626",
@@ -2721,21 +2726,6 @@
   "weekly:2026-11-30"
  ],
  "msg": {
-  "ins:ins-20261113-logan-treasury-plumbing-srp-lend-not-buy": [
-   1988
-  ],
-  "ins:ins-20261113-bessent-fed-energy-shock-overtightening-megaspeed": [
-   1989
-  ],
-  "ins:ins-20261114-gerstner-founder-succession-premium": [
-   1990
-  ],
-  "ins:ins-20261114-musk-nvidia-handshake-supply-allocation-customer-churn": [
-   1991
-  ],
-  "ins:ins-20261114-collins-housing-conference-mortgage-7pct-builders": [
-   1992
-  ],
   "ins:ins-20261115-helberg-sf-declaration-allied-chip-bloc-kr-jp-tw": [
    1993
   ],
@@ -4296,8 +4286,23 @@
   "bond:2026-12-08": [
    866,
    867
+  ],
+  "trk:googl:a80ad3b93941": [
+   2356
+  ],
+  "trk:aws:0c54c439fab9": [
+   2357
+  ],
+  "trk:blog-ssh-fedinsight:128c5b0a8f91": [
+   2358
+  ],
+  "trk:nvda:1a27e78f183a": [
+   2359
+  ],
+  "trk:jp-ldp-policy:d7aea9b74ed3": [
+   2360
   ]
  },
  "topics": {},
- "topic_fail_at": 1796815947.514237
+ "topic_fail_at": 1796824901.473388
 }
