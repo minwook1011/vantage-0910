@@ -3,6 +3,38 @@
  "slug": "open-ai",
  "items": [
   {
+   "id": "55e6d10937a9",
+   "kind": "news",
+   "headline": "WSJ \"오픈AI·앤트로픽, 값싼 중국 오픈 웨이트 모델에 점유율 잠식\" — 오픈라우터서 중국 모델 토큰 점유율 20%대→80% 근접",
+   "bullets": [
+    "월스트리트저널은 8일 미국 선두 AI 기업 오픈AI와 앤트로픽이 값싼 중국 AI 모델에 시장점유율을 빼앗기고 있다고 보도했다.",
+    "세계 최대 AI 모델 중개 플랫폼 오픈라우터에서 딥시크·문샷·알리바바 등 중국계 모델의 토큰 사용 점유율은 지난해 5월 20%대에서 지난달 80% 가까이로 뛰었다.",
+    "같은 기간 클로드·챗GPT·그록 등 미국 모델의 점유율은 크게 줄었다."
+   ],
+   "summary": "중국 모델이 늘어난 배경은 가중치(모델 내부 값)를 공개하는 '오픈 웨이트' 방식이다. 기업이 직접 내려받아 고쳐 쓰거나 싼 값에 돌릴 수 있어, 성능이 최상위가 아니어도 되는 일상 업무에 많이 쓰인다. 오픈라우터 집계에서 전 세계 AI 사용량 자체는 모든 모델군에서 늘고 있지만, 사용 비중에서는 미국 기업만 주도권을 내주고 있다.\n\n토큰은 AI가 처리하는 글자 단위로, 사용량과 매출을 가늠하는 지표다. 다만 오픈라우터는 개발자 중심 중개 플랫폼이라 대기업 직접 계약 물량은 잡히지 않는다는 한계가 있다.\n\n앞서 오픈AI 재무책임자는 12월 분기도 3분기 같은 성장을 낼 것이라며 매출 정체 보도를 반박했다. 값싼 모델 확산이 미국 선두 업체의 가격과 수익성을 얼마나 누를지가 쟁점이다.",
+   "title": "오픈AI·앤트로픽, 값싼 中 오픈 웨이트 모델에 점유율 잠식",
+   "source": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TRUdWYklCMU8yX2pHNmpZWGl3N1dycnZZdXhoUHVDMVAwNl91Y3BTYzJhUEVuWWpDMU05ay16LTRjNGFIOVZSNk95UWVIYXZyTXhJRlY1azJFYnPSAWBBVV95cUxQanNqQXpfTlNrVU5nQnRJU0FXM1lyVGI0M0hOU05IT2dGMmQ5TFo0X3BTZ25ETl90a1pfb1pnTFhXOHlReVJZMTEwS29SZEh5aEJoQ0ptRHRnVFNaSlBUazA?oc=5",
+   "published": "2026-12-09 15:54 KST",
+   "written": "2026-12-09 16:31 KST"
+  },
+  {
+   "id": "c4169e4100bc",
+   "kind": "news",
+   "headline": "카페24, 자사몰 관리자 화면에서 챗GPT 광고 바로 집행하는 서비스 출시 — 상품정보 자동 연동, 오픈AI 심사 후 노출",
+   "bullets": [
+    "카페24가 자사 플랫폼 기반 쇼핑몰 사업자가 관리자 페이지에서 챗GPT 광고를 만들고 운영하는 서비스를 9일 출시했다.",
+    "챗GPT 광고 계정을 연결하면 상품명·가격·이미지가 자동으로 연동되고, 상품 정보가 바뀌면 광고 데이터도 주기적으로 갱신된다.",
+    "광고는 오픈AI 심사를 거쳐 승인되면 챗GPT 대화 맥락에 맞춰 노출된다."
+   ],
+   "summary": "사업자는 광고명·일일 예산·종료일·광고 목표를 정해 집행을 요청하면 되고, 노출·클릭·광고비·구매 건수 같은 성과도 카페24 관리자에서 본다. 광고 계정이 없으면 카페24나 챗GPT 광고 관리자(Ads Manager)에서 새로 만들 수 있다.\n\n챗GPT 광고는 키워드 검색 광고와 달리 이용자의 대화 맥락에 맞춰 상품을 보여 주는 방식이다. 카페24는 2월 챗GPT 전용 앱, 10월 AI가 쇼핑몰을 직접 다루는 웹MCP 기술 적용에 이어 이번 광고 연동을 내놨다. 대형 이커머스가 AI 접근을 막는 것과 반대로 중소 자사몰을 AI 쇼핑에 붙이는 전략이다.\n\n오픈AI 입장에서는 국내 쇼핑몰 광고주를 대량으로 끌어올 통로가 생긴 셈이다. 이재석 대표는 AI 서비스 연동을 더 넓히겠다고 밝혔다.",
+   "title": "카페24, 챗GPT 광고 연동 서비스 출시",
+   "source": "머니투데이",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzem8taEZHR0xtUHFzdDFJcGNiaTNEdjJZbEtaTjVBZXJUdERwbHBINzNFUTFrRHljX1NsOF9WR2lYTjBXM2xGZFd6ZUdNWkZNOThINkx4cWVSbDBTMXEybGM3eUVoVjFl0gFuQVVfeXFMTkVDMUNsQkVHSW9ManhWS0NIMG82bVFkaFFxQ2x0V2M5Q08tRVVVdXZqVnZ4VkpzUkgwLXY2ajBLMGtENWlrNW1JTUtiX05VNkVtUmMyYXA5WWdVaDVUczMyTkw5ZFVyWE11WlAzMGc?oc=5",
+   "published": "2026-12-09 14:58 KST",
+   "written": "2026-12-09 16:31 KST"
+  },
+  {
    "id": "d9bc52089408",
    "kind": "news",
    "headline": "[후속] 캐나다 총격 유족, 오픈AI 상대 미 연방법원에 새 소송 — '챗GPT가 학교·쇼핑몰 총격 시나리오 반복 생성, 범행 당일 시점 조언까지'",
@@ -1875,5 +1907,5 @@
    "written": "2026-10-10 14:48 KST"
   }
  ],
- "updated": "2026-12-09 14:32 KST"
+ "updated": "2026-12-09 16:31 KST"
 }

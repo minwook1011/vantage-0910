@@ -3,6 +3,54 @@
  "slug": "t-678e8450",
  "items": [
   {
+   "id": "93abac1d2ef6",
+   "kind": "news",
+   "headline": "상조업계 1위 웅진프리드라이프 해킹 피해 — 회사 \"개인정보 유출 가능성 배제 못 해\", 7일 홈페이지 공지",
+   "bullets": [
+    "상조기업 웅진프리드라이프가 외부 해킹 공격을 받았다고 9일 밝혔다.",
+    "구체적인 피해 상황은 조사 중이며, 회사는 개인정보 유출 가능성을 배제할 수 없다고 설명했다.",
+    "웅진프리드라이프는 고객이 미리 낸 선수금이 약 2조9,734억원으로 상조업계 1위다."
+   ],
+   "summary": "웅진프리드라이프는 지난 7일 자사 홈페이지에 해킹 피해 사실을 알렸고, 9일 언론에 공격 사실을 확인했다. 어떤 시스템이 뚫렸는지, 얼마나 많은 회원 정보가 빠져나갔는지는 아직 밝히지 않았다.\n\n상조업은 회원 수가 많고 이름·연락처·계약 정보가 몰려 있는 업종이다. 웅진프리드라이프의 선수금은 2조9,734억원으로 업계 1위이며, 2024년 5월에는 보람상조 홈페이지도 외부 해킹으로 가입·상담 회원 정보가 유출된 적이 있다.\n\n최근 국내에서는 NHN페이코·현대카드·SOOP 등 금융·플랫폼 기업 해킹이 잇따르고 있다. 남은 쟁점은 실제 유출 범위와 개인정보보호위원회 신고·조사 여부다.",
+   "title": "웅진프리드라이프도 해킹 당했다…\"개인정보 유출 배제 못해\"",
+   "source": "머니투데이",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52R0ZiYUpmVW9aQXhoMndKXzRvVDBkUmE5TDlOZDNZOEZHLU1NT0lFSERjZGhPV0NsVlFBVHZ0ejZMNXdKNlozcmZZZDlobjVGLVJhUDRTSHA5Ul8xc1RoWFgyUnRzTXp2SmfSAW9BVV95cUxNa3g2dGJJQ2xqNDNXWlVXeWxLNEg5TW9meng5d1lpREpweHpQdmg5WHVHajRPSHcxZ05TeEQ4YlZKemdPMzJadTJwTTh5RllHX0ZDbDVxMTRENkp4dTMwZ0xvYy16UGg4WmpTZ3daZEE?oc=5",
+   "published": "2026-12-09 16:22 KST",
+   "written": "2026-12-09 16:31 KST"
+  },
+  {
+   "id": "7616fc73c6cc",
+   "kind": "news",
+   "headline": "SOOP, 해킹으로 회원 668명 정보 유출 — '숲토어' 제휴사 관리 기능 취약점 뚫려, 계정 연동 토큰도 새",
+   "bullets": [
+    "인터넷 방송 플랫폼 SOOP이 6일 오전 8시쯤 외부 공격을 받아 회원 668명의 개인정보가 유출됐다고 9일 밝혔다.",
+    "공격자는 쇼핑 서비스 '숲토어'의 제휴사 관리 기능 취약점(SQL 인젝션)을 악용해 아이디·주문 내역·외부 서비스 연동용 인증 토큰을 빼냈다.",
+    "비밀번호·카드번호와 스트리머 실명·연락처는 유출되지 않았고, 2차 피해 신고는 아직 없다."
+   ],
+   "summary": "SOOP은 사고 당일 취약점을 보완하고 접근을 차단했으며, 유출된 외부 서비스 연동용 접근·갱신 토큰은 모두 무효화했다고 밝혔다. 유출 항목은 회원 아이디, 일부 회원의 숲토어 주문 내역과 결제 금액 등이다.\n\n이번 공격은 데이터베이스에 악성 명령을 끼워 넣는 SQL 인젝션 방식으로, 본 서비스가 아니라 부가 쇼핑몰의 관리 기능이 침입 통로가 됐다. 피해 규모는 수백 명으로 작지만, 인증 토큰이 함께 새어 계정 도용 위험이 있었다는 점이 쟁점이다.\n\n최근 NHN페이코(약 570만 명)·현대카드 등 대형 유출이 이어지는 가운데 나온 사고로, 당국 신고와 추가 조사 결과가 남아 있다.",
+   "title": "SOOP 해킹에 668명 개인정보 유출…연동용 토큰 무효화(종합)",
+   "source": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xakR2bExuOWlqOXVLUktQZUFwRzdjbDFvMVB3dXZKU1VhSzlYWmFoVktiYnlQN2Utem5ETElUOVF5YjFjUnZJMldwWEdSeEp3TEoxOWFEeWdTX1nSAWBBVV95cUxOc2NQUU5jU0l0c2hBNGZwT1dtUG5TMXA1bFhyd25aWjM2UVJ0eUp4d2hZamNNbkNfMUJXOGs0aWhGRlEwOTRtYWlvaGVRS0NYZHMxQVVxUUlwRVRsTFRfeEo?oc=5",
+   "published": "2026-12-09 15:49 KST",
+   "written": "2026-12-09 16:31 KST"
+  },
+  {
+   "id": "7037a8062da3",
+   "kind": "news",
+   "headline": "랜섬웨어 조직 '더 젠틀맨', LG에너지솔루션 협력사 성우 해킹 주장 — 배터리 안전부품 업체, 실제 유출은 미확인",
+   "bullets": [
+    "랜섬웨어 조직 '더 젠틀맨'이 8일 다크웹 유출 사이트에 코스닥 상장사 성우를 피해 기업으로 올렸다.",
+    "성우는 LG에너지솔루션 협력사로 리튬이온 배터리 안전부품 '탑캡 어셈블리'를 주로 만든다.",
+    "실제 내부 시스템 침해 여부와 데이터 유출 규모는 아직 확인되지 않았다."
+   ],
+   "summary": "젠틀맨은 성우의 회사 도메인·사업 현황·주요 제품 등을 함께 게시하며 공격 사실을 주장했다. 이 조직은 제조업·건설업·의료업을 주로 노리는 랜섬웨어 그룹이다. 성우는 2024년 10월 코스닥에 상장했고, 올해 3분기 매출은 105억원이다.\n\n이번 주장은 LG에너지솔루션이 6일 사이버 공격으로 전 세계 15개 공장 가동을 멈췄다가 재가동한 직후에 나왔다. 대기업 본사보다 보안이 약한 협력사가 공급망 공격의 우회 통로가 될 수 있다는 우려가 커지는 배경이다.\n\n두 사건이 연결됐는지는 밝혀지지 않았다. 성우의 공식 확인과 피해 범위, LG에너지솔루션 공급망 영향이 남은 쟁점이다.",
+   "title": "LG에너지솔루션 협력사도 '해킹 표적' 됐다",
+   "source": "디일렉",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fa1NOOWxzWkt6ckxiaFBwLWFMTVpnSzBhajJsM05ENmI1Q3YxZlhoXzRNYnNBX0RqdFZkUktKZnJYeWdYNmFiZkZtZk9sNGlockhpZ0x0VzVjdVFLOTFGS0JNeldTdw?oc=5",
+   "published": "2026-12-09 15:17 KST",
+   "written": "2026-12-09 16:31 KST"
+  },
+  {
    "id": "94fdf147481f",
    "kind": "news",
    "headline": "SOOP(숲) 해킹으로 일부 회원 아이디·숲토어 주문내역·외부 연동 인증 토큰 유출 — 제휴사 관리 기능 'SQL 인젝션' 뚫려",
@@ -2227,5 +2275,5 @@
    "written": "2026-10-26 20:55 KST"
   }
  ],
- "updated": "2026-12-09 14:32 KST"
+ "updated": "2026-12-09 16:31 KST"
 }
