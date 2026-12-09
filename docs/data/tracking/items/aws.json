@@ -3,6 +3,22 @@
  "slug": "aws",
  "items": [
   {
+   "id": "0c54c439fab9",
+   "kind": "news",
+   "headline": "IBM·AWS, 'IBM AWS 트랜스포메이션 그룹' 출범 — IBM 인증 AI 에이전트를 AWS 마켓플레이스에, 양자내성암호 서비스도",
+   "bullets": [
+    "IBM 컨설팅과 아마존웹서비스(AWS)가 기업 핵심 업무를 AI 에이전트로 다시 짜는 공동 조직을 만들었다.",
+    "IBM이 업종별 AI 에이전트를 만들고 인증해 AWS 마켓플레이스에서 판다. 아마존 베드록·에이전트코어·커넥트와 IBM의 기존 에이전트 6,000개 자산을 쓴다.",
+    "메인프레임·SAP 등 기존 시스템 현대화, 규제 산업용 AI 업무, 양자컴퓨터 위협에 대비한 'IBM 양자 안전 전환 서비스'를 함께 제공한다."
+   ],
+   "summary": "IBM과 AWS가 12월 9일 'IBM AWS 트랜스포메이션 그룹(IATG)'을 발표했다. IBM 컨설팅의 업종 전문 인력과 AWS 엔지니어가 고객사 안에 직접 들어가 일하는 소규모 전진 배치 조직 형태다.\n\n제공 서비스는 네 갈래다. 첫째, 업종별 AI 에이전트를 IBM이 만들고 인증해 AWS 마켓플레이스에 올린다. 에이전트 행동을 감사·통제할 수 있게 설계한다고 밝혔다. 둘째, 메인프레임·SAP·자체 플랫폼 같은 핵심 시스템을 AWS 트랜스폼으로 현대화해 AI가 기업 데이터에 접근할 수 있게 한다. 셋째, 정부·의료·에너지·산업 분야의 대량 업무에 감사 기록과 규제 통제를 갖춘 AI 에이전트를 붙인다. 넷째, 양자컴퓨터가 지금의 암호를 깰 위험에 대비해 양자내성암호(PQC) 전환 서비스를 AWS 위에서 제공한다.\n\n금액이나 고객 수 같은 숫자는 공개되지 않았다. 결국 관건은 인증 에이전트가 실제 마켓플레이스 매출로 이어지느냐다.",
+   "title": "IBM and AWS Launch New Transformation Group to Help Enterprises Scale Certified AI Agents and Prepare for Quantum Risks",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb0pnTXBKREo3OS1EbnFQYmlSYURkai0ycUlaM0JCekV0THNLd1JQZndHZ0x4ME4tTW9aLUlnVWY1R25OZXBRTURzb3pyemMtTWE3eDdfMUdHMlVLZFFpdVJLYkYwbHdDdkhFTHJFSDRsWTB5WXZ6Vms0eVRPbzZQU1ZQcXFWY05TeHVoMVl5d0Fmb09HVi1zR1p1UWZ4aTBJ?oc=5",
+   "published": "2026-12-09 22:00 KST",
+   "written": "2026-12-09 23:00 KST"
+  },
+  {
    "id": "3dc484beca65",
    "kind": "news",
    "headline": "AWS·앤트로픽, 기업 자체 데이터센터에서 클로드 돌린다 — 데이터 외부 전송 없이 처음 제공",
@@ -147,5 +163,5 @@
    "written": "2026-10-21 04:48 KST"
   }
  ],
- "updated": "2026-12-03 08:13 KST"
+ "updated": "2026-12-09 23:00 KST"
 }

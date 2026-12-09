@@ -3,6 +3,22 @@
  "slug": "nvda",
  "items": [
   {
+   "id": "1a27e78f183a",
+   "kind": "news",
+   "headline": "미 의회, 2027 국방수권법 상·하원 초안에 대중국 칩 수출통제 법안 3건 포함 — AI 오버워치법·칩보안법·매치법",
+   "bullets": [
+    "상·하원 협상단이 각자의 2027 국방수권법(NDAA) 초안에 AI 오버워치법, 칩보안법, 매치법 조항을 넣었다. 법안 전체 협상은 아직 끝나지 않았다.",
+    "AI 오버워치법은 상무부의 일부 대중국 칩 수출 허가 결정을 의회가 검토하게 하고, 칩보안법은 해외 판매 첨단 칩에 위치 추적 등 우회 반출 감지 장치를 요구한다.",
+    "젠슨 황과 엔비디아 법무책임자의 의회 증언, 메가스피드 밀반출 기소가 이어지면서 초당적 추진력이 붙었다."
+   ],
+   "summary": "미국 상·하원이 각각 만든 2027 국방수권법 초안에 대중국 반도체 수출을 죄는 법안 3건의 조항이 함께 들어갔다. 짐 뱅크스 상원의원은 상원안이 자신의 오버워치 법안을 담았다며 \"미국 역사상 가장 강력한\" 수출통제 입법이라고 했다. 뱅크스와 엘리자베스 워런 의원은 공동 성명으로 국방수권법 처리 과정에서 통과시키자고 촉구했다.\n\n세 법안의 내용은 이렇다. AI 오버워치법은 상무부가 일부 칩 수출 허가 결정을 의회에 제출해 검토받게 한다. 칩보안법은 해외로 팔린 첨단 칩에 현장 점검이나 위치 추적 소프트웨어 같은 안전장치를 달아 중국 등으로 빼돌려졌는지 확인하게 한다. 매치법은 반도체 제조장비에서 미국과 동맹국 통제의 틈을 메우는 법으로, 동맹국에 같은 수준의 규제를 받아낼 시한을 두고 그 뒤에는 외국산 장비에도 미국 통제를 넓힌다.\n\n배경은 엔비디아다. 법무책임자 팀 테터는 H200 판매 조건 초안을 중국 기업들과 공유하고 그 의견을 미국 당국에 전달했다고 증언했고, 법무부는 메가스피드의 칩 밀반출을 도운 혐의로 중국 전자업체 임원을 기소했다. 남은 쟁점은 국방수권법 본협상이 타결될지, 그 과정에서 세 조항이 살아남을지다.",
+   "title": "Congress moves to tighten China chip export controls amid mounting scrutiny of Nvidia",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbXJBY2RXcDUzTGpsX2lHSnhtX1hlaVN4N0owZk1CZWt4SnNESG5aRTlSandUSXVHZlN6c1l3NGU2RHIzUTdldXF6ZVFOSTN1R3o5OHhIYUtBMU9YemJwRzNJallncWFCZlQ1MkwydzJpYWF2ZHprZ1N2ZlVqWE1WdWFPU2k1VHJRaWhsbTNBWnJpaUd3bEt6bldWM190dnhTM1BHb216b015eGt0YTVoMTlOZHRJelRYNThZb1ZOMl92ckhxZTE0SjBqS3l5ci1vNEVIRG5QYVNDZw?oc=5",
+   "published": "2026-12-09 21:27 KST",
+   "written": "2026-12-09 23:00 KST"
+  },
+  {
    "id": "f3d3bda3355b",
    "kind": "news",
    "headline": "미 법무부, 엔비디아 칩 중국 밀반출 혐의로 메가스피드 대리인 중국 기업인 추가 기소 — 25억달러어치 서버 사건 확대",
@@ -1747,5 +1763,5 @@
    "written": "2026-10-13 11:47 KST"
   }
  ],
- "updated": "2026-12-09 08:39 KST"
+ "updated": "2026-12-09 23:00 KST"
 }
