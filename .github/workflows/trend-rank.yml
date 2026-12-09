@@ -1,0 +1,55 @@
+name: trend-rank
+
+on:
+  schedule:
+    - cron: "15 */3 * * *"  # 3시간마다 — 구글 선정 순위(지금 뜨는 검색어 RSS 누적 + 급상승 관련 검색어 나눠 받기)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - fetch_trend_rank.py
+      - .github/workflows/trend-rank.yml
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: trend-rank
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q trendspy
+      - name: 구글 선정 순위 수집
+        run: python fetch_trend_rank.py
+      - name: 데이터 저장
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          # 회사 PC 가 쓰는 board.json·raw/ 는 건드리지 않는다 — 순위 파일만
+          git add docs/data/trends/rank.json docs/data/trends/ko_cache.json
+          [ -d docs/data/trends/rel ] && git add docs/data/trends/rel
+          if ! git diff --cached --quiet; then
+            git commit -m "data: 구글 선정 순위 $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M') KST"
+            for attempt in 1 2 3; do
+              git pull --rebase --autostash origin main || exit 1
+              if git push; then exit 0; fi
+            done
+            exit 1
+          fi
+      - name: 사이트 미게시 변경 복구
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python publish_pages.py
