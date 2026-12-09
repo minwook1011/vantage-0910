@@ -28,6 +28,7 @@ JP_TR = os.path.join(BASE, "docs", "data", "jp", "trends")
 OUT = os.path.join(BASE, "docs", "data", "trends", "board.json")
 CACHE = os.path.join(BASE, "docs", "data", "trends", "raw")   # 키워드별 5년 원자료(다음 실행 때 건너뛰기 판단용)
 KST = timezone(timedelta(hours=9))
+GAP = float(os.environ.get("TB_GAP", "15"))   # 키워드 사이 쉬는 초
 GEO_KO = {"US": "미국", "JP": "일본", "KR": "한국", "": "전 세계"}
 
 
@@ -111,7 +112,7 @@ def main():
                         time.sleep(90)
             else:
                 streak = 0
-            time.sleep(15)
+            time.sleep(GAP)
         if not old:
             continue
         rows.append({"k": k, "kw": it["kw"], "geo": it["geo"], "tk": it["tk"], "mk": it["mk"], "cat": it["cat"],
@@ -153,10 +154,13 @@ def main():
         except Exception:
             pass
     labels = cfg.get("labels") or {}
+    cos = cfg.get("cos") or {}
     for r in rows:
         r["hub"] = r["tk"] in hub
         if labels.get(r["kw"]):
             r["label"] = labels[r["kw"]]   # 화면 이름 — 일본 키워드는 한글, 미국 기업은 영어 (한국어)
+        if cos.get(r["tk"]):
+            r["co"] = cos[r["tk"]]   # 2026-12-09 사용자: 카드 제목 밑에 기업 이름(한국어)을 작게
     # 2026-11-02 사용자: 일본어를 못 읽는다 — 리포트 키워드가 새로 늘면 이름을 달도록 알린다
     nolabel = [r["kw"] for r in rows if re.search(r"[\u3040-\u30ff\u4e00-\u9fff]", r["kw"]) and not r.get("label")]
     if nolabel:

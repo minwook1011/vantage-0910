@@ -1,5 +1,5 @@
 {
- "note": "검색 트렌드 보드(trends.html) 키워드 목록 — fetch_trend_board.py 가 구글 트렌드(최근 5년 주간)를 받는다. 일본 소비재 리포트 키워드(docs/data/jp/trends/*.json)는 fetch_jp_px.py 가 이미 받으므로 여기 없어도 보드에 자동으로 들어간다. cat: food 먹거리 · fashion 패션·뷰티 · house 생활·집 · hobby 취미·콘텐츠 · etc 기타. geo: US·JP·KR, 빈 문자열이면 전 세계. labels: 화면 이름 — 일본 키워드는 한글, 미국 기업은 영어 (한국어)(2026-11-02 사용자: 일본어를 그대로 쓰지 말 것). fetch_trend_board.py 가 이름 없는 일본어 키워드를 알려 주면 여기에 이름을 단다.",
+ "note": "검색 트렌드 보드(trends.html) 키워드 목록 — fetch_trend_board.py 가 구글 트렌드(최근 5년 주간)를 받는다. 일본 소비재 리포트 키워드(docs/data/jp/trends/*.json)는 fetch_jp_px.py 가 이미 받으므로 여기 없어도 보드에 자동으로 들어간다. cat: food 먹거리 · fashion 패션·뷰티 · house 생활·집 · hobby 취미·콘텐츠 · etc 기타. geo: US·JP·KR, 빈 문자열이면 전 세계. labels: 화면 이름 — 일본 키워드는 한글, 미국 기업은 영어 (한국어)(2026-11-02 사용자: 일본어를 그대로 쓰지 말 것). fetch_trend_board.py 가 이름 없는 일본어 키워드를 알려 주면 여기에 이름을 단다. cos: 티커 → 한국어 기업 이름(카드 제목 밑에 작게, 2026-12-09 사용자).",
  "items": [
   {
    "kw": "Shake Shack",
@@ -483,6 +483,6068 @@
    "tk": "7581",
    "mk": "jp",
    "cat": "food"
+  },
+  {
+   "kw": "ちくわ ニッスイ",
+   "geo": "JP",
+   "tk": "1332",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ニッスイ 冷凍食品",
+   "geo": "JP",
+   "tk": "1332",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "大きな大きな焼きおにぎり",
+   "geo": "JP",
+   "tk": "1332",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ウミオス",
+   "geo": "JP",
+   "tk": "1333",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "あけぼの さけ缶",
+   "geo": "JP",
+   "tk": "1333",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "トライアル 弁当",
+   "geo": "JP",
+   "tk": "141A",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "トライアル GO",
+   "geo": "JP",
+   "tk": "141A",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "西友",
+   "geo": "JP",
+   "tk": "141A",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "オーマイ パスタ",
+   "geo": "JP",
+   "tk": "2001",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ニップン 冷凍食品",
+   "geo": "JP",
+   "tk": "2001",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "マ・マー パスタ",
+   "geo": "JP",
+   "tk": "2002",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "日清 フラワー",
+   "geo": "JP",
+   "tk": "2002",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "青の洞窟 パスタ",
+   "geo": "JP",
+   "tk": "2002",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "昭和 天ぷら粉",
+   "geo": "JP",
+   "tk": "2004",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ミクシィ",
+   "geo": "JP",
+   "tk": "2121",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "みてね",
+   "geo": "JP",
+   "tk": "2121",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "TIPSTAR",
+   "geo": "JP",
+   "tk": "2121",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "モンスト コラボ",
+   "geo": "JP",
+   "tk": "2121",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "まねきねこ 料金",
+   "geo": "JP",
+   "tk": "2157",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ハイチュウ",
+   "geo": "JP",
+   "tk": "2201",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "inゼリー",
+   "geo": "JP",
+   "tk": "2201",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "チョコモナカジャンボ",
+   "geo": "JP",
+   "tk": "2201",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ダース チョコ",
+   "geo": "JP",
+   "tk": "2201",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "Hi-Chew",
+   "geo": "US",
+   "tk": "2201",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ポッキー",
+   "geo": "JP",
+   "tk": "2206",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "プッチンプリン",
+   "geo": "JP",
+   "tk": "2206",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "パピコ",
+   "geo": "JP",
+   "tk": "2206",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ジャイアントコーン",
+   "geo": "JP",
+   "tk": "2206",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "Pocky",
+   "geo": "US",
+   "tk": "2206",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "メイトー プリン",
+   "geo": "JP",
+   "tk": "2207",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ルマンド",
+   "geo": "JP",
+   "tk": "2208",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "アルフォート",
+   "geo": "JP",
+   "tk": "2208",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "プチ ブルボン",
+   "geo": "JP",
+   "tk": "2208",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "井村屋 肉まん",
+   "geo": "JP",
+   "tk": "2209",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "井村屋",
+   "geo": "JP",
+   "tk": "2209",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ミルキー",
+   "geo": "JP",
+   "tk": "2211",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "カントリーマアム",
+   "geo": "JP",
+   "tk": "2211",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ペコちゃん",
+   "geo": "JP",
+   "tk": "2211",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "不二家 ケーキ",
+   "geo": "JP",
+   "tk": "2211",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ランチパック",
+   "geo": "JP",
+   "tk": "2212",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ダブルソフト",
+   "geo": "JP",
+   "tk": "2212",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ヤマザキ 春のパンまつり",
+   "geo": "JP",
+   "tk": "2212",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "カンロ飴",
+   "geo": "JP",
+   "tk": "2216",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "マロッシュ",
+   "geo": "JP",
+   "tk": "2216",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ヒトツブカンロ",
+   "geo": "JP",
+   "tk": "2216",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ハッピーターン",
+   "geo": "JP",
+   "tk": "2220",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "亀田製菓",
+   "geo": "JP",
+   "tk": "2220",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ぽたぽた焼",
+   "geo": "JP",
+   "tk": "2220",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ふわっと 岩塚",
+   "geo": "JP",
+   "tk": "2221",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "東京ミルクチーズ工場",
+   "geo": "JP",
+   "tk": "2222",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "シュガーバターの木",
+   "geo": "JP",
+   "tk": "2222",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ポテトチップス のり塩",
+   "geo": "JP",
+   "tk": "2226",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "カラムーチョ",
+   "geo": "JP",
+   "tk": "2226",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "スコーン 湖池屋",
+   "geo": "JP",
+   "tk": "2226",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "プライドポテト",
+   "geo": "JP",
+   "tk": "2226",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "じゃがりこ",
+   "geo": "JP",
+   "tk": "2229",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "かっぱえびせん",
+   "geo": "JP",
+   "tk": "2229",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "フルグラ",
+   "geo": "JP",
+   "tk": "2229",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ポテトチップス カルビー",
+   "geo": "JP",
+   "tk": "2229",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "Jagabee",
+   "geo": "US",
+   "tk": "2229",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ピノ アイス",
+   "geo": "JP",
+   "tk": "2264",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "パルム アイス",
+   "geo": "JP",
+   "tk": "2264",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ビヒダス",
+   "geo": "JP",
+   "tk": "2264",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "マウントレーニア",
+   "geo": "JP",
+   "tk": "2264",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ギリシャヨーグルト パルテノ",
+   "geo": "JP",
+   "tk": "2264",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "31 ポップンロール",
+   "geo": "JP",
+   "tk": "2268",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "サーティワン キャンペーン",
+   "geo": "JP",
+   "tk": "2268",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "6Pチーズ",
+   "geo": "JP",
+   "tk": "2270",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ガセリ菌",
+   "geo": "JP",
+   "tk": "2270",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "雪印コーヒー",
+   "geo": "JP",
+   "tk": "2270",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "香薫 ウインナー",
+   "geo": "JP",
+   "tk": "2281",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "日本ハム",
+   "geo": "JP",
+   "tk": "2282",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ファイターズ",
+   "geo": "JP",
+   "tk": "2282",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "中華名菜",
+   "geo": "JP",
+   "tk": "2282",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "燻製屋 ウインナー",
+   "geo": "JP",
+   "tk": "2288",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "エスフーズ",
+   "geo": "JP",
+   "tk": "2292",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "アルトバイエルン",
+   "geo": "JP",
+   "tk": "2296",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "伊藤ハム ロースハム",
+   "geo": "JP",
+   "tk": "2296",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "七五三 写真",
+   "geo": "JP",
+   "tk": "2305",
+   "mk": "jp",
+   "cat": "etc"
+  },
+  {
+   "kw": "食べログ",
+   "geo": "JP",
+   "tk": "2371",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "求人ボックス",
+   "geo": "JP",
+   "tk": "2371",
+   "mk": "jp",
+   "cat": "etc"
+  },
+  {
+   "kw": "DeNA ベイスターズ",
+   "geo": "JP",
+   "tk": "2432",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Pococha",
+   "geo": "JP",
+   "tk": "2432",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "マンガボックス",
+   "geo": "JP",
+   "tk": "2432",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ポケポケ 新弾",
+   "geo": "JP",
+   "tk": "2432",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "サッポロ 生ビール",
+   "geo": "JP",
+   "tk": "2501",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ヱビスビール",
+   "geo": "JP",
+   "tk": "2501",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "Sapporo beer",
+   "geo": "US",
+   "tk": "2501",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "キリン 本麒麟",
+   "geo": "JP",
+   "tk": "2503",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "氷結",
+   "geo": "JP",
+   "tk": "2503",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "午後の紅茶",
+   "geo": "JP",
+   "tk": "2503",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "晴れ風",
+   "geo": "JP",
+   "tk": "2503",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ファンケル",
+   "geo": "JP",
+   "tk": "2503",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "松竹梅",
+   "geo": "JP",
+   "tk": "2531",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "タカラ 焼酎ハイボール",
+   "geo": "JP",
+   "tk": "2531",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "澪 スパークリング",
+   "geo": "JP",
+   "tk": "2531",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "LIFEDRINK 水",
+   "geo": "JP",
+   "tk": "2585",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "伊右衛門",
+   "geo": "JP",
+   "tk": "2587",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "BOSS コーヒー",
+   "geo": "JP",
+   "tk": "2587",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ペプシ サントリー",
+   "geo": "JP",
+   "tk": "2587",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "C.C.レモン",
+   "geo": "JP",
+   "tk": "2587",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "やさしい麦茶",
+   "geo": "JP",
+   "tk": "2587",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ウォーターサーバー",
+   "geo": "JP",
+   "tk": "2588",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ダイドー 自販機",
+   "geo": "JP",
+   "tk": "2590",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ダイドーブレンド",
+   "geo": "JP",
+   "tk": "2590",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "KEY COFFEE ドリップ",
+   "geo": "JP",
+   "tk": "2594",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "日清 MCTオイル",
+   "geo": "JP",
+   "tk": "2602",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "日清 ヘルシーオフ",
+   "geo": "JP",
+   "tk": "2602",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "AJINOMOTO オリーブオイル",
+   "geo": "JP",
+   "tk": "2613",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "Zoff メガネ",
+   "geo": "JP",
+   "tk": "262A",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "イオン 九州 チラシ",
+   "geo": "JP",
+   "tk": "2653",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "サンエー 沖縄",
+   "geo": "JP",
+   "tk": "2659",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "カワチ チラシ",
+   "geo": "JP",
+   "tk": "2664",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ABCマート セール",
+   "geo": "JP",
+   "tk": "2670",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "ABC-MART",
+   "geo": "KR",
+   "tk": "2670",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "HAWKINS 靴",
+   "geo": "JP",
+   "tk": "2670",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "オフハウス",
+   "geo": "JP",
+   "tk": "2674",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ホビーオフ",
+   "geo": "JP",
+   "tk": "2674",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ゲオ",
+   "geo": "JP",
+   "tk": "2681",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ゲオモバイル",
+   "geo": "JP",
+   "tk": "2681",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "niko and",
+   "geo": "JP",
+   "tk": "2685",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "LOWRYS FARM",
+   "geo": "JP",
+   "tk": "2685",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "and ST",
+   "geo": "JP",
+   "tk": "2685",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "くら寿司 ビッくらポン",
+   "geo": "JP",
+   "tk": "2695",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "Kura Sushi",
+   "geo": "US",
+   "tk": "2695",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "キャンドゥ 新商品",
+   "geo": "JP",
+   "tk": "2698",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "マック ハッピーセット",
+   "geo": "JP",
+   "tk": "2702",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "てりたま",
+   "geo": "JP",
+   "tk": "2702",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "月見バーガー",
+   "geo": "JP",
+   "tk": "2702",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "マック 新作",
+   "geo": "JP",
+   "tk": "2702",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "大戸屋 メニュー",
+   "geo": "JP",
+   "tk": "2705",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "Lattice アクセサリー",
+   "geo": "JP",
+   "tk": "2726",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "ナイスクラップ",
+   "geo": "JP",
+   "tk": "2726",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "3COINS 新商品",
+   "geo": "JP",
+   "tk": "2726",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "エディオン チラシ",
+   "geo": "JP",
+   "tk": "2730",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ハローズ チラシ",
+   "geo": "JP",
+   "tk": "2742",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ウルトラマン カード",
+   "geo": "JP",
+   "tk": "2767",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ウルトラマンアーク",
+   "geo": "JP",
+   "tk": "2767",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "エヴァンゲリオン パチンコ",
+   "geo": "JP",
+   "tk": "2767",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "コメ兵 買取",
+   "geo": "JP",
+   "tk": "2780",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "KOMEHYO",
+   "geo": "JP",
+   "tk": "2780",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "セリア 新商品",
+   "geo": "JP",
+   "tk": "2782",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "セリア 100均",
+   "geo": "JP",
+   "tk": "2782",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ナフコ チラシ",
+   "geo": "JP",
+   "tk": "2790",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ラムー 弁当",
+   "geo": "JP",
+   "tk": "2791",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "Honeys 服",
+   "geo": "JP",
+   "tk": "2792",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "デルモンテ ケチャップ",
+   "geo": "JP",
+   "tk": "2801",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "キッコーマン 豆乳",
+   "geo": "JP",
+   "tk": "2801",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "Kikkoman soy sauce",
+   "geo": "US",
+   "tk": "2801",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ほんだし",
+   "geo": "JP",
+   "tk": "2802",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "クックドゥ",
+   "geo": "JP",
+   "tk": "2802",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "味の素 冷凍餃子",
+   "geo": "JP",
+   "tk": "2802",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "Ajinomoto gyoza",
+   "geo": "US",
+   "tk": "2802",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "AGF ブレンディ",
+   "geo": "JP",
+   "tk": "2802",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "S&B ゴールデンカレー",
+   "geo": "JP",
+   "tk": "2805",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "とろけるカレー",
+   "geo": "JP",
+   "tk": "2805",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "本生 わさび",
+   "geo": "JP",
+   "tk": "2805",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "キユーピー マヨネーズ",
+   "geo": "JP",
+   "tk": "2809",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "深煎りごまドレッシング",
+   "geo": "JP",
+   "tk": "2809",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "Kewpie mayo",
+   "geo": "US",
+   "tk": "2809",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "バーモントカレー",
+   "geo": "JP",
+   "tk": "2810",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ジャワカレー",
+   "geo": "JP",
+   "tk": "2810",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ウコンの力",
+   "geo": "JP",
+   "tk": "2810",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "カゴメ トマトジュース",
+   "geo": "JP",
+   "tk": "2811",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "野菜生活100",
+   "geo": "JP",
+   "tk": "2811",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "やまみ 豆腐",
+   "geo": "JP",
+   "tk": "2820",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "本格炒め炒飯",
+   "geo": "JP",
+   "tk": "2871",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "特から",
+   "geo": "JP",
+   "tk": "2871",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ニチレイ 冷凍食品",
+   "geo": "JP",
+   "tk": "2871",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "赤いきつね",
+   "geo": "JP",
+   "tk": "2875",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "緑のたぬき",
+   "geo": "JP",
+   "tk": "2875",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "マルちゃん正麺",
+   "geo": "JP",
+   "tk": "2875",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "Maruchan",
+   "geo": "US",
+   "tk": "2875",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "チキンラーメン",
+   "geo": "JP",
+   "tk": "2897",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "日清焼そばUFO",
+   "geo": "JP",
+   "tk": "2897",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "どん兵衛",
+   "geo": "JP",
+   "tk": "2897",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "Cup Noodles",
+   "geo": "US",
+   "tk": "2897",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ラ王",
+   "geo": "JP",
+   "tk": "2897",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ふじっ子",
+   "geo": "JP",
+   "tk": "2908",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "カスピ海ヨーグルト 種菌",
+   "geo": "JP",
+   "tk": "2908",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "プルーム オーラ",
+   "geo": "JP",
+   "tk": "2914",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "メビウス",
+   "geo": "JP",
+   "tk": "2914",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "テーブルマーク 冷凍うどん",
+   "geo": "JP",
+   "tk": "2914",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "アルペン",
+   "geo": "JP",
+   "tk": "3028",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ゴルフ5",
+   "geo": "JP",
+   "tk": "3028",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "アルペン アウトドアーズ",
+   "geo": "JP",
+   "tk": "3028",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "JINS 眼鏡",
+   "geo": "JP",
+   "tk": "3046",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "JINS SCREEN",
+   "geo": "JP",
+   "tk": "3046",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "JINS",
+   "geo": "KR",
+   "tk": "3046",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "ビックカメラ ポイント",
+   "geo": "JP",
+   "tk": "3048",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ビックカメラ 免税",
+   "geo": "JP",
+   "tk": "3048",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ケーヨーデイツー",
+   "geo": "JP",
+   "tk": "3050",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "エクスプライス",
+   "geo": "JP",
+   "tk": "3050",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "松坂屋",
+   "geo": "JP",
+   "tk": "3086",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "パルコ",
+   "geo": "JP",
+   "tk": "3086",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "大丸 東京",
+   "geo": "JP",
+   "tk": "3086",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "星乃珈琲店",
+   "geo": "JP",
+   "tk": "3087",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ドトール メニュー",
+   "geo": "JP",
+   "tk": "3087",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "洋麺屋五右衛門",
+   "geo": "JP",
+   "tk": "3087",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ブロンコビリー メニュー",
+   "geo": "JP",
+   "tk": "3091",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ZOZO",
+   "geo": "JP",
+   "tk": "3092",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "WEAR アプリ",
+   "geo": "JP",
+   "tk": "3092",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "ZOZOTOWN セール",
+   "geo": "JP",
+   "tk": "3092",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "トレファクスタイル",
+   "geo": "JP",
+   "tk": "3093",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "トレファク 買取",
+   "geo": "JP",
+   "tk": "3093",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "クリエイト チラシ",
+   "geo": "JP",
+   "tk": "3148",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "らでぃっしゅぼーや",
+   "geo": "JP",
+   "tk": "3182",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "大地を守る会",
+   "geo": "JP",
+   "tk": "3182",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "Oisix ミールキット",
+   "geo": "JP",
+   "tk": "3182",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ネクステージ 中古車",
+   "geo": "JP",
+   "tk": "3186",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ジョイフル本田 チラシ",
+   "geo": "JP",
+   "tk": "3191",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "バーミヤン",
+   "geo": "JP",
+   "tk": "3197",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "しゃぶ葉",
+   "geo": "JP",
+   "tk": "3197",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "夢庵",
+   "geo": "JP",
+   "tk": "3197",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ジョナサン",
+   "geo": "JP",
+   "tk": "3197",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "むさしの森珈琲",
+   "geo": "JP",
+   "tk": "3197",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "カスミ スーパー",
+   "geo": "JP",
+   "tk": "3222",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "TENTIAL",
+   "geo": "JP",
+   "tk": "325A",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "BAKUNE パジャマ",
+   "geo": "JP",
+   "tk": "325A",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "あさひ 自転車",
+   "geo": "JP",
+   "tk": "3333",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "電動自転車",
+   "geo": "JP",
+   "tk": "3333",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "コスモス チラシ",
+   "geo": "JP",
+   "tk": "3349",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "セブン 新商品",
+   "geo": "JP",
+   "tk": "3382",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "セブンプレミアム",
+   "geo": "JP",
+   "tk": "3382",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "7-Eleven",
+   "geo": "US",
+   "tk": "3382",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "nanaco",
+   "geo": "JP",
+   "tk": "3382",
+   "mk": "jp",
+   "cat": "etc"
+  },
+  {
+   "kw": "しゃぶしゃぶ温野菜",
+   "geo": "JP",
+   "tk": "3387",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "かごの屋",
+   "geo": "JP",
+   "tk": "3387",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "つけめんTETSU",
+   "geo": "JP",
+   "tk": "3387",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ウエルシア",
+   "geo": "JP",
+   "tk": "3391",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ツルハ チラシ",
+   "geo": "JP",
+   "tk": "3391",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "鎌倉パスタ",
+   "geo": "JP",
+   "tk": "3395",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "サンマルク チョコクロ",
+   "geo": "JP",
+   "tk": "3395",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "丸亀うどん弁当",
+   "geo": "JP",
+   "tk": "3397",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "コナズ珈琲",
+   "geo": "JP",
+   "tk": "3397",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "Marugame Udon",
+   "geo": "US",
+   "tk": "3397",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "丸亀製麺",
+   "geo": "KR",
+   "tk": "3397",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "シロノワール",
+   "geo": "JP",
+   "tk": "3543",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "コメダ 新作",
+   "geo": "JP",
+   "tk": "3543",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "おかげ庵",
+   "geo": "JP",
+   "tk": "3543",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "IPPUDO",
+   "geo": "US",
+   "tk": "3561",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "一風堂 カップ麺",
+   "geo": "JP",
+   "tk": "3561",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "スシロー メニュー",
+   "geo": "JP",
+   "tk": "3563",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "杉玉",
+   "geo": "JP",
+   "tk": "3563",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "京樽",
+   "geo": "JP",
+   "tk": "3563",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "스시로",
+   "geo": "KR",
+   "tk": "3563",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ワコール ブラ",
+   "geo": "JP",
+   "tk": "3591",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "ワコール ナイトアップブラ",
+   "geo": "JP",
+   "tk": "3591",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "NANO UNIVERSE",
+   "geo": "JP",
+   "tk": "3608",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "PEARLY GATES",
+   "geo": "JP",
+   "tk": "3608",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "MARGARET HOWELL",
+   "geo": "JP",
+   "tk": "3608",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "タケオキクチ",
+   "geo": "JP",
+   "tk": "3612",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "UNTITLED 服",
+   "geo": "JP",
+   "tk": "3612",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "ヘブンバーンズレッド",
+   "geo": "JP",
+   "tk": "3632",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "三國志 ゲーム",
+   "geo": "JP",
+   "tk": "3635",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "信長の野望",
+   "geo": "JP",
+   "tk": "3635",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "真・三國無双",
+   "geo": "JP",
+   "tk": "3635",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "仁王",
+   "geo": "JP",
+   "tk": "3635",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ライザのアトリエ",
+   "geo": "JP",
+   "tk": "3635",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "メイプルストーリー",
+   "geo": "JP",
+   "tk": "3659",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ブルーアーカイブ",
+   "geo": "JP",
+   "tk": "3659",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "The Finals",
+   "geo": "",
+   "tk": "3659",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Arc Raiders",
+   "geo": "",
+   "tk": "3659",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "メイプル",
+   "geo": "KR",
+   "tk": "3659",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "던전앤파이터",
+   "geo": "KR",
+   "tk": "3659",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "@cosme SHOPPING",
+   "geo": "JP",
+   "tk": "3660",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "@cosme ベストコスメ",
+   "geo": "JP",
+   "tk": "3660",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "白猫プロジェクト",
+   "geo": "JP",
+   "tk": "3668",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ドラクエウォーク イベント",
+   "geo": "JP",
+   "tk": "3668",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ロマサガRS",
+   "geo": "JP",
+   "tk": "3932",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ヤオコー チラシ",
+   "geo": "JP",
+   "tk": "417A",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ぴあアリーナ",
+   "geo": "JP",
+   "tk": "4337",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "チケットぴあ 先行",
+   "geo": "JP",
+   "tk": "4337",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "モーリーファンタジー クレーンゲーム",
+   "geo": "JP",
+   "tk": "4343",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "PALO 遊び場",
+   "geo": "JP",
+   "tk": "4343",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "メルペイ",
+   "geo": "JP",
+   "tk": "4385",
+   "mk": "jp",
+   "cat": "etc"
+  },
+  {
+   "kw": "メルカリ ハロ",
+   "geo": "JP",
+   "tk": "4385",
+   "mk": "jp",
+   "cat": "etc"
+  },
+  {
+   "kw": "Mercari",
+   "geo": "US",
+   "tk": "4385",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ビオレ",
+   "geo": "JP",
+   "tk": "4452",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "アタック 洗剤",
+   "geo": "JP",
+   "tk": "4452",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "メリーズ おむつ",
+   "geo": "JP",
+   "tk": "4452",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "キュレル",
+   "geo": "JP",
+   "tk": "4452",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "ヘルシア",
+   "geo": "JP",
+   "tk": "4452",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "カネボウ 化粧品",
+   "geo": "JP",
+   "tk": "4452",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "Biore",
+   "geo": "US",
+   "tk": "4452",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "メラノCC",
+   "geo": "JP",
+   "tk": "4527",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "ロート 目薬",
+   "geo": "JP",
+   "tk": "4527",
+   "mk": "jp",
+   "cat": "etc"
+  },
+  {
+   "kw": "オバジ",
+   "geo": "JP",
+   "tk": "4527",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "Rohto",
+   "geo": "US",
+   "tk": "4527",
+   "mk": "jp",
+   "cat": "etc"
+  },
+  {
+   "kw": "コンドロイチン ゼリア",
+   "geo": "JP",
+   "tk": "4559",
+   "mk": "jp",
+   "cat": "etc"
+  },
+  {
+   "kw": "ディズニーシー",
+   "geo": "JP",
+   "tk": "4661",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ファンタジースプリングス",
+   "geo": "JP",
+   "tk": "4661",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ディズニー チケット",
+   "geo": "JP",
+   "tk": "4661",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ディズニーランド 混雑",
+   "geo": "JP",
+   "tk": "4661",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ミスド 新作",
+   "geo": "JP",
+   "tk": "4665",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ポン・デ・リング",
+   "geo": "JP",
+   "tk": "4665",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ダスキン",
+   "geo": "JP",
+   "tk": "4665",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "お台場 フジテレビ",
+   "geo": "JP",
+   "tk": "4676",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "FOD",
+   "geo": "JP",
+   "tk": "4676",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ラウンドワン スポッチャ",
+   "geo": "JP",
+   "tk": "4680",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Round1",
+   "geo": "US",
+   "tk": "4680",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ウマ娘",
+   "geo": "JP",
+   "tk": "4751",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ABEMA プレミアム",
+   "geo": "JP",
+   "tk": "4751",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "グランブルーファンタジー",
+   "geo": "JP",
+   "tk": "4751",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Uma Musume",
+   "geo": "",
+   "tk": "4751",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "우마무스메",
+   "geo": "KR",
+   "tk": "4751",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ドラゴンボール",
+   "geo": "JP",
+   "tk": "4816",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "プリキュア",
+   "geo": "JP",
+   "tk": "4816",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "スラムダンク",
+   "geo": "JP",
+   "tk": "4816",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ワンピース 映画",
+   "geo": "JP",
+   "tk": "4816",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "One Piece",
+   "geo": "US",
+   "tk": "4816",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "アネッサ",
+   "geo": "JP",
+   "tk": "4911",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "エリクシール",
+   "geo": "JP",
+   "tk": "4911",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "クレ・ド・ポー ボーテ",
+   "geo": "JP",
+   "tk": "4911",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "SHISEIDO",
+   "geo": "",
+   "tk": "4911",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "マキアージュ",
+   "geo": "JP",
+   "tk": "4911",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "NONIO",
+   "geo": "JP",
+   "tk": "4912",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "クリニカ",
+   "geo": "JP",
+   "tk": "4912",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "トップ スーパーナノックス",
+   "geo": "JP",
+   "tk": "4912",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "バファリン",
+   "geo": "JP",
+   "tk": "4912",
+   "mk": "jp",
+   "cat": "etc"
+  },
+  {
+   "kw": "雪肌精",
+   "geo": "JP",
+   "tk": "4922",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "コスメデコルテ",
+   "geo": "JP",
+   "tk": "4922",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "ジルスチュアート コスメ",
+   "geo": "JP",
+   "tk": "4922",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "タルト コスメ",
+   "geo": "JP",
+   "tk": "4922",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "コーセー 化粧品",
+   "geo": "JP",
+   "tk": "4922",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "オルビス",
+   "geo": "JP",
+   "tk": "4927",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "リンクルショット",
+   "geo": "JP",
+   "tk": "4927",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "オルビス ユードット",
+   "geo": "JP",
+   "tk": "4927",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "ディセンシア",
+   "geo": "JP",
+   "tk": "4927",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "常盤薬品 サナ なめらか本舗",
+   "geo": "JP",
+   "tk": "4928",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "パーフェクトワン",
+   "geo": "JP",
+   "tk": "4931",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "サロニア",
+   "geo": "JP",
+   "tk": "4933",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "ボタニスト シャンプー",
+   "geo": "JP",
+   "tk": "4933",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "YOLU",
+   "geo": "JP",
+   "tk": "4933",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "脱臭炭",
+   "geo": "JP",
+   "tk": "4951",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ムシューダ",
+   "geo": "JP",
+   "tk": "4951",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "エステー",
+   "geo": "JP",
+   "tk": "4951",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "アイボン",
+   "geo": "JP",
+   "tk": "4967",
+   "mk": "jp",
+   "cat": "etc"
+  },
+  {
+   "kw": "熱さまシート",
+   "geo": "JP",
+   "tk": "4967",
+   "mk": "jp",
+   "cat": "etc"
+  },
+  {
+   "kw": "ナイシトール",
+   "geo": "JP",
+   "tk": "4967",
+   "mk": "jp",
+   "cat": "etc"
+  },
+  {
+   "kw": "紅麹 小林製薬",
+   "geo": "JP",
+   "tk": "4967",
+   "mk": "jp",
+   "cat": "etc"
+  },
+  {
+   "kw": "ブルーレット",
+   "geo": "JP",
+   "tk": "4967",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ごきぶりホイホイ",
+   "geo": "JP",
+   "tk": "4985",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "バスロマン",
+   "geo": "JP",
+   "tk": "4985",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "おすだけノーマット",
+   "geo": "JP",
+   "tk": "4985",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "アース 虫除け",
+   "geo": "JP",
+   "tk": "4985",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ホロライブ ライブ",
+   "geo": "JP",
+   "tk": "5253",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "hololive",
+   "geo": "",
+   "tk": "5253",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "兎田ぺこら",
+   "geo": "JP",
+   "tk": "5253",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "宝鐘マリン",
+   "geo": "JP",
+   "tk": "5253",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "holoX",
+   "geo": "JP",
+   "tk": "5253",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ウォシュレット",
+   "geo": "JP",
+   "tk": "5332",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "TOTO トイレ",
+   "geo": "JP",
+   "tk": "5332",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "TOTO 浴室",
+   "geo": "JP",
+   "tk": "5332",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "リクシル トイレ",
+   "geo": "JP",
+   "tk": "5938",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "INAX",
+   "geo": "JP",
+   "tk": "5938",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "LIXIL リフォーム",
+   "geo": "JP",
+   "tk": "5938",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ノーリツ 給湯器",
+   "geo": "JP",
+   "tk": "5943",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "長府 給湯器",
+   "geo": "JP",
+   "tk": "5946",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "リンナイ 給湯器",
+   "geo": "JP",
+   "tk": "5947",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "リンナイ 乾太くん",
+   "geo": "JP",
+   "tk": "5947",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "リンナイ コンロ",
+   "geo": "JP",
+   "tk": "5947",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "平和 パチンコ",
+   "geo": "JP",
+   "tk": "6412",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ルパン三世 パチンコ",
+   "geo": "JP",
+   "tk": "6412",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "オリンピア パチスロ",
+   "geo": "JP",
+   "tk": "6412",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "フィーバー パチンコ",
+   "geo": "JP",
+   "tk": "6417",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Pフィーバー 機動戦士ガンダム",
+   "geo": "JP",
+   "tk": "6417",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ソニック",
+   "geo": "JP",
+   "tk": "6460",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ペルソナ",
+   "geo": "JP",
+   "tk": "6460",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "龍が如く",
+   "geo": "JP",
+   "tk": "6460",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "プロジェクトセカイ",
+   "geo": "JP",
+   "tk": "6460",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "メタファー リファンタジオ",
+   "geo": "JP",
+   "tk": "6460",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "サミー パチスロ",
+   "geo": "JP",
+   "tk": "6460",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Sonic the Hedgehog",
+   "geo": "US",
+   "tk": "6460",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "マキタ 掃除機",
+   "geo": "JP",
+   "tk": "6586",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "マキタ ファン",
+   "geo": "JP",
+   "tk": "6586",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "マキタ インパクト",
+   "geo": "JP",
+   "tk": "6586",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "Makita",
+   "geo": "US",
+   "tk": "6586",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "エプソン プリンター",
+   "geo": "JP",
+   "tk": "6724",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "エコタンク",
+   "geo": "JP",
+   "tk": "6724",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "カラリオ",
+   "geo": "JP",
+   "tk": "6724",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "オリエント 時計",
+   "geo": "JP",
+   "tk": "6724",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "ワコム ペンタブ",
+   "geo": "JP",
+   "tk": "6727",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Wacom Cintiq",
+   "geo": "US",
+   "tk": "6727",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "エレコム マウス",
+   "geo": "JP",
+   "tk": "6750",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "エレコム キーボード",
+   "geo": "JP",
+   "tk": "6750",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ナノケア",
+   "geo": "JP",
+   "tk": "6752",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "パナソニック 洗濯機",
+   "geo": "JP",
+   "tk": "6752",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ラムダッシュ",
+   "geo": "JP",
+   "tk": "6752",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "LUMIX",
+   "geo": "JP",
+   "tk": "6752",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Panasonic Lumix",
+   "geo": "US",
+   "tk": "6752",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "AQUOS",
+   "geo": "JP",
+   "tk": "6753",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "AQUOS sense",
+   "geo": "JP",
+   "tk": "6753",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "プラズマクラスター",
+   "geo": "JP",
+   "tk": "6753",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ヘルシオ",
+   "geo": "JP",
+   "tk": "6753",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "PS5 Pro",
+   "geo": "JP",
+   "tk": "6758",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ウォークマン",
+   "geo": "JP",
+   "tk": "6758",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "WH-1000XM6",
+   "geo": "JP",
+   "tk": "6758",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "α7",
+   "geo": "JP",
+   "tk": "6758",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ソニー銀行",
+   "geo": "JP",
+   "tk": "6758",
+   "mk": "jp",
+   "cat": "etc"
+  },
+  {
+   "kw": "鬼滅の刃 映画",
+   "geo": "JP",
+   "tk": "6758",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Crunchyroll",
+   "geo": "US",
+   "tk": "6758",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "PlayStation Plus",
+   "geo": "US",
+   "tk": "6758",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Ghost of Yotei",
+   "geo": "",
+   "tk": "6758",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "カシオ",
+   "geo": "JP",
+   "tk": "6952",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "BABY-G",
+   "geo": "JP",
+   "tk": "6952",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "カシオ 腕時計",
+   "geo": "JP",
+   "tk": "6952",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "OCEANUS",
+   "geo": "JP",
+   "tk": "6952",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "カシオ 電子辞書",
+   "geo": "JP",
+   "tk": "6952",
+   "mk": "jp",
+   "cat": "etc"
+  },
+  {
+   "kw": "カシオ 電卓",
+   "geo": "JP",
+   "tk": "6952",
+   "mk": "jp",
+   "cat": "etc"
+  },
+  {
+   "kw": "G-SHOCK",
+   "geo": "US",
+   "tk": "6952",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "지샥",
+   "geo": "KR",
+   "tk": "6952",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "カーブス 料金",
+   "geo": "JP",
+   "tk": "7085",
+   "mk": "jp",
+   "cat": "etc"
+  },
+  {
+   "kw": "カーブス 体験",
+   "geo": "JP",
+   "tk": "7085",
+   "mk": "jp",
+   "cat": "etc"
+  },
+  {
+   "kw": "シマノ リール",
+   "geo": "JP",
+   "tk": "7309",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "シマノ コンポ",
+   "geo": "JP",
+   "tk": "7309",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Shimano",
+   "geo": "US",
+   "tk": "7309",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ステラ リール",
+   "geo": "JP",
+   "tk": "7309",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "カルビ一丁",
+   "geo": "JP",
+   "tk": "7412",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ノジマ オンライン",
+   "geo": "JP",
+   "tk": "7419",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "かっぱ寿司 メニュー",
+   "geo": "JP",
+   "tk": "7421",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "無印良品 新商品",
+   "geo": "JP",
+   "tk": "7453",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "無印良品 収納",
+   "geo": "JP",
+   "tk": "7453",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "無印 化粧水",
+   "geo": "JP",
+   "tk": "7453",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "MUJI",
+   "geo": "US",
+   "tk": "7453",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "무인양품",
+   "geo": "KR",
+   "tk": "7453",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ビッグエコー 料金",
+   "geo": "JP",
+   "tk": "7458",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "DAM カラオケ",
+   "geo": "JP",
+   "tk": "7458",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ドウシシャ かき氷機",
+   "geo": "JP",
+   "tk": "7483",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "イオン 北海道 チラシ",
+   "geo": "JP",
+   "tk": "7512",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "コジマ チラシ",
+   "geo": "JP",
+   "tk": "7513",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "コーナン チラシ",
+   "geo": "JP",
+   "tk": "7516",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "コーナンPRO",
+   "geo": "JP",
+   "tk": "7516",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "情熱価格",
+   "geo": "JP",
+   "tk": "7532",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ドンキ 新商品",
+   "geo": "JP",
+   "tk": "7532",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ユニー アピタ",
+   "geo": "JP",
+   "tk": "7532",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "Don Don Donki",
+   "geo": "",
+   "tk": "7532",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "돈키호테",
+   "geo": "KR",
+   "tk": "7532",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "西松屋 ベビー",
+   "geo": "JP",
+   "tk": "7545",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "西松屋 チラシ",
+   "geo": "JP",
+   "tk": "7545",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "はま寿司",
+   "geo": "JP",
+   "tk": "7550",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "なか卯",
+   "geo": "JP",
+   "tk": "7550",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ココス",
+   "geo": "JP",
+   "tk": "7550",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ロッテリア",
+   "geo": "JP",
+   "tk": "7550",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ゼッテリア",
+   "geo": "JP",
+   "tk": "7550",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "すき家 新メニュー",
+   "geo": "JP",
+   "tk": "7550",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ハピネット",
+   "geo": "JP",
+   "tk": "7552",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "幸楽苑 メニュー",
+   "geo": "JP",
+   "tk": "7554",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ワークマン女子",
+   "geo": "JP",
+   "tk": "7564",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "ワークマン 新作",
+   "geo": "JP",
+   "tk": "7564",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "ワークマン 靴",
+   "geo": "JP",
+   "tk": "7564",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "サイゼリヤ メニュー",
+   "geo": "JP",
+   "tk": "7581",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "サイゼ 間違い探し",
+   "geo": "JP",
+   "tk": "7581",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ガリバー 中古車",
+   "geo": "JP",
+   "tk": "7599",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ガリバー 買取",
+   "geo": "JP",
+   "tk": "7599",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "green label relaxing",
+   "geo": "JP",
+   "tk": "7606",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "BEAUTY&YOUTH",
+   "geo": "JP",
+   "tk": "7606",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "coen",
+   "geo": "JP",
+   "tk": "7606",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "日高屋 メニュー",
+   "geo": "JP",
+   "tk": "7611",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "牛角 食べ放題",
+   "geo": "JP",
+   "tk": "7616",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "甘太郎",
+   "geo": "JP",
+   "tk": "7616",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "フレッシュネスバーガー",
+   "geo": "JP",
+   "tk": "7616",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ココイチ メニュー",
+   "geo": "JP",
+   "tk": "7630",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "CoCo ICHIBANYA",
+   "geo": "US",
+   "tk": "7630",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "スギ薬局 チラシ",
+   "geo": "JP",
+   "tk": "7649",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "PAY.JP",
+   "geo": "JP",
+   "tk": "4477",
+   "mk": "jp",
+   "cat": "etc"
+  },
+  {
+   "kw": "Pay ID",
+   "geo": "JP",
+   "tk": "4477",
+   "mk": "jp",
+   "cat": "etc"
+  },
+  {
+   "kw": "ニコン Z",
+   "geo": "JP",
+   "tk": "7731",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ニコン Zf",
+   "geo": "JP",
+   "tk": "7731",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Nikon",
+   "geo": "US",
+   "tk": "7731",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "タムロン レンズ",
+   "geo": "JP",
+   "tk": "7740",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "シチズン 腕時計",
+   "geo": "JP",
+   "tk": "7762",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "エコ・ドライブ",
+   "geo": "JP",
+   "tk": "7762",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "アテッサ",
+   "geo": "JP",
+   "tk": "7762",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "Bulova",
+   "geo": "US",
+   "tk": "7762",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "ヴァイスシュヴァルツ",
+   "geo": "JP",
+   "tk": "7803",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "カードファイト ヴァンガード",
+   "geo": "JP",
+   "tk": "7803",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "バンドリ",
+   "geo": "JP",
+   "tk": "7803",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "新日本プロレス",
+   "geo": "JP",
+   "tk": "7803",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "スターダム プロレス",
+   "geo": "JP",
+   "tk": "7803",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "SIXPAD",
+   "geo": "JP",
+   "tk": "7806",
+   "mk": "jp",
+   "cat": "etc"
+  },
+  {
+   "kw": "ReFa ドライヤー",
+   "geo": "JP",
+   "tk": "7806",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "ReFa ストレートアイロン",
+   "geo": "JP",
+   "tk": "7806",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "たまごっち",
+   "geo": "JP",
+   "tk": "7832",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ドラゴンボール カード",
+   "geo": "JP",
+   "tk": "7832",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ガンダムカード",
+   "geo": "JP",
+   "tk": "7832",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "一番くじ",
+   "geo": "JP",
+   "tk": "7832",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "機動戦士ガンダム ジークアクス",
+   "geo": "JP",
+   "tk": "7832",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "アイドルマスター",
+   "geo": "JP",
+   "tk": "7832",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "太鼓の達人",
+   "geo": "JP",
+   "tk": "7832",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Tamagotchi",
+   "geo": "US",
+   "tk": "7832",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "One Piece card game",
+   "geo": "US",
+   "tk": "7832",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "フランスベッド 電動ベッド",
+   "geo": "JP",
+   "tk": "7840",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ルーンファクトリー",
+   "geo": "JP",
+   "tk": "7844",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "閃乱カグラ",
+   "geo": "JP",
+   "tk": "7844",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Story of Seasons",
+   "geo": "",
+   "tk": "7844",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ドクターグリップ",
+   "geo": "JP",
+   "tk": "7846",
+   "mk": "jp",
+   "cat": "etc"
+  },
+  {
+   "kw": "パイロット 万年筆",
+   "geo": "JP",
+   "tk": "7846",
+   "mk": "jp",
+   "cat": "etc"
+  },
+  {
+   "kw": "Juice up",
+   "geo": "JP",
+   "tk": "7846",
+   "mk": "jp",
+   "cat": "etc"
+  },
+  {
+   "kw": "トミカ",
+   "geo": "JP",
+   "tk": "7867",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "プラレール",
+   "geo": "JP",
+   "tk": "7867",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "リカちゃん",
+   "geo": "JP",
+   "tk": "7867",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ベイブレード",
+   "geo": "JP",
+   "tk": "7867",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "デュエル・マスターズ",
+   "geo": "JP",
+   "tk": "7867",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Beyblade X",
+   "geo": "US",
+   "tk": "7867",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ヨネックス ラケット",
+   "geo": "JP",
+   "tk": "7906",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ヨネックス ゴルフ",
+   "geo": "JP",
+   "tk": "7906",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Yonex",
+   "geo": "US",
+   "tk": "7906",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "アシックス ランニングシューズ",
+   "geo": "JP",
+   "tk": "7936",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "GEL-KAYANO",
+   "geo": "JP",
+   "tk": "7936",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "NOVABLAST",
+   "geo": "JP",
+   "tk": "7936",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "Onitsuka Tiger",
+   "geo": "",
+   "tk": "7936",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "Asics",
+   "geo": "US",
+   "tk": "7936",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "오니츠카타이거",
+   "geo": "KR",
+   "tk": "7936",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "ローランド 電子ピアノ",
+   "geo": "JP",
+   "tk": "7944",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "BOSS エフェクター",
+   "geo": "JP",
+   "tk": "7944",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ヤマハ ピアノ",
+   "geo": "JP",
+   "tk": "7951",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ヤマハ ギター",
+   "geo": "JP",
+   "tk": "7951",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ヤマハ 音楽教室",
+   "geo": "JP",
+   "tk": "7951",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ヤマハ エレクトーン",
+   "geo": "JP",
+   "tk": "7951",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "クリナップ キッチン",
+   "geo": "JP",
+   "tk": "7955",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ピジョン 哺乳瓶",
+   "geo": "JP",
+   "tk": "7956",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ピジョン ベビーカー",
+   "geo": "JP",
+   "tk": "7956",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "象印 炊飯器",
+   "geo": "JP",
+   "tk": "7965",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "象印 水筒",
+   "geo": "JP",
+   "tk": "7965",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "象印 加湿器",
+   "geo": "JP",
+   "tk": "7965",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "象印 電気ポット",
+   "geo": "JP",
+   "tk": "7965",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "マリオカート ワールド",
+   "geo": "JP",
+   "tk": "7974",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ゼルダの伝説",
+   "geo": "JP",
+   "tk": "7974",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "どうぶつの森",
+   "geo": "JP",
+   "tk": "7974",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ポケモン レジェンズ Z-A",
+   "geo": "JP",
+   "tk": "7974",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "スマブラ",
+   "geo": "JP",
+   "tk": "7974",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "スプラトゥーン",
+   "geo": "JP",
+   "tk": "7974",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ニンテンドーミュージアム",
+   "geo": "JP",
+   "tk": "7974",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Nintendo Switch 2",
+   "geo": "US",
+   "tk": "7974",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "닌텐도 스위치 2",
+   "geo": "KR",
+   "tk": "7974",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ジェットストリーム",
+   "geo": "JP",
+   "tk": "7976",
+   "mk": "jp",
+   "cat": "etc"
+  },
+  {
+   "kw": "クルトガ",
+   "geo": "JP",
+   "tk": "7976",
+   "mk": "jp",
+   "cat": "etc"
+  },
+  {
+   "kw": "ユニボール ワン",
+   "geo": "JP",
+   "tk": "7976",
+   "mk": "jp",
+   "cat": "etc"
+  },
+  {
+   "kw": "タカラスタンダード キッチン",
+   "geo": "JP",
+   "tk": "7981",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "タカラスタンダード お風呂",
+   "geo": "JP",
+   "tk": "7981",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "キャンパスノート",
+   "geo": "JP",
+   "tk": "7984",
+   "mk": "jp",
+   "cat": "etc"
+  },
+  {
+   "kw": "コクヨ ファニチャー",
+   "geo": "JP",
+   "tk": "7984",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "カウネット",
+   "geo": "JP",
+   "tk": "7984",
+   "mk": "jp",
+   "cat": "etc"
+  },
+  {
+   "kw": "ACTUS 家具",
+   "geo": "JP",
+   "tk": "7984",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ダイワ リール",
+   "geo": "JP",
+   "tk": "7990",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ダイワ ロッド",
+   "geo": "JP",
+   "tk": "7990",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ダイワ ウェア",
+   "geo": "JP",
+   "tk": "7990",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "オノフ ゴルフ",
+   "geo": "JP",
+   "tk": "7990",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "オカムラ チェア",
+   "geo": "JP",
+   "tk": "7994",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "コンテッサ チェア",
+   "geo": "JP",
+   "tk": "7994",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "4℃ ネックレス",
+   "geo": "JP",
+   "tk": "8008",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "マッキントッシュ コート",
+   "geo": "JP",
+   "tk": "8011",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "ポール・スチュアート",
+   "geo": "JP",
+   "tk": "8011",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "エポカ",
+   "geo": "JP",
+   "tk": "8011",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "23区 服",
+   "geo": "JP",
+   "tk": "8016",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "組曲 服",
+   "geo": "JP",
+   "tk": "8016",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "五大陸",
+   "geo": "JP",
+   "tk": "8016",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "カシヤマ",
+   "geo": "JP",
+   "tk": "8016",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "ミズノ ゴルフ",
+   "geo": "JP",
+   "tk": "8022",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ミズノ ランニングシューズ",
+   "geo": "JP",
+   "tk": "8022",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "ミズノ グローブ",
+   "geo": "JP",
+   "tk": "8022",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Mizuno",
+   "geo": "US",
+   "tk": "8022",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "セイコー",
+   "geo": "JP",
+   "tk": "8050",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "セイコー 腕時計",
+   "geo": "JP",
+   "tk": "8050",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "プレザージュ",
+   "geo": "JP",
+   "tk": "8050",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "セイコー プロスペックス",
+   "geo": "JP",
+   "tk": "8050",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "和光 銀座",
+   "geo": "JP",
+   "tk": "8050",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "Seiko watch",
+   "geo": "US",
+   "tk": "8050",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "Grand Seiko",
+   "geo": "US",
+   "tk": "8050",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "ゴールドウイン",
+   "geo": "JP",
+   "tk": "8111",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "ヘリーハンセン",
+   "geo": "JP",
+   "tk": "8111",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "ノースフェイス ダウン",
+   "geo": "JP",
+   "tk": "8111",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "ノースフェイス リュック",
+   "geo": "JP",
+   "tk": "8111",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "ダンスキン",
+   "geo": "JP",
+   "tk": "8111",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "ムーニー",
+   "geo": "JP",
+   "tk": "8113",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ソフィ ナプキン",
+   "geo": "JP",
+   "tk": "8113",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ユニチャーム マスク 超快適",
+   "geo": "JP",
+   "tk": "8113",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "デオトイレ",
+   "geo": "JP",
+   "tk": "8113",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "銀のスプーン",
+   "geo": "JP",
+   "tk": "8113",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ハローキティ",
+   "geo": "JP",
+   "tk": "8136",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "シナモロール",
+   "geo": "JP",
+   "tk": "8136",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "クロミ",
+   "geo": "JP",
+   "tk": "8136",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ポチャッコ",
+   "geo": "JP",
+   "tk": "8136",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "マイメロディ",
+   "geo": "JP",
+   "tk": "8136",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "サンリオピューロランド",
+   "geo": "JP",
+   "tk": "8136",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Hello Kitty",
+   "geo": "US",
+   "tk": "8136",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "산리오",
+   "geo": "KR",
+   "tk": "8136",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "木曽路 しゃぶしゃぶ",
+   "geo": "JP",
+   "tk": "8160",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "にぎり長次郎",
+   "geo": "JP",
+   "tk": "8163",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "和食さと 食べ放題",
+   "geo": "JP",
+   "tk": "8163",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ジョーシン チラシ",
+   "geo": "JP",
+   "tk": "8173",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ジョーシン キッズランド",
+   "geo": "JP",
+   "tk": "8173",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "靴流通センター チラシ",
+   "geo": "JP",
+   "tk": "8185",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "SHOE・PLAZA",
+   "geo": "JP",
+   "tk": "8185",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "ライフ ネットスーパー",
+   "geo": "JP",
+   "tk": "8194",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "BIO-RAL",
+   "geo": "JP",
+   "tk": "8194",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "長崎ちゃんぽん リンガーハット",
+   "geo": "JP",
+   "tk": "8200",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "浜勝 とんかつ",
+   "geo": "JP",
+   "tk": "8200",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ORIHICA",
+   "geo": "JP",
+   "tk": "8214",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "快活CLUB",
+   "geo": "JP",
+   "tk": "8214",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "コート・ダジュール カラオケ",
+   "geo": "JP",
+   "tk": "8214",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "コメリ チラシ",
+   "geo": "JP",
+   "tk": "8218",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "洋服の青山 スーツ",
+   "geo": "JP",
+   "tk": "8219",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "ザ・スーツカンパニー",
+   "geo": "JP",
+   "tk": "8219",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "しまむら 新作",
+   "geo": "JP",
+   "tk": "8227",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "アベイル",
+   "geo": "JP",
+   "tk": "8227",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "バースデイ ベビー",
+   "geo": "JP",
+   "tk": "8227",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "しまパト",
+   "geo": "JP",
+   "tk": "8227",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "高島屋 おせち",
+   "geo": "JP",
+   "tk": "8233",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "高島屋 オンライン",
+   "geo": "JP",
+   "tk": "8233",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "阪急 うめだ",
+   "geo": "JP",
+   "tk": "8242",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "阪神百貨店",
+   "geo": "JP",
+   "tk": "8242",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "イズミヤ",
+   "geo": "JP",
+   "tk": "8242",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "あべのハルカス",
+   "geo": "JP",
+   "tk": "8244",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "マルイ",
+   "geo": "JP",
+   "tk": "8252",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "tsumiki証券",
+   "geo": "JP",
+   "tk": "8252",
+   "mk": "jp",
+   "cat": "etc"
+  },
+  {
+   "kw": "イオンモール",
+   "geo": "JP",
+   "tk": "8267",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "トップバリュ",
+   "geo": "JP",
+   "tk": "8267",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "イオンシネマ",
+   "geo": "JP",
+   "tk": "8267",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "WAON",
+   "geo": "JP",
+   "tk": "8267",
+   "mk": "jp",
+   "cat": "etc"
+  },
+  {
+   "kw": "イオン チラシ",
+   "geo": "JP",
+   "tk": "8267",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "まいばすけっと",
+   "geo": "JP",
+   "tk": "8267",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ゆめタウン チラシ",
+   "geo": "JP",
+   "tk": "8273",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ゆめマート",
+   "geo": "JP",
+   "tk": "8273",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "平和堂 チラシ",
+   "geo": "JP",
+   "tk": "8276",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "アル・プラザ",
+   "geo": "JP",
+   "tk": "8276",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ケーズデンキ チラシ",
+   "geo": "JP",
+   "tk": "8282",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "渋谷ヒカリエ",
+   "geo": "JP",
+   "tk": "9005",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "東急ストア",
+   "geo": "JP",
+   "tk": "9005",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "東急プラザ",
+   "geo": "JP",
+   "tk": "9005",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "渋谷スクランブルスクエア",
+   "geo": "JP",
+   "tk": "9005",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "富士急ハイランド 絶叫",
+   "geo": "JP",
+   "tk": "9010",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "富士急 バス",
+   "geo": "JP",
+   "tk": "9010",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "西武ライオンズ",
+   "geo": "JP",
+   "tk": "9024",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "西武園ゆうえんち",
+   "geo": "JP",
+   "tk": "9024",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "西武鉄道",
+   "geo": "JP",
+   "tk": "9024",
+   "mk": "jp",
+   "cat": "etc"
+  },
+  {
+   "kw": "ゲンキー チラシ",
+   "geo": "JP",
+   "tk": "9267",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ブックオフ 買取",
+   "geo": "JP",
+   "tk": "9278",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "BOOK OFF",
+   "geo": "US",
+   "tk": "9278",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Hulu",
+   "geo": "JP",
+   "tk": "9404",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "スタジオジブリ",
+   "geo": "JP",
+   "tk": "9404",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ジブリパーク",
+   "geo": "JP",
+   "tk": "9404",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "24時間テレビ",
+   "geo": "JP",
+   "tk": "9404",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "スカパー 解約",
+   "geo": "JP",
+   "tk": "9412",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "テレ東 ドラマ",
+   "geo": "JP",
+   "tk": "9413",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ワールドビジネスサテライト",
+   "geo": "JP",
+   "tk": "9413",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "U-NEXT 料金",
+   "geo": "JP",
+   "tk": "9418",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "USEN",
+   "geo": "JP",
+   "tk": "9418",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ダンジョン飯",
+   "geo": "JP",
+   "tk": "9468",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "カクヨム",
+   "geo": "JP",
+   "tk": "9468",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ニコニコ動画",
+   "geo": "JP",
+   "tk": "9468",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "フロム・ソフトウェア",
+   "geo": "JP",
+   "tk": "9468",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "エルデンリング ナイトレイン",
+   "geo": "JP",
+   "tk": "9468",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "オーバーロード アニメ",
+   "geo": "JP",
+   "tk": "9468",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "BOOK☆WALKER",
+   "geo": "JP",
+   "tk": "9468",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "歌舞伎座",
+   "geo": "JP",
+   "tk": "9601",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "松竹 映画",
+   "geo": "JP",
+   "tk": "9601",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "新橋演舞場",
+   "geo": "JP",
+   "tk": "9601",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ゴジラ",
+   "geo": "JP",
+   "tk": "9602",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "TOHOシネマズ",
+   "geo": "JP",
+   "tk": "9602",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "僕のヒーローアカデミア",
+   "geo": "JP",
+   "tk": "9602",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "呪術廻戦",
+   "geo": "JP",
+   "tk": "9602",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Godzilla",
+   "geo": "US",
+   "tk": "9602",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ドーミーイン 朝食",
+   "geo": "JP",
+   "tk": "9616",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ラビスタ",
+   "geo": "JP",
+   "tk": "9616",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "共立リゾート",
+   "geo": "JP",
+   "tk": "9616",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ドラゴンクエスト",
+   "geo": "JP",
+   "tk": "9684",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ファイナルファンタジー",
+   "geo": "JP",
+   "tk": "9684",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "キングダムハーツ",
+   "geo": "JP",
+   "tk": "9684",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ドラクエ7 リイマジンド",
+   "geo": "JP",
+   "tk": "9684",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "鋼の錬金術師",
+   "geo": "JP",
+   "tk": "9684",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Final Fantasy",
+   "geo": "US",
+   "tk": "9684",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "モンスターハンター",
+   "geo": "JP",
+   "tk": "9697",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "モンハンワイルズ",
+   "geo": "JP",
+   "tk": "9697",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ストリートファイター6",
+   "geo": "JP",
+   "tk": "9697",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "逆転裁判",
+   "geo": "JP",
+   "tk": "9697",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "プラグマタ",
+   "geo": "JP",
+   "tk": "9697",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Resident Evil",
+   "geo": "US",
+   "tk": "9697",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Monster Hunter",
+   "geo": "US",
+   "tk": "9697",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "帝国ホテル ランチ",
+   "geo": "JP",
+   "tk": "9708",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ホテル椿山荘東京",
+   "geo": "JP",
+   "tk": "9722",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ワシントンホテル",
+   "geo": "JP",
+   "tk": "9722",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ホテルグレイスリー",
+   "geo": "JP",
+   "tk": "9722",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "近畿日本ツーリスト",
+   "geo": "JP",
+   "tk": "9726",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "東進衛星予備校",
+   "geo": "JP",
+   "tk": "9733",
+   "mk": "jp",
+   "cat": "etc"
+  },
+  {
+   "kw": "四谷大塚",
+   "geo": "JP",
+   "tk": "9733",
+   "mk": "jp",
+   "cat": "etc"
+  },
+  {
+   "kw": "イトマンスイミング",
+   "geo": "JP",
+   "tk": "9733",
+   "mk": "jp",
+   "cat": "etc"
+  },
+  {
+   "kw": "遊戯王",
+   "geo": "JP",
+   "tk": "9766",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "パワプロ",
+   "geo": "JP",
+   "tk": "9766",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "プロスピA",
+   "geo": "JP",
+   "tk": "9766",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "桃太郎電鉄",
+   "geo": "JP",
+   "tk": "9766",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "メタルギア",
+   "geo": "JP",
+   "tk": "9766",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "コナミスポーツ",
+   "geo": "JP",
+   "tk": "9766",
+   "mk": "jp",
+   "cat": "etc"
+  },
+  {
+   "kw": "Yu-Gi-Oh",
+   "geo": "US",
+   "tk": "9766",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Silent Hill f",
+   "geo": "",
+   "tk": "9766",
+   "mk": "jp",
+   "cat": "hobby"
+  },
+  {
+   "kw": "元気寿司",
+   "geo": "JP",
+   "tk": "9828",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "千両 寿司",
+   "geo": "JP",
+   "tk": "9828",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ヤマダデンキ チラシ",
+   "geo": "JP",
+   "tk": "9831",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ヤマダ ホームズ",
+   "geo": "JP",
+   "tk": "9831",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "オートバックス タイヤ",
+   "geo": "JP",
+   "tk": "9832",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "オートバックス 車検",
+   "geo": "JP",
+   "tk": "9832",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "かつや",
+   "geo": "JP",
+   "tk": "9842",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ビバホーム チラシ",
+   "geo": "JP",
+   "tk": "9842",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ムサシ ホームセンター",
+   "geo": "JP",
+   "tk": "9842",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "はなまるうどん",
+   "geo": "JP",
+   "tk": "9861",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "吉野家 新メニュー",
+   "geo": "JP",
+   "tk": "9861",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "イエローハット タイヤ",
+   "geo": "JP",
+   "tk": "9882",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "和食麺処サガミ",
+   "geo": "JP",
+   "tk": "9900",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "味の民芸",
+   "geo": "JP",
+   "tk": "9900",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "王将 餃子 持ち帰り",
+   "geo": "JP",
+   "tk": "9936",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ミニストップ ソフトクリーム",
+   "geo": "JP",
+   "tk": "9946",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ハロハロ",
+   "geo": "JP",
+   "tk": "9946",
+   "mk": "jp",
+   "cat": "food"
+  },
+  {
+   "kw": "ラルズマート",
+   "geo": "JP",
+   "tk": "9948",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ホームセンターバロー",
+   "geo": "JP",
+   "tk": "9956",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ドラッグストア V・drug",
+   "geo": "JP",
+   "tk": "9956",
+   "mk": "jp",
+   "cat": "house"
+  },
+  {
+   "kw": "ジーユー",
+   "geo": "JP",
+   "tk": "9983",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "ユニクロ 新作",
+   "geo": "JP",
+   "tk": "9983",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "ヒートテック",
+   "geo": "JP",
+   "tk": "9983",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "エアリズム",
+   "geo": "JP",
+   "tk": "9983",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "ユニクロ C",
+   "geo": "JP",
+   "tk": "9983",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "Uniqlo",
+   "geo": "US",
+   "tk": "9983",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "유니클로",
+   "geo": "KR",
+   "tk": "9983",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "GU",
+   "geo": "KR",
+   "tk": "9983",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "ベルーナ 通販",
+   "geo": "JP",
+   "tk": "9997",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "RyuRyu",
+   "geo": "JP",
+   "tk": "9997",
+   "mk": "jp",
+   "cat": "fashion"
+  },
+  {
+   "kw": "Pop Mart",
+   "geo": "",
+   "tk": "9992",
+   "mk": "hk",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Skullpanda",
+   "geo": "",
+   "tk": "9992",
+   "mk": "hk",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Crybaby Pop Mart",
+   "geo": "",
+   "tk": "9992",
+   "mk": "hk",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Hirono",
+   "geo": "",
+   "tk": "9992",
+   "mk": "hk",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Twinkle Twinkle Pop Mart",
+   "geo": "",
+   "tk": "9992",
+   "mk": "hk",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Molly Pop Mart",
+   "geo": "",
+   "tk": "9992",
+   "mk": "hk",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Dimoo",
+   "geo": "",
+   "tk": "9992",
+   "mk": "hk",
+   "cat": "hobby"
+  },
+  {
+   "kw": "비비고",
+   "geo": "KR",
+   "tk": "001040",
+   "mk": "kr",
+   "cat": "food"
+  },
+  {
+   "kw": "bibigo",
+   "geo": "US",
+   "tk": "001040",
+   "mk": "kr",
+   "cat": "food"
+  },
+  {
+   "kw": "햇반",
+   "geo": "KR",
+   "tk": "001040",
+   "mk": "kr",
+   "cat": "food"
+  },
+  {
+   "kw": "CGV",
+   "geo": "KR",
+   "tk": "001040",
+   "mk": "kr",
+   "cat": "hobby"
+  },
+  {
+   "kw": "뚜레쥬르",
+   "geo": "KR",
+   "tk": "001040",
+   "mk": "kr",
+   "cat": "food"
+  },
+  {
+   "kw": "까르보불닭",
+   "geo": "KR",
+   "tk": "003230",
+   "mk": "kr",
+   "cat": "food"
+  },
+  {
+   "kw": "삼양라면",
+   "geo": "KR",
+   "tk": "003230",
+   "mk": "kr",
+   "cat": "food"
+  },
+  {
+   "kw": "맵탱",
+   "geo": "KR",
+   "tk": "003230",
+   "mk": "kr",
+   "cat": "food"
+  },
+  {
+   "kw": "Shin Ramyun",
+   "geo": "US",
+   "tk": "004370",
+   "mk": "kr",
+   "cat": "food"
+  },
+  {
+   "kw": "짜파게티",
+   "geo": "KR",
+   "tk": "004370",
+   "mk": "kr",
+   "cat": "food"
+  },
+  {
+   "kw": "새우깡",
+   "geo": "KR",
+   "tk": "004370",
+   "mk": "kr",
+   "cat": "food"
+  },
+  {
+   "kw": "너구리 라면",
+   "geo": "KR",
+   "tk": "004370",
+   "mk": "kr",
+   "cat": "food"
+  },
+  {
+   "kw": "신라면 툼바",
+   "geo": "KR",
+   "tk": "004370",
+   "mk": "kr",
+   "cat": "food"
+  },
+  {
+   "kw": "대원미디어",
+   "geo": "KR",
+   "tk": "048910",
+   "mk": "kr",
+   "cat": "hobby"
+  },
+  {
+   "kw": "닌텐도 스위치",
+   "geo": "KR",
+   "tk": "048910",
+   "mk": "kr",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Laneige",
+   "geo": "US",
+   "tk": "090430",
+   "mk": "kr",
+   "cat": "fashion"
+  },
+  {
+   "kw": "COSRX",
+   "geo": "US",
+   "tk": "090430",
+   "mk": "kr",
+   "cat": "fashion"
+  },
+  {
+   "kw": "이니스프리",
+   "geo": "KR",
+   "tk": "090430",
+   "mk": "kr",
+   "cat": "fashion"
+  },
+  {
+   "kw": "에스트라",
+   "geo": "KR",
+   "tk": "090430",
+   "mk": "kr",
+   "cat": "fashion"
+  },
+  {
+   "kw": "아모레퍼시픽",
+   "geo": "KR",
+   "tk": "090430",
+   "mk": "kr",
+   "cat": "fashion"
+  },
+  {
+   "kw": "PUBG",
+   "geo": "",
+   "tk": "259960",
+   "mk": "kr",
+   "cat": "hobby"
+  },
+  {
+   "kw": "inZOI",
+   "geo": "",
+   "tk": "259960",
+   "mk": "kr",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Subnautica 2",
+   "geo": "",
+   "tk": "259960",
+   "mk": "kr",
+   "cat": "hobby"
+  },
+  {
+   "kw": "BGMI",
+   "geo": "",
+   "tk": "259960",
+   "mk": "kr",
+   "cat": "hobby"
+  },
+  {
+   "kw": "에이지알",
+   "geo": "KR",
+   "tk": "278470",
+   "mk": "kr",
+   "cat": "fashion"
+  },
+  {
+   "kw": "Medicube Booster Pro",
+   "geo": "US",
+   "tk": "278470",
+   "mk": "kr",
+   "cat": "fashion"
+  },
+  {
+   "kw": "에이프릴스킨",
+   "geo": "KR",
+   "tk": "278470",
+   "mk": "kr",
+   "cat": "fashion"
+  },
+  {
+   "kw": "Xexymix",
+   "geo": "",
+   "tk": "337930",
+   "mk": "kr",
+   "cat": "fashion"
+  },
+  {
+   "kw": "d'Alba",
+   "geo": "US",
+   "tk": "483650",
+   "mk": "kr",
+   "cat": "fashion"
+  },
+  {
+   "kw": "달바 미스트",
+   "geo": "KR",
+   "tk": "483650",
+   "mk": "kr",
+   "cat": "fashion"
+  },
+  {
+   "kw": "Hollister",
+   "geo": "US",
+   "tk": "ANF",
+   "mk": "us",
+   "cat": "fashion"
+  },
+  {
+   "kw": "Gilly Hicks",
+   "geo": "US",
+   "tk": "ANF",
+   "mk": "us",
+   "cat": "fashion"
+  },
+  {
+   "kw": "Abercrombie jeans",
+   "geo": "US",
+   "tk": "ANF",
+   "mk": "us",
+   "cat": "fashion"
+  },
+  {
+   "kw": "Birkenstock Boston",
+   "geo": "US",
+   "tk": "BIRK",
+   "mk": "us",
+   "cat": "fashion"
+  },
+  {
+   "kw": "Birkenstock Arizona",
+   "geo": "US",
+   "tk": "BIRK",
+   "mk": "us",
+   "cat": "fashion"
+  },
+  {
+   "kw": "Dutch Bros rebel",
+   "geo": "US",
+   "tk": "BROS",
+   "mk": "us",
+   "cat": "food"
+  },
+  {
+   "kw": "North Italia",
+   "geo": "US",
+   "tk": "CAKE",
+   "mk": "us",
+   "cat": "food"
+  },
+  {
+   "kw": "Flower Child restaurant",
+   "geo": "US",
+   "tk": "CAKE",
+   "mk": "us",
+   "cat": "food"
+  },
+  {
+   "kw": "Cava near me",
+   "geo": "US",
+   "tk": "CAVA",
+   "mk": "us",
+   "cat": "food"
+  },
+  {
+   "kw": "Alani Nu",
+   "geo": "US",
+   "tk": "CELH",
+   "mk": "us",
+   "cat": "food"
+  },
+  {
+   "kw": "Rockstar energy",
+   "geo": "US",
+   "tk": "CELH",
+   "mk": "us",
+   "cat": "food"
+  },
+  {
+   "kw": "Chipotle near me",
+   "geo": "US",
+   "tk": "CMG",
+   "mk": "us",
+   "cat": "food"
+  },
+  {
+   "kw": "Kirkland Signature",
+   "geo": "US",
+   "tk": "COST",
+   "mk": "us",
+   "cat": "food"
+  },
+  {
+   "kw": "Costco membership",
+   "geo": "US",
+   "tk": "COST",
+   "mk": "us",
+   "cat": "house"
+  },
+  {
+   "kw": "코스트코",
+   "geo": "KR",
+   "tk": "COST",
+   "mk": "us",
+   "cat": "house"
+  },
+  {
+   "kw": "HeyDude",
+   "geo": "US",
+   "tk": "CROX",
+   "mk": "us",
+   "cat": "fashion"
+  },
+  {
+   "kw": "Jibbitz",
+   "geo": "US",
+   "tk": "CROX",
+   "mk": "us",
+   "cat": "fashion"
+  },
+  {
+   "kw": "Hoka Clifton",
+   "geo": "US",
+   "tk": "DECK",
+   "mk": "us",
+   "cat": "fashion"
+  },
+  {
+   "kw": "Ugg Tasman",
+   "geo": "US",
+   "tk": "DECK",
+   "mk": "us",
+   "cat": "fashion"
+  },
+  {
+   "kw": "Teva sandals",
+   "geo": "US",
+   "tk": "DECK",
+   "mk": "us",
+   "cat": "fashion"
+  },
+  {
+   "kw": "호카",
+   "geo": "KR",
+   "tk": "DECK",
+   "mk": "us",
+   "cat": "fashion"
+  },
+  {
+   "kw": "Domino's coupon",
+   "geo": "US",
+   "tk": "DPZ",
+   "mk": "us",
+   "cat": "food"
+  },
+  {
+   "kw": "LongHorn Steakhouse",
+   "geo": "US",
+   "tk": "DRI",
+   "mk": "us",
+   "cat": "food"
+  },
+  {
+   "kw": "Yard House",
+   "geo": "US",
+   "tk": "DRI",
+   "mk": "us",
+   "cat": "food"
+  },
+  {
+   "kw": "Ruth's Chris",
+   "geo": "US",
+   "tk": "DRI",
+   "mk": "us",
+   "cat": "food"
+  },
+  {
+   "kw": "Cheddar's",
+   "geo": "US",
+   "tk": "DRI",
+   "mk": "us",
+   "cat": "food"
+  },
+  {
+   "kw": "Duolingo chess",
+   "geo": "US",
+   "tk": "DUOL",
+   "mk": "us",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Duolingo Max",
+   "geo": "US",
+   "tk": "DUOL",
+   "mk": "us",
+   "cat": "hobby"
+  },
+  {
+   "kw": "듀오링고",
+   "geo": "KR",
+   "tk": "DUOL",
+   "mk": "us",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Rhode skin",
+   "geo": "US",
+   "tk": "ELF",
+   "mk": "us",
+   "cat": "fashion"
+  },
+  {
+   "kw": "Naturium",
+   "geo": "US",
+   "tk": "ELF",
+   "mk": "us",
+   "cat": "fashion"
+  },
+  {
+   "kw": "elf Power Grip primer",
+   "geo": "US",
+   "tk": "ELF",
+   "mk": "us",
+   "cat": "fashion"
+  },
+  {
+   "kw": "Five Below near me",
+   "geo": "US",
+   "tk": "FIVE",
+   "mk": "us",
+   "cat": "house"
+  },
+  {
+   "kw": "Funko",
+   "geo": "US",
+   "tk": "FNKO",
+   "mk": "us",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Loungefly",
+   "geo": "US",
+   "tk": "FNKO",
+   "mk": "us",
+   "cat": "fashion"
+  },
+  {
+   "kw": "Bitty Pop",
+   "geo": "US",
+   "tk": "FNKO",
+   "mk": "us",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Monopoly Go",
+   "geo": "US",
+   "tk": "HAS",
+   "mk": "us",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Dungeons and Dragons",
+   "geo": "US",
+   "tk": "HAS",
+   "mk": "us",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Nerf",
+   "geo": "US",
+   "tk": "HAS",
+   "mk": "us",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Play-Doh",
+   "geo": "US",
+   "tk": "HAS",
+   "mk": "us",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Transformers toys",
+   "geo": "US",
+   "tk": "HAS",
+   "mk": "us",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Baldur's Gate 3",
+   "geo": "",
+   "tk": "HAS",
+   "mk": "us",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Hers",
+   "geo": "US",
+   "tk": "HIMS",
+   "mk": "us",
+   "cat": "fashion"
+  },
+  {
+   "kw": "Hims GLP-1",
+   "geo": "US",
+   "tk": "HIMS",
+   "mk": "us",
+   "cat": "etc"
+  },
+  {
+   "kw": "Lululemon Align",
+   "geo": "US",
+   "tk": "LULU",
+   "mk": "us",
+   "cat": "fashion"
+  },
+  {
+   "kw": "Lululemon belt bag",
+   "geo": "US",
+   "tk": "LULU",
+   "mk": "us",
+   "cat": "fashion"
+  },
+  {
+   "kw": "룰루레몬",
+   "geo": "KR",
+   "tk": "LULU",
+   "mk": "us",
+   "cat": "fashion"
+  },
+  {
+   "kw": "McDonald's app",
+   "geo": "US",
+   "tk": "MCD",
+   "mk": "us",
+   "cat": "food"
+  },
+  {
+   "kw": "Big Mac",
+   "geo": "US",
+   "tk": "MCD",
+   "mk": "us",
+   "cat": "food"
+  },
+  {
+   "kw": "McFlurry",
+   "geo": "US",
+   "tk": "MCD",
+   "mk": "us",
+   "cat": "food"
+  },
+  {
+   "kw": "Jordan shoes",
+   "geo": "US",
+   "tk": "NKE",
+   "mk": "us",
+   "cat": "fashion"
+  },
+  {
+   "kw": "Converse",
+   "geo": "US",
+   "tk": "NKE",
+   "mk": "us",
+   "cat": "fashion"
+  },
+  {
+   "kw": "Nike Pegasus",
+   "geo": "US",
+   "tk": "NKE",
+   "mk": "us",
+   "cat": "fashion"
+  },
+  {
+   "kw": "Air Force 1",
+   "geo": "US",
+   "tk": "NKE",
+   "mk": "us",
+   "cat": "fashion"
+  },
+  {
+   "kw": "SNKRS",
+   "geo": "US",
+   "tk": "NKE",
+   "mk": "us",
+   "cat": "fashion"
+  },
+  {
+   "kw": "나이키",
+   "geo": "KR",
+   "tk": "NKE",
+   "mk": "us",
+   "cat": "fashion"
+  },
+  {
+   "kw": "Cloudmonster",
+   "geo": "US",
+   "tk": "ONON",
+   "mk": "us",
+   "cat": "fashion"
+  },
+  {
+   "kw": "On Cloudtilt",
+   "geo": "US",
+   "tk": "ONON",
+   "mk": "us",
+   "cat": "fashion"
+  },
+  {
+   "kw": "온러닝",
+   "geo": "KR",
+   "tk": "ONON",
+   "mk": "us",
+   "cat": "fashion"
+  },
+  {
+   "kw": "Pepsi",
+   "geo": "US",
+   "tk": "PEP",
+   "mk": "us",
+   "cat": "food"
+  },
+  {
+   "kw": "Gatorade",
+   "geo": "US",
+   "tk": "PEP",
+   "mk": "us",
+   "cat": "food"
+  },
+  {
+   "kw": "Lay's",
+   "geo": "US",
+   "tk": "PEP",
+   "mk": "us",
+   "cat": "food"
+  },
+  {
+   "kw": "Cheetos",
+   "geo": "US",
+   "tk": "PEP",
+   "mk": "us",
+   "cat": "food"
+  },
+  {
+   "kw": "Siete Foods",
+   "geo": "US",
+   "tk": "PEP",
+   "mk": "us",
+   "cat": "food"
+  },
+  {
+   "kw": "Poppi soda",
+   "geo": "US",
+   "tk": "PEP",
+   "mk": "us",
+   "cat": "food"
+  },
+  {
+   "kw": "Peloton app",
+   "geo": "US",
+   "tk": "PTON",
+   "mk": "us",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Peloton Tread",
+   "geo": "US",
+   "tk": "PTON",
+   "mk": "us",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Grow a Garden",
+   "geo": "",
+   "tk": "RBLX",
+   "mk": "us",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Robux",
+   "geo": "US",
+   "tk": "RBLX",
+   "mk": "us",
+   "cat": "hobby"
+  },
+  {
+   "kw": "로블록스",
+   "geo": "KR",
+   "tk": "RBLX",
+   "mk": "us",
+   "cat": "hobby"
+  },
+  {
+   "kw": "ロブロックス",
+   "geo": "JP",
+   "tk": "RBLX",
+   "mk": "us",
+   "cat": "hobby"
+  },
+  {
+   "kw": "Polo Ralph Lauren",
+   "geo": "US",
+   "tk": "RL",
+   "mk": "us",
+   "cat": "fashion"
+  },
+  {
+   "kw": "폴로 랄프로렌",
+   "geo": "KR",
+   "tk": "RL",
+   "mk": "us",
+   "cat": "fashion"
+  },
+  {
+   "kw": "Starbucks menu",
+   "geo": "US",
+   "tk": "SBUX",
+   "mk": "us",
+   "cat": "food"
+  },
+  {
+   "kw": "Sweetgreen menu",
+   "geo": "US",
+   "tk": "SG",
+   "mk": "us",
+   "cat": "food"
+  },
+  {
+   "kw": "쉐이크쉑",
+   "geo": "KR",
+   "tk": "SHAK",
+   "mk": "us",
+   "cat": "food"
+  },
+  {
+   "kw": "シェイクシャック",
+   "geo": "JP",
+   "tk": "SHAK",
+   "mk": "us",
+   "cat": "food"
+  },
+  {
+   "kw": "Shark vacuum",
+   "geo": "US",
+   "tk": "SN",
+   "mk": "us",
+   "cat": "house"
+  },
+  {
+   "kw": "Ninja air fryer",
+   "geo": "US",
+   "tk": "SN",
+   "mk": "us",
+   "cat": "house"
+  },
+  {
+   "kw": "Ninja Slushi",
+   "geo": "US",
+   "tk": "SN",
+   "mk": "us",
+   "cat": "house"
+  },
+  {
+   "kw": "Shark FlexStyle",
+   "geo": "US",
+   "tk": "SN",
+   "mk": "us",
+   "cat": "fashion"
+  },
+  {
+   "kw": "Coach Tabby",
+   "geo": "US",
+   "tk": "TPR",
+   "mk": "us",
+   "cat": "fashion"
+  },
+  {
+   "kw": "Kate Spade",
+   "geo": "US",
+   "tk": "TPR",
+   "mk": "us",
+   "cat": "fashion"
+  },
+  {
+   "kw": "Coach outlet",
+   "geo": "US",
+   "tk": "TPR",
+   "mk": "us",
+   "cat": "fashion"
+  },
+  {
+   "kw": "Bubba's 33",
+   "geo": "US",
+   "tk": "TXRH",
+   "mk": "us",
+   "cat": "food"
+  },
+  {
+   "kw": "Jaggers",
+   "geo": "US",
+   "tk": "TXRH",
+   "mk": "us",
+   "cat": "food"
+  },
+  {
+   "kw": "Anthropologie",
+   "geo": "US",
+   "tk": "URBN",
+   "mk": "us",
+   "cat": "fashion"
+  },
+  {
+   "kw": "Free People",
+   "geo": "US",
+   "tk": "URBN",
+   "mk": "us",
+   "cat": "fashion"
+  },
+  {
+   "kw": "Nuuly",
+   "geo": "US",
+   "tk": "URBN",
+   "mk": "us",
+   "cat": "fashion"
+  },
+  {
+   "kw": "PINK Victoria's Secret",
+   "geo": "US",
+   "tk": "VSCO",
+   "mk": "us",
+   "cat": "fashion"
+  },
+  {
+   "kw": "Victoria's Secret fashion show",
+   "geo": "US",
+   "tk": "VSCO",
+   "mk": "us",
+   "cat": "fashion"
+  },
+  {
+   "kw": "AllModern",
+   "geo": "US",
+   "tk": "W",
+   "mk": "us",
+   "cat": "house"
+  },
+  {
+   "kw": "Joss and Main",
+   "geo": "US",
+   "tk": "W",
+   "mk": "us",
+   "cat": "house"
+  },
+  {
+   "kw": "Birch Lane",
+   "geo": "US",
+   "tk": "W",
+   "mk": "us",
+   "cat": "house"
+  },
+  {
+   "kw": "Wingstop menu",
+   "geo": "US",
+   "tk": "WING",
+   "mk": "us",
+   "cat": "food"
+  },
+  {
+   "kw": "Pottery Barn",
+   "geo": "US",
+   "tk": "WSM",
+   "mk": "us",
+   "cat": "house"
+  },
+  {
+   "kw": "West Elm",
+   "geo": "US",
+   "tk": "WSM",
+   "mk": "us",
+   "cat": "house"
+  },
+  {
+   "kw": "Pottery Barn Kids",
+   "geo": "US",
+   "tk": "WSM",
+   "mk": "us",
+   "cat": "house"
+  },
+  {
+   "kw": "Yeti Rambler",
+   "geo": "US",
+   "tk": "YETI",
+   "mk": "us",
+   "cat": "house"
+  },
+  {
+   "kw": "Yeti backpack",
+   "geo": "US",
+   "tk": "YETI",
+   "mk": "us",
+   "cat": "hobby"
+  },
+  {
+   "kw": "KFC",
+   "geo": "US",
+   "tk": "YUM",
+   "mk": "us",
+   "cat": "food"
+  },
+  {
+   "kw": "Pizza Hut",
+   "geo": "US",
+   "tk": "YUM",
+   "mk": "us",
+   "cat": "food"
+  },
+  {
+   "kw": "Habit Burger",
+   "geo": "US",
+   "tk": "YUM",
+   "mk": "us",
+   "cat": "food"
   }
  ],
  "labels": {
@@ -531,7 +6593,7 @@
   "ワンピースカード": "원피스 카드 (One Piece Card)",
   "ワークマン": "워크맨 (Workman)",
   "ワールド オンラインストア": "월드 온라인스토어 (World Online Store)",
-  "丸亀製麺": "마루가메제면 (Marugame Udon)",
+  "丸亀製麺": "마루가메제면 한국",
   "吉野家": "요시노야 (Yoshinoya)",
   "平和堂": "헤이와도 (Heiwado)",
   "日高屋": "히다카야 (Hidakaya)",
@@ -620,7 +6682,7 @@
   "Pokemon cards": "포켓몬 카드 (Pokemon Cards)",
   "PS5": "플레이스테이션5 (PS5)",
   "3COINS": "쓰리코인즈 (3COINS)",
-  "JINS": "진스 (JINS)",
+  "JINS": "진스 한국",
   "DCM": "디씨엠 (DCM)",
   "ZOZOTOWN": "조조타운 (ZOZOTOWN)",
   "BAKUNE": "바쿠네 (BAKUNE)",
@@ -628,7 +6690,7 @@
   "TOTO": "토토 (TOTO)",
   "LIXIL": "릭실 (LIXIL)",
   "MOTTERU": "모테루 (MOTTERU)",
-  "Nintendo Switch 2": "닌텐도 스위치 2 (Nintendo Switch 2)",
+  "Nintendo Switch 2": "닌텐도 스위치 2 미국",
   "4℃": "욘도시 (4℃)",
   "U-NEXT": "유넥스트 (U-NEXT)",
   "eFootball": "이풋볼 (eFootball)",
@@ -839,10 +6901,1213 @@
   "Zoff": "조프 (Zoff)",
   "ABEMA": "아베마 (ABEMA)",
   "SANKYO": "산쿄 (SANKYO)",
-  "G-SHOCK": "지샥 (G-SHOCK)",
+  "G-SHOCK": "지샥 미국",
   "LITALICO": "리탈리코 (LITALICO)",
   "ReFa": "리파 (ReFa)",
   "AOKI": "아오키 (AOKI)",
-  "KADOKAWA": "카도카와 (KADOKAWA)"
+  "KADOKAWA": "카도카와 (KADOKAWA)",
+  "ちくわ ニッスイ": "닛스이 어묵 (Chikuwa)",
+  "ニッスイ 冷凍食品": "닛스이 냉동식품",
+  "大きな大きな焼きおにぎり": "닛스이 큰 구운주먹밥",
+  "ウミオス": "우미오스 (Umios)",
+  "あけぼの さけ缶": "아케보노 연어캔",
+  "トライアル 弁当": "트라이얼 도시락",
+  "トライアル GO": "트라이얼 GO (소형점)",
+  "西友": "세이유 (Seiyu, 인수)",
+  "オーマイ パスタ": "오마이 파스타 (Oh My)",
+  "ニップン 冷凍食品": "닛푼 냉동식품",
+  "マ・マー パスタ": "마마 파스타 (Ma Ma)",
+  "日清 フラワー": "닛신 플라워 밀가루",
+  "青の洞窟 パスタ": "아오노도쿠츠 파스타 소스",
+  "昭和 天ぷら粉": "쇼와 튀김가루",
+  "ミクシィ": "믹시 (mixi)",
+  "みてね": "미테네 (가족 앨범 앱)",
+  "TIPSTAR": "팁스타 (경륜 앱)",
+  "モンスト コラボ": "몬스트 콜라보",
+  "まねきねこ 料金": "마네키네코 요금",
+  "ハイチュウ": "하이츄 (Hi-Chew)",
+  "inゼリー": "인젤리 (in Jelly)",
+  "チョコモナカジャンボ": "초코모나카 점보",
+  "ダース チョコ": "다스 초콜릿",
+  "Hi-Chew": "하이츄 미국 (Hi-Chew)",
+  "ポッキー": "포키 (Pocky)",
+  "プッチンプリン": "푸칭푸린",
+  "パピコ": "파피코",
+  "ジャイアントコーン": "자이언트 콘",
+  "Pocky": "포키 미국 (Pocky)",
+  "メイトー プリン": "메이토 푸린",
+  "ルマンド": "루만도 (Lumonde)",
+  "アルフォート": "알포트 (Alfort)",
+  "プチ ブルボン": "쁘띠 부르봉",
+  "井村屋 肉まん": "이무라야 고기찐빵",
+  "井村屋": "이무라야",
+  "ミルキー": "밀키 (Milky)",
+  "カントリーマアム": "컨트리마암",
+  "ペコちゃん": "페코짱",
+  "不二家 ケーキ": "후지야 케이크",
+  "ランチパック": "런치팩",
+  "ダブルソフト": "더블소프트 식빵",
+  "ヤマザキ 春のパンまつり": "봄의 빵 축제 (경품)",
+  "カンロ飴": "간로 사탕",
+  "マロッシュ": "마롯슈",
+  "ヒトツブカンロ": "히토츠부 간로 (매장)",
+  "ハッピーターン": "해피턴 (Happy Turn)",
+  "亀田製菓": "가메다제과",
+  "ぽたぽた焼": "포타포타야키",
+  "ふわっと 岩塚": "후왓토",
+  "東京ミルクチーズ工場": "도쿄 밀크치즈 공장",
+  "シュガーバターの木": "슈가버터 나무",
+  "ポテトチップス のり塩": "고이케야 김소금 감자칩",
+  "カラムーチョ": "카라무초",
+  "スコーン 湖池屋": "스콘 (고이케야)",
+  "プライドポテト": "프라이드 포테이토",
+  "じゃがりこ": "자가리코",
+  "かっぱえびせん": "갓파 에비센 (새우깡 원조)",
+  "フルグラ": "후루구라 (그래놀라)",
+  "ポテトチップス カルビー": "가루비 감자칩",
+  "Jagabee": "자가비 미국 (Jagabee)",
+  "ピノ アイス": "피노 아이스",
+  "パルム アイス": "파름 아이스",
+  "ビヒダス": "비히다스 요구르트",
+  "マウントレーニア": "마운트레이니어 커피",
+  "ギリシャヨーグルト パルテノ": "파르테노 요구르트",
+  "31 ポップンロール": "31 팝핑캔디 (Popping Shower)",
+  "サーティワン キャンペーン": "서티원 캠페인",
+  "6Pチーズ": "6P 치즈",
+  "ガセリ菌": "가세리균 요구르트",
+  "雪印コーヒー": "유키지루시 커피",
+  "香薫 ウインナー": "고쿤 비엔나",
+  "日本ハム": "닛폰햄",
+  "ファイターズ": "닛폰햄 파이터스 (구단)",
+  "中華名菜": "주카메이사이 (중화 반찬)",
+  "燻製屋 ウインナー": "군세이야 비엔나",
+  "エスフーズ": "에스푸드 (S Foods)",
+  "アルトバイエルン": "알트바이에른 비엔나",
+  "伊藤ハム ロースハム": "이토햄 로스햄",
+  "七五三 写真": "시치고산 사진 (성수기 지표)",
+  "食べログ": "타베로그 (Tabelog)",
+  "求人ボックス": "구인박스",
+  "DeNA ベイスターズ": "요코하마 베이스타스 (구단)",
+  "Pococha": "포코차 (라이브 방송)",
+  "マンガボックス": "망가박스",
+  "ポケポケ 新弾": "포켓몬 카드 포켓 신탄",
+  "サッポロ 生ビール": "삿포로 생맥주",
+  "ヱビスビール": "에비스 맥주 (Yebisu)",
+  "Sapporo beer": "삿포로 맥주 미국",
+  "キリン 本麒麟": "혼기린",
+  "氷結": "효케츠 (츄하이)",
+  "午後の紅茶": "오후의 홍차",
+  "晴れ風": "하레카제 맥주",
+  "ファンケル": "판클 (Fancl, 인수)",
+  "松竹梅": "쇼치쿠바이 사케",
+  "タカラ 焼酎ハイボール": "다카라 소주하이볼",
+  "澪 スパークリング": "미오 스파클링 사케",
+  "LIFEDRINK 水": "라이프드링크 생수",
+  "伊右衛門": "이에몬 녹차",
+  "BOSS コーヒー": "보스 커피",
+  "ペプシ サントリー": "펩시 (산토리 일본)",
+  "C.C.レモン": "CC 레몬",
+  "やさしい麦茶": "야사시이 보리차",
+  "ウォーターサーバー": "워터서버 (업계 수요)",
+  "ダイドー 自販機": "다이도 자판기",
+  "ダイドーブレンド": "다이도 블렌드 커피",
+  "KEY COFFEE ドリップ": "키커피 드립백",
+  "日清 MCTオイル": "닛신 MCT오일",
+  "日清 ヘルシーオフ": "닛신 헬시오프",
+  "AJINOMOTO オリーブオイル": "아지노모토 올리브오일 (J-오일밀스)",
+  "Zoff メガネ": "조프 안경",
+  "イオン 九州 チラシ": "이온 규슈 전단",
+  "サンエー 沖縄": "산에이 오키나와",
+  "カワチ チラシ": "가와치 전단",
+  "ABCマート セール": "ABC마트 세일",
+  "ABC-MART": "ABC마트 한국",
+  "HAWKINS 靴": "호킨스 신발",
+  "オフハウス": "오프하우스",
+  "ホビーオフ": "하비오프",
+  "ゲオ": "게오 (GEO)",
+  "ゲオモバイル": "게오 모바일",
+  "niko and": "니코앤드 (niko and...)",
+  "LOWRYS FARM": "로리즈팜",
+  "and ST": "앤드에스티 (앱)",
+  "くら寿司 ビッくらポン": "구라스시 빗쿠라폰",
+  "Kura Sushi": "구라스시 미국",
+  "キャンドゥ 新商品": "캔두 신상품",
+  "マック ハッピーセット": "해피세트",
+  "てりたま": "데리타마 버거",
+  "月見バーガー": "츠키미 버거",
+  "マック 新作": "맥도날드 신메뉴",
+  "大戸屋 メニュー": "오토야 메뉴",
+  "Lattice アクセサリー": "라티스 (Lattice)",
+  "ナイスクラップ": "나이스클랍",
+  "3COINS 新商品": "3코인즈 신상품",
+  "エディオン チラシ": "에디온 전단",
+  "ハローズ チラシ": "하로즈 전단",
+  "ウルトラマン カード": "울트라맨 카드게임",
+  "ウルトラマンアーク": "울트라맨 아크",
+  "エヴァンゲリオン パチンコ": "에반게리온 파칭코",
+  "コメ兵 買取": "고메효 매입",
+  "KOMEHYO": "고메효 (KOMEHYO)",
+  "セリア 新商品": "세리아 신상품",
+  "セリア 100均": "세리아 100엔숍",
+  "ナフコ チラシ": "나후코 전단",
+  "ラムー 弁当": "라무 도시락",
+  "Honeys 服": "허니즈 옷",
+  "デルモンテ ケチャップ": "델몬트 케첩 (일본)",
+  "キッコーマン 豆乳": "깃코만 두유",
+  "Kikkoman soy sauce": "깃코만 간장 미국",
+  "ほんだし": "혼다시",
+  "クックドゥ": "쿡두 (Cook Do)",
+  "味の素 冷凍餃子": "아지노모토 냉동교자",
+  "Ajinomoto gyoza": "아지노모토 교자 미국",
+  "AGF ブレンディ": "브랜디 커피 (AGF)",
+  "S&B ゴールデンカレー": "골든 카레",
+  "とろけるカレー": "토로케루 카레",
+  "本生 わさび": "혼나마 와사비",
+  "キユーピー マヨネーズ": "큐피 마요네즈",
+  "深煎りごまドレッシング": "깊게 볶은 참깨 드레싱",
+  "Kewpie mayo": "큐피 마요 미국",
+  "バーモントカレー": "바몬드 카레",
+  "ジャワカレー": "자와 카레",
+  "ウコンの力": "우콘노치카라",
+  "カゴメ トマトジュース": "가고메 토마토주스",
+  "野菜生活100": "야채생활100",
+  "やまみ 豆腐": "야마미 두부",
+  "本格炒め炒飯": "혼카쿠 볶음밥",
+  "特から": "토쿠카라 가라아게",
+  "ニチレイ 冷凍食品": "니치레이 냉동식품",
+  "赤いきつね": "빨간 기츠네 우동",
+  "緑のたぬき": "녹색 다누키 소바",
+  "マルちゃん正麺": "마루짱 세이멘",
+  "Maruchan": "마루짱 미국 (Maruchan)",
+  "チキンラーメン": "치킨라멘",
+  "日清焼そばUFO": "UFO 야키소바",
+  "どん兵衛": "돈베에",
+  "Cup Noodles": "컵누들 미국",
+  "ラ王": "라오",
+  "ふじっ子": "후짓코 다시마",
+  "カスピ海ヨーグルト 種菌": "카스피해 요구르트 종균",
+  "プルーム オーラ": "플룸 아우라",
+  "メビウス": "메비우스 (Mevius)",
+  "テーブルマーク 冷凍うどん": "테이블마크 냉동우동",
+  "アルペン": "알펜 (Alpen)",
+  "ゴルフ5": "골프5 (Golf5)",
+  "アルペン アウトドアーズ": "알펜 아웃도어",
+  "JINS 眼鏡": "진스 안경",
+  "JINS SCREEN": "진스 블루라이트 안경",
+  "ビックカメラ ポイント": "빅카메라 포인트",
+  "ビックカメラ 免税": "빅카메라 면세",
+  "ケーヨーデイツー": "게이요 D2",
+  "エクスプライス": "엑스프라이스 (EXPRICE)",
+  "松坂屋": "마츠자카야",
+  "パルコ": "파르코 (PARCO)",
+  "大丸 東京": "다이마루 도쿄",
+  "星乃珈琲店": "호시노 커피",
+  "ドトール メニュー": "도토루 메뉴",
+  "洋麺屋五右衛門": "고에몬 파스타",
+  "ブロンコビリー メニュー": "브롱코빌리 메뉴",
+  "ZOZO": "조조 (ZOZO)",
+  "WEAR アプリ": "웨어 (WEAR) 앱",
+  "ZOZOTOWN セール": "조조타운 세일",
+  "トレファクスタイル": "트레팩 스타일",
+  "トレファク 買取": "트레팩 매입",
+  "クリエイト チラシ": "크리에이트 전단",
+  "らでぃっしゅぼーや": "라딧슈보야",
+  "大地を守る会": "다이치오마모루카이",
+  "Oisix ミールキット": "오이식스 밀키트",
+  "ネクステージ 中古車": "넥스테이지 중고차",
+  "ジョイフル本田 チラシ": "조이풀혼다 전단",
+  "バーミヤン": "바미얀 (Bamiyan)",
+  "しゃぶ葉": "샤부요",
+  "夢庵": "유메안",
+  "ジョナサン": "조나단 (Jonathan's)",
+  "むさしの森珈琲": "무사시노모리 커피",
+  "カスミ スーパー": "카스미 슈퍼",
+  "TENTIAL": "텐셜 (TENTIAL)",
+  "BAKUNE パジャマ": "바쿠네 파자마",
+  "あさひ 自転車": "아사히 자전거",
+  "電動自転車": "전동 자전거 (업계 수요)",
+  "コスモス チラシ": "코스모스 전단",
+  "セブン 新商品": "세븐일레븐 신상품",
+  "セブンプレミアム": "세븐 프리미엄 (PB)",
+  "7-Eleven": "세븐일레븐 미국",
+  "nanaco": "나나코 (nanaco)",
+  "しゃぶしゃぶ温野菜": "샤브샤브 온야사이",
+  "かごの屋": "가고노야",
+  "つけめんTETSU": "츠케멘 테츠",
+  "ウエルシア": "웰시아 (Welcia, 통합)",
+  "ツルハ チラシ": "쓰루하 전단",
+  "鎌倉パスタ": "가마쿠라 파스타",
+  "サンマルク チョコクロ": "초코크로",
+  "丸亀うどん弁当": "마루가메 우동 도시락",
+  "コナズ珈琲": "코나즈 커피",
+  "Marugame Udon": "마루가메 우동 미국",
+  "シロノワール": "시로노와르",
+  "コメダ 新作": "코메다 신메뉴",
+  "おかげ庵": "오카게안",
+  "IPPUDO": "잇푸도 미국",
+  "一風堂 カップ麺": "잇푸도 컵라면",
+  "スシロー メニュー": "스시로 메뉴",
+  "杉玉": "스기다마 (이자카야)",
+  "京樽": "교타루",
+  "스시로": "스시로 한국",
+  "ワコール ブラ": "와코루 브라",
+  "ワコール ナイトアップブラ": "와코루 나이트업 브라",
+  "NANO UNIVERSE": "나노 유니버스",
+  "PEARLY GATES": "펄리게이츠 (골프웨어)",
+  "MARGARET HOWELL": "마가렛 호웰",
+  "タケオキクチ": "다케오 기쿠치",
+  "UNTITLED 服": "언타이틀드",
+  "ヘブンバーンズレッド": "헤븐 번즈 레드",
+  "三國志 ゲーム": "삼국지 게임",
+  "信長の野望": "노부나가의 야망",
+  "真・三國無双": "진 삼국무쌍",
+  "仁王": "인왕 (Nioh)",
+  "ライザのアトリエ": "라이자의 아틀리에",
+  "メイプルストーリー": "메이플스토리 (일본)",
+  "ブルーアーカイブ": "블루 아카이브",
+  "The Finals": "더 파이널스",
+  "Arc Raiders": "아크 레이더스",
+  "メイプル": "메이플스토리 한국",
+  "@cosme SHOPPING": "앳코스메 쇼핑",
+  "@cosme ベストコスメ": "앳코스메 베스트 코스메",
+  "白猫プロジェクト": "백묘 프로젝트",
+  "ドラクエウォーク イベント": "드퀘워크 이벤트",
+  "ロマサガRS": "로마사가 RS",
+  "ヤオコー チラシ": "야오코 전단",
+  "ぴあアリーナ": "피아 아레나 MM",
+  "チケットぴあ 先行": "티켓피아 선행 예매",
+  "モーリーファンタジー クレーンゲーム": "몰리판타지 크레인게임",
+  "PALO 遊び場": "팔로 키즈 놀이터",
+  "メルペイ": "메루페이 (Merpay)",
+  "メルカリ ハロ": "메루카리 하로 (단기 알바)",
+  "Mercari": "메르카리 미국",
+  "ビオレ": "비오레 (Biore)",
+  "アタック 洗剤": "어택 세제",
+  "メリーズ おむつ": "메리즈 기저귀",
+  "キュレル": "큐렐 (Curel)",
+  "ヘルシア": "헬시아 녹차",
+  "カネボウ 化粧品": "가네보 화장품",
+  "Biore": "비오레 미국",
+  "メラノCC": "멜라노 CC",
+  "ロート 目薬": "로토 안약",
+  "オバジ": "오바지 (Obagi)",
+  "Rohto": "로토 안약 미국",
+  "コンドロイチン ゼリア": "콘드로이친 (제리아)",
+  "ディズニーシー": "디즈니씨",
+  "ファンタジースプリングス": "판타지 스프링스",
+  "ディズニー チケット": "디즈니 티켓",
+  "ディズニーランド 混雑": "디즈니랜드 혼잡도",
+  "ミスド 新作": "미스도 신메뉴",
+  "ポン・デ・リング": "폰데링",
+  "ダスキン": "더스킨 (청소·렌탈)",
+  "お台場 フジテレビ": "오다이바 후지TV",
+  "FOD": "FOD (후지 VOD)",
+  "ラウンドワン スポッチャ": "라운드원 스포차",
+  "Round1": "라운드원 미국",
+  "ウマ娘": "우마무스메",
+  "ABEMA プレミアム": "아베마 프리미엄",
+  "グランブルーファンタジー": "그랑블루 판타지",
+  "Uma Musume": "우마무스메 글로벌",
+  "우마무스메": "우마무스메 한국",
+  "ドラゴンボール": "드래곤볼",
+  "プリキュア": "프리큐어",
+  "スラムダンク": "슬램덩크",
+  "ワンピース 映画": "원피스 극장판",
+  "One Piece": "원피스 미국",
+  "アネッサ": "아넷사 (Anessa)",
+  "エリクシール": "엘릭시르 (Elixir)",
+  "クレ・ド・ポー ボーテ": "끌레드뽀 보떼",
+  "SHISEIDO": "시세이도 글로벌",
+  "マキアージュ": "마키아쥬",
+  "NONIO": "노니오 (NONIO)",
+  "クリニカ": "클리니카 칫솔",
+  "トップ スーパーナノックス": "톱 나녹스 세제",
+  "バファリン": "바파린 (진통제)",
+  "雪肌精": "설기정 (Sekkisei)",
+  "コスメデコルテ": "코스메 데코르테",
+  "ジルスチュアート コスメ": "질스튜어트 뷰티",
+  "タルト コスメ": "타르트 (Tarte)",
+  "コーセー 化粧品": "고세 화장품",
+  "オルビス": "오르비스 (Orbis)",
+  "リンクルショット": "링클샷",
+  "オルビス ユードット": "오르비스 유닷",
+  "ディセンシア": "디센시아",
+  "常盤薬品 サナ なめらか本舗": "나메라카혼포 두유화장품",
+  "パーフェクトワン": "퍼펙트 원",
+  "サロニア": "살로니아 (SALONIA)",
+  "ボタニスト シャンプー": "보타니스트 샴푸",
+  "YOLU": "요루 (YOLU)",
+  "脱臭炭": "닷슈탄",
+  "ムシューダ": "무슈다 (방충제)",
+  "エステー": "에스티",
+  "アイボン": "아이봉",
+  "熱さまシート": "네츠사마 시트",
+  "ナイシトール": "나이시톨",
+  "紅麹 小林製薬": "고바야시 홍국 (리스크)",
+  "ブルーレット": "블루레트",
+  "ごきぶりホイホイ": "고키부리 호이호이",
+  "バスロマン": "바스로망 입욕제",
+  "おすだけノーマット": "오스다케 노매트",
+  "アース 虫除け": "어스 벌레퇴치",
+  "ホロライブ ライブ": "홀로라이브 라이브",
+  "hololive": "홀로라이브 글로벌",
+  "兎田ぺこら": "우사다 페코라",
+  "宝鐘マリン": "호쇼 마린",
+  "holoX": "홀로X",
+  "ウォシュレット": "워슈렛",
+  "TOTO トイレ": "토토 변기",
+  "TOTO 浴室": "토토 욕실",
+  "リクシル トイレ": "릭실 변기",
+  "INAX": "이낙스 (INAX)",
+  "LIXIL リフォーム": "릭실 리폼",
+  "ノーリツ 給湯器": "노리츠 온수기",
+  "長府 給湯器": "조후 온수기",
+  "リンナイ 給湯器": "린나이 온수기",
+  "リンナイ 乾太くん": "간타쿤 가스건조기",
+  "リンナイ コンロ": "린나이 가스레인지",
+  "平和 パチンコ": "헤이와 파칭코",
+  "ルパン三世 パチンコ": "루팡3세 파칭코",
+  "オリンピア パチスロ": "올림피아 파치슬롯",
+  "フィーバー パチンコ": "피버 파칭코",
+  "Pフィーバー 機動戦士ガンダム": "피버 건담 파칭코",
+  "ソニック": "소닉",
+  "ペルソナ": "페르소나",
+  "龍が如く": "용과 같이",
+  "プロジェクトセカイ": "프로젝트 세카이",
+  "メタファー リファンタジオ": "메타포 리판타지오",
+  "サミー パチスロ": "사미 파치슬롯",
+  "Sonic the Hedgehog": "소닉 미국",
+  "マキタ 掃除機": "마키타 청소기",
+  "マキタ ファン": "마키타 선풍기",
+  "マキタ インパクト": "마키타 임팩트 드라이버",
+  "Makita": "마키타 미국",
+  "エプソン プリンター": "엡손 프린터",
+  "エコタンク": "에코탱크",
+  "カラリオ": "컬러리오 (Colorio)",
+  "オリエント 時計": "오리엔트 시계",
+  "ワコム ペンタブ": "와콤 펜태블릿",
+  "Wacom Cintiq": "와콤 신티크",
+  "エレコム マウス": "엘레컴 마우스",
+  "エレコム キーボード": "엘레컴 키보드",
+  "ナノケア": "나노케어 드라이어",
+  "パナソニック 洗濯機": "파나소닉 세탁기",
+  "ラムダッシュ": "람대시 면도기",
+  "LUMIX": "루믹스 카메라",
+  "Panasonic Lumix": "루믹스 미국",
+  "AQUOS": "아쿠오스 TV (AQUOS)",
+  "AQUOS sense": "아쿠오스 센스 스마트폰",
+  "プラズマクラスター": "플라즈마 클러스터",
+  "ヘルシオ": "헬시오 (Healsio)",
+  "PS5 Pro": "플레이스테이션5 프로",
+  "ウォークマン": "워크맨 (Walkman)",
+  "WH-1000XM6": "WH-1000XM6 헤드폰",
+  "α7": "알파7 카메라",
+  "ソニー銀行": "소니은행",
+  "鬼滅の刃 映画": "귀멸의 칼날 극장판 (애니플렉스)",
+  "Crunchyroll": "크런치롤 (Crunchyroll)",
+  "PlayStation Plus": "플레이스테이션 플러스",
+  "Ghost of Yotei": "고스트 오브 요테이",
+  "カシオ": "카시오 (Casio)",
+  "BABY-G": "베이비지 (BABY-G)",
+  "カシオ 腕時計": "카시오 손목시계",
+  "OCEANUS": "오셔너스 (OCEANUS)",
+  "カシオ 電子辞書": "카시오 전자사전",
+  "カシオ 電卓": "카시오 계산기",
+  "지샥": "지샥 한국",
+  "カーブス 料金": "커브스 요금",
+  "カーブス 体験": "커브스 체험",
+  "シマノ リール": "시마노 릴",
+  "シマノ コンポ": "시마노 구동계",
+  "Shimano": "시마노 미국",
+  "ステラ リール": "스텔라 릴 (Stella)",
+  "カルビ一丁": "가루비잇초",
+  "ノジマ オンライン": "노지마 온라인",
+  "かっぱ寿司 メニュー": "갓파스시 메뉴",
+  "無印良品 新商品": "무인양품 신상품",
+  "無印良品 収納": "무인양품 수납",
+  "無印 化粧水": "무인 화장수",
+  "MUJI": "무지 미국 (MUJI)",
+  "무인양품": "무인양품 한국",
+  "ビッグエコー 料金": "빅에코 요금",
+  "DAM カラオケ": "DAM 노래방 기기",
+  "ドウシシャ かき氷機": "도시샤 빙수기",
+  "イオン 北海道 チラシ": "이온 홋카이도 전단",
+  "コジマ チラシ": "고지마 전단",
+  "コーナン チラシ": "고난 전단",
+  "コーナンPRO": "고난 프로",
+  "情熱価格": "정열가격 (PB)",
+  "ドンキ 新商品": "돈키 신상품",
+  "ユニー アピタ": "아피타 (UNY)",
+  "Don Don Donki": "돈돈돈키 (해외)",
+  "돈키호테": "돈키호테 한국",
+  "西松屋 ベビー": "니시마쓰야 베이비",
+  "西松屋 チラシ": "니시마쓰야 전단",
+  "はま寿司": "하마스시",
+  "なか卯": "나카우",
+  "ココス": "코코스 (COCO'S)",
+  "ロッテリア": "롯데리아 (젠쇼 인수)",
+  "ゼッテリア": "제테리아",
+  "すき家 新メニュー": "스키야 신메뉴",
+  "ハピネット": "하피넷",
+  "幸楽苑 メニュー": "고라쿠엔 메뉴",
+  "ワークマン女子": "워크맨 여자",
+  "ワークマン 新作": "워크맨 신상품",
+  "ワークマン 靴": "워크맨 신발",
+  "サイゼリヤ メニュー": "사이제리야 메뉴",
+  "サイゼ 間違い探し": "사이제리야 틀린그림찾기",
+  "ガリバー 中古車": "걸리버 중고차",
+  "ガリバー 買取": "걸리버 매입",
+  "green label relaxing": "그린 레이블 릴랙싱",
+  "BEAUTY&YOUTH": "뷰티앤유스",
+  "coen": "코엔 (coen)",
+  "日高屋 メニュー": "히다카야 메뉴",
+  "牛角 食べ放題": "규카쿠 무한리필",
+  "甘太郎": "아마타로",
+  "フレッシュネスバーガー": "프레시니스 버거",
+  "ココイチ メニュー": "코코이치 메뉴",
+  "CoCo ICHIBANYA": "코코이치 미국",
+  "スギ薬局 チラシ": "스기약국 전단",
+  "PAY.JP": "페이닷제이피 (PAY.JP)",
+  "Pay ID": "페이아이디 (Pay ID)",
+  "ニコン Z": "니콘 Z 미러리스",
+  "ニコン Zf": "니콘 Zf",
+  "Nikon": "니콘 미국",
+  "タムロン レンズ": "탐론 렌즈",
+  "シチズン 腕時計": "시티즌 손목시계",
+  "エコ・ドライブ": "에코드라이브",
+  "アテッサ": "아텟사 (ATTESA)",
+  "Bulova": "불로바 (Bulova)",
+  "ヴァイスシュヴァルツ": "바이스 슈발츠 카드",
+  "カードファイト ヴァンガード": "카드파이트 뱅가드",
+  "バンドリ": "뱅드림 (BanG Dream!)",
+  "新日本プロレス": "신일본 프로레슬링",
+  "スターダム プロレス": "스타덤 여자 프로레슬링",
+  "SIXPAD": "식스패드 (SIXPAD)",
+  "ReFa ドライヤー": "리파 드라이어",
+  "ReFa ストレートアイロン": "리파 고데기",
+  "たまごっち": "다마고치 (Tamagotchi)",
+  "ドラゴンボール カード": "드래곤볼 카드게임",
+  "ガンダムカード": "건담 카드게임",
+  "一番くじ": "이치방쿠지",
+  "機動戦士ガンダム ジークアクス": "건담 지쿠악스",
+  "アイドルマスター": "아이돌마스터",
+  "太鼓の達人": "태고의 달인",
+  "Tamagotchi": "다마고치 미국",
+  "One Piece card game": "원피스 카드게임 미국",
+  "フランスベッド 電動ベッド": "프랑스베드 전동침대",
+  "ルーンファクトリー": "룬 팩토리",
+  "閃乱カグラ": "섬란 카구라",
+  "Story of Seasons": "목장이야기 해외",
+  "ドクターグリップ": "닥터그립 샤프",
+  "パイロット 万年筆": "파일럿 만년필",
+  "Juice up": "쥬스업 볼펜",
+  "トミカ": "토미카 (Tomica)",
+  "プラレール": "프라레일 (Plarail)",
+  "リカちゃん": "리카짱 인형",
+  "ベイブレード": "베이블레이드",
+  "デュエル・マスターズ": "듀얼 마스터즈",
+  "Beyblade X": "베이블레이드 X 미국",
+  "ヨネックス ラケット": "요넥스 라켓",
+  "ヨネックス ゴルフ": "요넥스 골프",
+  "Yonex": "요넥스 미국",
+  "アシックス ランニングシューズ": "아식스 러닝화",
+  "GEL-KAYANO": "젤 카야노",
+  "NOVABLAST": "노바블라스트",
+  "Onitsuka Tiger": "오니츠카 타이거 글로벌",
+  "Asics": "아식스 미국",
+  "오니츠카타이거": "오니츠카타이거 한국",
+  "ローランド 電子ピアノ": "롤랜드 전자피아노",
+  "BOSS エフェクター": "보스 이펙터",
+  "ヤマハ ピアノ": "야마하 피아노",
+  "ヤマハ ギター": "야마하 기타",
+  "ヤマハ 音楽教室": "야마하 음악교실",
+  "ヤマハ エレクトーン": "일렉톤",
+  "クリナップ キッチン": "클리나프 주방",
+  "ピジョン 哺乳瓶": "피죤 젖병",
+  "ピジョン ベビーカー": "피죤 유모차",
+  "象印 炊飯器": "조지루시 밥솥",
+  "象印 水筒": "조지루시 텀블러·보온병",
+  "象印 加湿器": "조지루시 가습기",
+  "象印 電気ポット": "조지루시 전기포트",
+  "マリオカート ワールド": "마리오카트 월드",
+  "ゼルダの伝説": "젤다의 전설",
+  "どうぶつの森": "동물의 숲",
+  "ポケモン レジェンズ Z-A": "포켓몬 레전드 Z-A",
+  "スマブラ": "스매시브라더스",
+  "スプラトゥーン": "스플래툰",
+  "ニンテンドーミュージアム": "닌텐도 뮤지엄",
+  "닌텐도 스위치 2": "닌텐도 스위치 2 한국",
+  "ジェットストリーム": "제트스트림 볼펜",
+  "クルトガ": "쿠루토가 샤프",
+  "ユニボール ワン": "유니볼 원",
+  "タカラスタンダード キッチン": "다카라스탠다드 주방",
+  "タカラスタンダード お風呂": "다카라스탠다드 욕실",
+  "キャンパスノート": "캠퍼스 노트",
+  "コクヨ ファニチャー": "고쿠요 가구",
+  "カウネット": "카우넷 (사무용품 통판)",
+  "ACTUS 家具": "액터스 가구",
+  "ダイワ リール": "다이와 릴",
+  "ダイワ ロッド": "다이와 낚싯대",
+  "ダイワ ウェア": "다이와 의류",
+  "オノフ ゴルフ": "오노프 골프",
+  "オカムラ チェア": "오카무라 의자",
+  "コンテッサ チェア": "콘테사 의자",
+  "4℃ ネックレス": "욘도시 목걸이",
+  "マッキントッシュ コート": "매킨토시 코트",
+  "ポール・スチュアート": "폴 스튜어트",
+  "エポカ": "에포카 (EPOCA)",
+  "23区 服": "23구 (니쥬산쿠)",
+  "組曲 服": "쿠미쿄쿠",
+  "五大陸": "고다이리쿠",
+  "カシヤマ": "카시야마 맞춤양복",
+  "ミズノ ゴルフ": "미즈노 골프",
+  "ミズノ ランニングシューズ": "미즈노 러닝화",
+  "ミズノ グローブ": "미즈노 글러브",
+  "Mizuno": "미즈노 미국",
+  "セイコー": "세이코 (Seiko)",
+  "セイコー 腕時計": "세이코 손목시계",
+  "プレザージュ": "프레사지 (Presage)",
+  "セイコー プロスペックス": "프로스펙스 (Prospex)",
+  "和光 銀座": "와코 긴자 백화점",
+  "Seiko watch": "세이코 시계 미국",
+  "Grand Seiko": "그랜드 세이코 미국",
+  "ゴールドウイン": "골드윈 (Goldwin)",
+  "ヘリーハンセン": "헬리한센",
+  "ノースフェイス ダウン": "노스페이스 다운",
+  "ノースフェイス リュック": "노스페이스 백팩",
+  "ダンスキン": "댄스킨",
+  "ムーニー": "무니 기저귀",
+  "ソフィ ナプキン": "소피 생리대",
+  "ユニチャーム マスク 超快適": "초쾌적 마스크",
+  "デオトイレ": "데오토일렛 (고양이 화장실)",
+  "銀のスプーン": "은수저 고양이 사료",
+  "ハローキティ": "헬로키티",
+  "シナモロール": "시나모롤",
+  "クロミ": "쿠로미",
+  "ポチャッコ": "포차코",
+  "マイメロディ": "마이멜로디",
+  "サンリオピューロランド": "산리오 퓨로랜드",
+  "Hello Kitty": "헬로키티 미국",
+  "산리오": "산리오 한국",
+  "木曽路 しゃぶしゃぶ": "기소지 샤브샤브",
+  "にぎり長次郎": "니기리 조지로",
+  "和食さと 食べ放題": "와쇼쿠사토 무한리필",
+  "ジョーシン チラシ": "조신 전단",
+  "ジョーシン キッズランド": "조신 키즈랜드 (완구)",
+  "靴流通センター チラシ": "구두유통센터 전단",
+  "SHOE・PLAZA": "슈플라자",
+  "ライフ ネットスーパー": "라이프 넷슈퍼",
+  "BIO-RAL": "비오랄 (PB)",
+  "長崎ちゃんぽん リンガーハット": "나가사키 짬뽕 링거헛",
+  "浜勝 とんかつ": "하마카츠 돈카츠",
+  "ORIHICA": "오리히카",
+  "快活CLUB": "카이카츠 클럽 (만화카페)",
+  "コート・ダジュール カラオケ": "코트다쥐르 노래방",
+  "コメリ チラシ": "코메리 전단",
+  "洋服の青山 スーツ": "요후쿠노 아오야마 정장",
+  "ザ・スーツカンパニー": "더 수트 컴퍼니",
+  "しまむら 新作": "시마무라 신상품",
+  "アベイル": "아베일 (Avail)",
+  "バースデイ ベビー": "바스데이 (Birthday)",
+  "しまパト": "시마파토 (득템 순찰)",
+  "高島屋 おせち": "다카시마야 오세치",
+  "高島屋 オンライン": "다카시마야 온라인",
+  "阪急 うめだ": "한큐 우메다 본점",
+  "阪神百貨店": "한신백화점",
+  "イズミヤ": "이즈미야",
+  "あべのハルカス": "아베노 하루카스",
+  "マルイ": "마루이 (OIOI)",
+  "tsumiki証券": "츠미키 증권",
+  "イオンモール": "이온몰",
+  "トップバリュ": "톱밸류 (PB)",
+  "イオンシネマ": "이온시네마",
+  "WAON": "와온 (WAON)",
+  "イオン チラシ": "이온 전단",
+  "まいばすけっと": "마이바스켓",
+  "ゆめタウン チラシ": "유메타운 전단",
+  "ゆめマート": "유메마트",
+  "平和堂 チラシ": "헤이와도 전단",
+  "アル・プラザ": "알 플라자",
+  "ケーズデンキ チラシ": "케즈덴키 전단",
+  "渋谷ヒカリエ": "시부야 히카리에",
+  "東急ストア": "도큐스토어",
+  "東急プラザ": "도큐플라자",
+  "渋谷スクランブルスクエア": "시부야 스크램블 스퀘어",
+  "富士急ハイランド 絶叫": "후지큐 절규 놀이기구",
+  "富士急 バス": "후지큐 버스",
+  "西武ライオンズ": "세이부 라이온즈",
+  "西武園ゆうえんち": "세이부엔 유원지",
+  "西武鉄道": "세이부 철도",
+  "ゲンキー チラシ": "겐키 전단",
+  "ブックオフ 買取": "북오프 매입",
+  "BOOK OFF": "북오프 미국",
+  "Hulu": "훌루 일본 (Hulu)",
+  "スタジオジブリ": "스튜디오 지브리 (자회사)",
+  "ジブリパーク": "지브리 파크",
+  "24時間テレビ": "24시간 TV",
+  "スカパー 解約": "스카파 해지 (이탈 지표)",
+  "テレ東 ドラマ": "테레토 드라마",
+  "ワールドビジネスサテライト": "월드 비즈니스 새틀라이트",
+  "U-NEXT 料金": "유넥스트 요금",
+  "USEN": "유센 (USEN)",
+  "ダンジョン飯": "던전밥",
+  "カクヨム": "카쿠요무 (웹소설)",
+  "ニコニコ動画": "니코니코 동화",
+  "フロム・ソフトウェア": "프롬 소프트웨어",
+  "エルデンリング ナイトレイン": "엘든 링 나이트레인",
+  "オーバーロード アニメ": "오버로드",
+  "BOOK☆WALKER": "북워커",
+  "歌舞伎座": "가부키자",
+  "松竹 映画": "쇼치쿠 영화",
+  "新橋演舞場": "신바시 엔부조",
+  "ゴジラ": "고지라 (Godzilla)",
+  "TOHOシネマズ": "TOHO 시네마즈",
+  "僕のヒーローアカデミア": "나의 히어로 아카데미아",
+  "呪術廻戦": "주술회전",
+  "Godzilla": "고질라 미국",
+  "ドーミーイン 朝食": "도미인 조식",
+  "ラビスタ": "라비스타 호텔",
+  "共立リゾート": "교리츠 리조트",
+  "ドラゴンクエスト": "드래곤 퀘스트",
+  "ファイナルファンタジー": "파이널 판타지",
+  "キングダムハーツ": "킹덤 하츠",
+  "ドラクエ7 リイマジンド": "드퀘7 리이매진드",
+  "鋼の錬金術師": "강철의 연금술사",
+  "Final Fantasy": "파이널 판타지 미국",
+  "モンスターハンター": "몬스터헌터",
+  "モンハンワイルズ": "몬헌 와일즈",
+  "ストリートファイター6": "스트리트 파이터 6",
+  "逆転裁判": "역전재판",
+  "プラグマタ": "프라그마타",
+  "Resident Evil": "레지던트 이블 미국",
+  "Monster Hunter": "몬스터헌터 미국",
+  "帝国ホテル ランチ": "제국호텔 런치",
+  "ホテル椿山荘東京": "호텔 친잔소 도쿄",
+  "ワシントンホテル": "워싱턴 호텔",
+  "ホテルグレイスリー": "호텔 그레이스리",
+  "近畿日本ツーリスト": "긴키닛폰 투어리스트",
+  "東進衛星予備校": "도신 위성예비교",
+  "四谷大塚": "요쓰야오쓰카",
+  "イトマンスイミング": "이토만 수영교실",
+  "遊戯王": "유희왕",
+  "パワプロ": "파워프로 야구",
+  "プロスピA": "프로스피 A",
+  "桃太郎電鉄": "모모타로 전철",
+  "メタルギア": "메탈기어",
+  "コナミスポーツ": "코나미 스포츠 클럽",
+  "Yu-Gi-Oh": "유희왕 미국",
+  "Silent Hill f": "사일런트 힐 f",
+  "元気寿司": "겐키스시",
+  "千両 寿司": "센료 스시",
+  "ヤマダデンキ チラシ": "야마다덴키 전단",
+  "ヤマダ ホームズ": "야마다 홈즈",
+  "オートバックス タイヤ": "오토박스 타이어",
+  "オートバックス 車検": "오토박스 차검",
+  "かつや": "가츠야",
+  "ビバホーム チラシ": "비바홈 전단",
+  "ムサシ ホームセンター": "무사시 홈센터",
+  "はなまるうどん": "하나마루 우동",
+  "吉野家 新メニュー": "요시노야 신메뉴",
+  "イエローハット タイヤ": "옐로햇 타이어",
+  "和食麺処サガミ": "사가미 면요리",
+  "味の民芸": "아지노민게이",
+  "王将 餃子 持ち帰り": "오쇼 교자 테이크아웃",
+  "ミニストップ ソフトクリーム": "미니스톱 소프트크림",
+  "ハロハロ": "하로하로 빙수",
+  "ラルズマート": "랄즈마트",
+  "ホームセンターバロー": "홈센터 바로",
+  "ドラッグストア V・drug": "V드럭",
+  "ジーユー": "지유 (GU)",
+  "ユニクロ 新作": "유니클로 신상품",
+  "ヒートテック": "히트텍",
+  "エアリズム": "에어리즘",
+  "ユニクロ C": "유니클로 C",
+  "Uniqlo": "유니클로 미국",
+  "유니클로": "유니클로 한국",
+  "GU": "지유 한국",
+  "ベルーナ 通販": "베루나 통판",
+  "RyuRyu": "류류 (RyuRyu)",
+  "Pop Mart": "팝마트 (Pop Mart)",
+  "Skullpanda": "스컬판다 (Skullpanda)",
+  "Crybaby Pop Mart": "크라이베이비 (Crybaby)",
+  "Hirono": "히로노 (Hirono)",
+  "Twinkle Twinkle Pop Mart": "트윙클 트윙클 (Twinkle Twinkle)",
+  "Molly Pop Mart": "몰리 (Molly)",
+  "Dimoo": "디무 (Dimoo)",
+  "bibigo": "비비고 미국 (bibigo)",
+  "Shin Ramyun": "신라면 미국 (Shin Ramyun)",
+  "너구리 라면": "너구리",
+  "닌텐도 스위치": "닌텐도 스위치 (국내 유통)",
+  "Laneige": "라네즈 (Laneige)",
+  "COSRX": "코스알엑스 (COSRX)",
+  "PUBG": "PUBG (배틀그라운드 글로벌)",
+  "inZOI": "인조이 (inZOI)",
+  "Subnautica 2": "서브노티카 2 (Subnautica 2)",
+  "BGMI": "배그 모바일 인도 (BGMI)",
+  "에이지알": "에이지알 (AGE-R)",
+  "Medicube Booster Pro": "메디큐브 부스터 프로",
+  "Xexymix": "젝시믹스 글로벌 (Xexymix)",
+  "d'Alba": "달바 미국 (d'Alba)",
+  "달바 미스트": "달바 미스트 세럼",
+  "Hollister": "홀리스터 (Hollister)",
+  "Gilly Hicks": "길리 힉스 (Gilly Hicks)",
+  "Abercrombie jeans": "아베크롬비 청바지",
+  "Birkenstock Boston": "버켄스탁 보스턴 (Boston)",
+  "Birkenstock Arizona": "버켄스탁 아리조나 (Arizona)",
+  "Dutch Bros rebel": "더치브로스 레벨 (Rebel)",
+  "North Italia": "노스 이탈리아 (North Italia)",
+  "Flower Child restaurant": "플라워 차일드 (Flower Child)",
+  "Cava near me": "카바 매장 검색 (Cava near me)",
+  "Alani Nu": "알라니 누 (Alani Nu)",
+  "Rockstar energy": "록스타 에너지 (Rockstar)",
+  "Chipotle near me": "치폴레 매장 검색 (Chipotle near me)",
+  "Kirkland Signature": "커클랜드 (Kirkland Signature)",
+  "Costco membership": "코스트코 회원권",
+  "코스트코": "코스트코 한국",
+  "HeyDude": "헤이듀드 (HEYDUDE)",
+  "Jibbitz": "지비츠 (Jibbitz)",
+  "Hoka Clifton": "호카 클리프톤 (Clifton)",
+  "Ugg Tasman": "어그 타스만 (Tasman)",
+  "Teva sandals": "테바 샌들 (Teva)",
+  "호카": "호카 한국",
+  "Domino's coupon": "도미노 쿠폰 (Domino's coupon)",
+  "LongHorn Steakhouse": "롱혼 스테이크하우스 (LongHorn)",
+  "Yard House": "야드 하우스 (Yard House)",
+  "Ruth's Chris": "루스 크리스 (Ruth's Chris)",
+  "Cheddar's": "체다스 (Cheddar's)",
+  "Duolingo chess": "듀오링고 체스",
+  "Duolingo Max": "듀오링고 맥스 (Max)",
+  "듀오링고": "듀오링고 한국",
+  "Rhode skin": "로드 스킨 (rhode)",
+  "Naturium": "내추리움 (Naturium)",
+  "elf Power Grip primer": "엘프 파워 그립 프라이머",
+  "Five Below near me": "파이브 빌로우 매장 검색",
+  "Funko": "펀코 (Funko)",
+  "Loungefly": "라운지플라이 (Loungefly)",
+  "Bitty Pop": "비티 팝 (Bitty Pop)",
+  "Monopoly Go": "모노폴리 고 (Monopoly Go)",
+  "Dungeons and Dragons": "던전앤드래곤 (D&D)",
+  "Nerf": "너프 (Nerf)",
+  "Play-Doh": "플레이도 (Play-Doh)",
+  "Transformers toys": "트랜스포머 장난감",
+  "Baldur's Gate 3": "발더스 게이트 3 (라이선스)",
+  "Hers": "허스 (Hers)",
+  "Hims GLP-1": "힘스 비만약 (GLP-1)",
+  "Lululemon Align": "룰루레몬 얼라인 (Align)",
+  "Lululemon belt bag": "룰루레몬 벨트백",
+  "룰루레몬": "룰루레몬 한국",
+  "McDonald's app": "맥도날드 앱",
+  "Big Mac": "빅맥 (Big Mac)",
+  "McFlurry": "맥플러리 (McFlurry)",
+  "Jordan shoes": "조던 (Jordan)",
+  "Converse": "컨버스 (Converse)",
+  "Nike Pegasus": "나이키 페가수스 (Pegasus)",
+  "Air Force 1": "에어포스 1 (Air Force 1)",
+  "SNKRS": "스니커즈 앱 (SNKRS)",
+  "나이키": "나이키 한국",
+  "Cloudmonster": "클라우드몬스터 (Cloudmonster)",
+  "On Cloudtilt": "클라우드틸트 (Cloudtilt)",
+  "온러닝": "온러닝 한국",
+  "Pepsi": "펩시 (Pepsi)",
+  "Gatorade": "게토레이 (Gatorade)",
+  "Lay's": "레이즈 (Lay's)",
+  "Cheetos": "치토스 (Cheetos)",
+  "Siete Foods": "시에테 (Siete)",
+  "Poppi soda": "파피 소다 (poppi)",
+  "Peloton app": "펠로톤 앱",
+  "Peloton Tread": "펠로톤 트레드 (Tread)",
+  "Grow a Garden": "그로우 어 가든 (Roblox 게임)",
+  "Robux": "로벅스 (Robux)",
+  "로블록스": "로블록스 한국",
+  "ロブロックス": "로블록스 일본",
+  "Polo Ralph Lauren": "폴로 랄프로렌 (Polo)",
+  "폴로 랄프로렌": "폴로 랄프로렌 한국",
+  "Starbucks menu": "스타벅스 메뉴",
+  "Sweetgreen menu": "스위트그린 메뉴",
+  "쉐이크쉑": "쉐이크쉑 한국",
+  "シェイクシャック": "쉐이크쉑 일본",
+  "Shark vacuum": "샤크 청소기 (Shark)",
+  "Ninja air fryer": "닌자 에어프라이어",
+  "Ninja Slushi": "닌자 슬러시 (Slushi)",
+  "Shark FlexStyle": "샤크 플렉스스타일 (FlexStyle)",
+  "Coach Tabby": "코치 태비 백 (Tabby)",
+  "Kate Spade": "케이트 스페이드 (Kate Spade)",
+  "Coach outlet": "코치 아울렛",
+  "Bubba's 33": "버바스 33 (Bubba's 33)",
+  "Jaggers": "재거스 (Jaggers)",
+  "Anthropologie": "앤트로폴로지 (Anthropologie)",
+  "Free People": "프리 피플 (Free People)",
+  "Nuuly": "누리 (Nuuly 의류 대여)",
+  "PINK Victoria's Secret": "핑크 (PINK)",
+  "Victoria's Secret fashion show": "빅토리아 시크릿 패션쇼",
+  "AllModern": "올모던 (AllModern)",
+  "Joss and Main": "조스앤메인 (Joss & Main)",
+  "Birch Lane": "버치 레인 (Birch Lane)",
+  "Wingstop menu": "윙스탑 메뉴",
+  "Pottery Barn": "포터리반 (Pottery Barn)",
+  "West Elm": "웨스트엘름 (West Elm)",
+  "Pottery Barn Kids": "포터리반 키즈",
+  "Yeti Rambler": "예티 램블러 텀블러 (Rambler)",
+  "Yeti backpack": "예티 백팩",
+  "Pizza Hut": "피자헛 (Pizza Hut)",
+  "Habit Burger": "해빗 버거 (Habit Burger)"
+ },
+ "cos": {
+  "1332": "닛스이",
+  "1333": "우미오스(구 마루하니치로)",
+  "141A": "트라이얼",
+  "2001": "닛푼",
+  "2002": "닛신제분그룹",
+  "2003": "닛토후지제분",
+  "2004": "쇼와산업",
+  "2121": "믹시",
+  "2157": "코시다카",
+  "2201": "모리나가제과",
+  "2206": "에자키글리코",
+  "2207": "메이토",
+  "2208": "부르봉",
+  "2209": "이무라야",
+  "2211": "후지야",
+  "2212": "야마자키제빵",
+  "2216": "간로",
+  "2220": "가메다제과",
+  "2221": "이와츠카제과",
+  "2222": "고토부키스피릿츠",
+  "2226": "고이케야",
+  "2229": "가루비",
+  "2264": "모리나가유업",
+  "2268": "B-R 서티원 아이스크림",
+  "2270": "유키지루시 메구밀크",
+  "2281": "프리마햄",
+  "2282": "닛폰햄",
+  "2288": "마루다이식품",
+  "2292": "에스푸드",
+  "2296": "이토햄요네큐",
+  "2305": "스튜디오 앨리스",
+  "2371": "가카쿠닷컴",
+  "2432": "디엔에이",
+  "2501": "삿포로홀딩스",
+  "2503": "기린홀딩스",
+  "2531": "다카라홀딩스",
+  "2573": "홋카이도 코카콜라 보틀링",
+  "2585": "라이프드링크",
+  "2587": "산토리식품",
+  "2588": "프리미엄워터홀딩스",
+  "2590": "다이도그룹",
+  "2594": "키커피",
+  "2602": "닛신오일리오",
+  "2613": "J-오일밀스",
+  "262A": "인터메스틱",
+  "2653": "이온규슈",
+  "2659": "산에이",
+  "2664": "가와치약품",
+  "2669": "가네미",
+  "2670": "ABC마트",
+  "2674": "하드오프",
+  "2681": "게오홀딩스",
+  "2685": "앤드에스티홀딩스",
+  "2695": "구라스시",
+  "2698": "캔두",
+  "2702": "일본맥도날드",
+  "2705": "오토야",
+  "2726": "팔그룹",
+  "2730": "에디온",
+  "2733": "아라타",
+  "2742": "하로즈",
+  "2749": "JP홀딩스",
+  "2767": "츠부라야필즈",
+  "2780": "고메효",
+  "2782": "세리아",
+  "2790": "나후코",
+  "2791": "다이코쿠텐붓산",
+  "2792": "허니즈",
+  "2801": "깃코만",
+  "2802": "아지노모토",
+  "2805": "S&B식품",
+  "2809": "큐피",
+  "2810": "하우스식품",
+  "2811": "가고메",
+  "2820": "야마미",
+  "2871": "니치레이",
+  "2875": "도요스이산",
+  "2897": "닛신식품",
+  "2908": "후지코",
+  "2914": "재팬토바코",
+  "2915": "겐코마요네즈",
+  "2918": "와라베야니치요",
+  "3028": "알펜",
+  "3034": "쿠오르홀딩스",
+  "3046": "진스홀딩스",
+  "3048": "빅카메라",
+  "3050": "DCM홀딩스",
+  "3086": "J.프런트리테일링",
+  "3087": "도토루니치레스",
+  "3091": "브롱코빌리",
+  "3092": "조조",
+  "3093": "트레저팩토리",
+  "3148": "크리에이트SD",
+  "3182": "오이식스라대지",
+  "3186": "넥스테이지",
+  "3191": "조이풀혼다",
+  "3197": "스카이락",
+  "3221": "요식스",
+  "3222": "유나이티드슈퍼마켓",
+  "3232": "미에코쓰그룹",
+  "325A": "텐셜",
+  "3333": "아사히(사이클베이스)",
+  "3349": "코스모스약품",
+  "3382": "세븐앤아이홀딩스",
+  "3387": "크리에이트레스토랑츠",
+  "3391": "쓰루하홀딩스",
+  "3395": "생마르크홀딩스",
+  "3397": "토리돌홀딩스",
+  "3496": "아줌",
+  "3543": "코메다홀딩스",
+  "3549": "구스리노아오키홀딩스",
+  "3561": "치카라노모토홀딩스",
+  "3563": "푸드앤라이프컴퍼니스",
+  "3591": "와코루홀딩스",
+  "3608": "TSI홀딩스",
+  "3612": "월드",
+  "3632": "그리홀딩스",
+  "3635": "코에이테크모",
+  "3659": "넥슨",
+  "3660": "아이스타일",
+  "3668": "코로프라",
+  "3932": "아카츠키",
+  "3964": "오크네트",
+  "417A": "블루존홀딩스",
+  "4337": "피아",
+  "4343": "이온판타지",
+  "4385": "메르카리",
+  "4452": "가오",
+  "4527": "로토제약",
+  "4544": "H.U.그룹",
+  "4559": "제리아신약",
+  "4661": "오리엔탈랜드",
+  "4665": "더스킨",
+  "4676": "후지미디어홀딩스",
+  "4680": "라운드원",
+  "4694": "BML",
+  "4714": "리소교육",
+  "4718": "와세다아카데미",
+  "4732": "USS",
+  "4751": "사이버에이전트",
+  "4816": "토에이애니메이션",
+  "4911": "시세이도",
+  "4912": "라이온",
+  "4922": "고세",
+  "4923": "코타",
+  "4927": "폴라오르비스",
+  "4928": "노에비아홀딩스",
+  "4931": "신니혼세이야쿠",
+  "4933": "아이엔이",
+  "4951": "에스티",
+  "4958": "하세가와향료",
+  "4967": "고바야시제약",
+  "4985": "어스제약",
+  "5201": "AGC",
+  "5253": "커버",
+  "5261": "리솔홀딩스",
+  "5332": "TOTO",
+  "5938": "LIXIL",
+  "5943": "노리츠",
+  "5946": "조후제작소",
+  "5947": "린나이",
+  "6412": "헤이와",
+  "6417": "산쿄",
+  "6419": "마스그룹홀딩스",
+  "6460": "세가사미홀딩스",
+  "6586": "마키타",
+  "6724": "세이코엡손",
+  "6727": "와콤",
+  "6750": "엘레컴",
+  "6752": "파나소닉홀딩스",
+  "6753": "샤프",
+  "6758": "소니그룹",
+  "6794": "포스터전기",
+  "6952": "카시오",
+  "6993": "다이코쿠야홀딩스",
+  "7085": "커브스홀딩스",
+  "7130": "야마에그룹홀딩스",
+  "7309": "시마노",
+  "7366": "리탈리코",
+  "7412": "아톰",
+  "7419": "노지마",
+  "7421": "갓파크리에이트",
+  "7453": "료힌케이카쿠",
+  "7458": "다이이치코쇼",
+  "7475": "알비스",
+  "7483": "도시샤",
+  "7512": "이온홋카이도",
+  "7513": "고지마",
+  "7516": "고난쇼지",
+  "7532": "팬퍼시픽인터내셔널",
+  "7545": "니시마쓰야체인",
+  "7550": "젠쇼홀딩스",
+  "7552": "하피넷",
+  "7554": "고라쿠엔",
+  "7564": "워크맨",
+  "7581": "사이제리야",
+  "7599": "IDOM",
+  "7606": "유나이티드애로우즈",
+  "7611": "하이데이히다카",
+  "7616": "코로와이드",
+  "7630": "이치방야",
+  "7649": "스기홀딩스",
+  "7679": "야쿠오도홀딩스",
+  "4477": "베이스",
+  "7731": "니콘",
+  "7740": "탐론",
+  "7762": "시티즌시계",
+  "7774": "재팬티슈엔지니어링",
+  "7803": "부시로드",
+  "7806": "MTG",
+  "7818": "트랜잭션",
+  "7832": "반다이남코홀딩스",
+  "7840": "프랑스베드홀딩스",
+  "7844": "마벨러스",
+  "7846": "파일럿코퍼레이션",
+  "7867": "다카라토미",
+  "7906": "요넥스",
+  "7932": "닛피",
+  "7936": "아식스",
+  "7937": "쓰쓰미",
+  "7944": "롤랜드",
+  "7951": "야마하",
+  "7955": "클리나프",
+  "7956": "피죤",
+  "7965": "조지루시",
+  "7971": "도리",
+  "7974": "닌텐도",
+  "7976": "미쓰비시연필",
+  "7981": "다카라스탠다드",
+  "7984": "고쿠요",
+  "7989": "다치카와",
+  "7990": "글로브라이드",
+  "7994": "오카무라",
+  "8008": "욘도시홀딩스",
+  "8011": "산요쇼카이",
+  "8016": "온워드홀딩스",
+  "8020": "가네마쓰",
+  "8022": "미즈노",
+  "8043": "스타젠",
+  "8050": "세이코그룹",
+  "8111": "골드윈",
+  "8113": "유니참",
+  "8133": "이토추에넥스",
+  "8136": "산리오",
+  "8139": "나가호리",
+  "8160": "기소지",
+  "8163": "SRS홀딩스",
+  "8167": "리테일파트너스",
+  "8173": "조신전기",
+  "8185": "지요다",
+  "8194": "라이프코퍼레이션",
+  "8198": "맥스밸류도카이",
+  "8200": "링거헛",
+  "8214": "AOKI홀딩스",
+  "8217": "오쿠와",
+  "8218": "코메리",
+  "8219": "아오야마상사",
+  "8227": "시마무라",
+  "8233": "다카시마야",
+  "8237": "마쓰야",
+  "8242": "H2O리테일링",
+  "8244": "긴테쓰백화점",
+  "8252": "마루이그룹",
+  "8255": "액시얼리테일링",
+  "8267": "이온",
+  "8273": "이즈미",
+  "8276": "헤이와도",
+  "8278": "후지",
+  "8282": "케이즈홀딩스",
+  "9005": "도큐",
+  "9010": "후지큐",
+  "9024": "세이부홀딩스",
+  "9081": "가나가와추오교통",
+  "9267": "겐키드럭스토어스",
+  "9278": "북오프그룹",
+  "9404": "니혼TV홀딩스",
+  "9412": "스카파JSAT",
+  "9413": "TV도쿄홀딩스",
+  "9418": "유넥스트홀딩스",
+  "9441": "벨파크",
+  "9468": "카도카와",
+  "9601": "쇼치쿠",
+  "9602": "도호",
+  "9616": "교리츠메인터넌스",
+  "9628": "산홀딩스",
+  "9684": "스퀘어에닉스홀딩스",
+  "9697": "캡콤",
+  "9708": "제국호텔",
+  "9722": "후지타관광",
+  "9726": "KNT-CT홀딩스",
+  "9733": "나가세",
+  "9766": "코나미그룹",
+  "9795": "스텝",
+  "9828": "겐키글로벌다이닝",
+  "9831": "야마다홀딩스",
+  "9832": "오토박스세븐",
+  "9842": "아크랜즈",
+  "9861": "요시노야홀딩스",
+  "9882": "옐로햇",
+  "9900": "사가미홀딩스",
+  "9936": "오쇼푸드서비스",
+  "9946": "미니스톱",
+  "9948": "아크스",
+  "9956": "바로홀딩스",
+  "9974": "베르크",
+  "9983": "패스트리테일링",
+  "9997": "베루나",
+  "9992": "팝마트",
+  "001040": "CJ",
+  "003230": "삼양식품",
+  "004370": "농심",
+  "048910": "대원미디어",
+  "090430": "아모레퍼시픽",
+  "259960": "크래프톤",
+  "278470": "에이피알",
+  "337930": "브랜드엑스코퍼레이션",
+  "483650": "달바글로벌",
+  "ANF": "아베크롬비앤피치",
+  "BIRK": "버켄스탁",
+  "BROS": "더치브로스",
+  "CAKE": "치즈케이크 팩토리",
+  "CAVA": "카바",
+  "CELH": "셀시어스",
+  "CMG": "치폴레",
+  "COST": "코스트코",
+  "CROX": "크록스",
+  "DECK": "데커스 아웃도어",
+  "DPZ": "도미노피자",
+  "DRI": "다든 레스토랑",
+  "DUOL": "듀오링고",
+  "ELF": "이엘에프 뷰티",
+  "FIVE": "파이브 빌로우",
+  "FNKO": "펀코",
+  "HAS": "해즈브로",
+  "HIMS": "힘스앤허스",
+  "LULU": "룰루레몬",
+  "MCD": "맥도날드",
+  "NKE": "나이키",
+  "ONON": "온 홀딩",
+  "PEP": "펩시코",
+  "PTON": "펠로톤",
+  "RBLX": "로블록스",
+  "RL": "랄프로렌",
+  "SBUX": "스타벅스",
+  "SG": "스위트그린",
+  "SHAK": "쉐이크쉑",
+  "SN": "샤크닌자",
+  "TPR": "태피스트리",
+  "TXRH": "텍사스 로드하우스",
+  "URBN": "어반아웃피터스",
+  "VSCO": "빅토리아 시크릿",
+  "W": "웨이페어",
+  "WING": "윙스탑",
+  "WSM": "윌리엄스 소노마",
+  "YETI": "예티",
+  "YUM": "얌브랜즈"
  }
 }
