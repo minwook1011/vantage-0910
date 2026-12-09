@@ -432,6 +432,7 @@
   "macro:2026-12-03",
   "macro:2026-12-07",
   "macro:2026-12-08",
+  "macro:2026-12-09",
   "macro_week:2026-11-08",
   "macro_week:2026-11-15",
   "macro_week:2026-11-22",
@@ -2738,9 +2739,6 @@
   "weekly:2026-11-30"
  ],
  "msg": {
-  "ins:ins-20261117-huang-return-offer-founder-boomerang-rubin-roadmap": [
-   2005
-  ],
   "ins:ins-20261117-williams-no-dramatic-action-50bp-front-end-dollar-precedents": [
    2006
   ],
@@ -4314,6 +4312,11 @@
   "digest:2026-12-10:us": [
    869,
    870
+  ],
+  "macro:2026-12-09": [
+   871,
+   872,
+   873
   ]
  },
  "topics": {},
