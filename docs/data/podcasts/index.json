@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-09 18:47 KST",
+ "updated": "2026-12-09 23:25 KST",
  "episodes": [
+  {
+   "id": "2026-12-09-understanding-0KamabcHDrc",
+   "show": "understanding",
+   "show_name": "언더스탠딩 : 세상의 모든 지식",
+   "title": "주문 대기만 5년. 금값된 가스터빈 날개. 금리에 묶인 빅테크 1000조 투자의 딜레마 [2부] (COR산업전략연구원 권효재 대표(서울대 겸임 교수))",
+   "date": "2026-12-09",
+   "published": "2026-12-09 21:25 KST",
+   "link": "https://www.youtube.com/watch?v=0KamabcHDrc",
+   "youtube": "https://www.youtube.com/watch?v=0KamabcHDrc",
+   "audio": null,
+   "duration": "",
+   "desc": "💡내용 요약 AI 데이터센터에 전기를 공급할 가스터빈은 지금 주문해도 2030~2031년에 받을 수 있다는 게 권효재 대표의 설명입니다. 병목은 터빈 안에서 고온을 견디며 회전하는 **블레이드(날개)**입니다. 니켈 초합금으로 만든 날개에 냉각용 미세 구멍을 뚫는 등 정밀한 공정이 필요하고, 기존에 가동 중인 터빈의 교체용 날개도 계속 생산해야 합니다. 권 대표는 일부 고급 블레이드는 무게당 가격이 금에 맞먹는다고 설명합니다. 연료전지 역시 원료인 스칸듐 확보가 증산의 걸림돌입니다. 이런 공급 제약을 감안하면 미국 데이터센터가 해마다 20~25GW 규모로 늘어나는 시나리오는 전력 설비 공급망이 감당할 수 있지만, 그보다 빠른 확장은 장비와 자금 양쪽에서 부담이 커집니다. 권 대표가 제시한 중간 시나리오에서도 2027년 투자비는 약 8,400억 달러에 달합니다. 빅테크가 이 규모의 투자를 이어가려면 자체 현금만으로는 부족해 외부에서 자금을 조달해야 하고, 그때 얼마의 금리를 부담하느냐가 투자 속도를 좌우합니다. 권 대표는 여기서 미국과 중국의 금리 격차에 주목합니다. 미국은 AI 투자 규모와 연산력에서 앞서지만 자금 조달 비용이 높고, 중국은 투자 규모가 작지…",
+   "status": "done",
+   "found": "2026-12-09 23:10 KST",
+   "image": "https://i1.ytimg.com/vi/0KamabcHDrc/hqdefault.jpg",
+   "show_image": null,
+   "lang": "ko",
+   "title_ko": "권효재 — 주문 대기 5년 가스터빈, 금값 된 블레이드, 금리에 묶인 빅테크 AI 투자의 딜레마 (2부)",
+   "desc_ko": "AI 데이터센터에 전기를 댈 가스터빈은 지금 주문해도 2030~2031년에야 받을 수 있고, 병목은 고온을 견디는 니켈 초합금 블레이드라는 설명이다. 연료전지도 원료 스칸듐 확보가 증산의 걸림돌로 꼽힌다. 권효재 대표는 미국 데이터센터가 해마다 20~25GW 늘어나는 정도는 공급망이 감당하지만 그보다 빠르면 장비와 자금 양쪽이 버겁다고 본다. 빅테크가 외부 자금에 기대야 하는 만큼 금리가 투자 속도를 좌우하며, 미국과 중국의 금리 격차도 함께 짚는다.",
+   "summary": {
+    "title_ko": "권효재 — 주문 대기 5년 가스터빈, 금값 된 블레이드, 금리에 묶인 빅테크 AI 투자의 딜레마 (2부)",
+    "headline": "병목은 작은 부품과 소재에, 속도는 금리에 걸려 있다 — 연 20~25GW는 감당 가능, 그 이상은 장비와 돈 모두 버겁다",
+    "image": "https://i.ytimg.com/vi/0KamabcHDrc/hqdefault.jpg",
+    "guest": "권효재 대표 — COR산업전략연구원(COR에너지인사이트) 대표 · 서울대 겸임교수 — 에너지·조선 산업 전략가",
+    "company": "가스터빈(GE Vernova·Siemens Energy·미쓰비시중공업·두산에너빌리티) · 블레이드(Howmet·PCC) · Bloom Energy (전력 장비 · AI 데이터센터 · 거시 금리)"
+   }
+  },
+  {
+   "id": "2026-12-09-sixsigma-CP7rZ7gF_PM",
+   "show": "sixsigma",
+   "show_name": "식스시그마 Six Sigma",
+   "title": "데이터센터 건설이 전혀 지연되지 않을 것이라는 엔비디아 AI 팩토리 총괄 인터뷰｜GTC 워싱턴",
+   "date": "2026-12-09",
+   "published": "2026-12-09 20:00 KST",
+   "link": "https://www.youtube.com/watch?v=CP7rZ7gF_PM",
+   "youtube": "https://www.youtube.com/watch?v=CP7rZ7gF_PM",
+   "audio": null,
+   "duration": "",
+   "desc": "미국에서 데이터센터 주민 반발이 커지자 엔비디아는 데이터센터를 지역마다 다르게 설계하기 시작했고, 토큰 수요가 계속 늘고 있어 반발이 건설을 늦추지는 않는다고 답했습니다. 엔비디아 AI 팩토리 총괄 부사장 워런 바클리와 크루소 정책 총괄 사라 액설로드가 반발의 이유(가정용 전기요금 2~4% 상승 연구, 물, \"저 건물은 뭐지\")와 대응(피닉스에서 30초 안에 데이터센터 전력 약 30% 반환, 폐쇄루프 수냉, 전력 스무딩으로 같은 전력에서 토큰 25~40% 더)을 직접 말했습니다. [원본] 1. 딥워터 자산운용(Deepwater Asset Management) 유튜브 「Fathom E4: Nvidia | AI Factories」 (2026.12.03) https://www.youtube.com/watch?v=4uSIkncy8c8 본 영상은 투자 권유가 아니며, 투자 판단과 그 결과의 책임은 투자자 본인에게 있습니다. [목차] 0:00 콜드 오픈: 최근 반발에 건설이 늦어지나 0:22 1장 2023~24년, 지역사회가 먼저 원했다: 세금과 일자리 2:46 2장 반발의 이유: 전기요금 2~4%, 물, \"저 건물은 뭐지\" 4:47 3장 대응은 지역별 맞춤 설계 6:…",
+   "status": "done",
+   "found": "2026-12-09 23:10 KST",
+   "image": "https://i4.ytimg.com/vi/CP7rZ7gF_PM/hqdefault.jpg",
+   "show_image": null,
+   "lang": "ko",
+   "title_ko": "엔비디아 AI 팩토리 총괄 인터뷰 — 주민 반발에도 데이터센터 건설은 늦어지지 않는다 (GTC 워싱턴)",
+   "desc_ko": "미국에서 데이터센터에 대한 주민 반발이 커지자 엔비디아는 지역마다 다르게 설계하는 방식으로 대응하고 있으며, 토큰 수요가 계속 늘어 반발이 건설을 늦추지는 않는다고 본다. 엔비디아 AI 팩토리 총괄 Warren Barkley와 Crusoe 정책 총괄 Sarah Axelrod가 전기요금 상승·물 사용·낯선 건물에 대한 거부감 등 반발 이유를 짚는다. 대응책으로 전력망에 30초 안에 전력을 돌려주는 기능, 폐쇄 루프 수냉, 전력 평탄화로 같은 전력에서 토큰을 더 뽑는 방법을 설명한다.",
+   "summary": {
+    "title_ko": "엔비디아 AI 팩토리 총괄 인터뷰 — 주민 반발에도 데이터센터 건설은 늦어지지 않는다 (GTC 워싱턴)",
+    "headline": "반발은 설명 비용일 뿐, 토큰 수요는 비선형 — 30초 안에 전력 30% 반환, 같은 전력에서 토큰 25~40% 더",
+    "image": "https://i.ytimg.com/vi/CP7rZ7gF_PM/hqdefault.jpg",
+    "guest": "워런 바클리(Warren Barkley) — 엔비디아 AI 팩토리 담당 부사장 — AI 팩토리 설계 참고안 DSX 제품 전략 총괄",
+    "company": "엔비디아 · Crusoe · 오라클(애빌린 스타게이트) (AI 데이터센터 · 전력망 · 냉각)"
+   }
+  },
   {
    "id": "2026-12-09-oddlots-the-humongous-ramifications-of-the-jensen-huang",
    "show": "oddlots",
@@ -65,6 +119,31 @@
    "lang": "ko",
    "title_ko": "대통령이 만든 민간 조직의 최대주주 문제를 건드리다 (김상훈 기자, 12월 9일)",
    "reason": "주제 무관 — 정부·정치권 조직의 지배구조 시사 뉴스(특정 기업·투자 판단 중심 아님, 애매하면 올리지 않음)"
+  },
+  {
+   "id": "2026-12-09-riskrev-ai-is-coming-for-wall-street-s-labor-budget-gare",
+   "show": "riskrev",
+   "show_name": "RiskReversal Pod",
+   "title": "AI Is Coming for Wall Street's Labor Budget | Gareth Jones, FinTech Collective",
+   "date": "2026-12-09",
+   "published": "2026-12-09 10:00 KST",
+   "link": "",
+   "audio": "https://traffic.megaphone.fm/RRM8576600758.mp3",
+   "duration": "48:17",
+   "desc": "Dan Nathan speaks with fintech investor Gareth Jones of FinTech Collective about his path from operating roles and payments companies to building a venture firm with Brooks that now manages about $1B. They discuss how post-financial-crisis advances in mobile, cloud, and the internet enabled fintech disruption, and how GenAI is accelerating change by targeting both software and labor spend in regulated financial services. Jones describes early machine-learning lessons from MoneyLion, the rise of “service as software” models like Daisy in property management, and ongoing concerns about defensibi…",
+   "status": "done",
+   "found": "2026-12-09 23:10 KST",
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/687f4472-f334-11f1-8438-0736d6bd5399/image/a475fac6853e7a64ff46a1b1413dec80.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "show_image": "https://megaphone-images.spotifycdn.com/podcasts/ca19feda-9d80-11eb-b14a-370397312000/image/d97c0647b679fdf2b4fe26069b6b2fc1.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "title_ko": "Gareth Jones(FinTech Collective) — AI가 월가의 인건비 예산을 노린다",
+   "desc_ko": "Dan Nathan이 핀테크 투자사 FinTech Collective의 Gareth Jones와 이야기한다. 결제 회사 운영 경험에서 약 10억 달러를 운용하는 벤처 회사를 세우기까지의 과정, 금융위기 이후 모바일·클라우드가 핀테크 혁신을 연 배경을 돌아본다. 생성형 AI가 규제 금융업의 소프트웨어 지출뿐 아니라 인건비 지출까지 겨냥하고 있다는 점, MoneyLion의 초기 머신러닝 경험, 부동산 관리 회사 Daisy 같은 '서비스형 소프트웨어' 모델, 그리고 이런 사업의 방어력에 대한 우려를 다룬다.",
+   "summary": {
+    "title_ko": "Gareth Jones(FinTech Collective) — AI가 월가의 인건비 예산을 노린다",
+    "headline": "AI는 소프트웨어 예산을 넘어 인건비 예산을 노린다 — 이익률 10%를 50~60%로 바꾸는 롤업, 그리고 사라지는 '게으름세'",
+    "image": "https://i.ytimg.com/vi/fp2k4LzwYv4/hqdefault.jpg",
+    "guest": "개러스 존스(Gareth Jones) — FinTech Collective 공동 창업자·매니징 파트너 — 뉴욕 핀테크 전문 벤처 투자자",
+    "company": "FinTech Collective · Daisy · Vestwell · Astraeus · MoneyLion (핀테크 · AI 에이전트 · 자산관리 인프라)"
+   }
   },
   {
    "id": "2026-12-09-camillo-chris-camillo-the-80m-trader-betting-on-the-end",
