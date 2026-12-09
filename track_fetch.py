@@ -56,7 +56,14 @@ JP_FEEDS = [("NHK 정치", "https://news.web.nhk/n-data/conf/na/rss/cat4.xml"), 
             ("요미우리 정치", "https://assets.wor.jp/rss/rdf/yomiuri/politics.rdf"), ("요미우리 경제", "https://assets.wor.jp/rss/rdf/yomiuri/economy.rdf"),
             ("아사히 정치", "https://www.asahi.com/rss/asahi/politics.rdf"), ("아사히 경제", "https://www.asahi.com/rss/asahi/business.rdf"),
             ("산케이 정치", "https://assets.wor.jp/rss/rdf/sankei/politics.rdf"),
-            ("야후재팬 국내", "https://news.yahoo.co.jp/rss/categories/domestic.xml"), ("야후재팬 경제", "https://news.yahoo.co.jp/rss/categories/business.xml")]
+            ("야후재팬 국내", "https://news.yahoo.co.jp/rss/categories/domestic.xml"), ("야후재팬 경제", "https://news.yahoo.co.jp/rss/categories/business.xml"),
+            # 2026-12-09 사용자: 일본 전용 뉴스 사이트 추가 — 기업·산업·IT(AX)·정책 원문
+            ("닛케이 비즈니스", "https://assets.wor.jp/rss/rdf/nikkei/business.rdf"), ("닛케이 마켓", "https://assets.wor.jp/rss/rdf/nikkei/markets.rdf"),
+            ("닛칸공업신문", "https://www.nikkan.co.jp/rss/nksrdf.rdf"), ("닛케이 크로스테크", "https://xtech.nikkei.com/rss/index.rdf"),
+            ("ITmedia 비즈니스", "https://rss.itmedia.co.jp/rss/2.0/business.xml"), ("ITmedia AI+", "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml"),
+            ("도요게이자이", "https://toyokeizai.net/list/feed/rss"), ("다이아몬드", "https://diamond.jp/list/feed/rss/dol"),
+            ("산케이 경제", "https://assets.wor.jp/rss/rdf/sankei/economy.rdf"), ("요미우리 주요", "https://assets.wor.jp/rss/rdf/yomiuri/latestnews.rdf"),
+            ("총리관저", "https://www.kantei.go.jp/index-jnews.rdf"), ("재무성", "https://www.mof.go.jp/news.rss")]
 _JP_CACHE = {}
 
 
