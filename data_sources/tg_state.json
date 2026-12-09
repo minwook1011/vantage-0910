@@ -69,6 +69,7 @@
   "cds:2026-12-04",
   "cds:2026-12-07",
   "cds:2026-12-08",
+  "cds:2026-12-09",
   "digest:2026-10-07",
   "digest:2026-10-08",
   "digest:2026-10-09",
@@ -2739,9 +2740,6 @@
   "weekly:2026-11-30"
  ],
  "msg": {
-  "ins:ins-20261117-williams-no-dramatic-action-50bp-front-end-dollar-precedents": [
-   2006
-  ],
   "ins:ins-20261118-son-anthropic-miss-openai-allin-nav-discount": [
    2007
   ],
@@ -4317,8 +4315,13 @@
    871,
    872,
    873
+  ],
+  "cds:2026-12-09": [
+   874,
+   875,
+   876
   ]
  },
  "topics": {},
- "topic_fail_at": 1796854652.955073
+ "topic_fail_at": 1796858389.004578
 }
