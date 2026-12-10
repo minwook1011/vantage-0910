@@ -29,6 +29,7 @@
   "bond:2026-12-04",
   "bond:2026-12-07",
   "bond:2026-12-08",
+  "bond:2026-12-09",
   "cds:2026-10-14",
   "cds:2026-10-15",
   "cds:2026-10-16",
@@ -2749,9 +2750,6 @@
   "weekly:2026-11-30"
  ],
  "msg": {
-  "ins:ins-20261119-trump-shenzhen-30for30-farm-hormuz-trade-winners": [
-   2016
-  ],
   "ins:ins-20261120-greer-301-yearend-export-controls-off-agenda-equipment-path": [
    2017
   ],
@@ -4329,6 +4327,10 @@
   ],
   "pod:2026-12-10-understanding-ee9_yWRNjlA": [
    2375
+  ],
+  "bond:2026-12-09": [
+   882,
+   883
   ]
  },
  "topics": {},
