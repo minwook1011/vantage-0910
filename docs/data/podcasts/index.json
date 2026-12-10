@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 00:25 KST",
+ "updated": "2026-12-11 02:34 KST",
  "episodes": [
   {
    "id": "2026-12-10-understanding-0LuKsNomHQU",
@@ -20,6 +20,31 @@
    "lang": "ko",
    "reason": "쇼츠",
    "title_ko": "중국차의 급부상, 이것 때문이었다"
+  },
+  {
+   "id": "2026-12-10-mad-can-ai-break-encryption-software-factories-self",
+   "show": "mad",
+   "show_name": "The MAD Podcast",
+   "title": "Can AI Break Encryption? Software Factories & Self-Writing Code | Matan Grinberg (Factory)",
+   "date": "2026-12-10",
+   "published": "2026-12-10 21:30 KST",
+   "link": "https://podcasters.spotify.com/pod/show/firstmark/episodes/Can-AI-Break-Encryption--Software-Factories--Self-Writing-Code--Matan-Grinberg-Factory-e3tuaht",
+   "audio": "https://anchor.fm/s/f2ee4948/podcast/play/131065853/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F438950494-44100-2-6cb451b2a622.mp3",
+   "duration": "01:03:20",
+   "desc": "Can AI break encryption? Days after the US government urged a move to post-quantum cryptography, following discoveries made by AI labs, Matan Grinberg says it's time to worry, not panic, and to move fast. Matan is the co-founder and CEO of Factory, the $5 billion company behind the Droid coding agents, and a theoretical physicist by training. His bigger claim: every piece of software will need to be rewritten in the next six to twelve months, and then again every time a new frontier model ships. Then we open up the software factory: agents that run for weeks, why coding was never the hard part…",
+   "status": "done",
+   "found": "2026-12-11 02:25 KST",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/40657026/40657026-1768486187830-f8f544fbc7c46.jpg",
+   "show_image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/40657026/40657026-1768486187830-f8f544fbc7c46.jpg",
+   "title_ko": "AI가 암호를 깰 수 있나? 소프트웨어 팩토리와 스스로 쓰는 코드 | Matan Grinberg (Factory)",
+   "desc_ko": "미국 정부가 AI 연구소들의 발견을 근거로 양자내성암호(PQC)로 서둘러 옮기라고 권고한 직후 녹음된 편이다. 기업가치 50억 달러의 코딩 에이전트 회사 Factory의 공동창업자 겸 CEO Matan Grinberg은 이론물리학자 출신으로, 지금은 패닉이 아니라 빨리 움직일 때라고 말한다. 그는 앞으로 6~12개월 안에 거의 모든 소프트웨어를 다시 써야 하고, 새 최전선 모델이 나올 때마다 또 고쳐 써야 한다고 주장한다. 몇 주씩 도는 에이전트, 코딩은 원래 어려운 부분이 아니었다는 진단, 모델에 묶이지 않는 하네스와 오픈 모델의 토큰 점유율까지 '소프트웨어 팩토리'의 속을 연다.",
+   "summary": {
+    "title_ko": "AI가 암호를 깰 수 있나? 소프트웨어 팩토리와 스스로 쓰는 코드 | Matan Grinberg (Factory)",
+    "headline": "Grinberg: 코딩은 원래 어려운 부분이 아니었다 — AI 암호 경보는 소프트웨어를 고치는 속도를 바꾸라는 경고 사격",
+    "image": "https://i.ytimg.com/vi/6X2Hd64_9Ks/hqdefault.jpg",
+    "guest": "마탄 그린버그(Matan Grinberg) — 코딩 에이전트 회사 Factory 공동창업자 겸 CEO — 이론물리학자 출신",
+    "company": "Factory (AI 코딩 에이전트 · 개발 자동화)"
+   }
   },
   {
    "id": "2026-12-10-understanding-LdSgL40skGs",
