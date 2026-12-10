@@ -2732,6 +2732,7 @@
   "usdkrw:2026-12-07",
   "usdkrw:2026-12-08",
   "usdkrw:2026-12-09",
+  "usdkrw:2026-12-10",
   "weekly:2026-09-28",
   "weekly:2026-10-05",
   "weekly:2026-10-12",
@@ -2744,9 +2745,6 @@
   "weekly:2026-11-30"
  ],
  "msg": {
-  "ins:ins-20261118-waller-50bp-shock-equity-risk-premium-growth-duration": [
-   2011
-  ],
   "ins:ins-20261119-goolsbee-ai-capex-macro-overheating-power-construction": [
    2012
   ],
@@ -4324,6 +4322,9 @@
   ],
   "pod:2026-12-10-sixsigma-_k4Ft71Z3LE": [
    2372
+  ],
+  "usdkrw:2026-12-10": [
+   879
   ]
  },
  "topics": {},
