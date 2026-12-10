@@ -3,6 +3,22 @@
  "slug": "t-678e8450",
  "items": [
   {
+   "id": "c9962209b52d",
+   "kind": "news",
+   "headline": "미 사이버사령부 내부 업무망 2곳 해킹당해 — 공군 소프트웨어 배포 플랫폼에선 중국산 코드 발견돼 접근 제한",
+   "bullets": [
+    "NBC·로이터에 따르면 외국 적대세력이 최근 미군 사이버 작전을 총괄하는 사이버사령부의 내부 업무용 네트워크 2곳에 침입했다. 공격 주체·유출 여부·피해 규모는 확인되지 않았다.",
+    "국방부는 소프트웨어 공급망 공격 시도가 포착되자 4일부터 소프트웨어 개발 작업을 멈추고 관련 시스템을 격리하라고 지시했다. 한 민간 공급업체는 자사 소스코드가 변조됐다고 통보했다.",
+    "미 공군은 핵심 소프트웨어 배포 플랫폼 '플랫폼 원' 접근을 제한했다. AI 기업 아메리칸 인텔리전스가 일부 프로그램에서 중국산 코드를 찾아 지난달 신고한 뒤다."
+   ],
+   "summary": "공군 IT 시스템 보안 사고는 처음이 아니다. 지난달에는 인사·급여·군수·정비 자료를 관리하고 플랫폼 원의 기반 인프라로도 쓰이는 클라우드 플랫폼 '클라우드 원'이 해킹돼 접근이 제한됐다. 다만 중국산 코드 발견과 이번 접근 제한 사이의 직접적인 인과관계는 확인되지 않았다.\n\n국방부는 '여러 비기밀 네트워크를 현대화·보안 강화하는 사전 계획된 업그레이드'이고 일시 중단이 핵심 임무나 주요 작전 플랫폼에 영향을 주지 않는다는 입장이다.\n\n배경으로 미국에선 중국 당국 연계로 추정되는 해커들이 중앙정보국(CIA)·연방수사국(FBI) 전산망을 노린 정황도 나왔고, AI로 취약점 탐색과 공격을 자동화하는 흐름이 정부기관의 새 위협으로 꼽힌다. 이번 사이버사령부 해킹이 중국 소행인지, AI가 쓰였는지는 아직 확인되지 않았다. 군 소프트웨어 공급망 보안 요건 강화가 보안 업체 수요로 이어질지 볼 대목이다.",
+   "title": "美 사이버사령부도 해킹 당해… 공군 SW에선 中 코드 발견",
+   "source": "IT조선",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EaFdQM0l4ZU50TW9xamsySjhpOF9uV2gtalZJcktJeVo2dldaWUNTeXlVT1k5REstQmhhYnpnT0c5V244NlkzSkd3eUNWaEd1NHhUaDNnMlF1am1PaWUtOEJ2UmxydDF5a2VWMThSdkTSAXRBVV95cUxQUnpGZXVSNDFNeXlRLUpneGtvM0VaX3pCVkYxRmd3RWFBWG5yam9mMUVFOExvbU1VY2J0UWhremZ5OExWLXVRZ2ZyQkdrREFnWl9QR3l6U1pzMnBBa1lyd3pYOWlCTXBjWmd6OGlGZUF2MFB3dA?oc=5",
+   "published": "2026-12-11 07:33 KST",
+   "written": "2026-12-11 08:46 KST"
+  },
+  {
    "id": "93abac1d2ef6",
    "kind": "news",
    "headline": "상조업계 1위 웅진프리드라이프 해킹 피해 — 회사 \"개인정보 유출 가능성 배제 못 해\", 7일 홈페이지 공지",
@@ -2275,5 +2291,5 @@
    "written": "2026-10-26 20:55 KST"
   }
  ],
- "updated": "2026-12-09 16:31 KST"
+ "updated": "2026-12-11 08:46 KST"
 }
