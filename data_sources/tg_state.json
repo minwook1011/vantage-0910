@@ -980,6 +980,7 @@
   "trk:blog-ranto28:4e68d313f6ba",
   "trk:blog-ranto28:4fb2a82d64ee",
   "trk:blog-ranto28:524f657ac83d",
+  "trk:blog-ranto28:528e5d8c0d1f",
   "trk:blog-ranto28:543ba76c6b6f",
   "trk:blog-ranto28:57d78d08e7cf",
   "trk:blog-ranto28:599eae228172",
@@ -1483,6 +1484,7 @@
   "trk:googl:8a09d6248fe9",
   "trk:googl:8a3eddda7769",
   "trk:googl:91f1db2d36b4",
+  "trk:googl:92316856f7f2",
   "trk:googl:9b271069ca77",
   "trk:googl:a80ad3b93941",
   "trk:googl:aa8cf104769e",
@@ -1537,6 +1539,7 @@
   "trk:jp-reduced-tax:3a9d1881aead",
   "trk:jp-reduced-tax:4679d49c1592",
   "trk:jp-reduced-tax:5d17d4c3b684",
+  "trk:jp-reduced-tax:87431c2fb72f",
   "trk:jp-reduced-tax:8d9109050760",
   "trk:jp-reduced-tax:8e9a77086278",
   "trk:jp-reduced-tax:96ec29a52a9d",
@@ -1745,6 +1748,7 @@
   "trk:nvda:d72b1b7fd610",
   "trk:nvda:d72ed4298b08",
   "trk:nvda:dbee4179f51d",
+  "trk:nvda:dd60d6777bcb",
   "trk:nvda:e5546ac9f17d",
   "trk:nvda:e67abae1c76a",
   "trk:nvda:e7dd7289e820",
@@ -1772,6 +1776,7 @@
   "trk:open-ai:180776a97670",
   "trk:open-ai:18fc0c1cb767",
   "trk:open-ai:1d67db178539",
+  "trk:open-ai:1d838b30fc36",
   "trk:open-ai:1f713b361cf7",
   "trk:open-ai:1fa5cc2ee7db",
   "trk:open-ai:207cd9e8256a",
@@ -1870,6 +1875,7 @@
   "trk:open-ai:eeb81d625596",
   "trk:open-ai:f22f1b3149c8",
   "trk:open-ai:f27d429ee25e",
+  "trk:open-ai:f6572cb53f21",
   "trk:open-ai:f6bef284d279",
   "trk:open-ai:f787bce1124a",
   "trk:open-ai:fa41575f564d",
@@ -1981,6 +1987,7 @@
   "trk:t-62bbe9b6:cc78ca886c14",
   "trk:t-62bbe9b6:d45005279b81",
   "trk:t-62bbe9b6:e12a096091e5",
+  "trk:t-62bbe9b6:e1e0bc0f5376",
   "trk:t-62bbe9b6:e966a89da976",
   "trk:t-62bbe9b6:edf0aaea3b3a",
   "trk:t-62bbe9b6:ef7c8703c78a",
@@ -2098,6 +2105,7 @@
   "trk:t-678e8450:c67629b37a78",
   "trk:t-678e8450:c711693d6fbf",
   "trk:t-678e8450:c7ee3c66936e",
+  "trk:t-678e8450:c9962209b52d",
   "trk:t-678e8450:cdb8c8dfa733",
   "trk:t-678e8450:cef2a7300e4c",
   "trk:t-678e8450:d76a6fe5732d",
@@ -2196,6 +2204,7 @@
   "trk:t-759fd052:7d78b722dcc2",
   "trk:t-759fd052:7e19d8105ede",
   "trk:t-759fd052:7e9c179f94f7",
+  "trk:t-759fd052:82117f605d60",
   "trk:t-759fd052:8418c26de56b",
   "trk:t-759fd052:868b4de728f2",
   "trk:t-759fd052:87ebe4508dfe",
@@ -2774,39 +2783,6 @@
   "weekly:2026-11-30"
  ],
  "msg": {
-  "gpu:2026-11-23": [
-   684
-  ],
-  "bond:2026-11-23": [
-   685,
-   686
-  ],
-  "macro:2026-11-24": [
-   687,
-   688,
-   689
-  ],
-  "nebius:2026-11-25": [
-   690
-  ],
-  "usdkrw:2026-11-25": [
-   691
-  ],
-  "cds:2026-11-24": [
-   692,
-   693,
-   694
-  ],
-  "or:2026-11-24": [
-   695
-  ],
-  "gpu:2026-11-24": [
-   696
-  ],
-  "bond:2026-11-24": [
-   697,
-   698
-  ],
   "macro:2026-11-25": [
    699,
    700,
@@ -4348,6 +4324,33 @@
    890,
    891,
    892
+  ],
+  "trk:googl:92316856f7f2": [
+   2396
+  ],
+  "trk:open-ai:1d838b30fc36": [
+   2397
+  ],
+  "trk:open-ai:f6572cb53f21": [
+   2398
+  ],
+  "trk:t-759fd052:82117f605d60": [
+   2399
+  ],
+  "trk:blog-ranto28:528e5d8c0d1f": [
+   2400
+  ],
+  "trk:t-62bbe9b6:e1e0bc0f5376": [
+   2401
+  ],
+  "trk:nvda:dd60d6777bcb": [
+   2402
+  ],
+  "trk:t-678e8450:c9962209b52d": [
+   2403
+  ],
+  "trk:jp-reduced-tax:87431c2fb72f": [
+   2404
   ]
  },
  "topics": {},
