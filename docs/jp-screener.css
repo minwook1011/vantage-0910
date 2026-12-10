@@ -664,3 +664,11 @@ tbody tr:hover{background:linear-gradient(90deg,rgba(67,98,175,.15),rgba(231,236
 /* 재무제표 첫 열(항목 이름) 고정 — 옆으로 넘겨도 보이게(2026-10-22) */
 .fintab thead th:first-child,.fintab tbody th{position:sticky;left:0;z-index:3;background:var(--surface);box-shadow:1px 0 0 var(--line)}
 .fgval.in{fill:#fff}
+
+/* 2026-12-10 사용자: 「피트이지 기존점·점포 숫자 글자 겹침」 — 종목 창 표 머리글은 한글이 많아 고정폭 글꼴+자간이면 칸을 넘쳐 옆 칸과 붙어 보인다.
+   종목 창 안 표 머리글은 본문 글꼴·자간 0, 월차 원본 표의 긴 열 이름은 두 줄까지 접는다. */
+#panel thead th{font-family:inherit;letter-spacing:0}
+#panel .dsec{letter-spacing:.03em}
+.mo24 th{white-space:normal;min-width:4.6em;max-width:9em;line-height:1.3;vertical-align:bottom;word-break:keep-all}
+.mo24 th:first-child{min-width:3.4em}
+.fintab .fco{max-width:100%}
