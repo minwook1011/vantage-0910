@@ -3,6 +3,54 @@
  "slug": "t-678e8450",
  "items": [
   {
+   "id": "8b175f5badec",
+   "kind": "news",
+   "headline": "나이지리아 당국, 세계 정상·유명인 여행서류 대규모 유출 사실 확인(AP) — 6개국 출입국 시스템 뚫려 올트먼·게이츠 여권, 한국인 전자비자 9,843건도 노출",
+   "bullets": [
+    "보안 연구원 이턴 즈비어가 블랙햇 유럽 2026에서 나이지리아·에티오피아·스리랑카·가나·잠비아·피지 6개국 출입국 시스템의 보안 결함을 공개했고, 나이지리아 당국이 대규모 유출을 확인했다(AP).",
+    "나이지리아에선 해외 여권 신청 약 83만 건 등이 노출됐고, 샘 올트먼 오픈AI CEO의 2023년 방문 당시 여권 사본도 남아 있었다. 올트먼은 이후 여권을 바꿨다.",
+    "에티오피아에선 2022년 10월~올해 6월 한국인이 낸 전자비자 신청서 9,843건이 노출됐다. 일부 국가는 계정 없이 비자 승인·거부까지 가능했다."
+   ],
+   "summary": "문제는 서버가 아니라 일부 국가 출입국 시스템 로그인 페이지의 웹 코드에 있었다. 로그인 화면을 우회하면 누구나 관리자 화면에 들어갈 수 있었다는 게 연구원 설명이다. 노출된 인물에는 빌 게이츠, 에마뉘엘 마크롱 프랑스 대통령, 해리 왕자 부부, 토니 블레어 전 영국 총리 등이 포함됐다.\n\n연구원은 AI 등장으로 이런 허점을 찾아 악용하기가 훨씬 쉬워졌다고 경고했다. 각국 정부가 비자·출입국 업무를 외부 웹 시스템으로 넘기면서 생긴 보안 공백이 드러난 사례다.\n\n남은 쟁점은 실제 악용 여부와 각국의 후속 조치다. 한국인 비자 신청서 노출에 대한 국내 당국의 대응도 지켜볼 부분이다.",
+   "title": "Nigerian authorities confirm large-scale data breach of world leaders’ travel documents",
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSXlUZWcxazdiWDdKejQyZE1IMGVWLUotU0JGMHNnUjllQ2lZSHNaRVRRQU5qblJ3T3lfOGtxZjNsMUhGMlQ5THBIY0t5T18yVTNiT0p6dDhLcUhib2JsM3lZZDIwSGgwZ0ZpNlJDU1o3VGE3YWxIYzl6YlpKdnNfX0UyR2x6VjdxZXNOTlBZZw?oc=5",
+   "published": "2026-12-11 17:56 KST",
+   "written": "2026-12-11 18:20 KST"
+  },
+  {
+   "id": "a9c1785e0367",
+   "kind": "news",
+   "headline": "라쿠텐증권, 데이터 유출 피해 고객 270만 명에 1인당 12달러 지급(로이터)",
+   "bullets": [
+    "일본 라쿠텐증권이 고객 정보 유출 사고와 관련해 고객 약 270만 명에게 1인당 12달러 상당을 지급한다고 로이터가 보도했다.",
+    "라쿠텐증권은 12월 4일 외부 무단 접근에 따른 유출 피해 고객 보상을 검토한다고 밝힌 바 있다.",
+    "유출 원인은 시스템 업데이트 과정에서 고객 정보가 옮겨진 테스트 환경이었다."
+   ],
+   "summary": "이번 보도는 보상 '검토'에서 지급 규모가 정해진 단계로 넘어간 것이다. 본문을 직접 확인하지 못해 지급 방식·시점은 확인되지 않았다.\n\n앞서 보도된 유출 규모는 매체마다 다르다. 로그인 아이디 등 계정 정보 기준 약 1,125만 계좌, 이름·주소·금융자산 정보가 포함된 계좌 약 447만 개라는 집계가 나왔다. 270만이라는 숫자는 고객이 직접 신고한 자산 구간 기록 약 271만 건과도 겹쳐, 대상 범위는 회사 공식 발표로 확인이 필요하다.\n\n일본에선 이 사고를 두고 집단소송 움직임도 나온 상태다. 보상 비용과 소송, 금융청 대응이 남은 쟁점이다.",
+   "title": "Rakuten Securities to pay 2.7 million customers $12 each over data breach",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQkZMVUEydnZIeDBmaDlBeVpJcHd3NG9aLVdFNVI2Ym5IV2F6M2c3VUM3ZzBaTzYwZW12ZDZwUEtzeGdBWng3eVdSemR0QTJSU3dhcW95OTFfREJZM2ZEMlBVVmZwT01WUl9pc3lveEpDQUVlZklISU5yUzNUcGxoQjRmeXczemNkYU1mM2RhdnlNbnJabThqWkxUSWJfeVR4YV9Kc2FQek5QUFNxMTNCRmtFRndrOFpIUjhRQXJpVG44MUhRT3VIeg?oc=5",
+   "published": "2026-12-11 17:48 KST",
+   "written": "2026-12-11 18:20 KST"
+  },
+  {
+   "id": "38161a0d3ba5",
+   "kind": "news",
+   "headline": "크라우드스트라이크 \"AI 활용 시스템 침입, 7월 이후 100배 가까이 늘어 10~11월 두 달간 600건\" — 미국 17개 주 실업급여 시스템도 공격받아",
+   "bullets": [
+    "크라우드스트라이크가 관측한 AI 활용 침입 건수가 7월 이후 약 100배로 늘어 10~11월에만 600건에 달했다(매일경제).",
+    "AP통신에 따르면 미국 17개 주 실업급여 시스템이 공격받아 사망자 명의 신청 급증, 수급자 이메일·계좌 정보 변경 같은 이상 징후가 나왔다. 미 당국은 일부 공격에 AI가 쓰인 것으로 보고 수사 중이다.",
+    "과기정통부는 LG CNS·LG에너지솔루션·LG전자 침해사고 조사를 위한 민관합동조사단을 11일 꾸려 조사에 착수했다."
+   ],
+   "summary": "AI가 취약점 탐색부터 침투까지 자동화하면서 패치가 나와도 적용 전에 뚫리는 일이 잦아졌다. 마이크로소프트가 정기 업데이트 이틀 만에 웹서버(IIS) 긴급 패치를 다시 냈고, 보안업체 헌트리스는 10일 오후까지 약 2,945곳 서버 3,247대가 뚫렸다고 집계했다.\n\n이스라엘 보안업체 시그니아의 가이 시걸 CEO는 10월 29일 하루에 지원을 거절해야 했던 피해 기업 수가 올해 상반기 전체와 비슷했다고 말했다. 사고 대응 수요가 공급을 넘어서고 있다는 뜻이다.\n\n국내는 서버 관리를 외부에 맡긴 기업이 많고 보안 지원이 끝난 2012년식 윈도 서버도 남아 있어 취약하다. 한국인터넷진흥원(KISA)이 9일 업데이트를 권고했지만 국내 피해 규모는 아직 확인되지 않았다.",
+   "title": "AI 활용 해킹 5개월새 100배 … 정부·기업 방어 비상",
+   "source": "매일경제",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB0RVdzUWhrQVdrT25VZ0hNdURxWnBLTVMwcVJxdzFMOFg0WUJxcE5nT2hGZk9qYXcwcEVuU1FOb0lHeGRiMlE?oc=5",
+   "published": "2026-12-11 16:38 KST",
+   "written": "2026-12-11 18:20 KST"
+  },
+  {
    "id": "791c5805e620",
    "kind": "news",
    "headline": "편의점 CU 고객센터 시스템 해킹 — 고객 개인정보 497건 유출, BGF리테일 해당 시스템 가동 중단",
@@ -2451,5 +2499,5 @@
    "written": "2026-10-26 20:55 KST"
   }
  ],
- "updated": "2026-12-11 16:23 KST"
+ "updated": "2026-12-11 18:20 KST"
 }
