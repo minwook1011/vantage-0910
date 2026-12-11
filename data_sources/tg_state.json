@@ -1531,6 +1531,7 @@
   "trk:jp-ldp-policy:bcfb68a7cbe4",
   "trk:jp-ldp-policy:c377219443a0",
   "trk:jp-ldp-policy:c72338d4f6c0",
+  "trk:jp-ldp-policy:d1990b5cd343",
   "trk:jp-ldp-policy:d70be49dc357",
   "trk:jp-ldp-policy:d7aea9b74ed3",
   "trk:jp-ldp-policy:e45f4b0cc17e",
@@ -1580,6 +1581,7 @@
   "trk:meta:63b8985256e0",
   "trk:meta:6c153a2d32a2",
   "trk:meta:7a67c0172163",
+  "trk:meta:7b5f355fca2c",
   "trk:meta:84061af62b60",
   "trk:meta:8aa04a790b51",
   "trk:meta:8adca406ce1b",
@@ -2040,6 +2042,7 @@
   "trk:t-678e8450:548158c48d72",
   "trk:t-678e8450:55aa3df57a03",
   "trk:t-678e8450:566ad8e5ef85",
+  "trk:t-678e8450:56e4f40fc64e",
   "trk:t-678e8450:5713ae250b90",
   "trk:t-678e8450:5716d2802232",
   "trk:t-678e8450:5754ef7c3bb4",
@@ -2165,6 +2168,7 @@
   "trk:t-759fd052:25f779bfe028",
   "trk:t-759fd052:263f859fd838",
   "trk:t-759fd052:27ecb1561f7e",
+  "trk:t-759fd052:2a4bd85f3d85",
   "trk:t-759fd052:2d8e91d74383",
   "trk:t-759fd052:31e5657cd5c0",
   "trk:t-759fd052:34932413f09c",
@@ -2787,20 +2791,6 @@
   "weekly:2026-11-30"
  ],
  "msg": {
-  "gpu:2026-11-25": [
-   707
-  ],
-  "or:2026-11-25": [
-   708
-  ],
-  "nebius:2026-11-27": [
-   709
-  ],
-  "cds:2026-11-26": [
-   710,
-   711,
-   712
-  ],
   "or:2026-11-26": [
    713
   ],
@@ -4351,8 +4341,20 @@
   ],
   "trk:t-678e8450:61b08c000d4d": [
    2407
+  ],
+  "trk:meta:7b5f355fca2c": [
+   2408
+  ],
+  "trk:t-759fd052:2a4bd85f3d85": [
+   2409
+  ],
+  "trk:t-678e8450:56e4f40fc64e": [
+   2410
+  ],
+  "trk:jp-ldp-policy:d1990b5cd343": [
+   2411
   ]
  },
  "topics": {},
- "topic_fail_at": 1796952286.882362
+ "topic_fail_at": 1796959277.608413
 }
