@@ -1520,6 +1520,7 @@
   "trk:googl:e0909f2ba801",
   "trk:googl:e13cf9b9620a",
   "trk:googl:e1b7d633abdb",
+  "trk:googl:e591bd4f8b60",
   "trk:googl:e68b30408349",
   "trk:googl:ed551a3df955",
   "trk:googl:eda4495a612a",
@@ -1668,6 +1669,7 @@
   "trk:msft:ffe78311896b",
   "trk:nbis:0de431349b40",
   "trk:nbis:17afadb7607a",
+  "trk:nbis:3481304b56a8",
   "trk:nbis:41874701b44e",
   "trk:nbis:41dcc5717a8e",
   "trk:nbis:72429f93efe2",
@@ -1883,6 +1885,7 @@
   "trk:open-ai:caba5ce972bf",
   "trk:open-ai:cc2da5ba597a",
   "trk:open-ai:ccba6ff6fb59",
+  "trk:open-ai:d1231e6bcb08",
   "trk:open-ai:d294d2a35472",
   "trk:open-ai:d29f77bf9e1b",
   "trk:open-ai:d506c92129fb",
@@ -2833,15 +2836,6 @@
   "weekly:2026-11-30"
  ],
  "msg": {
-  "trk:t-678e8450:57eb5a427034": [
-   2034
-  ],
-  "trk:t-678e8450:f4abf42961de": [
-   2035
-  ],
-  "pod:2026-12-01-sixsigma-0tcYGahxmaU": [
-   2036
-  ],
   "bond:2026-11-30": [
    758,
    759
@@ -4382,8 +4376,17 @@
   ],
   "pod:2026-12-11-riskrev-danny-moses-look-what-s-happening-around-the-wor": [
    2447
+  ],
+  "trk:nbis:3481304b56a8": [
+   2448
+  ],
+  "trk:googl:e591bd4f8b60": [
+   2449
+  ],
+  "trk:open-ai:d1231e6bcb08": [
+   2450
   ]
  },
  "topics": {},
- "topic_fail_at": 1797008925.511276
+ "topic_fail_at": 1797016822.57698
 }
