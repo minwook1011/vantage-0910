@@ -3,6 +3,102 @@
  "slug": "t-678e8450",
  "items": [
   {
+   "id": "791c5805e620",
+   "kind": "news",
+   "headline": "편의점 CU 고객센터 시스템 해킹 — 고객 개인정보 497건 유출, BGF리테일 해당 시스템 가동 중단",
+   "bullets": [
+    "CU를 운영하는 BGF리테일이 11일 홈페이지 공지로 고객센터에 문의했던 일부 고객 개인정보 497건이 외부 해킹으로 유출됐다고 밝혔다.",
+    "항목별로 이름 330건, 이메일 156건, 휴대전화번호 44건이고, 이름만 나간 경우가 316건이다. 유출 시점은 이달 2일께로 추정된다.",
+    "회사는 4일 고객상담 서버에 신원 미상 외부 IP 침입 정황을 처음 알고 한국인터넷진흥원에 신고했고, 포렌식 조사로 10일 오후 실제 유출을 확인했다."
+   ],
+   "summary": "BGF리테일은 이번 사고가 CU 멤버십 회원 데이터베이스와 따로 운영되는 고객상담 시스템에서 났기 때문에 일반 멤버십 회원 정보는 피해가 없다고 설명했다. 침해 경로를 막고 해당 시스템 운영을 멈춘 상태에서 관계기관 신고와 추가 조사를 하고 있다.\n\n규모는 작지만 최근 금융권(현대카드·예탁결제원)과 알뜰폰·상조업체로 이어진 연쇄 해킹이 대형 유통사 고객 창구까지 번졌다는 점에서 의미가 있다. 침입을 알아챈 시점(4일)과 실제 유출 확인(10일) 사이에 6일이 걸린 점, 유출 규모가 추가 조사에서 늘어날지가 남은 쟁점이다.",
+   "title": "CU 고객센터 해킹에 이름·전화번호 등 개인정보 497건 유출",
+   "source": "매일경제 마켓",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94VjFTdWZKeVA4QWVMUU9yYVlGNnB6bklHN0pxTFUwcHpNMGN6aUZ4bUtyZ1pMdF9TZVJJMWRVZkNNdWhKX3c5VWtJZ2dka3BNbVE?oc=5",
+   "published": "2026-12-11 15:52 KST",
+   "written": "2026-12-11 16:23 KST"
+  },
+  {
+   "id": "41b612a21a84",
+   "kind": "news",
+   "headline": "산업부, AI 해킹·AI 안경 등 기술유출 신종 위협 대응책 제시 — 중소 협력사 모의훈련 지원, 사고 땐 관계부처 합동 현장조사",
+   "bullets": [
+    "박동일 산업통상부 차관이 11일 과기정통부·한국인터넷진흥원과 반도체·이차전지 등 주요 기업을 불러 '기술유출 신종 위협 대응 간담회'를 열었다.",
+    "예방 단계로 AI·클라우드 보안 가이드를 배포하고 중소 협력사에 공격표면 점검·모의훈련을 지원하며, 국가핵심기술 보유기관의 AI 보안 위협 대응체계 점검을 강화한다.",
+    "사고가 나면 관계부처 합동 현장조사로 원인을 찾고, 피해 기업에는 보안 컨설팅·보안제품·클라우드 보안 서비스 도입을 지원한다."
+   ],
+   "summary": "정부가 꼽은 새 위협은 AI를 이용한 해킹과 AI 안경·초소형 카메라를 이용한 정보 수집이다. 대응 방향은 '예방-대응-사후관리' 세 단계로 짰다.\n\n박 차관은 기업들에 보안을 비용이 아니라 투자로 보고 전담 인력과 보안 시스템에 투자해 달라고 했다. 특히 제조업 AI 전환으로 계열사·협력사 사이 데이터 연결 구간이 넓어진 만큼 그 구간의 취약점을 먼저 점검하라고 주문했다. 구체적인 예산 규모나 지원 대상 수는 나오지 않았다.",
+   "title": "해킹부터 AI 안경까지…산업부, 기술유출 신종 위협에 민·관 공동 대응",
+   "source": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzVkhmdi1XUDc1OVhqc1hzQTBHVExld0VJbmhCZjVsdVhQMVNQbjQta0Vsb2ZJb3RhNGFLTk9hdzFiTHc2RjYxb1NRZkQ0Uk1kTVA5NDRVNVo1bS1ZeUxOc9IBeEFVX3lxTE9QTC10QW81ZXJxcGlzQUNTZDA4YlpHRmVvc0xqQzdtUWFneHNqTXgyZ3pyaUthOTJqRUltYktqODMtM19kZGpVUEpEZ1hiQ2FiQUJwTTJ4cDJfZFN4LXIzYllrbEd5dGhJNWVIclM4dlFPY05XUTMxbg?oc=5",
+   "published": "2026-12-11 15:49 KST",
+   "written": "2026-12-11 16:23 KST"
+  },
+  {
+   "id": "2da67afde4c3",
+   "kind": "news",
+   "headline": "[후속] 금감원, 가맹점주 정보 80만건 유출된 현대카드 현장점검 16일까지 — 금융위·금감원은 예탁결제원도 점검 착수",
+   "bullets": [
+    "금융감독원이 10일부터 가맹점주 개인정보 약 80만건이 유출된 현대카드를 현장점검하고 있다. 16일까지 진행하고 필요하면 연장한다.",
+    "금융위원회와 금융감독원은 10일 주주 63명 정보가 유출된 한국예탁결제원에도 현장점검에 들어갔다. 예탁원은 금융위가 주무 감독기관이다.",
+    "현대카드는 6일 로그인 없이 쓰는 '가맹점별 적립률 조회' 페이지로 해킹당했고, 이번 금융권 연쇄 해킹 중 카드업계 첫 사례였다."
+   ],
+   "summary": "예탁원은 8일 증권대행 홈페이지가 외부 공격을 받아 주주 63명의 정보가 나갔다. 계좌번호나 배당금 지급내역 같은 금융거래정보는 포함되지 않았다고 밝혔다.\n\n두 사고 모두 인증 없이 열리는 웹 페이지가 뚫렸다는 공통점이 있다. 당국이 사고 확인 직후 현장점검에 나선 만큼, 점검 결과에 따라 제재 수위와 함께 금융권 전반의 비로그인 조회 페이지 보안 기준이 바뀔지가 관심이다.",
+   "title": "금융당국, 해킹에 뚫린 현대카드·예탁원 현장점검",
+   "source": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Fa0dfUUhseTR0UHVOalVSa0dfUjhMc2hKOVNrZXlIdEJnX0xoWF9hREdoNmlIcmdvem1KOVYxaEZoMUd2alIxRk9oSUlJcUFkMmxwclRnOGNRZVHSAWBBVV95cUxNQnp5TE9QTHNYTGZrV1hzTlVrX0d5cHYzWk9HMFRBUFNwUkZmUl9tWEVhMGxCVFZsV0VDTk1HT3VOSWFVaGNHYUpCMVEzUVB5LVN3clpLU2d4dFZhaGpEdUY?oc=5",
+   "published": "2026-12-11 15:42 KST",
+   "written": "2026-12-11 16:23 KST"
+  },
+  {
+   "id": "d03ad002b2f3",
+   "kind": "news",
+   "headline": "마이크로소프트 웹서버 IIS 고위험 취약점 사흘 새 3건 — 최고 9.8점 '네메시스'는 공개 이틀 만에 2,863개 조직 서버 3,157대 공격받아",
+   "bullets": [
+    "마이크로소프트가 10일 웹서버 소프트웨어 IIS의 새 취약점(CVE-2026-105519, 심각도 8.1점)을 고치는 긴급 패치를 냈다. 로그인 없이 접근 제한을 우회해 정보 탈취·서비스 거부·원격 코드 실행까지 가능한 문제다.",
+    "8일 정기 업데이트로 고친 '네메시스'(9.8점, 원격 코드 실행)와 'IIS2블리드'(7.5점, 정보 유출)까지 사흘 새 3건이고, 이 중 2건은 이미 실제 공격에 쓰이고 있다.",
+    "네메시스는 보안업체 서치라이트 사이버 연구원이 오픈AI 코덱스·데이브레이크 모델로 찾아낸 결함이다. 최소 12년 전부터 있던 결함으로 2014년 공개된 소스 코드에도 있었다."
+   ],
+   "summary": "공격 확산 속도가 빠르다. 보안업체 헌트리스 집계로 10일 기준 2,863개 조직의 서버 3,157대가 네메시스 공격 영향을 받았다. 그레이노이즈는 패치 공개 5시간 25분 만에 취약 서버를 찾는 탐색을, 13시간 9분 만에 첫 공격 시도를 포착했다. 이번 긴급 패치 대상 취약점은 네메시스를 조사하다 추가로 발견됐다.\n\n마이크로소프트는 인터넷에 노출된 IIS 서버부터 윈도·닷넷 프레임워크 보안 업데이트를 모두 적용하고 재부팅하라고 권고했다. 인증에 쓰는 '머신키'가 탈취됐는지 조사해 기존 키를 바꾸고, 공격자가 심어 둔 악성 코드·백도어가 남았는지도 점검해야 한다. 패치만으로는 이미 빼앗긴 키로 들어오는 공격을 막지 못하기 때문이다. AI 모델로 오래된 결함을 찾아내는 속도가 빨라지면서 공개 직후 대량 공격으로 이어지는 흐름이 다시 확인됐다.",
+   "title": "MS 웹서버 노린 해킹 확산…사흘 새 고위험 취약점 3건",
+   "source": "IT조선",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2LTlNT2pma2xKQjNoUU1QVE1nLUJiTlVZUWJyT1dKaDdXOXBrQkF5dEgxZlhKcTQ1MXlLQmRZQWFCdzRJMnBvMEYweGVPLXlsZURrVTNlTEJ4LVRMNm00bVVFVk9qUWF3NnB1TXdqT07SAXRBVV95cUxPdS1wT2pyRnJCZ05RdEtLamkwbDcwUzR1bU9DRUx0cUlhRFNiSWg4bkszNVFMZzNCZ2libnZUMUdqR3o5NVpwM2JraGZnOEZldEcwbzM1aWs0TDR6UFVhTGtVbzJic3o2N3NmVGJIakI1RWV0cA?oc=5",
+   "published": "2026-12-11 15:08 KST",
+   "written": "2026-12-11 16:23 KST"
+  },
+  {
+   "id": "871880fc57e5",
+   "kind": "news",
+   "headline": "EU 회원국, 유럽 슈퍼마켓 냉장설비 사이버공격 배후 이란 해킹 조직 제재안 승인 — 14일 외교이사회서 공식 채택 전망(폴리티코)",
+   "bullets": [
+    "폴리티코가 EU 외교관 3명을 인용해 EU 회원국이 이란 해킹 조직에 대한 신규 제재안을 승인했다고 10일 보도했다. 14일 EU 외교이사회에서 공식 채택될 전망이다.",
+    "프랑스 침해사고대응팀(CERT-FR)은 지난달 자국 슈퍼마켓 약 700곳 공격에 이란 혁명수비대 소속 3명이 관여했다고 발표했다. 'CyberAveng3rs'로 알려진 샤히드 카베 부대 등 두 부대 소행으로 봤다.",
+    "구체적인 제재 대상·조치는 아직 공개되지 않았다. 과거 EU 사이버 제재에는 여행 금지와 자산 동결이 들어갔다."
+   ],
+   "summary": "10~11월 프랑스뿐 아니라 벨기에·룩셈부르크·스웨덴·아일랜드·네덜란드·에스토니아에서도 슈퍼마켓 냉장 설비를 노린 비슷한 공격이 있었다. 다만 프랑스를 빼면 다른 나라들은 아직 배후를 공개적으로 지목하지 않았다.\n\n프랑스 정부는 지난달 추가 공격을 막기 위해 모든 수단을 쓰겠다며 EU 차원의 이란 개인·단체 제재를 추진하겠다고 밝힌 바 있다. 국가 배후 조직이 유통 매장의 산업제어 설비까지 노린 사례에 EU가 제재로 대응하는 것이어서, 14일 확정되는 제재 대상과 범위가 관심이다.",
+   "title": "EU, '슈퍼마켓 냉장고 사이버공격' 이란 해킹 조직 제재키로",
+   "source": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aTmRPMHo2NHIyV0Q3XzN5SUNLVGNPWVBINVVGczh3OGlkNTRQY1BJR0dQZk9kRG04bjkwOHdQeXVMbmd3Z2d0a2ljZ1JPblNnOS0wWlo2WFpJZlnSAWBBVV95cUxNTzVNbFlSSV9Qb19wU2lMRWFvbndHcmZ3akw1QTNLRGMzc3RwN2NjMVRxWVB1cDdNbXR4bmIydE1nQ1ZzMTNfZlRsR0NvU2tyRE1uekJUTDlMOHdmRFVwS2g?oc=5",
+   "published": "2026-12-11 14:43 KST",
+   "written": "2026-12-11 16:23 KST"
+  },
+  {
+   "id": "2a7fb34a31fa",
+   "kind": "news",
+   "headline": "알뜰폰 열흘 새 5개사 개인정보 유출 — 과기정통부, 21개사 긴급 점검회의 열고 연내 KISA 모의해킹 등 민관 합동점검 착수",
+   "bullets": [
+    "과기정통부가 11일 알뜰폰스퀘어에서 한국인터넷진흥원(KISA)·알뜰통신사업자협회·주요 알뜰폰 사업자 21개사와 민관 합동 긴급 점검회의를 열었다. 열흘 새 5개 사업자에서 개인정보 유출 사고가 났다.",
+    "전체 알뜰폰 사업자에 보안 자체점검 체크리스트를 배포해 즉시 점검·보완하게 하고, 연내 KISA 모의해킹을 포함한 민관 합동점검에 들어간다.",
+    "사업자별 정보보호 인력·투자·관리체계 현황도 파악해 필요하면 업계 전체 개선방안을 만든다."
+   ],
+   "summary": "회의에서는 피해 현황과 공격에 쓰인 보안 취약점을 공유하고, 사업자별 사고 대응·보완 조치와 피해 이용자 안내·문의 대응이 제대로 되고 있는지 점검했다. 합동점검에서는 취약점 보완 이행 여부와 함께 정보보호·이용자 보호 관련 법적 의무를 지키는지도 확인한다.\n\n알뜰폰 가입자는 1천만명을 넘는다. 과기정통부는 AI 등을 악용한 공격이 고도화되고 있어 알뜰폰 정보보호 체계 전반을 다시 점검하겠다고 했다. 중소 사업자가 많은 알뜰폰 업계 특성상 보안 투자 여력이 관건이며, 점검 결과에 따라 보안 의무가 강화될 가능성이 있다.",
+   "title": "과기정통부, 알뜰폰 해킹 긴급 점검…연내 KISA 모의해킹 착수",
+   "source": "매일경제 마켓",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kQ3phOHRKYmliZXVlWWg5NjNrRzZNNTlldlVJcXhhdFVaaGpySG9XdXNYT3dwSVFNdzRfZk5CcXkyZG9VNlNNd21tSHhZUnNMNkE?oc=5",
+   "published": "2026-12-11 14:31 KST",
+   "written": "2026-12-11 16:23 KST"
+  },
+  {
    "id": "9a8c11193686",
    "kind": "news",
    "headline": "대만 방열 부품 대기업 젠티크(健策), 해킹 피해 공시 — 해커 조직이 다크웹서 회사 자료 탈취 주장",
@@ -2355,5 +2451,5 @@
    "written": "2026-10-26 20:55 KST"
   }
  ],
- "updated": "2026-12-11 14:23 KST"
+ "updated": "2026-12-11 16:23 KST"
 }
