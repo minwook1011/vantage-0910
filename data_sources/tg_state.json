@@ -820,6 +820,7 @@
   "trk:222800:0d80e8fc103e",
   "trk:222800:596bb046d5e2",
   "trk:222800:aad17fcb6667",
+  "trk:222800:d0b464ee31fd",
   "trk:356860:19ef5ac6fea3",
   "trk:356860:2bf3ca152f92",
   "trk:356860:c7cfa23070c3",
@@ -907,6 +908,7 @@
   "trk:ax:89046658c057",
   "trk:ax:8fe2417a1a7c",
   "trk:ax:95c7ad126bc7",
+  "trk:ax:95f34f15bc81",
   "trk:ax:9794676d25c2",
   "trk:ax:98c3eb064d05",
   "trk:ax:a040e9d6084b",
@@ -1851,6 +1853,7 @@
   "trk:open-ai:9d3dffd4f307",
   "trk:open-ai:9ea2c09d2dc8",
   "trk:open-ai:a23ec47e45ed",
+  "trk:open-ai:a27563f2909d",
   "trk:open-ai:a497a903670d",
   "trk:open-ai:a5b75d7e7c47",
   "trk:open-ai:aa1d6e7990dd",
@@ -1956,6 +1959,7 @@
   "trk:t-3f524a5b:390ae7817e3e",
   "trk:t-3f524a5b:3d578f6594f1",
   "trk:t-3f524a5b:57f88511ea4d",
+  "trk:t-3f524a5b:6fc28628f2f8",
   "trk:t-3f524a5b:7b27e7e63245",
   "trk:t-3f524a5b:7c949b57af14",
   "trk:t-3f524a5b:91a3609658e1",
@@ -2045,6 +2049,7 @@
   "trk:t-678e8450:31b26aff29a2",
   "trk:t-678e8450:332493dca85d",
   "trk:t-678e8450:37c427c4dcfa",
+  "trk:t-678e8450:38161a0d3ba5",
   "trk:t-678e8450:3bcdef5f8904",
   "trk:t-678e8450:3ed448167a4a",
   "trk:t-678e8450:41b612a21a84",
@@ -2095,6 +2100,7 @@
   "trk:t-678e8450:8794a23587d5",
   "trk:t-678e8450:880e1c57f561",
   "trk:t-678e8450:89d27cd3ea00",
+  "trk:t-678e8450:8b175f5badec",
   "trk:t-678e8450:8c1744b2e8b9",
   "trk:t-678e8450:9153c6adca15",
   "trk:t-678e8450:91f15768b4cd",
@@ -2113,6 +2119,7 @@
   "trk:t-678e8450:a444f0af9551",
   "trk:t-678e8450:a477e7691b3a",
   "trk:t-678e8450:a5428e26fd43",
+  "trk:t-678e8450:a9c1785e0367",
   "trk:t-678e8450:abce50538b5f",
   "trk:t-678e8450:b054cbf3c3a2",
   "trk:t-678e8450:b50cfea5afb6",
@@ -2814,32 +2821,6 @@
   "weekly:2026-11-30"
  ],
  "msg": {
-  "pod:2026-11-30-sixsigma-Adwqw5NvMmg": [
-   2024
-  ],
-  "digest:2026-12-01:us": [
-   742,
-   743
-  ],
-  "macro:2026-11-30": [
-   744,
-   745,
-   746
-  ],
-  "usdkrw:2026-12-01": [
-   747
-  ],
-  "cds:2026-11-30": [
-   748,
-   749,
-   750
-  ],
-  "nebius:2026-12-01": [
-   751
-  ],
-  "or:2026-11-30": [
-   752
-  ],
   "pod:2026-11-30-ca-calpers-250-billion-private-equity-turnaround-an": [
    2025
   ],
@@ -4368,6 +4349,27 @@
   ],
   "pod:2026-12-11-sixsigma-hVBGRrB4bMk": [
    2430
+  ],
+  "trk:222800:d0b464ee31fd": [
+   2431
+  ],
+  "trk:t-3f524a5b:6fc28628f2f8": [
+   2432
+  ],
+  "trk:open-ai:a27563f2909d": [
+   2433
+  ],
+  "trk:t-678e8450:8b175f5badec": [
+   2434
+  ],
+  "trk:t-678e8450:a9c1785e0367": [
+   2435
+  ],
+  "trk:t-678e8450:38161a0d3ba5": [
+   2436
+  ],
+  "trk:ax:95f34f15bc81": [
+   2437
   ]
  },
  "topics": {},
