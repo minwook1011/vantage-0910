@@ -3,6 +3,22 @@
  "slug": "t-678e8450",
  "items": [
   {
+   "id": "56e4f40fc64e",
+   "kind": "news",
+   "headline": "[후속] 예탁결제원 해킹, 주주 63명 이름·주소·암호화 실명번호 유출 확인 — 실명제 이전 주주 데이터 1만6,888건도 빠져나가",
+   "bullets": [
+    "한국예탁결제원이 8일 증권대행 홈페이지 해킹을 내부 조사한 결과 주주 63명의 성명·주소·암호화된 실명번호가 유출됐다고 11일 밝혔다.",
+    "계좌번호·배당금 지급 내역 같은 금융거래정보는 빠졌고, 1993년 금융실명제 이전 등록 개인주주 데이터 1만6,888건도 유출됐다(실명번호가 없어 실존 여부 불분명).",
+    "63명에게 개별 통지를 마쳤고, 폐쇄한 증권대행 홈페이지는 다음 주 초 재개한다."
+   ],
+   "summary": "예탁원은 8일 오전 증권대행 홈페이지에서 시스템 오류가 과다하게 나는 이상징후를 잡은 뒤 긴급 차단하고 정밀 조사를 벌였다. 처음엔 주소 정보 유출로 알려졌지만 조사 결과 성명과 암호화된 실명번호까지 포함된 것으로 범위가 넓어졌다. 예탁원은 실명번호는 원래 번호를 알아볼 수 없게 암호화돼 있고 증권 결제·권리행사 업무와도 무관하다고 설명했다.\n\n증권사 연쇄 해킹이 자본시장 핵심 인프라 기관까지 번진 사례다. 예탁원은 관계기관에 사고를 보고하고 조사에 협조하고 있으며, 이상 접근 탐지·차단 체계를 강화하고 자체 운영 중인 비즈니스용 홈페이지 13곳 전반의 보안 점검에 나선다고 밝혔다.",
+   "title": "예탁원, 해킹 조사 결과 주주 63명 정보 유출 확인…\"개별 통지\"",
+   "source": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01N3ZlV0RsTkg5eGMyY1psZ3lrQXM2WldpbU9TZDlOXzhfNEJ1ZW1Mb0VIMzY0R1BjQm1qTHloYWhfbzVWVkJqbXZKNkpzRUpRSzVOcWxHZ1ZoRGVhd0oyUNIBeEFVX3lxTE1YSkdvVVYyODZ1UE5TZktDdVZnRnRySTRiOTgybmRQazVFb0hadUJuUzI3eVF1YnB3Uk5YTDUtT3RfZDBPMkNnajk5T1lVZ2s3MTJKWnppV0JwUS10WUZDSFcyU0NfODNVS2FpRzlySWgxWDc1eHJHbA?oc=5",
+   "published": "2026-12-11 10:44 KST",
+   "written": "2026-12-11 12:19 KST"
+  },
+  {
    "id": "61b08c000d4d",
    "kind": "news",
    "headline": "AI 모의해킹 기업 엔키화이트햇, 코스닥 상장 첫날 공모가(1만6,500원) 대비 약 3배 — 시가총액 5천억원대",
@@ -2307,5 +2323,5 @@
    "written": "2026-10-26 20:55 KST"
   }
  ],
- "updated": "2026-12-11 10:23 KST"
+ "updated": "2026-12-11 12:19 KST"
 }
