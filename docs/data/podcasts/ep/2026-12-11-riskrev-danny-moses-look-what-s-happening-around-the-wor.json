@@ -1,0 +1,229 @@
+{
+ "id": "2026-12-11-riskrev-danny-moses-look-what-s-happening-around-the-wor",
+ "title_ko": "Danny Moses — \"세계를 보라, 우리는 큰일 났다\": 연준 인상, AI 레버리지, 금",
+ "guest": {
+  "name": "대니 모지스(Danny Moses)",
+  "role": "Moses Ventures 창업자 · 『빅 숏』의 FrontPoint 트레이더 · On the Tape 진행자"
+ },
+ "guest_profile": [
+  {
+   "name": "대니 모지스(Danny Moses)",
+   "title": "Moses Ventures 창업자, On the Tape 진행자",
+   "what": "Moses Ventures를 통해 본인 자금으로 매매하고 비상장 투자·자문을 한다. 외부 자금은 운용하지 않는다. 팟캐스트 On the Tape를 진행하고, Vincent Daniel·Porter Collins와 Substack 'What Are We Doing'을 함께 쓰며, Scripps News 금융 기고자로 방송에 나온다.",
+   "career": "MBIA에서 일한 뒤 Emory 대학교에서 MBA를 받았고, 2006년 봄 Steve Eisman의 FrontPoint Partners에 수석 트레이더로 합류했다. 서브프라임 모기지 붕괴에 베팅한 이 팀의 이야기는 Michael Lewis의 『빅 숏』과 영화로 알려졌다. FrontPoint가 2011년 펀드 대부분을 닫은 뒤 동료들과 SeaWolf Capital을 세웠고, 이후 독립했다.",
+   "track": "FrontPoint 팀의 2007~2008년 모기지 숏 베팅으로 알려져 있다. 본인 펀드의 공개된 수익률은 없음.",
+   "why": "과도한 레버리지가 무너지는 과정을 직접 겪은 트레이더로, 지금의 AI 데이터센터 금융을 2007년 모기지 시장과 같은 틀로 읽는 시각을 들을 수 있다."
+  }
+ ],
+ "company": {
+  "name": "Nvidia · Broadcom · Nscale · Anthropic · OpenAI · 연준",
+  "sector": "거시 · AI 인프라 금융 · 금",
+  "what": "연준 금리 인상 이후의 시장, AI 데이터센터 레버리지, 금과 섹터 전략"
+ },
+ "topic": "연준 인상과 '다음은 인하' 베팅, AI 데이터센터 금융의 레버리지와 정부 구제 가능성, 금·주택·은행 섹터 전망",
+ "headline": "『빅 숏』의 Danny Moses: 이번 인상이 마지막, 다음은 인하 — AI 빚은 은행 밖에 쌓였고 정부가 결국 떠받칠 것",
+ "tldr": [
+  "Danny Moses는 12월 인상이 마지막이고 다음 연준의 수는 인하라고 본다 — 연준 점도표(2027년 두 번 더 인상)와 정반대",
+  "Nvidia가 투자한 Nscale의 Anthropic용 Monarch 데이터센터 보류를 거품 국면의 'Cisco 실적 미스' 같은 첫 신호로 해석",
+  "GPU·데이터센터 레버리지는 상당 부분 은행 밖에 있어 규모가 불투명하다 — 결국 정부가 TALF식으로 떠받칠 것이라 예상",
+  "Nvidia 매출 2022 회계연도 269억→2026 회계연도 2,159억 달러(공시), Sandisk는 고점 대비 -80% — '구조적 성장'이 '경기순환'으로",
+  "금은 거품 붕괴가 아닌 과열 조정, 다음 촉매는 금리 인하·양적완화 — 중앙은행 3분기 순매수 321톤(WGC)",
+  "K자 경제가 'H자'로: 2027년 감세 청구서·의료보험료 급등으로 소비 둔화, 은행은 1년 '죽은 돈'"
+ ],
+ "summary_md": "### 1. 6년 만의 재회, 그리고 지금 시장\n- On the Tape 출범 6주년을 맞아 Danny Moses가 Dan Nathan, Guy Adami와 다시 마주 앉았다. 녹화는 목요일 장 마감 45분 전, 나스닥은 그날만 약 3% 빠져 **고점 대비 17% 하락**, S&P 500은 고점 대비 약 10% 하락한 상태였다.\n- Dan은 두 가지 질문을 던진다. 지금 더 중요한 것이 연준의 결정인가, 아니면 AI 쪽에서 벌어지는 붕괴인가. 그리고 아직 떨어질 '다른 신발'이 남았는가.\n\n[[chart:1]]\n\n### 2. 연준 인상 — \"다음 수는 인하\"\n- 전날 연준은 0.25%p를 올렸고 반대표는 없었다. 시장(CME FedWatch)은 1월 추가 인상 확률을 약 80%로 본다고 Dan이 전하자, Danny는 그 확률을 '팔겠다'고 받아친다. 3~4 대 1 배당이면 위험 대비 보상이 좋다는 계산이다.\n- 그가 눈여겨본 것은 의장이 기자회견에서 **AI 이야기를 일부러 피했다**는 점이다. AI가 경제를 떠받친다고 인정하면 왜 지금 금리를 올리느냐는 질문이 따라오기 때문이라고 해석한다. 대신 지정학을 이유로 들었다.\n- Danny의 결론은 \"이번이 마지막 인상이고, **다음 수는 인하**\"다. 1월은 아니어도 6월까지는 가능하다고 보며, 시장도 6월 말까지 인하 확률을 반반으로 본다고 덧붙인다. 다만 그 전에 한 번 더 올릴 확률도 반반이라 순효과는 비슷할 수 있다고 인정한다.\n- Guy는 역설을 짚는다. 연준이 계속 올리면 경기가 식어 결국 장기 금리가 내려간다 — 금리를 낮추는 유일한 길이 올리는 것일 수 있다는 것이다. 다만 10년물 금리가 기대만큼 내려가지 않은 점(4.9%대)은 셋 모두 의외로 봤다. Danny는 자산 가격 하락이 소비를 누르고 물가를 앞으로 6개월 동안 2% 초중반으로 끌어내릴 것으로 본다.\n\n### 3. 데이터센터 계약 보류 — 'Cisco의 실적 미스' 순간?\n- Danny는 이날 나온 소식을 가장 중요한 신호로 꼽는다. Nvidia가 투자한 Nscale의 대형 데이터센터(Monarch, Anthropic용 시설)가 보류됐다는 것이다. 자본 비용과 지분 자금이 바닥나 **대형 계약이 멈춘 첫 사례**라는 해석이다.\n- Dan은 나스닥이 SpaceX가 상장한 바로 그 주에 고점을 찍었다고 지적한다. 월가에 필요했던 대형 상장 셋 가운데 SpaceX와 Anthropic은 나왔지만 OpenAI는 끝내 상장하지 못할 수 있고, WeWork처럼 될 수도 있다고 말한다. 거품이 터지는 국면이라면 이번 보류는 2000년 Cisco의 실적 미스처럼 기억될 것이라고 본다.\n\n### 4. 2018년과 닮은 점, 다른 점\n- Dan은 2018년 4분기를 떠올린다. S&P 500이 고점에서 19.9% 빠지는 동안 연준은 12월 18일에도 금리를 올렸고, 이후 방향을 틀었다. Danny는 2019년 경제가 실제로 식고 있었는데 코로나로 그 기억이 지워졌다고 상기시킨다.\n- 차이는 산업 집중도다. 2019년엔 경제를 혼자 떠받치는 산업이 없었지만 지금은 AI 하나에 쏠려 있다. 연준과 함께 이른바 **'Bank of Nvidia'**, 즉 Nvidia가 고객사에 대준 순환 금융도 동시에 고삐를 죄고 있다는 것이 그의 진단이다.\n\n### 5. \"좋은 자산은 결국 빚을 진다\"\n- Danny는 광섬유(Lucent·Nortel), 주택담보대출에 이어 이번엔 GPU·메모리·데이터센터가 레버리지의 대상이 됐다고 말한다. 차이는 **빚의 상당 부분이 은행 시스템 밖**에 있어 규모를 정확히 알기 어렵다는 점이다.\n- Dan은 비상장 시장의 평가액을 문제 삼는다. 그의 말로는 Anthropic의 기업가치가 2년 전 약 500억 달러에서 1.5조 달러가 됐고, 수천억 달러의 비상장 기술 지분이 한 번도 낮춰 평가되지 않았다. 이 자산이 이제 퇴직연금(401k)까지 흘러들고 있다.\n- Danny는 OpenAI 평가액이 1.75조 달러에서 1.25조 달러로 내려갔고, Anthropic은 상장 직전 9,000억 달러에 투자를 받아 은행들이 그 밑으로 상장가를 정하기 어려웠다고 설명한다. 좋은 사업 모델이 있다면 희석을 감수하고 돈을 받으라는 조언이다.\n- 개인 투자자에게는 경고를 남긴다. 기관급 상품을 권유받는다면 기관이 원치 않았거나 값이 맞지 않았기 때문일 가능성이 크다는 것이다.\n\n[[chart:2]]\n\n### 6. 한 사람에게 기댄 시장, 정부의 구제 가능성\n- Guy는 대통령이 Nvidia 이사회와 이야기해 Jensen Huang을 복귀시켰다고 말한 일을 꺼내며, 한 회사 한 사람에게 시장이 매달린 구조가 얼마나 위태로운지 묻는다. Danny는 그것도 일종의 구제였지만 일시적이라고 본다.\n- 그는 결국 정부가 개입할 것으로 본다. 2008년 이후 소비자 대출 유동화 시장을 살린 **TALF**처럼 정부가 첫 손실 10%를 떠안는 방식이 가능하다는 것이다. 그런 프로그램 대부분이 실제로 돈을 벌었다는 점이 명분이 될 수 있다고 덧붙인다.\n- 근거로 든 것은 두 장면이다. 8월 CNBC에서 BlackRock의 Larry Fink가 지금의 금융 기법을 모기지 시절에 빗댄 일, 그리고 비슷한 시기 SEC가 데이터센터를 자산유동화증권(ABS)으로 조용히 허용한 일이다. GPU 가격을 헤지하고 증권화하는 구조가 모기지 때와 닮았다고 본다.\n- Dan은 8월 Jensen Huang이 CFO에게 웨이퍼와 메모리가 '눈사태처럼' 쌓인다고 말했다는 11월 12일 Wall Street Journal 보도를 언급하며, 잉여 연산력을 되사 주는 Nvidia의 보증 구조를 짚는다.\n\n### 7. Nvidia 숫자와 반도체의 '경기순환화'\n- Dan이 든 숫자: 2022년 Nvidia는 주당순이익 약 0.4달러, 매출 약 270억 달러, 매출총이익률 65%였다. 올해는 주당 10달러 안팎, 매출 4,000억 달러 이상, 이익률 74%가 예상되고, 내년 컨센서스는 매출·이익 70% 성장이다. Danny의 답은 한 단어, '기적'이다.\n- Sandisk는 올해 30달러에서 300달러까지 올랐다가 고점 대비 80% 떨어졌다. Danny는 **'구조적 성장'이 '경기순환'으로** 바뀌는 중이라고 본다. 중국 매출 비중이 공식 수치보다 클 수 있고, 지어지지 않을 데이터센터 때문에 칩 재고가 남을 수 있다는 것이다. 닷컴 때도 살아남은 회사가 있었듯, 사업 모델이 탄탄하면 지금 자금을 확보하라고 권한다.\n- 장기 승자로는 하이퍼스케일러, 그중에서도 **Amazon**을 꼽는다. Google도 Gemini로 길을 찾을 것이라 본다. Dan은 이날 Google이 업무용 제품군에 Gemini를 넣으며 ChatGPT·Claude도 쓸 수 있게 열었다고 전한다.\n- Guy는 칩이 전기처럼 **범용품(commodity)**이 되고 있다고 말한다. Dan은 전날 Broadcom이 AI 칩 매출 220억 달러를 발표했다며, 경쟁사용 맞춤 칩이 늘면 추론용 칩은 가격 경쟁으로 갈 것이라 본다. 80% 이익률은 지속되기 어렵다는 데 셋이 동의한다.\n\n### 8. 금 — \"거품이 꺼진 게 아니다\"\n- 금은 올해 초 5,500달러에서 3,500달러대까지 내려왔다. Guy는 그래도 믿는다고 말하고, Danny는 거품 붕괴가 아니라 지나치게 비싸게 산 것이라고 정리한다. 중앙은행은 여전히 분기 350~400톤을 산다고 그는 말한다.\n- 반등 조건으로 연준의 인상 중단과 달러 약세, 그리고 디지털 자산의 위험이 드러나며 비트코인에서 금으로 수요가 돌아오는 것을 든다. 다음 촉매는 **양적완화와 금리 인하**라고 본다. 실물 금이나 광산주(예: Agnico Eagle)로 보유한다고 말한다.\n- 그가 보는 큰 그림은 이렇다. 긴축은 오지 않고 이자 부담은 커진다. 빠져나갈 길은 모든 것을 부풀리는 것, 즉 달러를 낮추는 것뿐이다.\n\n### 9. 'K자'에서 'H자'로 — 소비·주택\n- Danny는 K자 경제의 윗부분이 꺾여 내려오면 'H'가 된다고 표현한다. 감세 법안으로 앞당겨진 소비가 끝나고 2027년 1월부터 그 비용이 청구되며, 일부 가입자의 의료보험료는 월 800달러에서 3,000달러로 뛴다고 말한다.\n- Dan은 고가 주택 건설사 Toll Brothers의 평균 판매가가 100만 달러에서 95만 달러 아래로 내려온 점, Apollo의 Torsten Slok이 짚은 '6% 넘는 대출이 3% 미만 대출보다 많아진' 변화를 든다. Danny는 가계 자산은 집보다 주식에 더 많아 **주가 하락이 집값 하락보다 더 아프다**고 말한다.\n\n### 10. 섹터 — 에너지, 주택, 필수소비재, 금융\n- 에너지(ExxonMobil)는 여전히 싸지만 전쟁이 끝나면 유가와 함께 빠질 수 있다. 금리 인하 국면에서는 주택 관련주(Rocket, Compass 등 장부가 1~2배)가 '눌린 용수철'이 될 수 있다고 본다.\n- 가을 이후 기술주에서 필수소비재로 돈이 옮겨 갔는데도 지수 배수가 22~23배였던 것은 지속 불가능했고, 17~18배로의 재조정이 진행 중이라고 본다. Walmart는 쉽게 공매도하지 않겠다고 말한다.\n- 대형 은행은 건전하지만 비쌌다. 이익보다 자기자본이익률과 장부가로 다시 평가받을 것이고, 앞으로 1년은 '죽은 돈'일 수 있다고 본다. 장단기 금리차가 다시 평평해지는 것도 은행에 부담이다.\n\n### 11. 무엇이 시장을 멈추게 하나\n- Danny는 금리 인하만으로 사업 모델의 문제가 해결되지 않는다고 말한다. 대신 Millennium·Citadel·Balyasny 같은 멀티매니저 펀드가 같은 포지션을 겹쳐 쥔 채 **레버리지를 6~8배에서 4배로 줄이는 과정**이 지금의 매도를 키운다고 본다.\n- 정부가 AI에 TALF식 지원을 검토한다는 헤드라인이 나오면 시장이 하루 3.5% 오를 수 있다고 본다. 누가 이번의 Lehman이 될지에는 말을 아끼되, SoftBank를 Bear Stearns에, 일부 네오클라우드를 Lehman 후보에 빗댄다. 은행이 무너진 건 자산이 아니라 자금 회수 때문이었다는 점을 강조한다.\n- 마지막으로 해킹·사이버 위협을 거론하며, 기술이 방화벽보다 앞서 있다고 경고한다. 2027년 단 하나의 예측은 \"다음 연준의 수는 인하\"이고, 인하는 상황이 나빠졌기 때문일 것이라 덧붙인다.",
+ "insights_md": "### 투자 관점\n- 대화의 축은 **AI 신용 사이클**이다. Danny는 연준 긴축과 Nvidia가 고객사에 대준 순환 금융이 동시에 조여지는 상황을 2000년(광섬유)·2007년(모기지)의 레버리지 붕괴와 같은 틀로 본다.\n- 직접 언급된 상장사: Nvidia(NVDA), Broadcom(AVGO), AMD(AMD), Sandisk(SNDK), Amazon(AMZN), Alphabet(GOOGL), Oracle(ORCL), SoftBank Group(9984), JPMorgan(JPM), Goldman Sachs(GS), Morgan Stanley(MS), Toll Brothers(TOL), Rocket Companies(RKT), Compass(COMP), ExxonMobil(XOM), Walmart(WMT), Agnico Eagle(AEM).\n- 한국 연결: 메모리 가격과 데이터센터 투자에 민감한 **SK하이닉스(000660)·삼성전자(005930)**가 Sandisk와 같은 경기순환 논리에 노출된다. 일본은 SoftBank Group(9984)과 반도체 장비주 Advantest(6857)·Tokyo Electron(8035)이 같은 축이다.\n- 금리 방향이 바뀔 때 주택·모기지 관련주, 금·광산주가 반대편 수혜로 거론됐다.\n\n### 수치\n- 대본: 나스닥 고점 대비 -17%, S&P -10%, Sandisk 고점 대비 -80%, OpenAI 평가액 1.75조→1.25조 달러.\n- 외부 확인: 연준은 12월 9일 만장일치로 0.25%p 올려 4.00~4.25%, 2027년 말 중간값 전망은 4.6%로 9월(4.1%)보다 높다 — **'다음 수는 인하'는 연준 점도표와 정반대 베팅**이다.\n\n### 반론·리스크\n- **Broadcom의 AI 매출 223억 달러**(전년 대비 +245%)와 Nvidia 최근 분기 매출 +103%는 수요가 아직 꺾이지 않았음을 보여 준다. 지금 하락은 수요보다 지배구조·규제(10-Q 지연, 의회 청문) 문제에 가깝다는 반론이 가능하다.\n- Monarch 보류는 이 편 녹화 시점 기준 대본의 주장이며, 앞선 보도는 Anthropic이 납기·조달 실패 시 해지할 수 있다는 조건까지만 확인된다.\n\n### 체크포인트\n- **1월 27일 FOMC** 결과와 점도표 변화, Nvidia 10-Q 제출 여부, Nscale 자금 조달·상장 일정, 데이터센터 ABS 발행 규모, 금 ETF 보유량.",
+ "deep_md": "### 1. 출연자·사실 확인\n- **Danny Moses**는 FrontPoint Partners에서 Steve Eisman 밑의 수석 트레이더였고, Michael Lewis의 『빅 숏』에 등장한 인물이다. FrontPoint가 2011년 펀드 대부분을 닫은 뒤 동료들과 SeaWolf Capital을 세웠고, 지금은 Moses Ventures로 개인 자금 투자·자문을 한다. On the Tape 진행자, Substack 'What Are We Doing'의 공동 필자, Scripps News 기고자다(Hedge Fund Alpha, Yahoo Finance). 대본 속 이력과 맞는다.\n- **연준 결정**: 12월 9일 FOMC는 12대 0으로 기준금리를 0.25%p 올려 4.00~4.25%로 만들었다. 9월에 이은 올해 두 번째 인상이다(Federal Reserve). 대본의 '반대표 없음'과 일치한다. 다만 대본에서 '그(he)'로 지칭된 의장은 현재 Kevin Warsh다. 점도표의 2027년 말 중간값은 4.6%로 9월 4.1%에서 올라, 연준 스스로는 **2027년 두 번 더 인상**을 시사한다(investingLive). Danny의 '다음은 인하' 전망은 이 공식 경로와 정면으로 다르다.\n\n[[chart:4]]\n\n- **Broadcom**: 2026 회계연도 4분기(11월 1일 마감) AI 반도체 매출은 223억 달러로 전년 대비 245% 늘었다. 총매출 354억 달러, 다음 분기 AI 매출 전망 260억 달러다(Broadcom 실적 발표). 대본의 '220억 달러'와 일치하며, 외부 자료는 감속이 아니라 가속을 보여 준다.\n\n### 2. Nvidia — 숫자와 주가의 괴리\n- SEC 공시 기준 Nvidia 매출은 2022 회계연도 269억 달러에서 2026 회계연도(2026년 1월 마감) 2,159억 달러로 8배가 됐다. 매출총이익률은 65%에서 71%로 올랐다. 대본의 '2022년 270억 달러·65%'는 공시와 맞는다. '올해 4,000억 달러 이상·74%'는 2027 회계연도 전망치로, 공시로는 아직 확인할 수 없다.\n\n[[chart:3]]\n\n- 최근 분기 매출은 1,158억 달러로 전년 대비 103% 늘었지만, 주가는 10월 6일 고점 대비 약 46% 떨어졌다. 하락 이유로 보도된 것은 수요가 아니라 **10-Q 제출 지연과 내부통제 취약점**, 그리고 Jensen Huang의 의회 비공개 청문 출석(12월 10일)이다(Motley Fool, Journal Arta). 대본의 'DOJ·SEC 조사' 언급은 이 흐름과 이어진다.\n\n### 3. 데이터센터 금융 — Monarch와 Nscale\n- Anthropic은 Nscale의 웨스트버지니아 **Monarch** 캠퍼스 첫 건물(약 460MW)에 6년 약 450억 달러를 약정했고, Nscale이 조달·납기를 못 맞추면 해지할 수 있는 조건이 붙었다(Data Center Dynamics, AI Weekly). Nscale은 300억 달러 이상 조달이 필요해 상장을 2027년으로 미뤘다는 보도도 있다. Nvidia가 이 사업의 부채 보증을 검토했다는 보도(TechCrunch, 10월 30일)는 대본의 'Bank of Nvidia' 표현과 맞닿아 있다.\n- 다만 '12월 보류' 자체는 이번 검색에서 별도 기사로 확인 못 함 — 대본의 주장으로만 둔다. Microsoft가 전력 연결 지연으로 Nscale의 영국 Loughton 계약을 끝낸 것은 별개의 확인된 사례다(Data Center Knowledge).\n\n### 4. 주택·금\n- Apollo의 Torsten Slok은 12월 6일 노트에서 현재 모기지 금리가 7%를 넘고, **6% 이상 대출이 3% 미만 대출보다 많아졌다**고 썼다(Apollo Daily Spark). FHFA 자료 분석으로는 2025년 3분기에 6% 이상 21.2%, 3% 미만 20%로 처음 역전됐다(Realtor.com 분석 보도). 대본의 인용과 맞는다.\n- 금: 세계금협회(WGC) 3분기 보고서에서 중앙은행 순매수는 321톤으로 전년 대비 42% 늘었고, 금 ETF 보유량은 4,256톤으로 사상 최대였다. 반면 보석 수요는 17% 줄어 310톤이었다(WGC, Kitco). 대본의 '분기 350~400톤'은 실제 3분기 수치(321톤)보다 다소 높다. 대본의 5,500달러 고점은 이번 검색에서 확인 못 함.\n\n[[chart:5]]\n\n### 5. 반론과 리스크\n- **수요는 아직 강하다**: Broadcom 가속, Nvidia +103%는 '경기순환 전환'이 숫자로 아직 보이지 않음을 뜻한다. 하락의 직접 원인이 회계·지배구조라면, 그 문제가 풀릴 때 반등 여지도 크다.\n- **연준 경로**: 12월 점도표와 물가 전망(2026년 PCE 3.7%)은 인하보다 추가 인상 쪽이다. 인하가 온다면 Danny 말대로 '상황이 나빠져서'일 가능성이 커, 주식에 좋은 신호로만 읽기 어렵다.\n- **정부 구제론**은 가능성에 대한 추론일 뿐 검토 보도는 확인 못 함.\n\n### 6. 앞으로 볼 것\n- 2027년 1월 27일 FOMC와 1월 CPI, Nvidia 10-Q 제출과 내부통제 결론, Nscale의 조달·상장 일정과 Anthropic 계약 유지 여부, Broadcom 1분기 AI 매출(가이던스 260억 달러) 달성 여부, WGC 4분기 중앙은행 매입량.",
+ "sources": [
+  {
+   "label": "Federal Reserve — 2026년 12월 9일 FOMC 성명(0.25%p 인상, 4.00~4.25%)",
+   "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  },
+  {
+   "label": "investingLive — 2026년 12월 점도표·경제 전망(2027년 말 4.6%)",
+   "url": "https://investinglive.com/central-banks/fomc-dot-plot-and-economic-projections-for-december-2026/"
+  },
+  {
+   "label": "Broadcom — 2026 회계연도 4분기 실적(AI 반도체 매출 223억 달러)",
+   "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026"
+  },
+  {
+   "label": "SEC EDGAR — Nvidia 연간 매출·매출총이익(10-K, 2022~2026 회계연도)",
+   "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=10-K"
+  },
+  {
+   "label": "Motley Fool — Nvidia 12월 7일 하락 배경(10-Q 지연·청문)",
+   "url": "https://fool.com/investing/2026/12/07/why-nvidia-stock-dropped-on-monday"
+  },
+  {
+   "label": "Journal Arta — Nvidia 10월 고점 대비 46% 하락",
+   "url": "https://journalarta.com/en/2026/12/09/nvidia-stock-falls-46-percent-from-october-peak/"
+  },
+  {
+   "label": "Data Center Dynamics — Anthropic·Nscale 450억 달러 Monarch 계약",
+   "url": "https://www.datacenterdynamics.com/en/news/anthropic-signs-45bn-compute-capacity-agreement-with-nscale-report/"
+  },
+  {
+   "label": "AI Weekly — Nscale, Monarch 300억 달러 조달 필요로 상장 2027년 연기",
+   "url": "https://aiweekly.co/alerts/nscale-pushes-ipo-to-2027-as-monarch-build-needs-30b-capital"
+  },
+  {
+   "label": "TechCrunch — Nvidia, Nscale 웨스트버지니아 데이터센터 부채 보증 검토",
+   "url": "https://techcrunch.com/2026/10/30/nvidia-weighs-playing-the-cosigner-for-nscales-ai-data-center-in-west-virginia"
+  },
+  {
+   "label": "Data Center Knowledge — Microsoft, 전력 지연으로 Nscale 영국 계약 종료",
+   "url": "https://datacenterknowledge.com/build-design/microsoft-exits-nscale-data-center-deal-over-uk-power-delays"
+  },
+  {
+   "label": "Apollo Daily Spark(Torsten Slok) — 6% 이상 모기지가 3% 미만보다 많아짐",
+   "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/the-mortgage-lock-in-effect-is-fading"
+  },
+  {
+   "label": "Kitco — WGC 2026년 3분기 금 수요(중앙은행 321톤, +42%)",
+   "url": "https://www.kitco.com/news/article/2026-11-03/gold-demand-remains-near-record-highs-central-bank-buying-surges-42-wgc"
+  },
+  {
+   "label": "Hedge Fund Alpha — Danny Moses 이력(FrontPoint·『빅 숏』)",
+   "url": "https://hedgefundalpha.com/profile/the-big-short-danny-moses/"
+  },
+  {
+   "label": "Yahoo Finance — 『빅 숏』 트레이더 Danny Moses 인터뷰·이력",
+   "url": "https://finance.yahoo.com/news/big-short-trader-danny-moses-181502188.html"
+  }
+ ],
+ "charts": [
+  {
+   "at": "tldr",
+   "title": "고점 대비 하락폭 — 녹화 시점",
+   "sub": "%, 출연자 설명(2026년 12월 10일 녹화)",
+   "type": "hbar",
+   "unit": "%",
+   "labels": [
+    "S&P 500",
+    "나스닥",
+    "Sandisk"
+   ],
+   "series": [
+    {
+     "name": "고점 대비 하락",
+     "values": [
+      10,
+      17,
+      80
+     ]
+    }
+   ],
+   "note": "지수는 조정 수준이지만 AI 메모리주는 붕괴에 가깝다 — '구조적 성장이 경기순환으로' 바뀐다는 주장의 배경",
+   "source": "대본(RiskReversal Pod, Danny Moses)"
+  },
+  {
+   "at": "summary",
+   "title": "AI 비상장 대어의 기업가치",
+   "sub": "조 달러, 출연자 설명",
+   "type": "hbar",
+   "unit": "조 달러",
+   "labels": [
+    "OpenAI(이전 평가)",
+    "OpenAI(현재 평가)",
+    "Anthropic(상장 직전 투자)"
+   ],
+   "series": [
+    {
+     "name": "기업가치",
+     "values": [
+      1.75,
+      1.25,
+      0.9
+     ]
+    }
+   ],
+   "note": "OpenAI 평가액이 5,000억 달러 줄었다는 주장 — 비상장 평가액이 상장가의 '바닥'을 정해 상장을 어렵게 만든다",
+   "source": "대본(RiskReversal Pod, Danny Moses)"
+  },
+  {
+   "at": "deep",
+   "title": "Nvidia 연간 매출",
+   "sub": "십억 달러, 회계연도(1월 마감)",
+   "type": "bar",
+   "unit": "십억 달러",
+   "labels": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "series": [
+    {
+     "name": "매출",
+     "values": [
+      26.9,
+      27.0,
+      60.9,
+      130.5,
+      215.9
+     ]
+    }
+   ],
+   "note": "4년 만에 8배 — 이 기반 위에서 2027 회계연도 4,000억 달러 이상과 다음 해 70% 성장을 기대하는 것이 '기적'이라는 지적",
+   "source": "SEC EDGAR — Nvidia 10-K"
+  },
+  {
+   "at": "deep",
+   "title": "연준 기준금리와 2027년 말 전망",
+   "sub": "%, 상단·점도표 중간값",
+   "type": "bar",
+   "unit": "%",
+   "labels": [
+    "현재 상단(12월 인상 후)",
+    "2027년 말 전망(9월)",
+    "2027년 말 전망(12월)"
+   ],
+   "series": [
+    {
+     "name": "금리",
+     "values": [
+      4.25,
+      4.1,
+      4.6
+     ]
+    }
+   ],
+   "note": "연준은 오히려 추가 인상 쪽으로 전망을 올렸다 — '다음은 인하'는 공식 경로와 반대 베팅",
+   "source": "Federal Reserve · investingLive(12월 점도표)"
+  },
+  {
+   "at": "deep",
+   "title": "2026년 3분기 금 수요 구성",
+   "sub": "톤, 세계금협회",
+   "type": "hbar",
+   "unit": "톤",
+   "labels": [
+    "중앙은행 순매수",
+    "금 ETF 유입",
+    "골드바·주화",
+    "보석"
+   ],
+   "series": [
+    {
+     "name": "수요",
+     "values": [
+      321,
+      211,
+      268,
+      310
+     ]
+    }
+   ],
+   "note": "중앙은행 매수(+42%)는 견조하고 보석 수요(-17%)는 비싼 가격에 눌렸다",
+   "source": "WGC 2026년 3분기 Gold Demand Trends(Kitco 보도)"
+  }
+ ],
+ "tg": "Danny Moses(『빅 숏』): 12월 인상이 마지막, 다음 연준의 수는 인하. Nvidia가 투자한 Nscale의 Anthropic용 데이터센터 보류는 AI 거품의 첫 균열 신호. GPU·데이터센터 빚은 은행 밖에 쌓였고 정부가 결국 떠받칠 것.",
+ "tg_body": "『빅 숏』의 트레이더 Danny Moses는 연준의 12월 인상을 마지막으로 보고, 다음 수는 내년 6월쯤의 인하라고 전망한다. 의장이 AI 언급을 일부러 피했고, 자산 가격 하락이 소비를 눌러 물가가 2% 중반으로 내려갈 것이라는 논리다.\n\n가장 큰 신호로는 Nvidia가 투자한 Nscale의 Anthropic용 Monarch 데이터센터 보류를 꼽는다. 자본 비용 때문에 대형 계약이 멈춘 첫 사례로, 2000년 Cisco 실적 미스 같은 순간일 수 있다고 본다.\n\n광섬유, 모기지에 이어 이번엔 GPU와 데이터센터에 빚이 쌓였고, 상당 부분이 은행 밖에 있어 규모가 불투명하다고 경고한다. 결국 정부가 2008년 TALF처럼 첫 손실을 떠안는 방식으로 개입할 것이라 예상한다.\n\n금은 거품 붕괴가 아닌 과열 조정이며 금리 인하가 다음 촉매라고 본다. 소비는 2027년 감세 청구서와 의료보험료 급등으로 꺾이고, 대형 은행은 1년간 죽은 돈이 될 수 있다고 말한다.\n\n외부 자료로는 연준이 12월 4.00~4.25%로 올리며 2027년 두 번 더 인상을 시사해 그의 전망과 반대다. Broadcom AI 매출은 223억 달러로 245% 늘어 수요는 아직 강하다.",
+ "youtube": "https://www.youtube.com/watch?v=wf76wc-Bs8c",
+ "image": "https://i.ytimg.com/vi/wf76wc-Bs8c/hqdefault.jpg",
+ "transcript_source": "youtube",
+ "no_transcript": false,
+ "written": "2026-12-12 02:40 KST"
+}
