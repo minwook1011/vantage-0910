@@ -1415,6 +1415,7 @@
   "trk:cathie-wood:94ca33bdda3d",
   "trk:cathie-wood:a5e8d81e64b8",
   "trk:cathie-wood:ab1bf3a7fc6e",
+  "trk:cathie-wood:b48fc8bfe2e2",
   "trk:cathie-wood:c29514e97406",
   "trk:cathie-wood:c4dae11c1b2d",
   "trk:cathie-wood:c9d6ae09ee5f",
@@ -1549,6 +1550,7 @@
   "trk:jp-reduced-tax:8e9a77086278",
   "trk:jp-reduced-tax:96ec29a52a9d",
   "trk:jp-reduced-tax:ae599a270063",
+  "trk:jp-reduced-tax:b18e8919a1aa",
   "trk:jp-reduced-tax:b462496ab501",
   "trk:jp-reduced-tax:b5ddc6ad345c",
   "trk:jp-reduced-tax:e1ae2c7a3cb9",
@@ -1603,6 +1605,7 @@
   "trk:meta:f7eb2aee6203",
   "trk:michael-burry:01eda5174274",
   "trk:michael-burry:50a8a7c4c49b",
+  "trk:michael-burry:8d7d46b0f2c1",
   "trk:michael-burry:c08bf2cc7bbc",
   "trk:michael-burry:c7b74a05c780",
   "trk:michael-burry:f57dc3145cf4",
@@ -1865,6 +1868,7 @@
   "trk:open-ai:ccba6ff6fb59",
   "trk:open-ai:d294d2a35472",
   "trk:open-ai:d29f77bf9e1b",
+  "trk:open-ai:d506c92129fb",
   "trk:open-ai:d5a0cddde732",
   "trk:open-ai:d6b19e07901b",
   "trk:open-ai:d6f153e296eb",
@@ -2031,6 +2035,7 @@
   "trk:t-678e8450:2fe9ad54a64c",
   "trk:t-678e8450:304c7a769ca5",
   "trk:t-678e8450:31b26aff29a2",
+  "trk:t-678e8450:332493dca85d",
   "trk:t-678e8450:37c427c4dcfa",
   "trk:t-678e8450:3bcdef5f8904",
   "trk:t-678e8450:3ed448167a4a",
@@ -2089,6 +2094,7 @@
   "trk:t-678e8450:96014dec50f8",
   "trk:t-678e8450:96cdee71182f",
   "trk:t-678e8450:9a3b5d8d8435",
+  "trk:t-678e8450:9a8c11193686",
   "trk:t-678e8450:9db66e50501e",
   "trk:t-678e8450:9e355d5e783d",
   "trk:t-678e8450:a319ea2c7df1",
@@ -2249,6 +2255,7 @@
   "trk:t-759fd052:c85371a3f6cb",
   "trk:t-759fd052:cb7b741ae096",
   "trk:t-759fd052:d129b1a5cb6b",
+  "trk:t-759fd052:d952a91b3b68",
   "trk:t-759fd052:d98f0a122c8e",
   "trk:t-759fd052:db0c9e9491b7",
   "trk:t-759fd052:de896d4e6be5",
@@ -2793,32 +2800,6 @@
   "weekly:2026-11-30"
  ],
  "msg": {
-  "gpu:2026-11-26": [
-   715
-  ],
-  "cds:2026-11-27": [
-   716,
-   717,
-   718
-  ],
-  "bond:2026-11-25": [
-   719,
-   720
-  ],
-  "macro:2026-11-27": [
-   721,
-   722,
-   723
-  ],
-  "nebius:2026-11-28": [
-   724
-  ],
-  "or:2026-11-27": [
-   725
-  ],
-  "usdkrw:2026-11-28": [
-   726
-  ],
   "gpu:2026-11-27": [
    727
   ],
@@ -4355,6 +4336,27 @@
   ],
   "pod:2026-12-11-sixsigma-RAr_qSnBWa8": [
    2412
+  ],
+  "trk:open-ai:d506c92129fb": [
+   2413
+  ],
+  "trk:t-759fd052:d952a91b3b68": [
+   2414
+  ],
+  "trk:cathie-wood:b48fc8bfe2e2": [
+   2415
+  ],
+  "trk:michael-burry:8d7d46b0f2c1": [
+   2416
+  ],
+  "trk:t-678e8450:9a8c11193686": [
+   2417
+  ],
+  "trk:t-678e8450:332493dca85d": [
+   2418
+  ],
+  "trk:jp-reduced-tax:b18e8919a1aa": [
+   2419
   ]
  },
  "topics": {},
