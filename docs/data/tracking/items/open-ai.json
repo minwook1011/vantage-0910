@@ -3,6 +3,22 @@
  "slug": "open-ai",
  "items": [
   {
+   "id": "d1231e6bcb08",
+   "kind": "news",
+   "headline": "오픈AI, 새 모델 'GPT-6.3 아스트라' 공개 — 지난달 6.2 혹평 한 달 만, 소리·영상 직접 이해하고 유료 사용량 3배",
+   "bullets": [
+    "오픈AI가 12월 11일(현지) GPT-6.3 아스트라를 내놨다. 지난달 나온 GPT-6.2 아스트라가 '같이 일하기 어렵다'는 불만을 받은 지 약 한 달 만이다.",
+    "코딩·전문 업무·시각 디자인에 강하고, 처음으로 소리·말·움직임을 직접 인식해 오디오와 영상을 함께 이해한다고 회사는 밝혔다.",
+    "챗GPT 플러스·프로·비즈니스 이용자는 추가 비용 없이 6.2 때보다 3배 많이 쓸 수 있고, 같은 날 챗GPT·코덱스(코딩 도구)와 API(gpt-6.3-astra)로 배포된다."
+   ],
+   "summary": "샘 올트먼 최고경영자(CEO)는 브리핑에서 6.2가 '뾰족한 천재성'은 있었지만 쓰기 편하고 글이 명확하며 의도를 잘 알아듣는 점이 부족했다며, 그 피드백을 고치는 데 집중했다고 말했다. 회사는 새 모델이 이미지·문서·슬랙 같은 메신저·영상에 걸친 정보를 더 잘 따라가고, 디자인·게임·마케팅 결과물 품질도 높아졌다고 설명했다.\n\n출시 시점은 내년 상장(IPO)을 앞둔 때다. 그렉 브록먼 사장은 이달 초 직원들에게 상장사로서 받을 감시에 대비하고 '돈 내고 쓸 만한 일'을 돕는 모델을 우선하라고 당부했다. 경쟁사 앤트로픽은 지난달 사상 최대 규모로 상장했고 주가는 첫날 종가보다 약 23% 올라 있다.\n\n안전 측면에선 평가와 안전장치를 넓혔고, 정렬(인간 이익·가치에 맞게 행동하는지) 평가 대부분에서 6.2와 비슷한 결과를 냈다고 밝혔다. 실제 사용자 반응이 6.2 때와 달라질지가 관건이다.",
+   "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdXBnVTFOSndtWnBhc2doWTNNelIzUy1COXRyd1lEeUdONk1kQjY4UzZ3SVdFSENOSVUtbUxDeXNndGhvVUlGSnVaQzRGWmJhQThKcXp6WjBnU1ExYVlDQmtQX1Z6X1JoVHFrRjVrWDkwMmkwdi12RS0tYjk1cG8wWHdKOWdqZjdvZHoxSXF0QXdueE5VVVHSAZsBQVVfeXFMT25oTVdpUW5lR0tlMlFpZ1BVeEZfNXNmN1RlV05ENjNpWDFSVHUzbXVJWjBMWXdyYS1wYWp2T1hwZlRaeVg5VjhUUzd3MFhjclVXQTYtWll0aW5BMjhCczVnWXBFQTllVzR5ajFiMkUzOFJDbEdDMDIySzV5SU1tTXY4SjlOZ2xCM2lManB0MmtVVjRxTHpTdUxhdG8?oc=5",
+   "published": "2026-12-12 04:00 KST",
+   "written": "2026-12-12 04:19 KST"
+  },
+  {
    "id": "a27563f2909d",
    "kind": "news",
    "headline": "오픈AI, 중국 상하이에 첫 100% 자회사 설립 — 소프트웨어 대신 공급망·전자기기 판매가 사업 목적, 하드웨어 협력 겨냥",
@@ -1987,5 +2003,5 @@
    "written": "2026-10-10 14:48 KST"
   }
  ],
- "updated": "2026-12-11 18:20 KST"
+ "updated": "2026-12-12 04:19 KST"
 }
