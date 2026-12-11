@@ -3,6 +3,38 @@
  "slug": "t-678e8450",
  "items": [
   {
+   "id": "9a8c11193686",
+   "kind": "news",
+   "headline": "대만 방열 부품 대기업 젠티크(健策), 해킹 피해 공시 — 해커 조직이 다크웹서 회사 자료 탈취 주장",
+   "bullets": [
+    "엔비디아 서버용 방열 부품을 만드는 대만 젠티크(健策, 3653)가 11일 중대 공시로 일부 정보시스템이 공격받았다고 밝혔다.",
+    "해커 조직은 이후 다크웹에 회사 자료 일부를 손에 넣었다고 주장했다.",
+    "회사는 시스템은 정상 가동 중이고 재무·영업 영향은 없으며 보험 청구액도 없다고 했다."
+   ],
+   "summary": "젠티크는 공격을 알아챈 뒤 곧바로 보안사고 대응 절차를 가동해 피해 시스템 격리·복구와 보안 강화를 마쳤고, 외부 전문 보안기관에 포렌식 조사를 맡겼다고 밝혔다.\n\n앞으로 계정 관리·원격 접속·네트워크 감시를 강화하고, 유출 자료가 퍼지는지도 지켜볼 계획이다. 조사가 진행 중이어서 중요한 진전이 있으면 규정에 따라 다시 공시하겠다고 했다. 어떤 자료가 얼마나 빠져나갔는지, 고객사 정보가 포함됐는지는 아직 밝혀지지 않았다.",
+   "title": "散熱大廠健策遇資安事件！部分資訊系統遭駭客攻擊- 產業",
+   "source": "工商時報",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NdHFSVVZoVkxyOXNxUk9FOGo1aF9hTVBxYXdkN1ZBVmFnbnlhWHFheGFKUnI2LXpwOTRTb1VOMW1wX29jblBKZlFidE15TzB3aGpyWEdEWnRJdVJXSzRn?oc=5",
+   "published": "2026-12-11 12:19 KST",
+   "written": "2026-12-11 14:23 KST"
+  },
+  {
+   "id": "332493dca85d",
+   "kind": "news",
+   "headline": "대신증권, LG CNS 목표가 11만원으로 19.6% 상향 — '연쇄 해킹이 IT 시스템 개편 수요 깨운다'",
+   "bullets": [
+    "대신증권이 10일 LG CNS 목표주가를 11만원으로 올리고 '매수'를 유지했다.",
+    "LG에너지솔루션 해킹 사태로 가상데스크톱(VDI) 차단·관제 같은 선제 방어의 중요성이 확인돼 보안 인프라 투자가 금융·국방·기간산업으로 번질 것으로 봤다.",
+    "2027년 예상 주당순이익 5,522원에 목표 배수를 19.2배로 높였다."
+   ],
+   "summary": "정해창 연구원은 단기로는 가상데스크톱 접근통제 고도화와 침해 시 즉시 복구를 위한 다중 재해복구(DR) 백업 스토리지 구축 수요가 늘 것으로 봤다. 중장기로는 주요 기관의 양자내성암호(PQC) 전환 시점이 2031년으로 당겨지면서 핵심 인프라 암호체계 교체와 서버·네트워크 증설 수요가 단계적으로 커질 것이라고 했다.\n\n예산 배분 명분이 커지면서 LG CNS의 시스템통합(SI)·시스템운영 수혜 기대가 주가에 반영됐다는 설명이다. 보고서가 나온 10일 LG CNS 주가는 9만1,200원으로 4.4% 내렸다.",
+   "title": "\"LG CNS, 해킹이 IT작업 수요 깨워…목표가↑\"-대신",
+   "source": "머니투데이",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TMUNhSEFhY2ZDdXFFTTFfcVUzNkFOUEIzbDNGT1hYa1BBeGxXQUdZSXFVTWpPU1JOUlg5S1FnbW12aUF0dXRjSkR2V09JVk1QX0FORzNpbWhuZERxYkVHUDNPNVhPRmRG0gFuQVVfeXFMTk1oWW13UkJNdHNhUWx1dV9xS09nSFpONDFobG16VXdNclBrc1lBdlZDbFZKTFV4dkFlamhrVHEwVEwyckE5NjZmN3FmUFQ1NkREaUZyel9SZ3ZIbmdUQTRSM1M3RUhnVmV2SnVmVkE?oc=5",
+   "published": "2026-12-11 08:07 KST",
+   "written": "2026-12-11 14:23 KST"
+  },
+  {
    "id": "56e4f40fc64e",
    "kind": "news",
    "headline": "[후속] 예탁결제원 해킹, 주주 63명 이름·주소·암호화 실명번호 유출 확인 — 실명제 이전 주주 데이터 1만6,888건도 빠져나가",
@@ -2323,5 +2355,5 @@
    "written": "2026-10-26 20:55 KST"
   }
  ],
- "updated": "2026-12-11 12:19 KST"
+ "updated": "2026-12-11 14:23 KST"
 }
