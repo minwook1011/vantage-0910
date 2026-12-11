@@ -987,6 +987,7 @@
   "trk:blog-ranto28:3cdffccd5e4d",
   "trk:blog-ranto28:3e438dd2f2a0",
   "trk:blog-ranto28:3e94d0897a8c",
+  "trk:blog-ranto28:426f292e407d",
   "trk:blog-ranto28:473ca54043b0",
   "trk:blog-ranto28:4749bceb4b02",
   "trk:blog-ranto28:474ec39db3a6",
@@ -1540,6 +1541,7 @@
   "trk:jp-ldp-policy:61367b7f40c6",
   "trk:jp-ldp-policy:6f698cfc5388",
   "trk:jp-ldp-policy:8316cda574be",
+  "trk:jp-ldp-policy:8752f37ce874",
   "trk:jp-ldp-policy:928f5b14a5b1",
   "trk:jp-ldp-policy:9558318a3891",
   "trk:jp-ldp-policy:aad26d72ca68",
@@ -1557,6 +1559,7 @@
   "trk:jp-reduced-tax:3a9d1881aead",
   "trk:jp-reduced-tax:4679d49c1592",
   "trk:jp-reduced-tax:5d17d4c3b684",
+  "trk:jp-reduced-tax:7077a02bb5e3",
   "trk:jp-reduced-tax:87431c2fb72f",
   "trk:jp-reduced-tax:8d9109050760",
   "trk:jp-reduced-tax:8e9a77086278",
@@ -2344,6 +2347,7 @@
   "trk:x-rihardjarc:837367dcd523",
   "trk:x-rihardjarc:996bdc07e046",
   "trk:x-rihardjarc:9ddd1f393fe4",
+  "trk:x-rihardjarc:9e934a207ad5",
   "trk:x-rihardjarc:a051405e3639",
   "trk:x-rihardjarc:d3dbe5b4f45d",
   "trk:x-rihardjarc:d6607d21b348",
@@ -2827,18 +2831,6 @@
   "weekly:2026-11-30"
  ],
  "msg": {
-  "trk:t-0a23e71f:07b774817a81": [
-   2028
-  ],
-  "trk:009150:6964467db023": [
-   2029
-  ],
-  "trk:aws:b81a04530010": [
-   2030
-  ],
-  "trk:open-ai:c0691779e3b1": [
-   2031
-  ],
   "trk:open-ai:082cc28666bf": [
    2032
   ],
@@ -4376,6 +4368,18 @@
   ],
   "pod:2026-12-11-sixsigma-lQt0f3xolU8": [
    2441
+  ],
+  "trk:blog-ranto28:426f292e407d": [
+   2442
+  ],
+  "trk:x-rihardjarc:9e934a207ad5": [
+   2443
+  ],
+  "trk:jp-ldp-policy:8752f37ce874": [
+   2444
+  ],
+  "trk:jp-reduced-tax:7077a02bb5e3": [
+   2445
   ]
  },
  "topics": {},
