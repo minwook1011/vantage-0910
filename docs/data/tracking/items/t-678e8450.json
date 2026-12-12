@@ -3,6 +3,22 @@
  "slug": "t-678e8450",
  "items": [
   {
+   "id": "52d0c54a871e",
+   "kind": "news",
+   "headline": "위즈에어·제트2도 고객정보 유출 — 라이언에어 50만 명 해킹 직후, 결제대행사 에이펙스 시스템이 공통 경로",
+   "bullets": [
+    "헝가리 저가항공 위즈에어가 10일 외부인이 고객 계정의 이메일 주소와 암호화된 비밀번호 값에 접근했다고 11일 저녁 고객에게 알렸다.",
+    "영국 제트2는 라이언에어와 같은 사고로 고객 7만5천 명이 피해를 봤고, 그중 23명은 결제 정보까지 열람됐다(파이낸셜타임스 보도).",
+    "라이언에어와 제트2 유출은 모두 외부 결제 플랫폼 에이펙스 시스템 안에서 일어났다."
+   ],
+   "summary": "라이언에어는 승객 50만 명의 이름·연락처·예약번호가 유출됐다고 먼저 밝혔다. 뒤이어 위즈에어가 별도 보안 사고를 공개했다. 위즈에어는 관계 당국에 신고했고, 재발을 막으려 시스템 업그레이드를 멈춘 채 온라인 시스템을 감시하고 있다. 고객에게는 비밀번호를 바꾸고 회사를 사칭한 이메일·문자를 조심하라고 안내했다.\n\n같은 날 영국에서는 중고거래 사이트 검트리와 호텔 체인 프리미어인도 사이버 보안 사고를 겪었다고 BBC가 전했다. 부츠 온라인 진료 서비스는 처방약·상담 기록이 열람됐을 수 있다고 환자들에게 알렸다.\n\n이번 주에만 영국 투자 플랫폼 하그리브스 랜즈다운(9일 공개)과 네슬레(10일 직원·고객 정보 접근 확인)가 잇따라 피해를 밝혔다. 위즈에어 사고가 에이펙스 경로와 같은 것인지는 아직 확인되지 않았다.",
+   "title": "Two more airlines hit by data breach after Ryanair cyber attack",
+   "source": "Yahoo Finance UK",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM3puT3RxQUFZQnE0Y3k0Ml9MMGgzTmxSUzFmNzJIRlYxMUtvaExLYlU5SUkyLTVTTDNTbXdrUU1hZC1aSzNGYnRuSDk2cVVWLWZKNm96ZU5XdVhqV2RfaF9jRU9pbGFkeEt0bzhSamRPc3lES05wNHU4QjhaX1QyNg?oc=5",
+   "published": "2026-12-12 17:23 KST",
+   "written": "2026-12-12 20:22 KST"
+  },
+  {
    "id": "18b8ff96738b",
    "kind": "news",
    "headline": "[단독] 대형 결제대행사 나이스정보통신 해킹 — 가맹점 정보 유출, 11일 2차 유출 정황까지; 한 달 새 대형 PG사 네 번째",
@@ -2531,5 +2547,5 @@
    "written": "2026-10-26 20:55 KST"
   }
  ],
- "updated": "2026-12-12 16:26 KST"
+ "updated": "2026-12-12 20:22 KST"
 }
