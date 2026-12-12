@@ -3,6 +3,22 @@
  "slug": "open-ai",
  "items": [
   {
+   "id": "cf3100aa3741",
+   "kind": "news",
+   "headline": "[후속] 오픈AI, 11월 기업용 제품 매출이 4분기 내부 목표에 42% 미달(WSJ) — 깃허브·제인스트리트·오픈라우터 신모델 지출 95% 급감",
+   "bullets": [
+    "월스트리트저널이 입수한 재무 자료에 따르면 오픈AI는 11월 기준 거의 모든 사업에서 4분기 매출 목표를 밑돌았고, 기업용 제품은 목표보다 42% 뒤처졌다.",
+    "10월 대비 11월 전체 매출 증가율은 3%(기업 1%, 소비자 6%)에 그쳤고, 광고 매출도 분기 목표를 20% 가까이 밑돌았다.",
+    "깃허브·제인스트리트·오픈라우터 세 곳이 GPT-6.2 아스트라 출시 약 2주간 쓴 돈은 직전 모델의 같은 시점보다 95% 적었고, 이것이 모델 매출 부족분의 절반가량을 차지했다."
+   ],
+   "summary": "이달 초 '연환산 매출이 약 500억달러에서 멈춰 4분기 전망을 20%가량 밑돈다'는 보도에 이어, 이번에는 사업별 숫자가 나왔다. 기업용 사업은 11월 매출의 절반가량을 차지하고 대부분 응용프로그램 인터페이스(API) 모델 판매다. 소비자 매출은 절반 이상이 월 20달러 챗GPT 플러스 구독에서 나온다. 앞서 단행한 가격 인하도 매출 증가를 눌렀다.\n\n부진의 중심은 11월 출시한 GPT-6.2 아스트라다. 오픈라우터 자료로는 구글 제미나이 4 네온 출시 뒤 오픈AI 점유율이 구글로 넘어갔다. 광고는 대형 광고주 예산을 실제 집행으로 바꾸고 소형 광고주를 붙잡는 데 어려움을 겪었다.\n\n오픈AI는 12일 GPT-6.3 아스트라를 내놓고 유료 구독자 사용량을 3배로 늘려 만회에 나섰다. 2030년까지 약 7,500억달러의 컴퓨팅 계약 약정을 안고 있고, 이르면 2027년 상반기 상장을 준비 중이라 매출 회복 속도가 자금 조달의 관건으로 남는다. WSJ 원문은 유료라 인베스팅닷컴 등 인용 보도 기준으로 정리했다.",
+   "title": "Exclusive | OpenAI Financials Show Just How Much It Has Riding on New Model Launches",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVzBZNVZheHkwbkhYM2wzMV9BenFzcnpUd1FxVjV0bDcwQTlCTk5ndHRLWjMzNTExeEE5THZJOUJfWHprRVl0MWQzZ0lOZmJKaU1qcmU3WGhQRHBQNGQ5SVBzbVRSZ2htMXBFLWdPdVZCb2g2UVVaX0h3QXhoNUZBdEtySHZYVjJxVTJxSTdZRjRkZTFoSEdRMFJQc3hmazVpbWVKUm1QUE9iMmFLV1E?oc=5",
+   "published": "2026-12-12 08:30 KST",
+   "written": "2026-12-12 18:18 KST"
+  },
+  {
    "id": "332bdaf34ace",
    "kind": "news",
    "headline": "오픈AI, 첫 하드웨어 기기 올해 공개 계획 접었다고 확인(포천) — 법원 서류상 고객 배송은 2027년 2월 말 이후",
@@ -2019,5 +2035,5 @@
    "written": "2026-10-10 14:48 KST"
   }
  ],
- "updated": "2026-12-12 16:26 KST"
+ "updated": "2026-12-12 18:18 KST"
 }
