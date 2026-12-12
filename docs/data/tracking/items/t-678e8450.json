@@ -3,6 +3,38 @@
  "slug": "t-678e8450",
  "items": [
   {
+   "id": "59e1daf8f81e",
+   "kind": "news",
+   "headline": "영국 원자력청, 9일 사이버 사건으로 마이크로소프트 365 전면 차단 — 적어도 다음 주까지 업무 차질(더타임스)",
+   "bullets": [
+    "영국 핵융합 연구를 이끄는 원자력청이 9일 사이버 사건을 겪어 여러 업무가 멈췄다고 더타임스가 12일 보도했다.",
+    "원자력청은 직원 메모에서 마이크로소프트 365 서비스를 차단했고 전 직원이 접속할 수 없다고 알렸다. 옥스퍼드셔 컬럼 연구소의 대외 회의도 취소한다.",
+    "원인과 배후는 알려지지 않았다. 국가사이버안보센터가 조사를 지원하고 있다."
+   ],
+   "summary": "차질은 적어도 다음 주까지 이어질 것으로 예상된다. 원자력청은 직원들에게 경계와 각별한 주의를 당부했다. 어떤 종류의 공격인지, 자료가 유출됐는지는 공개되지 않았다.\n\n원자력청은 핵융합 분야 세계 선두 연구기관으로 꼽히고 인공지능·로봇공학 연구도 한다. 2040년까지 핵융합 발전 상용화를 위한 첫 발전소 원형을 만드는 것이 목표이고, 영국 정부는 작년에 5년간 25억파운드(약 4조3천억원) 투자 계획을 내놨다.\n\n영국에서는 앞서 노동연금부 시스템이 인공지능을 활용한 것으로 추정되는 해킹을 당해 연금 지급 등에 차질이 생긴 바 있다. 정부 기관을 겨냥한 사건이 이어지는 흐름이다. 남은 쟁점은 사건의 성격과 배후, 연구 자료 유출 여부다.",
+   "title": "사이버보안 우려 속 英원자력청도 '사이버 사건'에 업무 차질",
+   "source": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zZkJlUzk1ZjRJMFZQTzFrbGxvb05RdjBwM2otSm50LV9LUXlBX255c1RseFpZT0dRVzJpTTJ5NmRweW93REZPLTU1VVQ4NURCNjQzWnpzUnpGdEXSAWBBVV95cUxPOUdVTEdCV3MyVlpfTXM0X3JpbXozVm9IeW1WcE5aWGZ3dmVLVzZoV09salZFeEFjZHlZc0VzQmc3UkRydG4yTnhad2Y5RnpHanFaNnd6T2xLMk9RYVBwQXc?oc=5",
+   "published": "2026-12-12 23:43 KST",
+   "written": "2026-12-13 00:21 KST"
+  },
+  {
+   "id": "2297c78d1450",
+   "kind": "news",
+   "headline": "미 국토안보부 감찰관 \"사이버보안청, 96개 연방기관에 깐 보안 도구 제대로 시험 안 했다\" — 2012~2025년 약 39억달러 쓴 사업",
+   "bullets": [
+    "미국 국토안보부 감찰관실이 9일자 보고서에서, 사이버보안·인프라보안청(CISA)이 연방기관용 보안 도구를 의무 시험 없이 전면 배치했다고 지적했다.",
+    "4개 기능 영역 중 자산 관리 한 곳만 운영 평가를 했고 거기서 성능 문제가 나왔는데도, 3개 영역 도구를 추가 시험 없이 깔았다.",
+    "독립 시험기관과의 계약은 2025년 7월 끊겼다. 당시 크리스티 놈 장관의 '10만달러 초과 계약 사전 검토' 방침으로 승인이 늦어진 탓이라고 보고서는 적었다."
+   ],
+   "summary": "대상은 '상시 진단·완화(CDM)' 사업이다. 국토안보부가 2012년 만들었고, 시중 보안 제품을 연방 민간기관 96곳에 공급해 자산 관리, 신원·접근 관리, 네트워크 보안 관리, 데이터 보호 관리 4개 영역의 위험을 탐지한다. 2012~2025회계연도에 약 39억달러가 들어갔다.\n\n감찰관실은 사이버보안청이 배치를 마친 3개 영역에서 운영 시험·평가를 통째로 건너뛰었다고 밝혔다. 이유로는 새 위협 대응에 인력을 돌린 점, 시험에 필요한 각 기관 데이터베이스 접근이 제한된 점을 들었다. 시험이 부족하면 도구가 실제 공격을 막는지 확인할 수 없고, 배치 뒤 비싼 보완 작업이 필요해질 수 있다고 경고했다.\n\n부처 규정이 요구하는 독립 시험기관이 없는 점도 문제로 꼽혔다. 감찰관실은 권고 3건을 냈고 사이버보안청은 모두 수용했다. 보고서는 AP 등이 12일 보도했다.",
+   "title": "CISA failed to fully test cybersecurity tools, Inspector General says",
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT0RCWVVzS0hmeUlUeGFuLWdXZjRNWm9zbW9HbFpLbkNiUndTdWpmSWF0OHU3MFY5T2N2ZVlDZm1TZHFPaUxwdzZmRGp6Q2VxdFNwQXZIUDh5M0NwUG1zR2czOWRneFpTVVBHY1VicldvSmNYNjlpcURPUmZpejRFMHl2SGVZQTZXN1FxQlJwRGhubzY0empOUHRqY2ptbjRMNHl3VjZaVVE?oc=5",
+   "published": "2026-12-12 07:14 KST",
+   "written": "2026-12-13 00:21 KST"
+  },
+  {
    "id": "52d0c54a871e",
    "kind": "news",
    "headline": "위즈에어·제트2도 고객정보 유출 — 라이언에어 50만 명 해킹 직후, 결제대행사 에이펙스 시스템이 공통 경로",
@@ -2547,5 +2579,5 @@
    "written": "2026-10-26 20:55 KST"
   }
  ],
- "updated": "2026-12-12 20:22 KST"
+ "updated": "2026-12-13 00:21 KST"
 }
