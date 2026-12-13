@@ -1588,6 +1588,7 @@
   "trk:jp-ldp-policy:e45f4b0cc17e",
   "trk:jp-ldp-policy:e5ab7dccb3ab",
   "trk:jp-ldp-policy:fc389703ed56",
+  "trk:jp-reduced-tax:28b27e17863c",
   "trk:jp-reduced-tax:2df79d6374da",
   "trk:jp-reduced-tax:3a3fc692dae2",
   "trk:jp-reduced-tax:3a9d1881aead",
@@ -2897,9 +2898,6 @@
   "weekly:2026-11-30"
  ],
  "msg": {
-  "trk:t-678e8450:fb3ed2724266": [
-   2089
-  ],
   "pod:2026-12-02-sixsigma-QO9mNz1XrjU": [
    2090
   ],
@@ -4447,8 +4445,11 @@
   ],
   "trk:blog-ranto28:ea305bdf760c": [
    2498
+  ],
+  "trk:jp-reduced-tax:28b27e17863c": [
+   2499
   ]
  },
  "topics": {},
- "topic_fail_at": 1797175212.638865
+ "topic_fail_at": 1797182428.894897
 }
