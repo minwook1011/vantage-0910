@@ -1025,6 +1025,7 @@
   "trk:blog-ranto28:524f657ac83d",
   "trk:blog-ranto28:528e5d8c0d1f",
   "trk:blog-ranto28:543ba76c6b6f",
+  "trk:blog-ranto28:549c6a96fe9d",
   "trk:blog-ranto28:57d78d08e7cf",
   "trk:blog-ranto28:599eae228172",
   "trk:blog-ranto28:5ded2e1e85ea",
@@ -1570,6 +1571,7 @@
   "trk:howard-marks:783c303fb6bc",
   "trk:jp-ldp-policy:0550e4d76a65",
   "trk:jp-ldp-policy:0ea1dd3e7f84",
+  "trk:jp-ldp-policy:110d7b54c07b",
   "trk:jp-ldp-policy:17d86b40bb6c",
   "trk:jp-ldp-policy:1bf3eefd0d02",
   "trk:jp-ldp-policy:1f5c74e281e0",
@@ -1607,6 +1609,7 @@
   "trk:jp-reduced-tax:5d17d4c3b684",
   "trk:jp-reduced-tax:63c4f53be963",
   "trk:jp-reduced-tax:7077a02bb5e3",
+  "trk:jp-reduced-tax:7e873e28ffa0",
   "trk:jp-reduced-tax:8463015ab76c",
   "trk:jp-reduced-tax:87431c2fb72f",
   "trk:jp-reduced-tax:8d9109050760",
@@ -1619,6 +1622,7 @@
   "trk:jp-reduced-tax:dbedfd8d5d74",
   "trk:jp-reduced-tax:e1ae2c7a3cb9",
   "trk:jp-reduced-tax:e63eaa931a2e",
+  "trk:jp-reduced-tax:fbb9cc3637b5",
   "trk:meta:00c18b7ec6a6",
   "trk:meta:0231f8cdde23",
   "trk:meta:06b5b0b5a7a1",
@@ -1871,6 +1875,7 @@
   "trk:open-ai:337e571a8fa0",
   "trk:open-ai:34ffd42f637f",
   "trk:open-ai:39f293c55e0d",
+  "trk:open-ai:3afb0113da93",
   "trk:open-ai:3e626678fceb",
   "trk:open-ai:4025b6bd1c44",
   "trk:open-ai:41f9c70bd250",
@@ -2210,6 +2215,7 @@
   "trk:t-678e8450:a5428e26fd43",
   "trk:t-678e8450:a9c1785e0367",
   "trk:t-678e8450:abce50538b5f",
+  "trk:t-678e8450:abf31383da4a",
   "trk:t-678e8450:b054cbf3c3a2",
   "trk:t-678e8450:b50cfea5afb6",
   "trk:t-678e8450:b56e325a4ff9",
@@ -2928,24 +2934,6 @@
   "weekly:2026-12-07"
  ],
  "msg": {
-  "trk:nvda:29bdd71e9121": [
-   2117
-  ],
-  "pod:2026-12-02-ilb-david-george-building-a16z-growth-investing-acro": [
-   2118
-  ],
-  "pod:2026-12-02-understanding-y6aQM4ouvHQ": [
-   2119
-  ],
-  "trk:msft:4dc95d702090": [
-   2120
-  ],
-  "trk:t-62bbe9b6:bd4d8ea366e6": [
-   2121
-  ],
-  "trk:nvda:9f49931644ec": [
-   2122
-  ],
   "trk:ax:4527b9807421": [
    2123
   ],
@@ -4480,6 +4468,24 @@
   "digest:2026-12-14:asia": [
    928,
    929
+  ],
+  "trk:open-ai:3afb0113da93": [
+   2524
+  ],
+  "trk:blog-ranto28:549c6a96fe9d": [
+   2525
+  ],
+  "trk:t-678e8450:abf31383da4a": [
+   2526
+  ],
+  "trk:jp-ldp-policy:110d7b54c07b": [
+   2527
+  ],
+  "trk:jp-reduced-tax:fbb9cc3637b5": [
+   2528
+  ],
+  "trk:jp-reduced-tax:7e873e28ffa0": [
+   2529
   ]
  },
  "topics": {},
