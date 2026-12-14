@@ -1595,6 +1595,7 @@
   "trk:jp-ldp-policy:e45f4b0cc17e",
   "trk:jp-ldp-policy:e5ab7dccb3ab",
   "trk:jp-ldp-policy:fc389703ed56",
+  "trk:jp-reduced-tax:1e32a8c455d7",
   "trk:jp-reduced-tax:28b27e17863c",
   "trk:jp-reduced-tax:2df79d6374da",
   "trk:jp-reduced-tax:3a3fc692dae2",
@@ -2230,6 +2231,7 @@
   "trk:t-678e8450:d9d61aca8faa",
   "trk:t-678e8450:da0abf6b019a",
   "trk:t-678e8450:db43c53e0df7",
+  "trk:t-678e8450:dc6c7a084c83",
   "trk:t-678e8450:dd6fa738d4a6",
   "trk:t-678e8450:e5330bff4fd7",
   "trk:t-678e8450:e5a68ac169ee",
@@ -2242,6 +2244,7 @@
   "trk:t-678e8450:eb6518f9e806",
   "trk:t-678e8450:eb81e5538ed6",
   "trk:t-678e8450:ecefef63f8f2",
+  "trk:t-678e8450:ef2c4b399597",
   "trk:t-678e8450:ef6652efed03",
   "trk:t-678e8450:f2aa6ede3e2a",
   "trk:t-678e8450:f3a8b644d9bd",
@@ -2343,6 +2346,7 @@
   "trk:t-759fd052:a03a31ed7ad1",
   "trk:t-759fd052:a59d16002c48",
   "trk:t-759fd052:a763e8c2a059",
+  "trk:t-759fd052:a87df8e7bd09",
   "trk:t-759fd052:abe58b0d3e5d",
   "trk:t-759fd052:ac982908a542",
   "trk:t-759fd052:b0276fbb7bcc",
@@ -2915,18 +2919,6 @@
   "weekly:2026-12-07"
  ],
  "msg": {
-  "pod:2026-12-02-riskrev-ed-zitron-the-ai-bubble-is-way-worse-than-dot-co": [
-   2105
-  ],
-  "jpm:2026-12-02 21:27 KST": [
-   774
-  ],
-  "pod:2026-12-02-understanding-xCr0vNYvfp4": [
-   2106
-  ],
-  "trk:blog-ranto28:ccaaba87f4fc": [
-   2107
-  ],
   "trk:blog-ssh-fedinsight:93e592af6e35": [
    2108
   ],
@@ -4466,6 +4458,18 @@
   ],
   "pod:2026-12-14-sixsigma-6HrQbKB6tr8": [
    2513
+  ],
+  "trk:t-759fd052:a87df8e7bd09": [
+   2514
+  ],
+  "trk:t-678e8450:dc6c7a084c83": [
+   2515
+  ],
+  "trk:t-678e8450:ef2c4b399597": [
+   2516
+  ],
+  "trk:jp-reduced-tax:1e32a8c455d7": [
+   2517
   ]
  },
  "topics": {},
