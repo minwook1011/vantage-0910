@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-14 10:43 KST",
+ "updated": "2026-12-14 13:29 KST",
  "episodes": [
+  {
+   "id": "2026-12-14-sixsigma-6HrQbKB6tr8",
+   "show": "sixsigma",
+   "show_name": "식스시그마 Six Sigma",
+   "title": "AI 시대, 결국 'Y2K급 대재앙' 터진다? 팔로알토 CEO의 섬뜩한 경고 | CNBC 인터뷰",
+   "date": "2026-12-14",
+   "published": "2026-12-14 12:00 KST",
+   "link": "https://www.youtube.com/watch?v=6HrQbKB6tr8",
+   "youtube": "https://www.youtube.com/watch?v=6HrQbKB6tr8",
+   "audio": null,
+   "duration": "",
+   "desc": "팔로알토 네트웍스 니케시 아로라 CEO는 CNBC 인터뷰에서 기업들이 지금 해야 하는 암호 교체를 Y2K에 빗댔습니다. Y2K 때 미국은 연도를 두 자리로 적은 컴퓨터 날짜 계산을 은행 전산부터 공장 설비 속 칩까지 하나하나 찾아 고치느라 약 1천억 달러를 썼습니다. 암호 교체도 RSA와 타원곡선 암호를 쓰는 모든 연결을 찾아 고치는 일입니다. 다른 점은 시한입니다. Y2K는 달력이 2000년 1월 1일로 정해 줬지만 암호 교체는 아무도 시한을 정해 주지 않아, 기업 대부분이 스스로 내년 3월로 잡았습니다. [원본] 1. CNBC Television 「Palo Alto CEO Nikesh Arora: Updating cryptography is going to be like a Y2K event」 (2026.12.09) https://youtu.be/6McIeeDRqGM 2. 미국 행정명령 13073 「Year 2000 Conversion」, 연방관보 63권 25호 (1998.02.04 서명) https://www.govinfo.gov/content/pkg/FR-1998-02-06/html/98-3229.htm 3. 미국 상원 Y2K 특별위원회 최종 보고서 …",
+   "status": "done",
+   "found": "2026-12-14 13:21 KST",
+   "image": "https://i3.ytimg.com/vi/6HrQbKB6tr8/hqdefault.jpg",
+   "show_image": null,
+   "lang": "ko",
+   "title_ko": "Nikesh Arora — 암호 교체는 'Y2K급 사건'이 된다: 팔로알토 CEO가 본 AI 시대 보안 대이동",
+   "desc_ko": "Palo Alto Networks의 Nikesh Arora CEO가 12월 9일 CNBC 인터뷰에서 기업들이 지금 서둘러야 할 암호 교체를 Y2K에 빗댄 장면을 식스시그마가 해설한 짧은 편이다. Y2K 때 미국이 두 자리 연도 계산을 찾아 고치느라 약 1천억 달러를 쓴 과정을 먼저 짚고, 이번에는 RSA·타원곡선 암호를 쓰는 모든 연결을 찾아 바꿔야 한다는 점을 겹쳐 본다. 가장 큰 차이는 시한이다. Y2K는 달력이 날짜를 정해 줬지만 암호 교체는 정해진 날이 없어, 기업들이 스스로 내년 3월 무렵으로 일정을 당기고 있다는 것이 Arora의 설명이다.",
+   "summary": {
+    "title_ko": "Nikesh Arora — 암호 교체는 'Y2K급 사건'이 된다: 팔로알토 CEO가 본 AI 시대 보안 대이동",
+    "headline": "Arora '암호 교체는 Y2K급' — 차이는 시한이 없다는 것, 기업들은 스스로 2027년 3월로 당겼다",
+    "image": "https://i.ytimg.com/vi/6HrQbKB6tr8/hqdefault.jpg",
+    "guest": "니케시 아로라(Nikesh Arora) — Palo Alto Networks 회장 겸 CEO — 전 Google 최고사업책임자·SoftBank 사장",
+    "company": "Palo Alto Networks (사이버보안 · 양자내성암호(PQC) 전환)"
+   }
+  },
   {
    "id": "2026-12-14-dumbmoney-iSFag_r_z_I",
    "show": "dumbmoney",
