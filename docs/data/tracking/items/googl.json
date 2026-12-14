@@ -3,6 +3,22 @@
  "slug": "googl",
  "items": [
   {
+   "id": "5fa76accf8e6",
+   "kind": "news",
+   "headline": "구글, 제미나이 개인 에이전트 7개월 새 세 번째 개편 — 전화 걸기·온라인 쇼핑·가격 감시까지, 미국·캐나다·호주·한국에 무료 출시",
+   "bullets": [
+    "구글이 14일 제미나이 앱 안에 '에이전트' 탭을 따로 만들고, 전화 걸기·쇼핑·가격 감시·웹사이트 로그인·메일·캘린더 정보 먼저 챙겨 주기 기능을 넣었다.",
+    "미국·캐나다·호주·한국에 무료로 먼저 풀고 내년 초 다른 나라로 넓힌다. 음성 대화 기능 '제미나이 라이브'에도 70개 넘는 언어로 에이전트 기능을 붙인다.",
+    "메타 '뮤즈'와 오픈AI를 겨냥한 개편으로, 사용자가 예산을 정해 주면 그 한도 안에서 에이전트가 대신 결제하게 할 계획이다."
+   ],
+   "summary": "구글은 5월 '스파크'라는 이름으로 개인 에이전트를 처음 내놓은 뒤 '태스크'로 이름을 바꿨고, 이번에 그 기능을 제미나이 안의 전용 에이전트 탭으로 합쳤다. 질문하기와 일 맡기기를 나누던 전환 버튼도 없앴다. 제미나이 앱 책임자 조시 우드워드 부사장은 제미나이 4 계열 모델(하이드로젠·네온) 덕에 더 길고 복잡한 일을 맡길 수 있게 됐다고 설명했다.\n\n차별점은 구글 생태계다. 사용자가 허락하면 지메일·캘린더·드라이브·포토 정보를 쓰고, 구글 비밀번호 관리자에 저장된 정보로 다른 사이트에 로그인하며, 구글에 저장된 결제 수단으로 구매까지 한다. 전화 기능은 구글 듀플렉스 기술을 바탕으로 하며, 시연에서는 타이어 가게 다섯 곳에 동시에 전화해 가격을 비교했다. 메타도 뮤즈에 전화 기능을 시험 중이다.\n\n남은 쟁점은 상거래다. 이마케터는 올해 인공지능 플랫폼이 이끄는 미국 소매 매출을 약 200억달러로 보지만, 에이전트가 처음부터 끝까지 처리하는 거래는 약 14억달러에 그칠 것으로 본다. 구글은 카드사·결제망과 에이전트 전용 결제 토큰을 개발 중이다. 제미나이 월간 이용자는 10억 명이 넘는다.",
+   "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hTTlhcnZLdE9vOWJzYlZSVUtFdXF1cUV5aVRRUEtIdTFYV2hxR0pDQXZHT00xbWdGSFNsdzEzNDZQM0k5Y1BYaWV1elJnYktWWC1MWXJIRE90VklTSExQdjgzS1ZfSXRDUGZkZHlsMXB2bUxoQlZB0gF8QVVfeXFMUGY1LVRyZlU2bnlGd2hKWHd4M0dRYjBkb0xqVVJrbnRPNGxMbFlfZTB1WkVSVThmRXVubS1qRWVYMExjUlBhbWlvUlFhcEhoWk1KZVNQYVRyUkVkVUNZSEJZOURybDg1Q1BNS3Y4d3lfZ3R2QU1qZ1Njd0JQcA?oc=5",
+   "published": "2026-12-15 02:00 KST",
+   "written": "2026-12-15 02:19 KST"
+  },
+  {
    "id": "a97d3bcc3b95",
    "kind": "news",
    "headline": "구글 10세대 TPU 수주전 본격화 — 브로드컴·AMD·마벨에 대만 알칩까지 가세, 미디어텍 입지 흔들려(공상시보)",
@@ -977,5 +993,5 @@
    "written": "2026-10-10 13:16 KST"
   }
  ],
- "updated": "2026-12-14 04:19 KST"
+ "updated": "2026-12-15 02:19 KST"
 }

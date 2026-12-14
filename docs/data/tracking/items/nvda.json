@@ -3,6 +3,38 @@
  "slug": "nvda",
  "items": [
   {
+   "id": "d223cbfa06aa",
+   "kind": "news",
+   "headline": "뱅크오브아메리카, 엔비디아 목표가 280→180달러로 대폭 낮춰 — '매수' 유지, 경영진·회계 조사와 네오클라우드 자금난 반영",
+   "bullets": [
+    "뱅크오브아메리카증권 비벡 아리아 애널리스트가 14일 엔비디아 목표가를 280달러에서 180달러로 낮추고 '매수' 의견은 유지했다.",
+    "이유는 경영진·재무 보고를 둘러싼 조사 확대, 클라우드 대기업들의 자체 설계 칩 경쟁, 엔비디아 칩을 사들이는 네오클라우드의 자금 조달 어려움이다.",
+    "그래도 엔비디아가 2027년 예상 이익의 약 8배에 거래돼 필라델피아 반도체지수(14배)·S&P500(17배)보다 싸다고 봤다."
+   ],
+   "summary": "아리아 애널리스트는 엔비디아 경영진과 재무 보고에 대한 조사가 커지고 있어 투자 심리가 회복되는 데 시간이 걸릴 것이라고 봤다. 엔비디아는 9일 늦게 낸 분기 보고서에서 증권거래위원회·법무부·상무부 조사와 재무 보고 내부통제 중대 결함을 공개한 바 있다.\n\n네오클라우드(GPU를 사서 AI 기업에 빌려주는 클라우드 업체)의 자금 사정도 걱정거리로 꼽았다. 돈 빌리기가 어려워지면 엔비디아 하드웨어 구매가 늦어질 수 있다는 것이다. 앞서 에버코어도 같은 이유로 목표가를 184달러에서 151달러로 낮췄다.\n\n장기 전망은 유지했다. 뱅크오브아메리카는 AI 데이터센터 시장이 2026년 약 6,000억달러에서 2030년 1조9,000억달러로 커질 것으로 본다.",
+   "title": "Bank of America Sends a Chilling Warning to Nvidia Stock Investors",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-sends-chilling-warning-162621427.html?.tsrc=rss",
+   "published": "2026-12-15 01:26 KST",
+   "written": "2026-12-15 02:19 KST"
+  },
+  {
+   "id": "6566e6a62fc0",
+   "kind": "news",
+   "headline": "엔비디아, 인도 L&T의 AI 인프라 자회사 'LTN 컴퓨트'에 21억9,000만루피(약 2,400만달러) 투자(로이터)",
+   "bullets": [
+    "엔비디아가 인도 최대 건설·엔지니어링 그룹 라센앤드투브로(L&T)의 인공지능(AI) 인프라 자회사 LTN 컴퓨트에 21억9,000만루피, 약 2,400만달러를 넣는다.",
+    "두 회사는 2월 인도 AI 정상회의에서 기가와트급 'AI 팩토리' 합작을 발표했는데, 당시엔 투자 금액을 밝히지 않았다.",
+    "당시 계획은 L&T 첸나이 캠퍼스 그래픽처리장치(GPU) 클러스터를 30메가와트까지 키우고 뭄바이에 40메가와트 시설을 새로 짓는 것이었다."
+   ],
+   "summary": "로이터가 14일 엔비디아의 L&T 자회사 투자를 전했다. 본문은 유료라 확인하지 못했고, 제목과 기사 주소에 나온 금액(21억9,000만루피)과 투자 대상(LTN 컴퓨트)만 확인됐다.\n\n배경은 2월 인도 AI 정상회의다. L&T는 이때 엔비디아와 손잡고 인도 정부의 'AI 미션' 아래 주권형 AI 팩토리를 짓겠다고 발표했다. 첫 단계로 첸나이 캠퍼스에 GPU 클러스터를 깔아 30메가와트로 키우고, 뭄바이에 40메가와트 시설을 새로 세운다는 계획이었다. 다만 당시 젠슨 황 엔비디아 대표는 투자 금액을 밝히지 않았고, 이번 보도로 처음 숫자가 나왔다.\n\n남은 쟁점은 지분율과 앞으로 추가 투자 여부, 기가와트급 목표까지 가는 일정이다.",
+   "title": "Nvidia invests $24 million in AI infrastructure unit of India's L&T",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaFlta2JKSm1wRDFGOU8yTE9SMTZpVE5EZzI4Q0FjSjNiWTBiTzJ2MUt0X3hLajRMd1Vua1JScG56M1Nxc0xvQlUwNFk4YWoxVkxBM0NDbG5ZdWRncFZFbGljNUpxQkdTTjJjR2RjMXNINjF4alJ0NWp0UHVFbW5GS3BIOVBCaGw2UWQ3aXdWcEU3Vmw5clVhcE9TZ3RTQXMxVWlkWXBwYw?oc=5",
+   "published": "2026-12-15 01:02 KST",
+   "written": "2026-12-15 02:19 KST"
+  },
+  {
    "id": "4b19d51de3c2",
    "kind": "news",
    "headline": "미국 상원의원들, 러트닉 상무장관에게 엔비디아 대중국 수출 허가 취소 요구 예정(워싱턴포스트) — 17일 상원 은행위원회 청문회",
@@ -1859,5 +1891,5 @@
    "written": "2026-10-13 11:47 KST"
   }
  ],
- "updated": "2026-12-14 22:20 KST"
+ "updated": "2026-12-15 02:19 KST"
 }
