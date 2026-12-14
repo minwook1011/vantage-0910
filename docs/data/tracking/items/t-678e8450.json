@@ -3,6 +3,38 @@
  "slug": "t-678e8450",
  "items": [
   {
+   "id": "0872518c12d9",
+   "kind": "news",
+   "headline": "영국 투자 플랫폼 AJ벨, 고객 정보 유출 — 주가 3% 넘게 하락, 9일 하그리브스 랜스다운에 이은 영국 투자 플랫폼 피해",
+   "bullets": [
+    "영국 개인투자 플랫폼 AJ벨이 고객 데이터 유출 사고를 겪었다고 로이터가 14일 보도했다.",
+    "소식이 전해진 뒤 AJ벨 주가는 3% 넘게 떨어졌다(인베스팅닷컴).",
+    "BBC는 사이버 공격이 의심되는 영국 기업 피해가 또 하나 늘었다고 보도했다. 경쟁 플랫폼 하그리브스 랜스다운도 9일 사이버 공격을 받았다."
+   ],
+   "summary": "AJ벨은 하그리브스 랜스다운과 함께 영국 개인투자 플랫폼 시장의 주요 업체다. 하그리브스 랜스다운은 9일 사이버 공격을 받았고 고객 계좌 잔액 정보가 노출됐다고 했다. 같은 업계에서 일주일도 안 돼 비슷한 사고가 다시 난 셈이다.\n\n로이터 원문은 열리지 않아 유출된 정보의 종류, 피해 고객 수, 침입 경로는 아직 확인하지 못했다. 두 사고가 같은 공격자나 같은 외부 업체를 거쳤는지가 다음 확인 포인트다. 영국 금융당국과 정보보호당국의 대응도 지켜볼 대목이다.",
+   "title": "UK's AJ Bell hit by customer data breach",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSUhUd2hScW0tVmxrLUlSNTZ4REhfUjR3OXRmUFdtOUlzV2UzQVVJWHhSQU1QOFAtVVUtM0ZxQkZYWFl2bVlBd2NCYThhZDJENlZIVjlvNzBLNldfb2FCclBvOElpa3RRaU1KQjhhRmR0TkNiZy1rSXhXaTlCLW9PMHUzc3pvNVBTbGpTVA?oc=5",
+   "published": "2026-12-14 21:49 KST",
+   "written": "2026-12-14 22:20 KST"
+  },
+  {
+   "id": "04f71ed06be3",
+   "kind": "news",
+   "headline": "MS 웹서버 소프트웨어 취약점 노린 AI 해킹, 미국 NASA·에너지부 등 정부기관 80여곳 피해(로이터) — 잠재 피해는 300곳 넘을 수도",
+   "bullets": [
+    "해커들이 마이크로소프트(MS)의 웹서버 소프트웨어 'IIS'에서 최근 드러난 취약점을 AI로 대거 공격했다. 로이터 분석으로는 연방·주·지방 정부기관 약 80곳이 당했다.",
+    "피해 명단엔 NASA·에너지부·특허청·국립공원관리청과 오크리지국립연구소, 네바다 국가안보시설까지 들어 있다. NASA는 계정 정보와 이메일 파일이 빠져나간 정황이 있다.",
+    "보안업체 허드슨록·소크레이더는 이 해커 2명 때문에 잠재적으로 피해를 본 기관이 300곳을 넘는다고 추산했다."
+   ],
+   "summary": "공격의 실체는 해커 2명이 실수로 자기 데이터를 인터넷에 노출하면서 드러났다. 미국 소크레이더, 이스라엘 허드슨록, 영국 인프라워치가 이를 잡아냈다. 피해 기관 명단이 공개된 건 처음이다. 영국 정부는 9일 MS 핵심 소프트웨어 결함이 실제 공격에 쓰이고 있다며 경보를 냈다.\n\n에너지부는 취약점을 알고 있고 조치했다고 밝혔다. 켄터키주는 이번 주 악성 활동을 잡아 서버를 격리했다고 했다. NASA는 언급을 피했고, 연방 민간망 방어를 맡은 사이버보안·인프라보안청(CISA)과 연방수사국(FBI)은 입장을 내지 않았다.\n\n소크레이더 대표는 AI 덕에 공격자가 예전보다 최대 100배 빨라졌다고 했다. 보안업계는 이미 과부하 상태로, 일부 업체는 AI 기반 침입 대응 인력이 모자라 신규 고객을 받지 못하고 있다.",
+   "title": "NASA·에너지부까지 뚫렸다…MS 취약점 노린 'AI 해킹' 확산",
+   "source": "이데일리",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOY1BLQ283a0duUEh5azRRc01CRk5VeEpvRTBtVWJzZk41elRQSEhvUjJOR3l6RDZhTlpwNjhvX0JueHkxVHhnaXBxY3hYLXg3SlVsSk9jR045SHNmMXo0M09OS01OSU1TbFRKellqakRsdWYxWkk3VWozb3VhOGpxdA?oc=5",
+   "published": "2026-12-14 20:54 KST",
+   "written": "2026-12-14 22:20 KST"
+  },
+  {
    "id": "5537f2caf57e",
    "kind": "news",
    "headline": "법무부 전자여행허가(K-ETA) 홈페이지 해킹 — 외국인 약 1만2,000명 신청 정보 유출 추정, 비자포털·하이코리아도 같은 공격",
@@ -2819,5 +2851,5 @@
    "written": "2026-10-26 20:55 KST"
   }
  ],
- "updated": "2026-12-14 20:21 KST"
+ "updated": "2026-12-14 22:20 KST"
 }
