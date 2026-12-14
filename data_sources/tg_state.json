@@ -954,6 +954,7 @@
   "trk:ax:ae4fc2b9144c",
   "trk:ax:baddae0404f3",
   "trk:ax:c603a2013298",
+  "trk:ax:cee0c98e0008",
   "trk:ax:d599095d52ed",
   "trk:ax:dae1466c4c99",
   "trk:ax:db869a3b7283",
@@ -1593,6 +1594,7 @@
   "trk:jp-ldp-policy:5e42716fc8ac",
   "trk:jp-ldp-policy:5e9ca28bfbfd",
   "trk:jp-ldp-policy:61367b7f40c6",
+  "trk:jp-ldp-policy:67ff277fc0c3",
   "trk:jp-ldp-policy:6f698cfc5388",
   "trk:jp-ldp-policy:8316cda574be",
   "trk:jp-ldp-policy:8752f37ce874",
@@ -1724,6 +1726,7 @@
   "trk:msft:9b58029d2107",
   "trk:msft:9b63a28b18a7",
   "trk:msft:a12b7c230f50",
+  "trk:msft:a358ed832dcf",
   "trk:msft:aded76a3da7f",
   "trk:msft:b1810bcb16ab",
   "trk:msft:c12f3dda3b29",
@@ -1820,6 +1823,7 @@
   "trk:nvda:8f485a5c6b45",
   "trk:nvda:933fc9890948",
   "trk:nvda:944c53d6b0eb",
+  "trk:nvda:9669898bf637",
   "trk:nvda:978579305d14",
   "trk:nvda:97c6f3e03e01",
   "trk:nvda:98db37b15af7",
@@ -2287,6 +2291,7 @@
   "trk:t-678e8450:ecefef63f8f2",
   "trk:t-678e8450:ef2c4b399597",
   "trk:t-678e8450:ef6652efed03",
+  "trk:t-678e8450:f08b9b4d2f86",
   "trk:t-678e8450:f2aa6ede3e2a",
   "trk:t-678e8450:f3a8b644d9bd",
   "trk:t-678e8450:f4abf42961de",
@@ -2316,6 +2321,7 @@
   "trk:t-759fd052:1c5f648fb540",
   "trk:t-759fd052:1da9742bfe9e",
   "trk:t-759fd052:1dc261f489f1",
+  "trk:t-759fd052:1e411d9cbea0",
   "trk:t-759fd052:2010c6097924",
   "trk:t-759fd052:210c84775c79",
   "trk:t-759fd052:212be2162d50",
@@ -2968,25 +2974,6 @@
   "weekly:2026-12-07"
  ],
  "msg": {
-  "trk:jp-ldp-policy:c377219443a0": [
-   2151
-  ],
-  "trk:jp-reduced-tax:b462496ab501": [
-   2152
-  ],
-  "pod:2026-12-03-sixsigma-0NLusG-8LgI": [
-   2153
-  ],
-  "digest:2026-12-03:asia": [
-   784,
-   785
-  ],
-  "pod:2026-12-03-oddlots-ezra-klein-on-bottlenecks-and-the-ai-boom": [
-   2154
-  ],
-  "pod:2026-12-03-understanding-002uETAj9sY": [
-   2155
-  ],
   "pod:2026-12-03-ontape-luke-gromen-it-s-a-knife-fight-in-a-phone-booth": [
    2156
   ],
@@ -4518,6 +4505,24 @@
   ],
   "trk:x-rihardjarc:9e1287cc5330": [
    2561
+  ],
+  "trk:msft:a358ed832dcf": [
+   2562
+  ],
+  "trk:t-759fd052:1e411d9cbea0": [
+   2563
+  ],
+  "trk:nvda:9669898bf637": [
+   2564
+  ],
+  "trk:t-678e8450:f08b9b4d2f86": [
+   2565
+  ],
+  "trk:ax:cee0c98e0008": [
+   2566
+  ],
+  "trk:jp-ldp-policy:67ff277fc0c3": [
+   2567
   ]
  },
  "topics": {},
