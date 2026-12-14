@@ -1055,6 +1055,7 @@
   "trk:blog-ranto28:9589fff85c57",
   "trk:blog-ranto28:969d2a51c182",
   "trk:blog-ranto28:9c0b2f76a071",
+  "trk:blog-ranto28:9db58e4c5e2d",
   "trk:blog-ranto28:a04480569140",
   "trk:blog-ranto28:a10d9d307a18",
   "trk:blog-ranto28:a286147531f8",
@@ -1676,6 +1677,7 @@
   "trk:meta:c8b471527d16",
   "trk:meta:cc12a444557f",
   "trk:meta:cc86d4669999",
+  "trk:meta:d4468ed3c4fb",
   "trk:meta:d9c783a92b95",
   "trk:meta:dbe16310e924",
   "trk:meta:dc0370c3a5df",
@@ -1722,6 +1724,7 @@
   "trk:msft:aded76a3da7f",
   "trk:msft:b1810bcb16ab",
   "trk:msft:c12f3dda3b29",
+  "trk:msft:c5d13f2cda2f",
   "trk:msft:c709f112fd1c",
   "trk:msft:ddfdfdd3d528",
   "trk:msft:e21c413f532d",
@@ -1873,6 +1876,7 @@
   "trk:open-ai:1d67db178539",
   "trk:open-ai:1d838b30fc36",
   "trk:open-ai:1f713b361cf7",
+  "trk:open-ai:1fa2f5fcaadd",
   "trk:open-ai:1fa5cc2ee7db",
   "trk:open-ai:207cd9e8256a",
   "trk:open-ai:244dcb335cc7",
@@ -2194,6 +2198,7 @@
   "trk:t-678e8450:782af3346485",
   "trk:t-678e8450:791c5805e620",
   "trk:t-678e8450:798a990a6cce",
+  "trk:t-678e8450:7b1281f931e2",
   "trk:t-678e8450:7bf5aabd01fb",
   "trk:t-678e8450:7cbe441bbef9",
   "trk:t-678e8450:7d2ba7d8129d",
@@ -2457,6 +2462,7 @@
   "trk:x-rihardjarc:62997ecd0bf3",
   "trk:x-rihardjarc:71ba74b0ba0b",
   "trk:x-rihardjarc:74d00d8318a8",
+  "trk:x-rihardjarc:7f43be5df078",
   "trk:x-rihardjarc:820036a56f6e",
   "trk:x-rihardjarc:837367dcd523",
   "trk:x-rihardjarc:996bdc07e046",
@@ -2953,24 +2959,6 @@
   "weekly:2026-12-07"
  ],
  "msg": {
-  "trk:jp-ldp-policy:5e42716fc8ac": [
-   2138
-  ],
-  "pod:2026-12-03-sixsigma-ouLVzOtcEgg": [
-   2139
-  ],
-  "trk:nvda:b1b672acc8bb": [
-   2140
-  ],
-  "trk:t-678e8450:dd6fa738d4a6": [
-   2141
-  ],
-  "trk:jp-ldp-policy:928f5b14a5b1": [
-   2142
-  ],
-  "trk:jp-ldp-policy:bcfb68a7cbe4": [
-   2143
-  ],
   "gpu:2026-12-02": [
    782
   ],
@@ -4503,6 +4491,24 @@
   ],
   "trk:t-678e8450:04f71ed06be3": [
    2546
+  ],
+  "trk:msft:c5d13f2cda2f": [
+   2547
+  ],
+  "trk:meta:d4468ed3c4fb": [
+   2548
+  ],
+  "trk:open-ai:1fa2f5fcaadd": [
+   2549
+  ],
+  "trk:blog-ranto28:9db58e4c5e2d": [
+   2550
+  ],
+  "trk:t-678e8450:7b1281f931e2": [
+   2551
+  ],
+  "trk:x-rihardjarc:7f43be5df078": [
+   2552
   ]
  },
  "topics": {},
