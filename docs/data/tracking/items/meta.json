@@ -3,6 +3,22 @@
  "slug": "meta",
  "items": [
   {
+   "id": "d4468ed3c4fb",
+   "kind": "news",
+   "headline": "[후속] 메타 \"인스타·페이스북·왓츠앱 대규모 장애는 해킹 아닌 내부 시스템 기술 문제\" — 공식 확인, 구체 원인은 안 밝혀",
+   "bullets": [
+    "메타 앤디 스톤 홍보 부사장이 X에 \"내부 시스템의 기술 문제가 일부 서비스를 방해했다\"며 사이버 공격이 아니라고 밝혔다.",
+    "월요일 아침 메타 주요 앱이 몇 시간 동안 쓸 수 없게 되면서 해킹 추측이 돌았는데, 회사가 이를 공식 부인한 것이다.",
+    "메타는 문제를 최대한 빨리 해결했다며 사과했지만, 어떤 시스템이 왜 멈췄는지는 설명하지 않았다."
+   ],
+   "summary": "메타는 14일 인스타그램·페이스북·왓츠앱 등이 동시에 멈춘 대규모 장애의 원인을 '내부 시스템의 기술 문제'로 공식 확인했다. 장애 초기에는 원인이 알려지지 않아 해킹 가능성이 거론됐고, 메타가 이를 직접 부인한 것이다. 다만 메타는 평소처럼 구체적인 고장 경위는 공개하지 않았다.\n\n같은 날 마이크로소프트 애저도 여러 지역에서 장애를 겪었지만, 두 사건 모두 사이버 공격은 아닌 것으로 전해졌다. 최근 인공지능(AI)을 쓴 해킹이 잇따르면서 기술 장애가 나면 곧바로 해킹·고객정보 유출 우려로 이어지는 분위기다. 보안 전문가들은 반대로 엔지니어가 AI 코딩 도구로 만든 업데이트가 평소 같은 점검 없이 배포되거나, 자동화로 변경 사항을 걸러 내던 인력이 줄어든 것도 장애 원인이 될 수 있다고 지적한다.",
+   "title": "Facebook, Instagram and WhatsApp down: Meta confirms reason for huge outage that took its apps offline",
+   "source": "Yahoo Finance Singapore",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaEpjMGNJanlsUzl6ZWJLWnl6WEVtV3ZoVDRWTDlfQTZKNEZxLXZab0FtRTBtTmVwZ0w4UVlaaVQwSHhvZV9lR0thRExiYU1IVzl5ZnJRQUdYZnhfZGdkV2RhNDhnVkVjOWhGTmY4TE5hSGM3WEIzTGl2N0ZfTTd3cVdzdXNTOEUzUFZkallRbw?oc=5",
+   "published": "2026-12-14 23:38 KST",
+   "written": "2026-12-15 00:19 KST"
+  },
+  {
    "id": "c8b471527d16",
    "kind": "news",
    "headline": "메타 인스타그램·페이스북·왓츠앱·뮤즈 전 세계 동시 장애 — 미국서만 인스타 장애 신고 3만2,900건 넘어, 광고 관리자·왓츠앱 비즈니스 API도 '심각한 장애'",
@@ -801,5 +817,5 @@
    "written": "2026-10-10 13:48 KST"
   }
  ],
- "updated": "2026-12-14 16:26 KST"
+ "updated": "2026-12-15 00:19 KST"
 }

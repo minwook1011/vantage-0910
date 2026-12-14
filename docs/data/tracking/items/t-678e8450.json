@@ -3,6 +3,22 @@
  "slug": "t-678e8450",
  "items": [
   {
+   "id": "7b1281f931e2",
+   "kind": "news",
+   "headline": "유럽·영국 경찰, 랜섬웨어 조직 '아키라' 겨냥 첫 대규모 국제 공조 단속 — 1명 체포, 서버·도메인 300개 넘게 무력화, 암호화폐 지갑 압수",
+   "bullets": [
+    "유로폴에 따르면 12월 9일 여러 나라가 동시에 아키라 랜섬웨어 조직을 단속해 1명을 체포하고 인프라를 내리고 암호화폐 지갑 등 자산을 압수했다.",
+    "아키라를 겨냥한 첫 광범위 국제 공조로, 영국 경찰이 14일 결과를 발표했다(로이터).",
+    "아키라는 유럽·북미·아시아의 대기업·중소기업·교육·의료·정부기관을 상대로 수천 건의 랜섬웨어 공격과 연결된 조직이다."
+   ],
+   "summary": "유로폴과 유로저스트가 조율한 이번 작전에서 아키라가 쓰던 서버와 도메인 300개 이상이 차단됐다(헬프넷시큐리티 보도). 보안 전문매체 데이터브리치스는 '디스토피아 작전'으로 아키라에 서버를 빌려준 호스팅 업체 '문서비스'도 함께 타격을 받았다고 전했다.\n\n아키라는 최근 몇 년 사이 가장 활발한 랜섬웨어 조직 가운데 하나로, 기업 데이터를 암호화하고 빼낸 뒤 돈을 요구하는 방식으로 활동해 왔다. 다만 이번 단속으로 조직 전체가 해체됐는지, 핵심 운영자가 붙잡혔는지는 공개되지 않았다. 과거 다른 랜섬웨어 조직들도 인프라 단속 뒤 이름을 바꿔 다시 활동한 사례가 많아, 실제 공격 감소로 이어지는지가 남은 쟁점이다.",
+   "title": "International police operation disrupts Akira ransomware network, UK police say",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdkFMeDlsTjNGRUlBLXFNMFBPa201dS1QTmNIdEtqV252Sjk5eWRWcFBXX3B4QVNFSDVKbzBhUjM4cGRZWVVwZU14cEJBWWhQaVRpdGRyN2UxbmUxbk1IcVB3dmNLRjhaeHo2anhJS2NhdUl2Y295QkRtbmlIcDJ6d05aR2M2YmVZbkYtTXBtS0xDX0I4OW1QdEdTWnNJZ1dCWUZWTGppTzIzeVJyNXZWa05kQWZVeldCTlFwSGM5b3BmQW5VSXJNY3NaOA?oc=5",
+   "published": "2026-12-14 23:07 KST",
+   "written": "2026-12-15 00:19 KST"
+  },
+  {
    "id": "0872518c12d9",
    "kind": "news",
    "headline": "영국 투자 플랫폼 AJ벨, 고객 정보 유출 — 주가 3% 넘게 하락, 9일 하그리브스 랜스다운에 이은 영국 투자 플랫폼 피해",
@@ -2851,5 +2867,5 @@
    "written": "2026-10-26 20:55 KST"
   }
  ],
- "updated": "2026-12-14 22:20 KST"
+ "updated": "2026-12-15 00:19 KST"
 }
