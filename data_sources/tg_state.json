@@ -1597,6 +1597,7 @@
   "trk:jp-ldp-policy:bcfb68a7cbe4",
   "trk:jp-ldp-policy:c377219443a0",
   "trk:jp-ldp-policy:c72338d4f6c0",
+  "trk:jp-ldp-policy:c88b8b920815",
   "trk:jp-ldp-policy:d1990b5cd343",
   "trk:jp-ldp-policy:d70be49dc357",
   "trk:jp-ldp-policy:d7aea9b74ed3",
@@ -1606,6 +1607,7 @@
   "trk:jp-reduced-tax:1e32a8c455d7",
   "trk:jp-reduced-tax:28b27e17863c",
   "trk:jp-reduced-tax:2df79d6374da",
+  "trk:jp-reduced-tax:3597346ff887",
   "trk:jp-reduced-tax:3a3fc692dae2",
   "trk:jp-reduced-tax:3a9d1881aead",
   "trk:jp-reduced-tax:4679d49c1592",
@@ -1755,6 +1757,7 @@
   "trk:nvda:2a6cd519197e",
   "trk:nvda:2b8c8ff16632",
   "trk:nvda:3004ce8dd320",
+  "trk:nvda:32b2f6814cb5",
   "trk:nvda:377e064537ab",
   "trk:nvda:39274e573872",
   "trk:nvda:3b4b031e9cbe",
@@ -2152,6 +2155,7 @@
   "trk:t-678e8450:52d0c54a871e",
   "trk:t-678e8450:53a6f75166b8",
   "trk:t-678e8450:548158c48d72",
+  "trk:t-678e8450:5537f2caf57e",
   "trk:t-678e8450:55aa3df57a03",
   "trk:t-678e8450:566ad8e5ef85",
   "trk:t-678e8450:56e4f40fc64e",
@@ -2211,6 +2215,7 @@
   "trk:t-678e8450:9a8c11193686",
   "trk:t-678e8450:9db66e50501e",
   "trk:t-678e8450:9e355d5e783d",
+  "trk:t-678e8450:a1fc34e3915f",
   "trk:t-678e8450:a319ea2c7df1",
   "trk:t-678e8450:a3a29fd261a2",
   "trk:t-678e8450:a444f0af9551",
@@ -2228,6 +2233,7 @@
   "trk:t-678e8450:b97d0add14bd",
   "trk:t-678e8450:b9ceef067cbd",
   "trk:t-678e8450:ba11950f8773",
+  "trk:t-678e8450:bc4651f59e56",
   "trk:t-678e8450:bd46dc309fe5",
   "trk:t-678e8450:bec9211c3edb",
   "trk:t-678e8450:c08cb561aef8",
@@ -2830,6 +2836,7 @@
   "trk:yt-kyrxne0q:76a8b7e27ad7",
   "trk:yt-kyrxne0q:8d5b1db25310",
   "trk:yt-kyrxne0q:8ee5771c1c02",
+  "trk:yt-kyrxne0q:961c6252c3f0",
   "trk:yt-kyrxne0q:9705d73b4031",
   "trk:yt-kyrxne0q:9e7d586d4d8e",
   "trk:yt-kyrxne0q:a2d0942990d5",
@@ -2937,29 +2944,6 @@
   "weekly:2026-12-07"
  ],
  "msg": {
-  "trk:open-ai:4c603dbf689c": [
-   2125
-  ],
-  "trk:open-ai:9bf80a28e3ca": [
-   2126
-  ],
-  "trk:t-31ce370d:a0c017472e55": [
-   2127
-  ],
-  "trk:blog-ranto28:5fcaf4c3524f": [
-   2128
-  ],
-  "trk:nvda:6b2984908935": [
-   2129
-  ],
-  "trk:nvda:c944866747ca": [
-   2130
-  ],
-  "cds:2026-12-02": [
-   777,
-   778,
-   779
-  ],
   "nebius:2026-12-03": [
    780
   ],
@@ -4488,6 +4472,27 @@
   ],
   "pod:2026-12-14-understanding-muMfIMNFqjw": [
    2532
+  ],
+  "trk:yt-kyrxne0q:961c6252c3f0": [
+   2533
+  ],
+  "trk:nvda:32b2f6814cb5": [
+   2534
+  ],
+  "trk:t-678e8450:5537f2caf57e": [
+   2535
+  ],
+  "trk:t-678e8450:a1fc34e3915f": [
+   2536
+  ],
+  "trk:t-678e8450:bc4651f59e56": [
+   2537
+  ],
+  "trk:jp-ldp-policy:c88b8b920815": [
+   2538
+  ],
+  "trk:jp-reduced-tax:3597346ff887": [
+   2539
   ]
  },
  "topics": {},
