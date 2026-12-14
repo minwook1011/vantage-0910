@@ -1577,6 +1577,7 @@
   "trk:jp-ldp-policy:3167fe36feae",
   "trk:jp-ldp-policy:47e0f80dbddf",
   "trk:jp-ldp-policy:48fd739e801d",
+  "trk:jp-ldp-policy:551e8da55c77",
   "trk:jp-ldp-policy:5e42716fc8ac",
   "trk:jp-ldp-policy:5e9ca28bfbfd",
   "trk:jp-ldp-policy:61367b7f40c6",
@@ -1603,6 +1604,7 @@
   "trk:jp-reduced-tax:3a9d1881aead",
   "trk:jp-reduced-tax:4679d49c1592",
   "trk:jp-reduced-tax:5d17d4c3b684",
+  "trk:jp-reduced-tax:63c4f53be963",
   "trk:jp-reduced-tax:7077a02bb5e3",
   "trk:jp-reduced-tax:8463015ab76c",
   "trk:jp-reduced-tax:87431c2fb72f",
@@ -1657,6 +1659,7 @@
   "trk:meta:be86b32e0203",
   "trk:meta:c353877d79b2",
   "trk:meta:c58c319dacd6",
+  "trk:meta:c8b471527d16",
   "trk:meta:cc12a444557f",
   "trk:meta:cc86d4669999",
   "trk:meta:d9c783a92b95",
@@ -1668,6 +1671,7 @@
   "trk:michael-burry:01eda5174274",
   "trk:michael-burry:50a8a7c4c49b",
   "trk:michael-burry:8d7d46b0f2c1",
+  "trk:michael-burry:a0d81142b2c0",
   "trk:michael-burry:c08bf2cc7bbc",
   "trk:michael-burry:c7b74a05c780",
   "trk:michael-burry:f57dc3145cf4",
@@ -1792,6 +1796,7 @@
   "trk:nvda:8f485a5c6b45",
   "trk:nvda:933fc9890948",
   "trk:nvda:944c53d6b0eb",
+  "trk:nvda:978579305d14",
   "trk:nvda:97c6f3e03e01",
   "trk:nvda:98db37b15af7",
   "trk:nvda:9951fa564f7f",
@@ -2321,6 +2326,7 @@
   "trk:t-759fd052:7511c1acac2a",
   "trk:t-759fd052:7520e0267c50",
   "trk:t-759fd052:753fc794b538",
+  "trk:t-759fd052:76f7225c28d8",
   "trk:t-759fd052:782b2444c387",
   "trk:t-759fd052:78da4388074b",
   "trk:t-759fd052:7ac5f95a1227",
@@ -2921,24 +2927,6 @@
   "weekly:2026-12-07"
  ],
  "msg": {
-  "trk:meta:39675a9ef0f1": [
-   2110
-  ],
-  "trk:googl:51752de833f4": [
-   2111
-  ],
-  "trk:googl:8a3eddda7769": [
-   2112
-  ],
-  "trk:googl:72d87636f792": [
-   2113
-  ],
-  "trk:ymtc:517890c9f69d": [
-   2114
-  ],
-  "trk:nvda:077e28222bb9": [
-   2115
-  ],
   "trk:nvda:5056c798478b": [
    2116
   ],
@@ -4472,6 +4460,24 @@
   ],
   "usdkrw:2026-12-14": [
    927
+  ],
+  "trk:meta:c8b471527d16": [
+   2518
+  ],
+  "trk:t-759fd052:76f7225c28d8": [
+   2519
+  ],
+  "trk:nvda:978579305d14": [
+   2520
+  ],
+  "trk:michael-burry:a0d81142b2c0": [
+   2521
+  ],
+  "trk:jp-ldp-policy:551e8da55c77": [
+   2522
+  ],
+  "trk:jp-reduced-tax:63c4f53be963": [
+   2523
   ]
  },
  "topics": {},
