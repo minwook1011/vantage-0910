@@ -3,6 +3,22 @@
  "slug": "nvda",
  "items": [
   {
+   "id": "32b2f6814cb5",
+   "kind": "news",
+   "headline": "중국 H3C, 엔비디아 제품 구매용 신용보증 한도 20억달러→10억달러로 절반 축소 계획(로이터)",
+   "bullets": [
+    "중국 서버·네트워크 장비업체 H3C가 엔비디아 제품 구매와 관련한 신용보증 규모를 10억달러로 잡았다.",
+    "앞서 내놨던 20억달러에서 절반으로 줄어든 것이다.",
+    "엔비디아가 중국용 H200 후속 제품의 수출 허가를 신청하지 않겠다고 밝힌 뒤 나온 소식이다."
+   ],
+   "summary": "로이터 보도로, 본문은 유료라 제목 범위의 사실만 옮긴다. H3C는 중국 칭화유니(紫光) 계열 서버·네트워크 장비업체로, 중국에서 엔비디아 GPU를 넣은 서버를 만드는 주요 업체 중 하나다.\n\n구매용 신용보증은 회사가 엔비디아 제품을 사들이기 위해 잡아 두는 자금 보증 한도라, 규모가 절반으로 줄었다는 건 중국 안에서 엔비디아 제품 구매 계획이 작아졌다는 신호로 읽힌다.\n\n엔비디아는 최근 중국용 H200 후속 제품의 수출 허가를 추진하지 않는다고 밝혔고, 미 의회도 대중국 칩 수출통제 법안을 국방수권법에 넣고 있다. 축소 이유와 실제 구매 물량은 아직 확인되지 않았다.",
+   "title": "China's H3C plans $1 billion Nvidia product purchase-credit guarantee, down from $2 billion",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeHU1WEJibHdqcGNTSWFzamQ4SW1Nb3pTSnc4QTczWFdkVEl3Xy1FTGVrUE1GbVprSUpFWk9mMHJteVVJa19RUHlVam5UY2Q2TnU4Qy03U3BtczN3V0w4bTdHWTZVWG9NWDYxeUh0SDlGV2o2ZkNwSlpRb0hXSkRDaTB3NzJCdDVJemN2bl81a29Zc1JiWUMyZU5PcVdUUGJVVW02RkRKb0w5WGRWbTdtLXRtZms5M2FVYnEwTGY3dHpEUkxXN2NLbHl2U3pRR3lK?oc=5",
+   "published": "2026-12-14 19:22 KST",
+   "written": "2026-12-14 20:21 KST"
+  },
+  {
    "id": "978579305d14",
    "kind": "news",
    "headline": "에버코어, 엔비디아 목표가 184→151달러로 낮춰 — 네오클라우드 자금 조달 위험 반영, 2028년 네오클라우드 매출 추정 1,770억→640억달러",
@@ -1827,5 +1843,5 @@
    "written": "2026-10-13 11:47 KST"
   }
  ],
- "updated": "2026-12-14 16:26 KST"
+ "updated": "2026-12-14 20:21 KST"
 }
