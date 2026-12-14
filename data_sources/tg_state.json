@@ -1530,6 +1530,7 @@
   "trk:googl:5189e3832640",
   "trk:googl:54e39e5ec76b",
   "trk:googl:5858697a4b7f",
+  "trk:googl:5fa76accf8e6",
   "trk:googl:642ecab5c11f",
   "trk:googl:67041977695f",
   "trk:googl:697b00e8aa9e",
@@ -1668,6 +1669,7 @@
   "trk:meta:8aa04a790b51",
   "trk:meta:8adca406ce1b",
   "trk:meta:92c6b29a7d1e",
+  "trk:meta:9622c7161764",
   "trk:meta:9a9028f6cf8c",
   "trk:meta:b0291d90af13",
   "trk:meta:b0b76742c217",
@@ -1739,6 +1741,7 @@
   "trk:nbis:3481304b56a8",
   "trk:nbis:41874701b44e",
   "trk:nbis:41dcc5717a8e",
+  "trk:nbis:4d7264e614d1",
   "trk:nbis:72429f93efe2",
   "trk:nbis:b80e18503959",
   "trk:nbis:d5f64f5ef4ff",
@@ -1794,6 +1797,7 @@
   "trk:nvda:61fc234353ae",
   "trk:nvda:62883f46866d",
   "trk:nvda:646105f1ac02",
+  "trk:nvda:6566e6a62fc0",
   "trk:nvda:66ce1d695765",
   "trk:nvda:685039c54a98",
   "trk:nvda:685205287522",
@@ -1841,6 +1845,7 @@
   "trk:nvda:c4c3397f4c0f",
   "trk:nvda:c944866747ca",
   "trk:nvda:cb6a01c14747",
+  "trk:nvda:d223cbfa06aa",
   "trk:nvda:d69204c2349d",
   "trk:nvda:d72b1b7fd610",
   "trk:nvda:d72ed4298b08",
@@ -2465,6 +2470,7 @@
   "trk:x-rihardjarc:7f43be5df078",
   "trk:x-rihardjarc:820036a56f6e",
   "trk:x-rihardjarc:837367dcd523",
+  "trk:x-rihardjarc:93172a376f7a",
   "trk:x-rihardjarc:996bdc07e046",
   "trk:x-rihardjarc:9ddd1f393fe4",
   "trk:x-rihardjarc:9e934a207ad5",
@@ -2959,24 +2965,6 @@
   "weekly:2026-12-07"
  ],
  "msg": {
-  "gpu:2026-12-02": [
-   782
-  ],
-  "usdkrw:2026-12-03": [
-   783
-  ],
-  "trk:t-0a23e71f:6551f7f903b4": [
-   2144
-  ],
-  "trk:open-ai:59c53554092a": [
-   2145
-  ],
-  "trk:open-ai:98e17b6ee8b2": [
-   2146
-  ],
-  "trk:nvda:a335e972e80e": [
-   2147
-  ],
   "trk:t-678e8450:53a6f75166b8": [
    2148
   ],
@@ -4509,8 +4497,26 @@
   ],
   "trk:x-rihardjarc:7f43be5df078": [
    2552
+  ],
+  "trk:nbis:4d7264e614d1": [
+   2553
+  ],
+  "trk:meta:9622c7161764": [
+   2554
+  ],
+  "trk:googl:5fa76accf8e6": [
+   2555
+  ],
+  "trk:nvda:d223cbfa06aa": [
+   2556
+  ],
+  "trk:nvda:6566e6a62fc0": [
+   2557
+  ],
+  "trk:x-rihardjarc:93172a376f7a": [
+   2558
   ]
  },
  "topics": {},
- "topic_fail_at": 1797258869.671327
+ "topic_fail_at": 1797268843.775287
 }
