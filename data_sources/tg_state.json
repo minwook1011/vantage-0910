@@ -149,6 +149,7 @@
   "digest:2026-12-12:us",
   "digest:2026-12-13",
   "digest:2026-12-14:asia",
+  "digest:2026-12-15:asia",
   "digest:2026-12-15:us",
   "gpu:2026-10-06",
   "gpu:2026-10-07",
@@ -2994,9 +2995,6 @@
   "weekly:2026-12-07"
  ],
  "msg": {
-  "pod:2026-12-03-ilb-michael-dell-making-your-own-tailwinds-and-reinv": [
-   2171
-  ],
   "pod:2026-12-03-mad-google-s-comeback-us-vs-china-what-happens-next": [
    2172
   ],
@@ -4544,8 +4542,12 @@
   ],
   "gpu:2026-12-14": [
    945
+  ],
+  "digest:2026-12-15:asia": [
+   948,
+   949
   ]
  },
  "topics": {},
- "topic_fail_at": 1797316449.883171
+ "topic_fail_at": 1797320580.048185
 }
