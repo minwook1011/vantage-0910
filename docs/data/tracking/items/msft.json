@@ -3,6 +3,38 @@
  "slug": "msft",
  "items": [
   {
+   "id": "b4624484953c",
+   "kind": "news",
+   "headline": "마이크로소프트가 재계약 안 한 오라클 GPU 클러스터, 오라클이 6.5시간 만에 12% 비싸게 재임대 — 오라클 실적 발표에서 공개",
+   "bullets": [
+    "마이크로소프트는 3년 전 빙(Bing) 운영용으로 당시 최대급 GPU 클러스터를 오라클과 계약했지만, 몇 달 전 재계약하지 않겠다고 통보했다.",
+    "클레이 머구어크 오라클 공동 최고경영자는 GPU가 반납되기 전에 마이크로소프트가 내던 값보다 12% 높게 다시 팔았다고 밝혔다.",
+    "클러스터는 반납·재설정을 거쳐 6.5시간 만에 새 고객(이름 비공개)에게 넘어갔다."
+   ],
+   "summary": "시장에서는 대형 AI 고객 몇 곳이 빠지면 오라클이 비싸고 낡아 가는 GPU를 떠안을 수 있다는 걱정이 컸다. 오라클 주가는 52주 고점(250.25달러) 대비 60.6% 낮다. 머구어크는 이번 사례로 오래된 GPU도 즉시 쓸 수 있으면 더 비싸게 팔린다는 점을 강조했다. 다만 이름 없는 고객 한 곳, 클러스터 하나에 대한 회사 측 설명이라 표본이 작다. 마이크로소프트는 재계약하지 않은 이유를 밝히지 않았다.\n\n오라클은 이번 분기 알파벳·메타 등과 420억달러 규모 신규 클라우드 계약을 맺었고, 메타의 '뮤즈'용으로 GPU 10만개 넘게 공급했다. GPU 가동률은 98%라고 했다. 클라우드 인프라 매출은 146% 늘었지만 잉여현금흐름은 -240억달러로 나빠졌다.\n\n마이크로소프트 쪽 수요는 꺾이지 않았다. 9월 분기 설비투자가 393억6,700만달러로 103% 늘었고, 수요가 공급을 계속 웃돈다고 밝혀 왔다.",
+   "title": "Microsoft Walked Away From an Oracle GPU Cluster. Oracle Resold It for 12% More Within Hours",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWWtKeFE5SURrOW5SVjllOWNEaUltYm5JNnNlSmtYWDhpb2NLNExWUkNvdGxQSUdoMEROTEhZRHdqUzBUcXN5NDFvdHcybUh1OXFyLUR2NlNjWVl6TXJTXzZ1VXMtSjNXdVNyRU5qaEsyUm44TXc4RFlwZE9JVDR3ZVVLdGRpRFVWaFJwWTdXXzd3Tk5zNmNRUlFpRE5qUQ?oc=5",
+   "published": "2026-12-15 21:32 KST",
+   "written": "2026-12-15 22:22 KST"
+  },
+  {
+   "id": "ddb5d7f352fa",
+   "kind": "news",
+   "headline": "JP모건, 마이크로소프트를 '애널리스트 포커스 리스트'에 추가 — '매수' 목표가 625달러 유지, '매도 이유 과장됐다'",
+   "bullets": [
+    "JP모건 사믹 채터지 애널리스트가 마이크로소프트를 포커스 리스트에 넣고 최근 하락을 좋은 매수 시점이라고 했다. 비중확대 의견과 2027년 12월 목표가 625달러는 유지했다.",
+    "주가는 선행 주가수익비율(PER) 27배에서 21배로 내려왔다. 한 대형 AI 모델 연구소의 성장 둔화와 애저 영향 우려 때문인데, 실제 영향은 투자자 생각보다 훨씬 작다고 봤다.",
+    "2027 회계연도 설비투자는 63% 늘 것으로 예상하지만, 본업 현금 창출력과 다른 빅테크보다 나은 투자 규율로 대규모 자금 조달 필요는 제한적이라고 했다."
+   ],
+   "summary": "채터지는 마이크로소프트 365 상업용 클라우드 성장률이 2분기 장애로 1~2%포인트 깎이더라도 올해 내내 가속할 것으로 봤다. 중기 성장 동력은 고가 요금제로 갈아타는 업셀링과 코파일럿의 빠른 확산이다.\n\n애저의 최근 성장 가속은 자체 실행력 덕분이고, 대형 AI 연구소와의 매출 공유가 기여한 몫은 투자자 생각보다 훨씬 작다는 판단이다. 이 부분이 시장 우려(특정 AI 연구소 둔화가 애저를 끌어내린다)에 대한 반론의 핵심이다.\n\n현재 주가는 2027년 컨센서스 이익의 21배다. JP모건은 2031 회계연도까지 연 18% 이익 성장을 예상하고, 목표가 625달러는 24배를 적용한 값이다. 앞서 제프리스도 E7 요금제 도입과 애저 수익률 개선을 짚은 바 있다.",
+   "title": "JPMorgan adds Microsoft to focus list, calls selloff concerns overblown",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-adds-microsoft-focus-list-122950934.html?.tsrc=rss",
+   "published": "2026-12-15 21:29 KST",
+   "written": "2026-12-15 22:22 KST"
+  },
+  {
    "id": "a358ed832dcf",
    "kind": "news",
    "headline": "제프리스 \"마이크로소프트 E7 요금제 도입 예상보다 강하고 애저 신규 설비 수익률도 개선\" — 회사 측, 장애로 2분기 M365 상업용 클라우드 지표 1~2%p 낮아진다 재확인",
@@ -705,5 +737,5 @@
    "written": "2026-10-10 13:16 KST"
   }
  ],
- "updated": "2026-12-15 06:18 KST"
+ "updated": "2026-12-15 22:22 KST"
 }

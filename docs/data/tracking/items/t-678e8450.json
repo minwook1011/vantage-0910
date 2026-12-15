@@ -3,6 +3,54 @@
  "slug": "t-678e8450",
  "items": [
   {
+   "id": "c15f5763d10c",
+   "kind": "news",
+   "headline": "미국 보험사 메트라이프, 단체보험 포털 해킹으로 고객 데이터 노출 공시 — 11월 18일 사고, '재무 영향은 크지 않다'",
+   "bullets": [
+    "메트라이프가 15일 미국 증권거래위원회(SEC)에 낸 수시공시(8-K)에서 미국 단체보험(그룹 베네핏) 포털 일부 데이터가 노출됐다고 밝혔다.",
+    "사고는 11월 18일 처음 확인됐다. 일부 시스템을 하루 미만 내렸고, 현재 포털은 정상 운영 중이다.",
+    "외부 포렌식 전문가·수사기관과 조사 중이며, 데이터 악용 정황은 아직 없고 재무에 중대한 영향은 없을 것으로 본다고 했다."
+   ],
+   "summary": "메트라이프는 11월 18일 보안 사고를 확인하고 일부 시스템을 내린 뒤 추가 보안 조치를 했다. 고객에 대한 의무 이행에는 지장이 없었고 다른 시스템도 영향을 받지 않았다고 설명했다. 이번 공시에서 새로 밝힌 것은 조사 결과 단체보험 포털 안의 일부 데이터가 실제로 노출됐다는 점이다.\n\n영향받은 사람 수나 노출된 정보 종류는 공개하지 않았다. 회사는 법에 따라 해당 고객과 규제당국에 알리겠다고 했다. 로이터는 이번 공시를 사이버 공격 급증 흐름 속 대형 금융사 피해로 다뤘다.\n\n최근 미국 금융권에서는 아폴로 계열 보험사 애신(Athene), 영국 투자 플랫폼 AJ벨 등 유출 공개가 이어지고 있다. 피해 규모가 확정되면 집단소송과 규제 대응 비용이 다음 쟁점이다.",
+   "title": "Insurance giant MetLife reveals data breach as cyber hacks surge",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRnZ3Rkp4UW1rQ0ZCWS1qelFidTBkeGE4cGp1Z1BpM0xvcmRUUXdkOXltcU10Mk5Kc3gxc2ZDelpGcWZzbUhEeTZDN3BRZHFFUGF2QnY4QXlyNThxSFdxMjBRRGoycFE2WE9WWndpTVdsRXk1bzFNT3J4X1Z2WnNZTU1BZUxuZlhsdTQ4Z0FramhfMHRKM0oyeFE4Q1NkYTg?oc=5",
+   "published": "2026-12-15 21:31 KST",
+   "written": "2026-12-15 22:22 KST"
+  },
+  {
+   "id": "cacb930d0d12",
+   "kind": "news",
+   "headline": "인천공항 보안검색 맡는 자회사 '인천국제공항보안' ERP 서버 랜섬웨어 감염 — 전·현직 임직원 주민번호·급여 정보 유출 가능성",
+   "bullets": [
+    "인천국제공항공사 자회사 인천국제공항보안이 외부 업체에 위탁 운영하던 전사적자원관리(ERP) 서버가 10일 오후 10시께 랜섬웨어에 감염됐다.",
+    "회사는 전·현직 임직원의 주민등록번호·급여 내역 등 개인정보가 빠져나갔을 가능성이 있다고 공지하고 피해 규모를 조사 중이다.",
+    "서버를 격리하고 방화벽으로 외부 연결을 끊었다. 인천공항 이용객·수하물 보안검색과 대테러 업무를 맡는 국가중요시설 관련 회사라 파장이 크다."
+   ],
+   "summary": "인천국제공항보안은 2020년 3월 세워진 인천국제공항공사 자회사로, 인천공항 이용객과 수하물 보안검색, 경비, 대테러 방지 업무를 맡는다. 회사는 15일 홈페이지 안내문에서 위탁 운영 중인 인사·급여 관리용 ERP 서버가 10일 밤 랜섬웨어에 감염됐다고 밝혔다.\n\n감염 사실이 알려진 것은 닷새 뒤다. 유출 가능 정보는 전·현직 임직원의 주민등록번호와 급여 내역 등이며, 회사는 서버 격리·외부 연결 차단 뒤 실제 유출 여부와 규모를 확인하고 있다. 공항 운영·보안검색 시스템까지 영향을 받았는지는 아직 나오지 않았다.\n\n최근 국내에서는 한미약품그룹, 법무부 전자여행허가(K-ETA), 본죽 본아이에프 등 해킹·랜섬웨어 피해가 이어지고 있다. 위탁 운영 서버가 뚫린 만큼 외주 업체 보안 관리 책임도 쟁점이 될 수 있다.",
+   "title": "인천공항 보안 자회사 랜섬웨어 감염…\"개인정보 유출 가능성\"",
+   "source": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OTTg4LUNBdVpBbjFucnIwQXVNcDRCeXNNek9mcEVqdkVYTndrQzg2VlVSU3lnVDVCUzdNcTM3ZDY5dUFMdWhnS3RLVmNnUHdncDI4Qk1GVUNjUWPSAWBBVV95cUxOYWVfQk05VmFudDRyMDc2ZGFMQmJQRUZPNGpHOWFKYTgwR1RpQzhoWlVPbjZkOXpzMTlRdmhEU3BLSmlRWVRSQXpsMW85SVc1cThWRHFPWi0wZldsQnZVLUc?oc=5",
+   "published": "2026-12-15 20:44 KST",
+   "written": "2026-12-15 22:22 KST"
+  },
+  {
+   "id": "2c4a2ff5b59a",
+   "kind": "news",
+   "headline": "부산디자인진흥원 '아시아디자인플랫폼' 해킹 — 회원 1만5,117명 개인정보와 증빙서류 유출",
+   "bullets": [
+    "부산디자인진흥원이 운영하는 온라인 플랫폼 '아시아디자인플랫폼(ADP)'이 외부 해킹 공격을 받았다.",
+    "회원 1만5,117명의 개인정보와 각종 증빙서류가 빠져나간 것으로 파악됐다.",
+    "데이터베이스(DB) 비인가 접근에 이어 파일 다운로드 기능의 보안 허점까지 뚫렸다."
+   ],
+   "summary": "부산디자인진흥원은 이달 2일 아시아디자인플랫폼에서 이상 징후를 확인했다. 조사 결과 공격자가 데이터베이스에 권한 없이 접근했고, 파일 다운로드 기능의 보안 취약점을 통해 회원들이 올린 증빙서류까지 내려받은 것으로 드러났다. 유출 규모는 회원 1만5,117명이다.\n\n진흥원은 관계 기관에 신고하고 피해 회원에게 알리는 절차를 밟고 있다. 증빙서류에 어떤 개인정보가 담겼는지, 2차 피해 가능성이 얼마나 되는지가 남은 쟁점이다.\n\n최근 공공기관 웹사이트 해킹이 잇따른다. 법무부 전자여행허가 홈페이지, 언론중재위원회 전자신청시스템에 이어 지방 공공기관 플랫폼까지 뚫리면서 공공부문 웹 보안 점검 요구가 커질 전망이다.",
+   "title": "부산디자인진흥원 온라인 플랫폼 해킹…회원 1만5117명 개인정보 유출",
+   "source": "이투데이",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QblRCaWNGcTJWLTF2ZDcwTGhvbEt6Tm9XNzlsTnBPSUVnckx5LU84UXVlMkRSdFV5cTZjNkRuYjZTWlVyYVBkVUJ3OE5sV3djUUNnSA?oc=5",
+   "published": "2026-12-15 20:31 KST",
+   "written": "2026-12-15 22:22 KST"
+  },
+  {
    "id": "c964ee2f0c1d",
    "kind": "news",
    "headline": "랜섬웨어 조직 '메타인크립터', 보안기업 한싹·KCC정보통신 등 국내 5곳 해킹 주장 — 21일 협상 시한, 기업들은 '피해 없다'",
@@ -2979,5 +3027,5 @@
    "written": "2026-10-26 20:55 KST"
   }
  ],
- "updated": "2026-12-15 18:22 KST"
+ "updated": "2026-12-15 22:22 KST"
 }

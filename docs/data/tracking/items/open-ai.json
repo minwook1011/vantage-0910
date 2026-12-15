@@ -3,6 +3,54 @@
  "slug": "open-ai",
  "items": [
   {
+   "id": "73cd10b08afd",
+   "kind": "news",
+   "headline": "오픈AI, 연쇄 사이버 공격 겪는 호주에 '최첨단 사이버보안 모델' 제공 약속 — 해커의 AI 모델 악용 경로도 분석 중(블룸버그)",
+   "bullets": [
+    "오픈AI 크리스 레헤인 글로벌 업무 총괄이 13일(일요일) 앨버니지 호주 총리에게 서한을 보내 사이버 방어 지원을 약속했다.",
+    "국가안보기관을 포함한 호주 정부와 협력해 핵심 기반시설 보호용 최첨단 사이버보안 모델을 제공하겠다고 했다.",
+    "해커들이 오픈AI와 다른 연구소의 AI 모델을 어떻게 이용했는지 분석 중이며, 유출된 개인정보를 모델이 검색하지 못하도록 조치했다고 밝혔다."
+   ],
+   "summary": "호주는 최근 잇따른 사이버 공격을 겪고 있다. 브래드 스미스 마이크로소프트 사장은 이를 '퍼펙트 스톰'이라고 표현했다. 오픈AI는 서한에서 호주 정부가 알려 준 최근 사건의 개인정보 유출 위험과 관련해, 가능한 범위에서 자사 모델이 그 정보를 찾아내지 못하도록 빠르게 조치했다고 밝혔다.\n\n오픈AI는 15일 일본 정부와도 사이버보안 각서를 맺었다. AI가 해킹 도구로 쓰인다는 비판 속에 각국 정부 보안 기관과 직접 협력하는 방식으로 대응 범위를 넓히는 모습이다.\n\n서한의 나머지 구체 내용(제공 모델 이름·기간·비용)은 유료 기사라 확인하지 못했다.",
+   "title": "OpenAI 承諾協助澳洲加強網路防禦 應對持續不斷的網路攻擊 | 國際焦點 | 國際",
+   "source": "經濟日報",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UNi0tV1dFLUZMeGNDR1dIN2VWY1JEVWxYZWJTTklfSnhtbDYyVDhHOS1GRFltNjluaTRvZVdKVEZTazlhbl9kM1dLeWNhYTUtRG5MLXZ4YXJQZw?oc=5",
+   "published": "2026-12-15 21:41 KST",
+   "written": "2026-12-15 22:22 KST"
+  },
+  {
+   "id": "c9b512842906",
+   "kind": "news",
+   "headline": "오픈AI, 중국 본토 광고대행사와 손잡고 광고 매출 확대 — 내년 상장 앞두고 메타·구글 방식 따라가(블룸버그)",
+   "bullets": [
+    "오픈AI가 중국 본토 광고 회사들과 협력을 시작했다.",
+    "내년 주목받는 기업공개(IPO)를 앞두고 매출을 끌어올리려는 목적이다.",
+    "중국에서 서비스는 하지 않으면서 중국 광고주 광고는 받아 온 메타·구글의 방식을 따르는 것이다."
+   ],
+   "summary": "메타와 구글은 중국 본토에서 서비스를 제공하지 않지만, 해외 시장을 노리는 중국 기업의 광고를 현지 대행사를 통해 오랫동안 받아 왔다. 챗GPT 개발사 오픈AI도 같은 구조로 중국 광고주 수요를 흡수하려는 것이다.\n\n오픈AI는 최근 내년 상반기 상장 방침을 업계에 알렸고, 상하이에 자회사를 세웠다는 보도도 나왔다. 광고는 챗GPT 무료 이용자에게서 돈을 버는 핵심 수단이라, 상장 전 매출 성장 속도를 보여 주는 데 중요하다.\n\n어느 대행사와 어떤 조건으로 계약했는지, 광고 매출 규모는 유료 기사라 확인하지 못했다. 미·중 갈등 속에서 중국 광고주 매출 확대가 규제나 정치적 반발을 부를지가 남은 쟁점이다.",
+   "title": "OpenAI 借力大陸廣告商提振收入 為明年 IPO 做準備 | 美股動態 | 國際",
+   "source": "經濟日報",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9INEJ1ODBCYVduaTFqWS0yTjRldHlfeUFhQ0prQ09wY1pyZkVWbDJqZlp2MnNIUldmMGtNdDFfaDVqZEtRUEtUYlRpWERTQ29vMm9EODlQYkNnQS1f?oc=5",
+   "published": "2026-12-15 21:14 KST",
+   "written": "2026-12-15 22:22 KST"
+  },
+  {
+   "id": "42854c3ff599",
+   "kind": "news",
+   "headline": "오픈AI, 미국 연방 AI 규제기관과 국제기구 신설 제안 — 최강 AI 능력에 상한·안전 점검 관문 두자(악시오스 단독)",
+   "bullets": [
+    "오픈AI는 '보호와 혜택' 두 가지 임무를 가진 새 미국 연방 AI 기관과, 각국을 공통 안전기준으로 묶는 국제 기구를 제안했다.",
+    "연방 기관은 가장 강력한 AI의 능력에 명확한 한도를 정하고, 넘어가려면 안전 점검을 거치게 하며, 기준 미달 회사는 위험을 해결한 뒤에만 진행하게 하자는 구상이다.",
+    "올트먼·브록먼이 15일 워싱턴에서 이 메시지를 전하고, 연방 입법을 기다리지 않고 캘리포니아 등 주 정부와도 협력하겠다고 했다."
+   ],
+   "summary": "크리스 레헤인 오픈AI 글로벌 업무 총괄은 'AI는 사람이 통제할 수 있는 속도로만 발전해야 한다'는 취지로 연방 정부가 서둘러 AI 규제를 이끌어야 한다고 했다. 올트먼은 G20 계기 마러라고 만찬에서도 같은 메시지를 전했다. 새 기관은 AI 개발을 직접 또는 독립 전문가를 통해 점검한다.\n\n분위기도 맞물린다. 지난주 다이먼 JP모건 회장과 스미스 마이크로소프트 사장은 의원들에게 AI 해킹이 은행 등 핵심 기반시설을 흔들 수 있다고 경고했다. 아모데이 앤트로픽 대표는 AI를 만드는 AI에 '차단기'와 '속도 제한'이 필요하다고 했다.\n\n주 단위로는 캘리포니아에서 최대 AI 개발사의 연구개발용 컴퓨팅 비중에 상한을 두는 법안(SB 27)이 지난주 발의됐고, 뉴섬 주지사는 위험 모델 긴급 정지 지침 등을 준비하라는 행정명령에 서명했다. 의회가 2027년 상반기에 AI 안전법을 처리할지가 다음 쟁점이다.",
+   "title": "Exclusive: OpenAI pitches new federal, global AI agencies",
+   "source": "Axios",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWk8waWNmbU5SaUVDdkdnNWRqcHlSNkIwSDJ4T1EwNUhJV3ZNdEw2NVBSdUFMekE2WlNmRFlzV3BCeHdadjRhY0RJWVVCcEZEbnUtS3lFbEphNFpkOVA3WXA4b1k4S1RaQklQWEVMYzhwdjJYbEhDNThIdWM3eEJvNndveE9kR0gyenloWF9PYjN2dw?oc=5",
+   "published": "2026-12-15 20:26 KST",
+   "written": "2026-12-15 22:22 KST"
+  },
+  {
    "id": "9320465251bd",
    "kind": "news",
    "headline": "오픈AI \"인간이 AI 연구를 이해·검증 못 하면 발전 속도 늦추거나 멈춰야\" — AI의 자기 성능 개선(재귀적 자기개선)도 인간 지휘 아래 둬야",
@@ -2115,5 +2163,5 @@
    "written": "2026-10-10 14:48 KST"
   }
  ],
- "updated": "2026-12-15 12:19 KST"
+ "updated": "2026-12-15 22:22 KST"
 }
