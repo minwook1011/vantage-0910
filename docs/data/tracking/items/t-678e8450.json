@@ -3,6 +3,22 @@
  "slug": "t-678e8450",
  "items": [
   {
+   "id": "9e47c82e4a5b",
+   "kind": "news",
+   "headline": "정부, 국산 사이버보안 특화 AI 내년 하반기 실전 투입 — 내년 연계 사업 1,200억원, 보안 데이터 47만건 구축",
+   "bullets": [
+    "과학기술정보통신부·한국인터넷진흥원(KISA)이 15일 '2027년 사이버보안 특화 AI 모델 연계 사업 설명회'를 열고, 이르면 내년 하반기 보안 현장에 AI 모델을 투입한다고 밝혔다.",
+    "내년 사업은 데이터 확보 450억원, 모델 평가 50억원, 고도화·실증 200억원, AI·클라우드 기반 서비스형 보안 보급 500억원 등 총 1,200억원 규모다(실제 공고액은 일부 감액 예정).",
+    "보안 인력이 부족한 중소기업엔 AI 실시간 위협 탐지 클라우드 보안 서비스를 보급하고 1년 이용료를 지원한다."
+   ],
+   "summary": "모델 개발은 지난 9월 네이버클라우드 컨소시엄 중심으로 시작됐다. 정부가 엔비디아 B200 256장, 민간이 4,000장을 더 넣는 구조다.\n\n데이터는 취약점·패치 15만건, 보안관제 운영 15만건, 최근 3년 국내 위협정보 10만건, 악성코드 분석 3만건, 공격·방어 과제 1만건, 침해사고 대응 1만건, 검증용 2만건 등 47만건이다. 내년 1~2월 초기 데이터, 5월까지 30%(14만1,000건)를 먼저 공급하고 7~11월 최종 공급한다. 3분기 이후엔 다른 국내 기업·기관에도 단계적으로 연다.\n\n서비스형 보안 보급에 500억원이 잡혀 있어, 실제 공고에서 어느 보안 업체가 공급사로 들어가는지가 체크 포인트다.",
+   "title": "해킹 막는 한국형 보안 특화 AI, 내년 하반기 실전 투입",
+   "source": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90Zk9US1NmTXBNUUJDYUEwcjZWNzJ2STB6X3FkSjZNVmU3dXJEUngwOVZBRmtSMEVOMElpTHNFdTNWbEpoN1doX1hsWEQzOWVjdDdJOG8xZFZwaGJtNDNpTdIBeEFVX3lxTFBwMlRsaTRzQkNrYi1na205T1ZZMjh6WkZ2RjJTZ05qOXRQODZTVlBTME54QjMwOEh0am5aUjVlbThqYmpzdVFla0dpbloxV3dqcXd2cFhLb0J0ZEU5SkZrSEtPc2xobzFvTGRpUmRmVXl4YTZ0WmgxOA?oc=5",
+   "published": "2026-12-15 16:01 KST",
+   "written": "2026-12-15 17:08 KST"
+  },
+  {
    "id": "b18943f4c943",
    "kind": "news",
    "headline": "아트박스 온라인몰 '품' 해킹 — 회원 약 4만6,000명 이름·아이디·전화번호·이메일·암호화 비밀번호 유출",
@@ -2947,5 +2963,5 @@
    "written": "2026-10-26 20:55 KST"
   }
  ],
- "updated": "2026-12-15 12:19 KST"
+ "updated": "2026-12-15 17:08 KST"
 }
