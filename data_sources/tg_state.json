@@ -853,6 +853,7 @@
   "trk:009150:46203cd66fbe",
   "trk:009150:65c979c47823",
   "trk:009150:6964467db023",
+  "trk:009150:73c739a434f3",
   "trk:009150:7966b6393cf2",
   "trk:009150:7aedc5d54677",
   "trk:009150:c82248f53471",
@@ -924,6 +925,7 @@
   "trk:aws:0c54c439fab9",
   "trk:aws:132be39d0d0f",
   "trk:aws:1da0791ea3f9",
+  "trk:aws:25bdc0087c6d",
   "trk:aws:2acefb044502",
   "trk:aws:3dc484beca65",
   "trk:aws:42cd05bc8595",
@@ -1520,6 +1522,7 @@
   "trk:gartner:00d231f4d4a6",
   "trk:gartner:0cd126e4da80",
   "trk:gartner:0d76154ec7b6",
+  "trk:gartner:35f2f780c442",
   "trk:gartner:3dfbaffaf156",
   "trk:gartner:58a1b33cd911",
   "trk:gartner:8096a43c5395",
@@ -1629,6 +1632,7 @@
   "trk:jp-ldp-policy:d7aea9b74ed3",
   "trk:jp-ldp-policy:d8b68ca625f3",
   "trk:jp-ldp-policy:e45f4b0cc17e",
+  "trk:jp-ldp-policy:e4f675358a69",
   "trk:jp-ldp-policy:e5ab7dccb3ab",
   "trk:jp-ldp-policy:e9fffa62b122",
   "trk:jp-ldp-policy:edd896198d9a",
@@ -2035,6 +2039,7 @@
   "trk:t-0a23e71f:1e2d9bdc06f8",
   "trk:t-0a23e71f:1f75295e9508",
   "trk:t-0a23e71f:1fcb3b27bf73",
+  "trk:t-0a23e71f:220d49aa720c",
   "trk:t-0a23e71f:249f1f776e34",
   "trk:t-0a23e71f:26fe38c33e53",
   "trk:t-0a23e71f:292fb934ae62",
@@ -2295,6 +2300,7 @@
   "trk:t-678e8450:c67629b37a78",
   "trk:t-678e8450:c711693d6fbf",
   "trk:t-678e8450:c7ee3c66936e",
+  "trk:t-678e8450:c964ee2f0c1d",
   "trk:t-678e8450:c9962209b52d",
   "trk:t-678e8450:cdb8c8dfa733",
   "trk:t-678e8450:cef2a7300e4c",
@@ -2492,6 +2498,7 @@
   "trk:t-f05c5b60:8acc01dd0192",
   "trk:t-f05c5b60:8cd0596c8070",
   "trk:t-f05c5b60:9f967296b1fb",
+  "trk:t-f05c5b60:a71031cb8203",
   "trk:t-f05c5b60:e5f22b90119f",
   "trk:warren-buffett:26b5a780f741",
   "trk:warren-buffett:2815c65d1cea",
@@ -3010,28 +3017,6 @@
   "weekly:2026-12-07"
  ],
  "msg": {
-  "trk:open-ai:6100b42eafdc": [
-   2185
-  ],
-  "trk:nvda:377e064537ab": [
-   2186
-  ],
-  "trk:michael-burry:01eda5174274": [
-   2187
-  ],
-  "trk:t-678e8450:b57e289f22c0": [
-   2188
-  ],
-  "trk:t-678e8450:a444f0af9551": [
-   2189
-  ],
-  "trk:jp-ldp-policy:0ea1dd3e7f84": [
-   2190
-  ],
-  "bond:2026-12-02": [
-   798,
-   799
-  ],
   "gpu:2026-12-03": [
    800
   ],
@@ -4561,6 +4546,27 @@
   ],
   "trk:jp-reduced-tax:2363180cfb6d": [
    2595
+  ],
+  "trk:t-0a23e71f:220d49aa720c": [
+   2596
+  ],
+  "trk:009150:73c739a434f3": [
+   2597
+  ],
+  "trk:aws:25bdc0087c6d": [
+   2598
+  ],
+  "trk:gartner:35f2f780c442": [
+   2599
+  ],
+  "trk:t-f05c5b60:a71031cb8203": [
+   2600
+  ],
+  "trk:t-678e8450:c964ee2f0c1d": [
+   2601
+  ],
+  "trk:jp-ldp-policy:e4f675358a69": [
+   2602
   ]
  },
  "topics": {},
