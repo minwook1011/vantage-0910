@@ -1,0 +1,253 @@
+{
+ "id": "2026-12-15-ilb-todd-combs-on-learning-from-buffett-backing-anth",
+ "title_ko": "Todd Combs — Buffett에게 배운 것, Anthropic 투자, 해외로 넘긴 산업 되살리기 (505회)",
+ "guest": {
+  "name": "토드 콤스(Todd Combs)",
+  "role": "JPMorgan 전략투자그룹 책임자 — 전 버크셔 해서웨이 투자 매니저·GEICO CEO"
+ },
+ "guest_profile": [
+  {
+   "name": "토드 콤스(Todd Combs)",
+   "title": "JPMorgan 전략투자그룹 책임자 · Jamie Dimon 특별 고문 (전 버크셔 해서웨이 투자 매니저·GEICO CEO)",
+   "what": "JPMorgan이 2025년 10월 내놓은 1조 5천억 달러 규모 '안보·회복력 이니셔티브' 안에서 은행 자기자본 100억 달러를 직접 투자하는 전략투자그룹을 이끈다. 2026년 1월 합류해 1년간 약 50억 달러를 후기 단계 비상장 기업에 집행했다(회사 발표).",
+   "career": "Progressive 보험에서 가격 분석가로 시작해 KBW 보험 애널리스트, 헤지펀드 Copper Arch를 거쳤다. 2005년 금융주 롱숏 펀드 Castle Point Capital을 세워 금융위기를 지나며 운용했고, 2010년 말 버크셔 해서웨이 투자 매니저로 합류했다. 2020~2025년 GEICO CEO를 겸했고 약 10년간 JPMorgan 이사였다. 2025년 12월 버크셔를 떠났다.",
+   "track": "Fortune은 2014년 그의 버크셔 첫 4년 가까운 누적 수익률을 116%(같은 기간 S&P 500 55%)로 추산했다. 반면 FT의 2024년 분석으로는 Ted Weschler와 합친 약 270억 달러 포트폴리오의 10년 수익률이 113%로 S&P 500(211%)에 뒤졌다. Apple 투자는 Buffett이 Combs·Weschler 중 한 명의 아이디어라고 밝혔다. GEICO에서는 인력을 33% 줄이고 2024년 세전 보험영업이익 78억 달러를 냈다.",
+   "why": "Buffett·Munger 곁에서 15년 동안 수백 건의 인수 제안을 함께 검토한 몇 안 되는 사람이다. 지금은 Anthropic·방산 신생기업 같은 비상장 대형 투자를 직접 결정하고 있어, 가치투자 원칙이 AI 시대 가격에 어떻게 적용되는지 들을 수 있다."
+  }
+ ],
+ "company": {
+  "name": "JPMorgan Chase · Berkshire Hathaway · Anthropic",
+  "sector": "가치투자 · 비상장 성장 투자 · 방산·AI·재산업화",
+  "what": "Buffett식 가격 판단을 JPMorgan 자기자본 100억 달러의 비상장 전략 투자에 옮겨 적용"
+ },
+ "topic": "Buffett 곁에서 배운 '가격이 곧 실사'와 그 원칙을 Anthropic·방산 등 비상장 대형 투자에 적용하는 방법",
+ "headline": "Buffett 15년 동료 Todd Combs: 3,500억 달러 Anthropic은 600억 달러 때보다 오히려 싼 투자였다",
+ "tldr": [
+  "Buffett의 '가격이 곧 실사' — 숨은 문제가 있다고 가정하고, 그래도 버틸 값에 산다.",
+  "JPMorgan 자기자본 100억 달러 중 50억~60억 달러를 10~12개 후기 단계 비상장 기업에 넣었다.",
+  "첫 투자는 Anthropic 3,500억 달러 라운드 — 1조 달러 확률 95% 이상이라 더 싼 투자라는 논리.",
+  "250억~300억 달러 포트폴리오에서 의미 있는 종목은 50개뿐이었다 — 규모가 초과수익의 적.",
+  "방산은 대량 생산, AI는 전력, 바이오는 단계 간 넘겨주기가 병목이며 WuXi식 수직 통합을 경계했다.",
+  "외부 자료: 시리즈 G 투자 후 3,800억 달러→석 달 뒤 9,650억 달러, 버크셔 시절 10년 수익률은 S&P 500에 뒤짐."
+ ],
+ "summary_md": "### 1. 녹화 배경 — Buffett 별세 직후의 대화\n- 진행자 Patrick O'Shaughnessy는 이 대담을 1년 가까이 잡으려다 이제야 하게 됐다고 밝힌다. 공교롭게도 녹화는 Warren Buffett이 세상을 떠난 직후였고, 첫 질문도 그 상실을 어떻게 받아들이고 있느냐였다.\n- Combs는 아직 다 정리하지 못했다고 답한다. 15년 동안 하루에도 여러 번 통화하고 식사를 함께했기 때문에 기억이 한꺼번에 밀려온다고 했다. 39세에 먼저 Charlie Munger를 만났고, 몇 달 뒤 Buffett을 소개받았다고 회고한다.\n- 버크셔에서 가장 크게 배운 것은 **직관을 다듬어 주는 피드백**이었다고 한다. 맞으면 확신이 붙고, 틀리면 최고의 투자자가 옆에서 난간이 되어 줬다는 설명이다.\n\n### 2. 버크셔의 거래 검토 방식 — 숫자보다 '5년 뒤'\n- 2012년 버크셔가 모르는 사이에 큰 거래 두 건이 성사된 뒤, Buffett은 Combs에게 대형 투자은행들에 연락해 모든 매물을 보게 하라고 지시했다. 그 뒤 해마다 200~250건의 거래 제안이 들어왔다고 한다.\n- 검토는 **95% 이상 정성 판단**이었다. 사업의 질, 경영진의 질, 가격을 각각 1~10점으로 매기는 약식 코드를 썼다. 핵심 질문은 이 사업이 5년 뒤 어떤 모습이며 해자가 얼마나 빨리 깎이느냐였다.\n- 그런데 5년 뒤를 그릴 수 있는 사업의 비율이 2012년 무렵 10개 중 7개쯤에서 2010년대 말에는 10개 중 1개 수준으로 떨어졌다고 말한다. 변화 속도가 그만큼 빨라졌다는 뜻이다.\n\n### 3. 기술주와 Apple — '점심 전 연습'\n- 기술 기업은 변화 속도 때문에 해자를 장담하기 어렵다고 본다. 성숙한 대기업은 변화가 오히려 적이 되며, Intel이 그 예라고 했다. 남들이 더 빨리 달리면 앞으로 가도 뒤처진다는 붉은 여왕 효과도 꺼냈다.\n- Buffett은 Apple을 기술주가 아니라 **브랜드 기업**으로 봤다고 한다. 두 사람은 점심 한 시간 전에 S&P 500에서 이익 15배 이하이면서 5년간 이익이 연 7% 이상 늘 확률이 절반 넘고, 5년 뒤 이익이 지금보다 높을 확률이 95%쯤인 종목을 추리는 연습을 했다. Apple은 General Dynamics, Walmart와 함께 이 체로 걸러졌다고 한다.\n- Nvidia가 이 목록에 들어갔어야 했느냐는 질문에는, 확률은 낮아도 큰 비대칭이 있는 기회를 놓칠 수 있다는 한계를 인정했다.\n\n### 4. \"가격이 곧 실사\" — 숨은 문제를 값으로 덮는다\n- Lubrizol 거래 때 David Sokol의 사전 주식 매매로 생긴 '그 사건'이 Buffett을 가장 크게 흔든 일이었다고 회고한다. 그 밖에 Buffett이 깊이 관여한 자회사는 GEICO 하나뿐이었다고 한다.\n- 거래 사례로 Duracell(상대편은 수십 명, 버크셔는 Combs 혼자 나간 일화), Phillips 66에서 떼어 낸 파이프라인 유동성 개선제 사업을 주식 교환으로 받은 거래를 든다. 후자는 사실상 몇 분 만에 악수로 합의했다고 한다.\n- 진행자가 2018년 저녁 자리 일화를 꺼낸다. 대출 장부 실사에 얼마나 걸렸느냐는 질문에 Buffett은 가격 자체가 실사라고 답했다. Combs는 이를 문제가 숨어 있다고 **처음부터 가정하고 값을 매기는 태도**로 풀이한다. 보험의 빈도·심도 개념처럼 몇 개가, 얼마나 나쁘게 나올지를 가격에 반영한다는 것이다.\n- 좋은 사업의 기준은 **가격 결정력**이다. Combs는 상장 때부터 Mastercard와 Visa를 보유해 왔고, 다만 지금은 예전보다 그 힘이 조금 약해졌다고 본다. 대부분의 CEO는 실제보다 가격 결정력이 있다고 믿고 그 지렛대를 너무 자주 당긴다고 경고한다.\n\n### 5. 버크셔를 떠난 이유 — 규모는 초과수익의 적\n- 운용 자산이 250억~300억 달러에 이르자 판을 바꿀 만한 종목이 처음 500~1,000개에서 50개 정도로 줄었다고 한다. **규모는 초과수익의 적**이라는 것이다. 처음 맡은 것은 Lou Simpson의 GEICO 포트폴리오 25억 달러였고, 반년 만에 두 배, 다시 몇 달 뒤 두 배가 됐다.\n- GEICO CEO 시절 6~19명 규모의 작은 팀으로 회사 안에서 4~5개의 신사업을 세웠고, 각각 6~12개월 만에 매출 10억 달러를 넘겼다고 말한다. 처음 수천 명 규모로 시도한 팀들은 낡은 시스템과 데이터 부족 때문에 실패했다는 대비도 들었다.\n- JPMorgan 이사회에서 10년 지내며 Palantir, Stripe, SpaceX를 일찍 알게 됐지만, 버크셔 규모에서는 비상장 투자가 의미 있는 크기가 되기 어려웠다. Buffett의 은퇴 계획도 결정에 영향을 줬다고 밝힌다.\n\n### 6. 미국이 넘겨준 '어려운 일' — 다섯 분야 점검\n- Combs는 미국이 자본·노동이 많이 드는 어려운 일을 금융 논리로 해외에 넘겼다고 진단한다. 기업 하나하나에는 옳은 선택이었지만 모아 놓으면 **공유지의 비극**이 됐다는 설명이다. 배터리, 희토류 가공, 철도 인허가 지연을 예로 들었다.\n- 다섯 분야를 점검한다. 프런티어 기술은 가장 앞서 있고, 방산 기술이 그다음이며, 재산업화는 로봇·자석·희토류로 이어지는 긴 사슬이 과제다. 바이오 제약 사슬은 가장 뒤처졌다. 중국의 WuXi처럼 신약 개발 전 과정을 한 회사가 수직 통합해 미국에서 10~15년 걸릴 일을 9개월~3년에 해낸다고 평가했다.\n\n### 7. JPMorgan 전략투자그룹 — 영구 자본, 후기 단계, 비상장\n- 1조 5천억 달러 규모의 10년짜리 안보·회복력 이니셔티브 안에서, JPMorgan 자기자본 100억 달러를 직접 굴린다. 펀드 구조나 출자자가 없어 버크셔처럼 오래 들고 갈 수 있다고 설명한다. 지금까지 **10~12곳에 50억~60억 달러**를 넣었고 모두 후기 단계 비상장 기업이다.\n- 시제품을 넘어 대량 생산으로 가는 고비('죽음의 계곡')를 지난 회사에 성장 자금을 붓는 방식이다. 2년 전보다 열 배 비싸도 성공 확률을 곱하면 더 좋은 투자일 수 있다고 강조한다.\n\n### 8. Anthropic — 비싼 가격이 꼭 비싼 것은 아니다\n- 첫 투자는 Anthropic의 약 **3,500억 달러 라운드**였다. 300억·600억 달러 시절에는 OpenAI가 앞서 있었고 승자가 누구일지 반반도 안 됐지만, 3,500억 달러 시점에는 1조 달러까지 갈 확률이 95% 이상이라고 봤다는 것이다.\n- Apple·Amazon이 2,000억~2,500억 달러였을 때 1조 달러를 그릴 수 있었던 것과 같은 논리라고 한다. 앵커링(처음 본 가격에 묶이는 착각)을 경계해야 한다고 덧붙였다.\n\n[[chart:1]]\n\n- 투자하지 않은 회사의 공통점으로는 창업자와의 궁합, 업종 이해 부족, 너무 이르거나 늦은 시점, 그리고 **지분 희석**을 꼽았다. 자본이 많이 드는 업종에서는 시리즈 A 투자자가 끝까지 가도 80~90% 희석될 수 있어, 한 창업자에게 지분 대신 자산담보 금융을 권했다고 한다.\n\n### 9. 경로 의존성 — 95%짜리 10개를 곱하면\n- 95% 확률 사건 10~12개를 곱하면 50% 근처로 떨어진다며 사람들이 자기 확신을 과대평가한다고 말한다. 그래서 고객·공급사를 직접 취재하는 채널 체크를 기자처럼 하고, 회사마다 최소 50쪽, 많게는 수천 쪽의 자료를 쌓는다고 한다.\n\n[[chart:2]]\n\n### 10. 방산·에너지·바이오의 병목\n- 방산은 원가 가산 계약이 공급망을 굳게 만들었다고 본다. 필요한 것은 소수의 금도금 무기가 아니라 80~95% 성능의 **대량 생산**이다. Anduril, Hadrian, Castelion, Shield AI 같은 신생 업체를 예로 들었다.\n- 프런티어 기술의 병목은 컴퓨팅과 전력이다. 피크와 평균 전력 수요 사이의 남는 용량을 배터리 등으로 메우면 공급을 크게 늘릴 수 있다고 하며, 투자한 Base Power를 언급했다. 바이오는 단계 사이의 넘겨주기와 규제를 줄이는 것이 핵심이라고 했다.\n\n### 11. 초과수익은 어디서 나오나, 그리고 Munger의 BYD\n- Munger는 2010년에 이미 미국 상장 시장의 초과수익은 끝났다고 봤다고 한다. Combs 자신도 거의 완벽한 해에 시장을 2~3%포인트 앞서는 정도였다고 인정한다. 대신 **비상장 시장**에는 아직 비대칭이 있다고 본다. 10년 전 Stripe, Palantir, SpaceX가 각각 20억·50억·100억 달러 수준이었다는 예를 들었다.\n- 마무리 일화로, Elon Musk가 Munger 앞에서 BYD 투자의 허점을 조목조목 지적한 날 Munger는 오히려 보유량을 두 배로 늘렸다. 이유는 최고 대학 출신 엔지니어 12만 명이 결국 풀어낼 것이라는 한 줄이었다.\n- Combs 자신도 250억~300억 달러 포트폴리오를 10종목으로 묶고, 새 종목을 넣으면 하나를 팔았다고 한다. 과대평가된 것으로는 AI 확산 속도를, 과소평가된 것으로는 미국 자체를 꼽았다.",
+ "insights_md": "### 투자 관점에서 읽을 점\n- '가격이 곧 실사'의 실전 의미: 실사로 모든 문제를 찾겠다는 생각을 버리고, 숨은 문제가 있다고 가정한 뒤 그래도 버틸 값에 산다. 개인 투자자에게는 낙관 시나리오가 아닌 보수적 이익으로 가격을 따져 보라는 이야기로 읽힌다.\n- 비싼 가격 ≠ 비싼 투자: Combs는 기업가치를 성공 확률과 함께 본다. 600억 달러에 반반짜리 확률보다 **3,500억 달러에 95% 확률**이 낫다는 논리다. 다만 이 판단은 그 확률 추정이 맞을 때만 성립한다.\n\n### 연결되는 상장사·밸류체인\n- Anthropic 쪽: 주요 주주이자 클라우드 파트너인 Amazon·Alphabet, 칩을 대는 Broadcom, 시리즈 H에 전략 파트너로 들어온 **SK하이닉스·삼성전자·Micron**(Anthropic 발표 기준).\n- 방산·재산업화: 대담에 나온 신생 업체(Anduril, Castelion, Hadrian, Shield AI)는 비상장이다. 기존 업체로는 General Dynamics, Lockheed Martin이 언급됐다. 희토류·자석은 MP Materials, 일본 Shin-Etsu Chemical 등과 연결된다.\n- 바이오 사슬: WuXi AppTec·WuXi Biologics(홍콩·중국 상장)와 경쟁하는 위탁생산 업체로 삼성바이오로직스, Lonza가 있다. 미국 **BIOSECURE 법**의 대상 지정 여부가 변수다.\n- 결제망: Combs가 장기 보유한 Visa·Mastercard. 가격 결정력이 예전보다 약해졌다는 본인 평가에 주목할 만하다.\n\n### 반론과 리스크\n- 버크셔 시절 Combs·Ted Weschler의 성과는 초반에는 시장을 크게 앞섰지만, FT의 2024년 분석으로는 **10년 누적 수익률이 S&P 500에 뒤졌다**. 본인도 대형 상장주의 초과수익은 거의 불가능하다고 말한다.\n- Anthropic 판단의 근거는 Combs의 주관적 확률(95% 이상)이다. 상장 이후 가격에 이 확률이 이미 반영됐는지는 별개 문제다.\n- JPMorgan 전략투자그룹은 '영향과 수익을 함께' 노린다고 밝혀, 순수 수익 극대화와 목표가 다를 수 있다.\n\n### 체크포인트\n- JPMorgan이 밝힐 전략투자그룹의 다음 집행액과 투자처 공개 여부.\n- Anthropic 상장 후 실적(매출·영업이익)이 '1조 달러 시나리오'를 따라가는지.\n- 2026년 12월 18일 전후 나올 BIOSECURE 우려 기업 명단에 WuXi가 들어가는지.",
+ "deep_md": "### 1. 게스트·회사 팩트 체크\n- 경력(외부 확인): Combs는 Progressive에서 가격 분석가(1996~2000), KBW 보험 애널리스트(2000~2002), 헤지펀드 Copper Arch를 거쳐 2005년 Stone Point 계열 자금 3,500만 달러로 금융주 롱숏 펀드 **Castle Point**를 세웠다. 버크셔는 2010년 10월 그의 영입을 발표했다. 당시 펀드 규모는 약 4억 달러(로이터 인용)로 보도됐다.\n- JPMorgan 직책(외부 확인): JPMorgan은 2025년 12월 그를 1조 5천억 달러 안보·회복력 이니셔티브의 **전략투자그룹(100억 달러)** 책임자로 발표했다. 2026년 1월 합류했고 Jamie Dimon에게 직접 보고한다. 2026년 10월 회사는 1년 동안 **50억 달러를 집행**했다고 밝혔다. 대본의 '50억~60억 달러, 10~12곳'과 크게 다르지 않다.\n- Buffett 별세(외부 확인): 버크셔는 Buffett이 2026년 12월 1일 96세로 별세했다고 발표했다. 대담은 그 직후 녹화됐다.\n- Anthropic 투자(일부 확인): Combs가 말한 '3,500억 달러 라운드'는 2026년 2월 시리즈 G로 보인다. 300억 달러를 모아 투자 후 기업가치 3,800억 달러였다(Anthropic 발표). 투자 전 가치가 3,500억 달러다. JPMorgan의 참여는 전략투자그룹 소개 페이지에 나오지만 Anthropic 발표의 주요 투자자 명단에는 없다. 이후 5월 시리즈 H는 **9,650억 달러**로, 석 달 만에 2.5배가 됐다.\n- 대본의 '300억·600억 달러 라운드'는 2025년 3월 시리즈 E(615억 달러)와 그 이전 라운드를 가리키는 것으로 보인다. Combs 스스로 숫자가 조금 틀릴 수 있다고 했다.\n\n### 2. GEICO 운영 성과 — 숫자로 본 CEO 시절\n- Combs가 대본에서 자랑한 것은 소규모 팀으로 만든 신사업이다. 외부 자료로 확인되는 성과는 **비용 구조 개편**이다. GEICO 직원은 2020년 42,156명에서 2024년 말 28,247명으로 33% 줄었다(Insurance Journal).\n\n[[chart:3]]\n\n- 보험영업 실적은 2022년 약 19억 달러 손실에서 2024년 세전 78억 달러 이익으로 돌아섰다. 2024년 합산비율은 81.5~82% 수준으로 25년 만에 가장 좋았다. 다만 계약 건수는 2023년 약 10% 줄었다가 2024년에야 감소세가 멈춰, 성장은 Progressive·State Farm에 뒤졌다는 평가(S&P Global)도 있다.\n\n[[chart:4]]\n\n### 3. 밸류체인과 관련 상장사\n- AI 쪽: Anthropic 시리즈 H에는 Amazon의 50억 달러를 포함해 하이퍼스케일러 약속분 150억 달러가 들어 있고, Micron·삼성전자·SK하이닉스가 전략 파트너로 참여했다. 컴퓨팅 계약 상대로는 Amazon, Google, Broadcom이 거론된다.\n- 방산: Combs가 비용과 정확도를 칭찬한 **Castelion**은 2026년 8월 기업가치 130억 달러로 10억 달러를 모았고, 공동 주도 투자자 가운데 JPMorgan이 있다. 대담에서 말한 '방산 기술 투자'의 구체적인 사례로 볼 수 있다.\n- 바이오: BIOSECURE 법은 2025년 12월 국방수권법에 담겨 성립했다. **WuXi AppTec**은 2026년 6월 국방부 1260H 목록에 올랐다가 법원 금지명령으로 11월에 빠졌다. 그 사이 위탁개발·생산 일감이 미국·한국·유럽 업체로 옮겨 갈지가 관전 포인트다.\n\n### 4. 숫자의 맥락과 반론\n- 초과수익: Fortune은 2014년 Combs의 첫 4년 가까운 누적 수익률을 116%로, 같은 기간 S&P 500의 55%와 비교했다. 그러나 FT의 2024년 분석(AFR 보도)에서 두 매니저의 약 270억 달러 포트폴리오는 10년간 113% 올라 **S&P 500(211%)**과 Buffett 본인 운용분(165%)에 모두 뒤졌다. 대본에서 큰 규모로 시장을 이긴 해가 많았다고 한 말과 결이 다르다. 본인도 미국 상장 시장에서 꾸준한 초과수익은 거의 불가능하다고 인정했다.\n\n[[chart:5]]\n\n- 경로 의존성 계산: 95% 확률 사건 10~12개를 곱하면 50% 아래라는 말은 엄밀히는 약 54~60%다. 50% 아래로 내려가는 것은 **14개부터**다. 요지(작은 불확실성이 쌓이면 크게 커진다)는 그대로다.\n\n- 버크셔의 후속 조치: Motley Fool은 WSJ 보도를 인용해, Greg Abel 체제가 Combs가 맡던 종목을 정리했다고 전했다. 규모 추정(150억 달러 이상)은 필자 가정이라 확인 못 함.\n- 전력 숫자: 대본의 하루 피크 1테라와트·평균 300기가와트는 출처가 언급되지 않았고, 미국 전체 수요를 뜻하는지 확인 못 함.\n\n### 5. 앞으로 볼 것\n- JPMorgan 전략투자그룹의 남은 50억 달러 집행 속도와 공개 투자처(방산·배터리·자동화 제조).\n- Anthropic 상장 이후 첫 분기 실적. Combs가 말한 1조 달러 이상 경로의 검증 지점이다.\n- OMB의 BIOSECURE 우려 기업 명단(2026년 12월 18일 예정)과 WuXi 소송 결과.\n- 버크셔 GEICO의 계약 건수 증가 회복 여부. Combs가 남긴 비용 구조가 성장으로 이어지는지가 그의 경영 성과를 마저 평가할 잣대다.",
+ "sources": [
+  {
+   "label": "Colossus — Invest Like the Best 505회 에피소드 페이지",
+   "url": "https://colossus.com/episode/the-price-of-certainty/"
+  },
+  {
+   "label": "JPMorganChase 보도자료 — Combs의 전략투자그룹 책임자 선임(100억 달러, 2026년 1월 합류)",
+   "url": "https://www.jpmorganchase.com/newsroom/press-releases/2025/jpmorganchase-names-todd-combs-to-head-strategic-investment-group"
+  },
+  {
+   "label": "Stock Titan — JPMorgan 안보·회복력 이니셔티브 1년: 지분 투자 50억 달러 집행",
+   "url": "https://www.stocktitan.net/news/JPM/one-year-in-jp-morgan-chase-s-security-and-resiliency-initiative-is-pzdu87um8tv3.html"
+  },
+  {
+   "label": "Yahoo Finance — Combs의 버크셔 퇴사와 GEICO 후임(Nancy Pierce)",
+   "url": "https://finance.yahoo.com/news/key-warren-buffett-lieutenant-todd-194604833.html"
+  },
+  {
+   "label": "CNBC — Warren Buffett 2026년 12월 1일 별세",
+   "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+  },
+  {
+   "label": "Wikipedia — Todd Combs 경력(Progressive·KBW·Castle Point)",
+   "url": "https://en.wikipedia.org/wiki/Todd_Combs"
+  },
+  {
+   "label": "Insurance Journal — 2010년 버크셔의 Combs 영입",
+   "url": "https://www.insurancejournal.com/news/national/2010/10/26/114344.htm"
+  },
+  {
+   "label": "Anthropic — 시리즈 G 300억 달러, 투자 후 3,800억 달러",
+   "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation"
+  },
+  {
+   "label": "Anthropic — 시리즈 H 650억 달러, 투자 후 9,650억 달러",
+   "url": "https://www.anthropic.com/news/series-h"
+  },
+  {
+   "label": "Anthropic — 시리즈 E 투자 후 615억 달러",
+   "url": "https://www.anthropic.com/news/anthropic-raises-series-e-at-usd61-5b-post-money-valuation"
+  },
+  {
+   "label": "Yahoo Finance — 시리즈 G 보도(직전 시리즈 F 1,830억 달러)",
+   "url": "https://finance.yahoo.com/news/anthropic-raises-another-30b-series-201837143.html"
+  },
+  {
+   "label": "JPMorgan 전략투자그룹 소개 페이지 — 투자 방식·포트폴리오",
+   "url": "https://www.jpmorgan.com/about-us/security-and-resiliency/strategic-investment-group"
+  },
+  {
+   "label": "Insurance Journal — GEICO 2024년 보험영업이익 78억 달러, 합산비율",
+   "url": "https://www.insurancejournal.com/news/national/2025/02/25/813192.htm"
+  },
+  {
+   "label": "Insurance Journal — GEICO 인력 42,156명→28,247명",
+   "url": "https://www.insurancejournal.com/news/national/2025/05/05/822424.htm"
+  },
+  {
+   "label": "S&P Global — GEICO, Progressive·State Farm 추격 과제",
+   "url": "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2025/12/berkshire-after-buffett-geico-playing-catch-up-with-progressive-state-farm-95300230"
+  },
+  {
+   "label": "Fortune — 2014년 Combs·Weschler 성과 추정",
+   "url": "https://fortune.com/2014/10/14/buffett-proteges-ted-weschler-todd-combs/"
+  },
+  {
+   "label": "AFR — FT 분석: 두 매니저 10년 113% vs S&P 500 211%",
+   "url": "https://afr.com.au/world/north-america/berkshire-after-buffett-can-his-deputies-step-up-20240501-p5fo5s"
+  },
+  {
+   "label": "Fortune — 2016년 버크셔 Apple 첫 매수(Combs 또는 Weschler)",
+   "url": "https://fortune.com/2016/05/16/warren-buffett-apple-berkshire/"
+  },
+  {
+   "label": "Motley Fool — Abel 체제의 Combs 담당 종목 정리(WSJ 인용)",
+   "url": "https://www.fool.com/investing/2026/04/24/did-warren-buffetts-successor-greg-abel-just-dump/"
+  },
+  {
+   "label": "Orrick — Castelion 시리즈 C 10억 달러(기업가치 130억 달러, JPMorgan 공동 주도)",
+   "url": "https://www.orrick.com/en/News/2026/08/Castelion-Raises-1B-Series-C-to-Scale-Production-of-Low-Cost-Hypersonic-Weapons"
+  },
+  {
+   "label": "Holland & Knight — WuXi AppTec 1260H 목록 제외와 BIOSECURE 명단 일정",
+   "url": "https://www.hklaw.com/en/insights/publications/2026/11/the-double-helix-bind-wuxi-walks-off-pentagon-list"
+  }
+ ],
+ "charts": [
+  {
+   "at": "tldr",
+   "title": "Anthropic 라운드별 기업가치",
+   "sub": "투자 후 기업가치 · 십억 달러",
+   "type": "bar",
+   "unit": "십억 달러",
+   "labels": [
+    "2025.3 시리즈E",
+    "2025.9 시리즈F",
+    "2026.2 시리즈G",
+    "2026.5 시리즈H"
+   ],
+   "series": [
+    {
+     "name": "투자 후 기업가치",
+     "values": [
+      61.5,
+      183,
+      380,
+      965
+     ]
+    }
+   ],
+   "note": "Combs의 첫 투자는 시리즈 G(투자 전 3,500억 달러)로 보인다 — 석 달 뒤 가치는 2.5배가 됐다",
+   "source": "Anthropic 발표(시리즈 E·G·H), Yahoo Finance(시리즈 F)"
+  },
+  {
+   "at": "summary",
+   "title": "95% 확률 사건이 모두 일어날 확률",
+   "sub": "%, 사건 개수별 · 대본 개념을 단순 계산",
+   "type": "line",
+   "unit": "%",
+   "labels": [
+    "1개",
+    "5개",
+    "10개",
+    "12개",
+    "14개"
+   ],
+   "series": [
+    {
+     "name": "모두 일어날 확률",
+     "values": [
+      95,
+      77.4,
+      59.9,
+      54.0,
+      48.8
+     ]
+    }
+   ],
+   "note": "하나하나는 거의 확실해도 10개를 넘으면 동전 던지기에 가까워진다",
+   "source": "대본(경로 의존성 개념) · 0.95의 거듭제곱 계산"
+  },
+  {
+   "at": "deep",
+   "title": "GEICO 직원 수",
+   "sub": "명 · 연말 기준",
+   "type": "bar",
+   "unit": "명",
+   "labels": [
+    "2020년(최고)",
+    "2024년 말"
+   ],
+   "series": [
+    {
+     "name": "직원 수",
+     "values": [
+      42156,
+      28247
+     ]
+    }
+   ],
+   "note": "Combs의 CEO 시절 인력이 33% 줄었다 — 보험영업이익 반등의 주요 배경",
+   "source": "Insurance Journal(버크셔 연차보고서 인용)"
+  },
+  {
+   "at": "deep",
+   "title": "GEICO 세전 보험영업 손익",
+   "sub": "십억 달러 · 2023년은 2024년 증가율(114.9%)로 역산",
+   "type": "bar",
+   "unit": "십억 달러",
+   "labels": [
+    "2022",
+    "2023",
+    "2024"
+   ],
+   "series": [
+    {
+     "name": "세전 보험영업 손익",
+     "values": [
+      -1.9,
+      3.6,
+      7.8
+     ]
+    }
+   ],
+   "note": "2년 만에 손실 약 19억 달러에서 이익 78억 달러로 — 2023년 값은 추정",
+   "source": "Insurance Journal(버크셔 2024 연차보고서 보도)"
+  },
+  {
+   "at": "deep",
+   "title": "10년 누적 수익률 비교",
+   "sub": "%, 2024년 기준 10년 · FT 분석",
+   "type": "hbar",
+   "unit": "%",
+   "labels": [
+    "Combs·Weschler 포트폴리오",
+    "Buffett 운용분",
+    "S&P 500(배당 포함)"
+   ],
+   "series": [
+    {
+     "name": "10년 수익률",
+     "values": [
+      113,
+      165,
+      211
+     ]
+    }
+   ],
+   "note": "큰 규모에서는 Buffett 곁의 매니저들도 지수를 이기기 어려웠다 — Combs 본인 진단과 같은 방향",
+   "source": "Financial Times 분석(AFR 2024년 5월 보도)"
+  }
+ ],
+ "tg": "Todd Combs: Buffett의 '가격이 곧 실사'는 숨은 문제를 값으로 덮는 것. JPMorgan 100억 달러 중 50억~60억 달러를 비상장 10~12곳에 집행, 첫 투자 Anthropic 3,500억 달러 라운드는 확률을 곱하면 더 싼 투자였다고 설명. 외부 자료로는 석 달 뒤 9,650억 달러가 됐지만 버크셔 시절 10년 수익률은 S&P 500에 뒤졌다.",
+ "tg_body": "버크셔에서 15년간 Buffett과 일한 Todd Combs가 Buffett 별세 직후 출연했다. 버크셔의 거래 검토는 사업·경영진·가격을 1~10점으로 매기는 정성 판단이 대부분이었고, 핵심 질문은 이 사업이 5년 뒤 어떤 모습이냐였다.\n\nBuffett이 말한 가격이 곧 실사는 숨은 문제가 있다고 가정하고, 그래도 버틸 값에 사라는 뜻이다. Apple은 이익 15배 이하에 꾸준히 이익이 늘 종목을 추리던 점심 전 연습에서 걸러졌다고 한다.\n\n포트폴리오가 250억~300억 달러로 커지자 의미 있는 종목이 50개 정도로 줄어 규모가 초과수익의 적이 됐다고 말한다. 지금은 JPMorgan 자기자본 100억 달러를 굴리며 10~12개 비상장 기업에 50억~60억 달러를 넣었다.\n\n첫 투자는 Anthropic 3,500억 달러 라운드다. 600억 달러 때는 승자를 알 수 없었지만 이때는 1조 달러 확률이 95% 이상이라 더 싼 투자였다는 논리다. 방산은 대량 생산, AI는 전력, 바이오는 단계 간 넘겨주기를 병목으로 꼽았다.\n\n외부 자료로 보면 시리즈 G의 투자 후 가치는 3,800억 달러였고 석 달 뒤 9,650억 달러가 됐다. 반면 FT 분석으로 버크셔 시절 Combs·Weschler의 10년 수익률(113%)은 S&P 500(211%)에 뒤졌다.",
+ "transcript_source": "audio",
+ "no_transcript": false,
+ "written": "2026-12-15 23:55 KST"
+}
