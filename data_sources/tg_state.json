@@ -1618,6 +1618,7 @@
   "trk:jp-ldp-policy:d7aea9b74ed3",
   "trk:jp-ldp-policy:e45f4b0cc17e",
   "trk:jp-ldp-policy:e5ab7dccb3ab",
+  "trk:jp-ldp-policy:e9fffa62b122",
   "trk:jp-ldp-policy:edd896198d9a",
   "trk:jp-ldp-policy:fc389703ed56",
   "trk:jp-reduced-tax:1e32a8c455d7",
@@ -1947,6 +1948,7 @@
   "trk:open-ai:8d979a417fbb",
   "trk:open-ai:8e730ae8289f",
   "trk:open-ai:92cc5333b9e0",
+  "trk:open-ai:9320465251bd",
   "trk:open-ai:9332895df833",
   "trk:open-ai:93a7cd3ff0fe",
   "trk:open-ai:93e20e0b9ef9",
@@ -2234,6 +2236,7 @@
   "trk:t-678e8450:89d27cd3ea00",
   "trk:t-678e8450:8b175f5badec",
   "trk:t-678e8450:8c1744b2e8b9",
+  "trk:t-678e8450:902bbd9a8ea6",
   "trk:t-678e8450:9153c6adca15",
   "trk:t-678e8450:91f15768b4cd",
   "trk:t-678e8450:93abac1d2ef6",
@@ -2258,6 +2261,7 @@
   "trk:t-678e8450:abce50538b5f",
   "trk:t-678e8450:abf31383da4a",
   "trk:t-678e8450:b054cbf3c3a2",
+  "trk:t-678e8450:b18943f4c943",
   "trk:t-678e8450:b50cfea5afb6",
   "trk:t-678e8450:b56e325a4ff9",
   "trk:t-678e8450:b57535c7dcea",
@@ -2457,6 +2461,7 @@
   "trk:t-dbe684bf:5345a3302da6",
   "trk:t-dbe684bf:5953cda2c5f9",
   "trk:t-dbe684bf:63a173bf189c",
+  "trk:t-dbe684bf:733b6769a952",
   "trk:t-dbe684bf:859a29e26497",
   "trk:t-dbe684bf:c1be5e05fc6e",
   "trk:t-dbe684bf:df6d60e68cea",
@@ -2987,21 +2992,6 @@
   "weekly:2026-12-07"
  ],
  "msg": {
-  "trk:nvda:0a3f348656f1": [
-   2167
-  ],
-  "trk:t-678e8450:9153c6adca15": [
-   2168
-  ],
-  "trk:x-rihardjarc:837367dcd523": [
-   2169
-  ],
-  "trk:jp-ldp-policy:8316cda574be": [
-   2170
-  ],
-  "digest:2026-12-04:us": [
-   791
-  ],
   "macro:2026-12-03": [
    792,
    793,
@@ -4539,8 +4529,23 @@
   ],
   "or:2026-12-14": [
    944
+  ],
+  "trk:open-ai:9320465251bd": [
+   2575
+  ],
+  "trk:t-dbe684bf:733b6769a952": [
+   2576
+  ],
+  "trk:t-678e8450:b18943f4c943": [
+   2577
+  ],
+  "trk:t-678e8450:902bbd9a8ea6": [
+   2578
+  ],
+  "trk:jp-ldp-policy:e9fffa62b122": [
+   2579
   ]
  },
  "topics": {},
- "topic_fail_at": 1797297736.80371
+ "topic_fail_at": 1797304863.843358
 }
