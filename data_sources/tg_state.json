@@ -904,6 +904,7 @@
   "trk:amzn:70f426bda6c6",
   "trk:amzn:792da524fecc",
   "trk:amzn:81408b9d6743",
+  "trk:amzn:82a45e700461",
   "trk:amzn:8a9f02748724",
   "trk:amzn:8ed66d74f5ae",
   "trk:amzn:929f293a4547",
@@ -1754,6 +1755,7 @@
   "trk:msft:635988ee8ebe",
   "trk:msft:63f2e4fcda5c",
   "trk:msft:669b89551e21",
+  "trk:msft:6b66d35eb601",
   "trk:msft:71454855cbe6",
   "trk:msft:728ccc2dfc27",
   "trk:msft:73e4765ccd15",
@@ -1961,6 +1963,7 @@
   "trk:open-ai:543be7fd58cd",
   "trk:open-ai:55567e213929",
   "trk:open-ai:55e6d10937a9",
+  "trk:open-ai:56a0d9201157",
   "trk:open-ai:58cd80f1e510",
   "trk:open-ai:59c53554092a",
   "trk:open-ai:59cad97649a8",
@@ -1997,6 +2000,7 @@
   "trk:open-ai:9c9aaf133fe9",
   "trk:open-ai:9d3dffd4f307",
   "trk:open-ai:9ea2c09d2dc8",
+  "trk:open-ai:a1440eade751",
   "trk:open-ai:a23ec47e45ed",
   "trk:open-ai:a27563f2909d",
   "trk:open-ai:a497a903670d",
@@ -2536,6 +2540,7 @@
   "trk:x-dylan522p:f2a8e65525dc",
   "trk:x-rihardjarc:028eb1e58ace",
   "trk:x-rihardjarc:103383f8fa8d",
+  "trk:x-rihardjarc:3abb2a9c176f",
   "trk:x-rihardjarc:3dfa14c49d99",
   "trk:x-rihardjarc:5a68a7cd9b68",
   "trk:x-rihardjarc:62997ecd0bf3",
@@ -3042,21 +3047,6 @@
   "weekly:2026-12-07"
  ],
  "msg": {
-  "nebius:2026-12-07": [
-   820
-  ],
-  "trk:356860:19ef5ac6fea3": [
-   2202
-  ],
-  "trk:t-759fd052:35c61d8180e0": [
-   2203
-  ],
-  "trk:blog-ranto28:fe6ef5f4eff1": [
-   2204
-  ],
-  "trk:blog-ranto28:734d2cea0dbb": [
-   2205
-  ],
   "trk:blog-ranto28:6918eb641455": [
    2206
   ],
@@ -4591,6 +4581,21 @@
    955,
    956,
    957
+  ],
+  "trk:amzn:82a45e700461": [
+   2624
+  ],
+  "trk:msft:6b66d35eb601": [
+   2625
+  ],
+  "trk:open-ai:56a0d9201157": [
+   2626
+  ],
+  "trk:open-ai:a1440eade751": [
+   2627
+  ],
+  "trk:x-rihardjarc:3abb2a9c176f": [
+   2628
   ]
  },
  "topics": {},
