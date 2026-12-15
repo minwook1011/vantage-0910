@@ -3,6 +3,22 @@
  "slug": "aws",
  "items": [
   {
+   "id": "25bdc0087c6d",
+   "kind": "news",
+   "headline": "AWS, 싱가포르 경제개발청과 현지 데이터센터 전력 100메가와트 추가 양해각서 — 2024~2028년 120억싱가포르달러 투자 계획",
+   "bullets": [
+    "아마존웹서비스(AWS)가 싱가포르 경제개발청(EDB)과 싱가포르 내 AWS 데이터센터에 전력 용량 100메가와트(MW)를 더하는 양해각서를 맺었다고 14일 발표했다. 최종 배분 조건은 조율 중이다.",
+    "현지 기업·정부기관과 역내 서비스 기업의 클라우드·AI 수요 증가에 대응하려는 것으로, AI 도입·인재 육성 협력도 함께 모색한다.",
+    "AWS의 싱가포르 클라우드 인프라 투자는 2023년까지 115억싱가포르달러였고, 2024~2028년 120억싱가포르달러를 더 넣어 누적 230억싱가포르달러를 넘긴다."
+   ],
+   "summary": "싱가포르는 전력·토지 부족으로 데이터센터 신규 용량을 엄격히 배분하는 곳이라, 정부 기관과의 전력 추가 합의 자체가 의미가 있다. AWS는 2010년 아시아 첫 클라우드 거점을 싱가포르에 열었다.\n\n회사는 이 투자가 싱가포르 국내총생산을 237억싱가포르달러 끌어올리고 2028년까지 매년 정규직 기준 1만2,300명 넘는 고용을 뒷받침한다고 추산했다. 싱가포르 데이터센터의 전력효율지수(PUE)는 2025년 평균 1.30으로 전년 1.32에서 개선됐고, 냉각에는 고도 정수 처리한 재생수를 쓴다.",
+   "title": "[NNA] AWS와 EDB, 데이터센터 전력 용량 추가 추진",
+   "source": "아주경제",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1icjVxTjh6dXFYemQ4YjQtNEZuLTFYa1N0NUxmM2RDcHVCWi1KZC1zRzBrajhBaFVjc2lzcGJiUGZiRnpPOURBMDU1NkUzeXNjSEFUNmhuRVdWUdIBWEFVX3lxTE9xZWRTLUxUWk45N1k2NV9fYldleURQOVBUbDgtaHl5STh3MWJiME12QWVKZGhBQjdJOWpxRm42ZlhjaW5Qd1dIQk5ETlJ6WlZqaDVYZ2d4elE?oc=5",
+   "published": "2026-12-15 17:15 KST",
+   "written": "2026-12-15 18:22 KST"
+  },
+  {
    "id": "0c54c439fab9",
    "kind": "news",
    "headline": "IBM·AWS, 'IBM AWS 트랜스포메이션 그룹' 출범 — IBM 인증 AI 에이전트를 AWS 마켓플레이스에, 양자내성암호 서비스도",
@@ -163,5 +179,5 @@
    "written": "2026-10-21 04:48 KST"
   }
  ],
- "updated": "2026-12-09 23:00 KST"
+ "updated": "2026-12-15 18:22 KST"
 }

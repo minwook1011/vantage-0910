@@ -3,6 +3,22 @@
  "slug": "gartner",
  "items": [
   {
+   "id": "35f2f780c442",
+   "kind": "news",
+   "headline": "가트너, 첫 'AI 프런티어 벤더 지형' 보고서 — 구글·마이크로소프트·AWS가 가장 폭넓고, 앤트로픽·오픈AI는 기업용 준비에 '존립 수준 공백'",
+   "bullets": [
+    "가트너 애널리스트 50명 넘게 투입해 6개 AI 기업을 기업이 AI로 경쟁하는 데 중요한 10개 역량 층에서 비교했다(기술 폭·고객 도입·시장 적합성·차별성·성장성 5개 기준).",
+    "구글·마이크로소프트·AWS는 대부분 층에 걸쳐 성숙한 역량과 통합 생태계를 갖춰 가장 다재다능한 선택지로 평가됐다. 알리바바 클라우드는 아시아태평양에선 강하지만 그 밖에선 경쟁력이 떨어진다.",
+    "앤트로픽·오픈AI는 모델·코딩 도구는 두드러지지만 거버넌스·플랫폼 통합·서비스 같은 기업 도입 준비 층에서 큰 공백이 있다고 봤다."
+   ],
+   "summary": "가트너는 순위를 매기지 않고 회사를 알파벳순으로 나열했다. 기업은 '가장 좋은' 회사를 고를 게 아니라 자기 목표·기존 AI 생태계에 맞는 회사를 골라야 하고, 10개 층의 중요도도 기업마다 다르다는 이유다. 평가는 AI가 아니라 애널리스트 팀이 고객 상담 수천 건, 동료 평가, 자체 데이터로 했다고 밝혔다.\n\n엔비디아는 이번 비교에서 빠졌다. 평가 대상 중 가장 강한 AI 하드웨어 인프라를 갖췄지만 통합 AI 제공자가 아니라는 이유이며, 시장이 성숙하면 포함될 수 있다고 했다. 세부 평가는 고객용 보고서에만 실렸다.",
+   "title": "Gartner Analyzes AI Capabilities of the World’s Most Influential AI Frontier Model Vendors",
+   "source": "Gartner",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSC1hdUN3dTBxZFhUdUpfNUhRODhLR3NPVGxyUFZ0M2dGcG9qR0RDLTNBUWo0UGZoNlZDcXEycjR2cHZHSE5seGxGbTY4eHk4UE55emFWYVdMQ1Yzakk5QThhMF81bjlnd1BYdGxBM0NGMzQwV2M4Q01meHdmR3ktcjA1MWJMUElpQ3h4LXI2MlhLREo1Nk5VUmZpa253M2wxTGRyUkwxVjZaQVRzTXpBNXlQeFZ6dFBPVF91Tmx1OXQxZzlqVU1hQm9FODZvajk4RmUwdzE0aFJBdS1FWEgwMlhjbElRdw?oc=5",
+   "published": "2026-12-15 17:31 KST",
+   "written": "2026-12-15 18:22 KST"
+  },
+  {
    "id": "0d76154ec7b6",
    "kind": "news",
    "headline": "가트너 \"올해 AI 공급업체 인프라 지출 1조달러 육박 — 투자 지속은 AI 앱 수익에 달려\"",
@@ -115,5 +131,5 @@
    "written": "2026-10-15 14:49 KST"
   }
  ],
- "updated": "2026-11-09 11:21 KST"
+ "updated": "2026-12-15 18:22 KST"
 }
