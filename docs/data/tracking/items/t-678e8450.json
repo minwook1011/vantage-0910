@@ -3,6 +3,38 @@
  "slug": "t-678e8450",
  "items": [
   {
+   "id": "d55e9e3864b8",
+   "kind": "news",
+   "headline": "금융당국, 금감원에 '디지털금융보안국' 신설 추진 — 잇단 금융권 해킹 대응, 해킹 검사국도 1·2국으로 재편",
+   "bullets": [
+    "금융위원회와 금융감독원이 연말 조직개편에서 금감원 디지털IT 부문 아래 '디지털금융보안국(가칭)'을 새로 만드는 방안을 논의 중이다.",
+    "IT검사국·전자금융검사국은 '디지털금융검사 1·2국'으로 재편하는 방안이 유력하게 검토된다.",
+    "현재 금감원 IT 보안 전문인력은 50명 안팎으로, 이달 초 다른 부서에서 10명을 긴급 투입해 긴급점검 태스크포스를 꾸렸다."
+   ],
+   "summary": "신설 부서의 첫 업무는 최근 전 금융권에서 벌어진 AI 해킹 사고 등 보안 취약점 분석이다. 전자금융거래법을 직접 적용받지 않는 업체에 대한 IT 보안 지원과 예방 점검도 맡을 것으로 전해졌다. 2024년 디지털IT 부문이 생긴 지 3년 만의 추가 국 신설로, 지난달 3일 이찬진 금감원장이 전담 조직 신설과 전문 인력 확충을 지시한 데 따른 것이다.\n\n다만 정원 확대는 금융위와 협의가 필요해, 우선 IT검사국에 파견된 10명을 개편 검사국에 배치하는 방안이 거론된다. 해킹 대응의 연속성을 위해 연말 인사에서 디지털IT 부문 인력 이동은 최소화할 전망이다. 일부 보도는 금융보안원 인력도 내년까지 30명 늘리는 방안을 함께 전했다.\n\n이번 개편안에는 중소금융 부원장보 아래 포용금융실 신설, 소비자보호 조직 분리, 회계 전담 부원장보 신설도 담겼다. 확정 여부와 실제 증원 규모가 남은 쟁점이다.",
+   "title": "금융권 해킹 사고에 금감원 '보안전담국' 신설…포용금융실도 만든다",
+   "source": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE12RDFmVTFHenYzMFVVb2x3ZjdCdWl4TzdPRmZpalpKMnU5UWxITEVHZEMyWC1Qd055dERxZ0ZJUlRKaFdCaENuNlNZZlRRUGJwMkNpQndUMzBxZ29XenprVkx3?oc=5",
+   "published": "2026-12-15 09:57 KST",
+   "written": "2026-12-15 10:21 KST"
+  },
+  {
+   "id": "93c28b9e6e2f",
+   "kind": "news",
+   "headline": "티오리, 네이버·네이버페이와 AI 보안 업무협약 — AI 모의해킹 '진트' 공급 이어 공동 연구·인재 양성까지 확대",
+   "bullets": [
+    "보안 기업 티오리가 네이버·네이버페이와 정보보호 역량 강화 업무협약을 15일 맺었다.",
+    "두 회사는 올해 티오리의 자율형 AI 모의해킹 플랫폼 '진트(Xint)'를 도입했고, 이번에 공급 관계를 넘어 차세대 AI 보안 기술 공동 연구·검증과 전문 인재 양성으로 넓힌다.",
+    "네이버페이는 진트 도입을 바탕으로 AI 보안 솔루션 고도화를 위한 추가 기술 협력을 티오리와 논의 중이다."
+   ],
+   "summary": "진트는 AI가 공격자 입장에서 침투 시나리오를 스스로 짜고 실행해 대규모 서비스의 숨은 취약점을 찾아내는 플랫폼이다. 찾아낸 취약점이 실제로 악용될 수 있는지를 평균 24시간 안에 자동으로 검증해, 먼저 막아야 할 위협을 골라 준다.\n\n협약 범위는 사이버 침해 위협 대응과 모의해킹·공격 시뮬레이션을 통한 보안성 강화, AI 보안 솔루션 활용과 기술 협력, 전문 보안 인재 양성이다. 티오리는 네이버가 시드 단계에서 투자한 스타트업으로, 실무 공급에서 중장기 전략 협력으로 관계가 한 단계 올라간 셈이다.\n\n최근 결제대행사·금융권 해킹이 잇따르는 가운데 대형 플랫폼이 'AI로 먼저 공격해 보는' 방식의 점검을 늘리고 있다는 점에서, 추가 계약 규모와 다른 고객사 확산이 남은 관전 포인트다.",
+   "title": "팀네이버, AI 보안기업 '티오리'와 손잡았다…모의해킹·보안 기술 협력 확대",
+   "source": "머니투데이",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tV2ljNVZqaF8tbkhaRGstSXVBcFZTWlpMU2wwYmJ0RzlKdmgyVUNmOWVlMjZYMkhkMVR2MUYyeUtVUGJ4a1JvSU9URGctMW0yVXZ4MmlLSGVfTVBReWZ4bWtOcTVJeG_SAWxBVV95cUxQTFVwMzlfUjBvSldzRmx2d2h4TmJBVEJMeDdiaE50a3drYUQ0aEJWWFpjQUl2UkltT3B2a3BybUZrcl9lUkhqV2RWNS1RSU5CV0pQckg5UzN2WXBaQTB0MmlscDd1VzloQ3JkRjU?oc=5",
+   "published": "2026-12-15 09:32 KST",
+   "written": "2026-12-15 10:21 KST"
+  },
+  {
    "id": "f08b9b4d2f86",
    "kind": "news",
    "headline": "아폴로 계열 보험사 애신(Athene), 데이터 유출 사실 공개(로이터) — AI 동원 해킹 급증 속 미국 대형 금융사 피해",
@@ -2883,5 +2915,5 @@
    "written": "2026-10-26 20:55 KST"
   }
  ],
- "updated": "2026-12-15 06:18 KST"
+ "updated": "2026-12-15 10:21 KST"
 }
