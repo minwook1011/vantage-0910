@@ -960,6 +960,7 @@
   "trk:ax:95f34f15bc81",
   "trk:ax:9794676d25c2",
   "trk:ax:98c3eb064d05",
+  "trk:ax:9916c0bf0082",
   "trk:ax:a040e9d6084b",
   "trk:ax:a243a3765e3f",
   "trk:ax:a3419a9654fe",
@@ -1152,6 +1153,7 @@
   "trk:blog-ssh-fedinsight:9c35d6818a0c",
   "trk:blog-ssh-fedinsight:a20593e75b92",
   "trk:blog-ssh-fedinsight:a2cc726bafd7",
+  "trk:blog-ssh-fedinsight:a57a409bcbff",
   "trk:blog-ssh-fedinsight:aab955db8b3e",
   "trk:blog-ssh-fedinsight:abc2ed4e84cf",
   "trk:blog-ssh-fedinsight:af39742b1c5c",
@@ -1610,6 +1612,7 @@
   "trk:jp-ldp-policy:24408eb67fc7",
   "trk:jp-ldp-policy:289865005431",
   "trk:jp-ldp-policy:3167fe36feae",
+  "trk:jp-ldp-policy:425c462082da",
   "trk:jp-ldp-policy:47e0f80dbddf",
   "trk:jp-ldp-policy:48fd739e801d",
   "trk:jp-ldp-policy:551e8da55c77",
@@ -1679,6 +1682,7 @@
   "trk:meta:23f098c5a86c",
   "trk:meta:2415cb0214d1",
   "trk:meta:27881b98bd4b",
+  "trk:meta:2c00976d0050",
   "trk:meta:2dd6fc72bd1c",
   "trk:meta:2ff7a3012647",
   "trk:meta:3190677ef61f",
@@ -1761,9 +1765,11 @@
   "trk:msft:a358ed832dcf",
   "trk:msft:aded76a3da7f",
   "trk:msft:b1810bcb16ab",
+  "trk:msft:b4624484953c",
   "trk:msft:c12f3dda3b29",
   "trk:msft:c5d13f2cda2f",
   "trk:msft:c709f112fd1c",
+  "trk:msft:ddb5d7f352fa",
   "trk:msft:ddfdfdd3d528",
   "trk:msft:e21c413f532d",
   "trk:msft:e4f28aec3675",
@@ -1939,6 +1945,7 @@
   "trk:open-ai:4025b6bd1c44",
   "trk:open-ai:41f9c70bd250",
   "trk:open-ai:4255de5b21cc",
+  "trk:open-ai:42854c3ff599",
   "trk:open-ai:443fc67ead24",
   "trk:open-ai:44740bbe7f83",
   "trk:open-ai:44b43cdaeec8",
@@ -1961,6 +1968,7 @@
   "trk:open-ai:6821395abe93",
   "trk:open-ai:6b76263b9736",
   "trk:open-ai:70231e74ee43",
+  "trk:open-ai:73cd10b08afd",
   "trk:open-ai:7521108539a7",
   "trk:open-ai:75de85fe9a47",
   "trk:open-ai:7cf8d0e1eebc",
@@ -2002,6 +2010,7 @@
   "trk:open-ai:c0691779e3b1",
   "trk:open-ai:c1e816a33966",
   "trk:open-ai:c4169e4100bc",
+  "trk:open-ai:c9b512842906",
   "trk:open-ai:caba5ce972bf",
   "trk:open-ai:cc2da5ba597a",
   "trk:open-ai:ccba6ff6fb59",
@@ -2192,6 +2201,7 @@
   "trk:t-678e8450:2b37a7b5cb9f",
   "trk:t-678e8450:2c0b0a8104cc",
   "trk:t-678e8450:2c42c90e4777",
+  "trk:t-678e8450:2c4a2ff5b59a",
   "trk:t-678e8450:2ca87909b515",
   "trk:t-678e8450:2da67afde4c3",
   "trk:t-678e8450:2ecb646dfdfa",
@@ -2302,6 +2312,7 @@
   "trk:t-678e8450:bd46dc309fe5",
   "trk:t-678e8450:bec9211c3edb",
   "trk:t-678e8450:c08cb561aef8",
+  "trk:t-678e8450:c15f5763d10c",
   "trk:t-678e8450:c2372f647938",
   "trk:t-678e8450:c65eb92e3a11",
   "trk:t-678e8450:c67629b37a78",
@@ -2309,6 +2320,7 @@
   "trk:t-678e8450:c7ee3c66936e",
   "trk:t-678e8450:c964ee2f0c1d",
   "trk:t-678e8450:c9962209b52d",
+  "trk:t-678e8450:cacb930d0d12",
   "trk:t-678e8450:cdb8c8dfa733",
   "trk:t-678e8450:cef2a7300e4c",
   "trk:t-678e8450:d03ad002b2f3",
@@ -3024,46 +3036,6 @@
   "weekly:2026-12-07"
  ],
  "msg": {
-  "digest:2026-12-04:asia": [
-   801,
-   802
-  ],
-  "bond:2026-12-03": [
-   804,
-   805
-  ],
-  "cds:2026-12-04": [
-   806,
-   807,
-   808
-  ],
-  "nebius:2026-12-05": [
-   809
-  ],
-  "or:2026-12-04": [
-   810
-  ],
-  "gpu:2026-12-04": [
-   811
-  ],
-  "nebius:2026-12-06": [
-   812
-  ],
-  "macro_week:2026-12-06": [
-   813
-  ],
-  "or:2026-12-05": [
-   814
-  ],
-  "usdkrw:2026-12-05": [
-   815
-  ],
-  "gpu:2026-12-05": [
-   816
-  ],
-  "pod:2026-12-06-sixsigma-HoPHGVLE85o": [
-   2197
-  ],
   "pod:2026-12-06-sixsigma-Z5C8W4tvNqc": [
    2198
   ],
@@ -4575,6 +4547,42 @@
   ],
   "jpm:2026-12-15 21:25 KST": [
    952
+  ],
+  "trk:msft:b4624484953c": [
+   2608
+  ],
+  "trk:msft:ddb5d7f352fa": [
+   2609
+  ],
+  "trk:meta:2c00976d0050": [
+   2610
+  ],
+  "trk:open-ai:73cd10b08afd": [
+   2611
+  ],
+  "trk:open-ai:c9b512842906": [
+   2612
+  ],
+  "trk:open-ai:42854c3ff599": [
+   2613
+  ],
+  "trk:blog-ssh-fedinsight:a57a409bcbff": [
+   2614
+  ],
+  "trk:t-678e8450:c15f5763d10c": [
+   2615
+  ],
+  "trk:t-678e8450:cacb930d0d12": [
+   2616
+  ],
+  "trk:t-678e8450:2c4a2ff5b59a": [
+   2617
+  ],
+  "trk:ax:9916c0bf0082": [
+   2618
+  ],
+  "trk:jp-ldp-policy:425c462082da": [
+   2619
   ]
  },
  "topics": {},
