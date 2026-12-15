@@ -3,6 +3,22 @@
  "slug": "amzn",
  "items": [
   {
+   "id": "82a45e700461",
+   "kind": "news",
+   "headline": "[후속] 아마존 \"뉴욕시 배달노동자 법안 통과되면 배송 거점 시 밖으로 옮긴다\" — 5,000명 일자리 사라지고 주문당 최대 5달러 수수료 예고",
+   "bullets": [
+    "아마존이 뉴욕시의회가 마므다니 시장이 지지하는 '배달 보호법'을 통과시키면 뉴욕 5개 자치구 밖에서 배송하겠다고 밝혔다.",
+    "회사는 이 경우 일자리 5,000개가 사라지고 고객이 주문당 최대 5달러를 더 낼 수 있다고 했다.",
+    "법안 표결은 이번 주 목요일이며 통과가 유력하다."
+   ],
+   "summary": "주문당 5달러 경고는 11월에 처음 나왔다. 그때는 '시 밖 이전을 검토하겠다'는 수준이었는데, 이번에는 법이 되면 실제로 옮기겠다고 못 박았다. 아마존은 새 부지 임차와 긴 배송 경로 때문에 연료·인건비가 오르고 교통 혼잡과 배송 지연이 생긴다고 주장했다.\n\n수정된 법안은 원안과 달리, 아마존이 배송 기사의 경로·인사 결정권을 내려놓으면 기존 배송 협력사를 계속 쓸 수 있게 했다. 기사를 직접 고용하거나 UPS 같은 운송사, 아마존 플렉스 계약 방식도 허용한다. 목요일 표결 결과와 아마존의 실제 이전 여부가 다음 쟁점이다(야후파이낸스).",
+   "title": "Amazon doubles down on threat to move delivery operations out of NYC if Mamdani-backed bill passes",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/article/amazon-doubles-down-on-threat-to-move-delivery-operations-out-of-nyc-if-mamdani-backed-bill-passes-221757328.html?.tsrc=rss",
+   "published": "2026-12-16 07:17 KST",
+   "written": "2026-12-16 08:20 KST"
+  },
+  {
    "id": "4c1f07ded856",
    "kind": "news",
    "headline": "아마존이 인수한 파우나, 사람 닮은 로봇 '스프라우트' 수백 대 생산 — 엔비디아·디즈니가 첫 고객, 시연에선 음료 잘못 집고 떨어뜨려(CNBC)",
@@ -802,5 +818,5 @@
    "written": "2026-10-10 13:48 KST"
   }
  ],
- "updated": "2026-12-12 22:21 KST"
+ "updated": "2026-12-16 08:20 KST"
 }

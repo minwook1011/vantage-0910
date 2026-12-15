@@ -3,6 +3,38 @@
  "slug": "open-ai",
  "items": [
   {
+   "id": "56a0d9201157",
+   "kind": "news",
+   "headline": "오픈AI·앤트로픽·메타, 러시아군 외국인 병력 모집 조직의 AI 악용 공동 적발 — 20개국 구직자 대상, 관련 계정 차단",
+   "bullets": [
+    "세 회사가 15일(현지시간) 공동 위협 분석 보고서를 내고, 허위 구인 광고로 러시아군에 외국인을 모집한 조직의 계정을 차단했다고 밝혔다.",
+    "배후는 모스크바 소프트웨어 기업 '스칼라 테크놀로지스'로, 최소 52명이 60여 개 플랫폼과 여러 AI 모델을 써서 아프리카·아시아·중동·남미 등 최소 20개국 구직자를 노렸다.",
+    "앤트로픽 기록상 약 190명이 모집에 참여했고 최소 61명이 비자 절차를, 15명 넘게 러시아에 도착했다."
+   ],
+   "summary": "조직은 페이스북·인스타그램·왓츠앱에서 취업·비자 대행업체로 위장해 운전기사·배관공 같은 비전투 업무에 계약금 약 1만5,000달러, 월급 약 2,500달러를 주겠다고 했다. 실제로는 계약금을 다 줄 생각이 없었고 도착하면 최전선 전투병으로 입대시킬 계획이었다.\n\n앤트로픽 '클로드'와 오픈AI '코덱스'로 모집 관리 소프트웨어와 지원자 데이터베이스를 만들었고, 클로드로 만든 고객관계관리(CRM) 시스템이 광고 노출부터 입대까지 전 과정을 추적했다. 위치·통화 기록에 접근하는 감시 앱 '원클릭비자'도 AI로 개발했다.\n\n앤트로픽은 9월 위반 계정 1개를 찾은 뒤 최소 12개 계정을 확인해 오픈AI 등과 공유했고, 허위 채용 대응 이용 정책을 따로 만들었다. 메타는 계정 삭제와 재진입 차단을 강화했다(전자신문).",
+   "title": "오픈AI·앤트로픽·메타, 러시아군 병력 모집에 AI 악용 적발…관련 계정 차단",
+   "source": "전자신문",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE52emdlQ2lXc0tsMzdsQ29VaGhHNWtTZnFxQjRZOTAwR0gwM1FZMTBZVFdoUzExSnkwY0d2bktxOERhLU9xMTdnN25CRFRDQQ?oc=5",
+   "published": "2026-12-16 07:59 KST",
+   "written": "2026-12-16 08:20 KST"
+  },
+  {
+   "id": "a1440eade751",
+   "kind": "news",
+   "headline": "[후속] 오픈AI, 텍사스 이스트랜드 카운티에 재산세 대신 연 1,200만달러 내겠다 제안 — 카운티 연간 세수(약 900만달러)보다 많아",
+   "bullets": [
+    "오픈AI가 '프로젝트 프림로즈' 데이터센터 부지의 재산세를 면제받는 대신 데이터센터 1곳당 600만달러, 연 1,200만달러를 내는 안을 내놨다.",
+    "이스트랜드 카운티의 2025 회계연도 세수는 900만달러 남짓, 보조금·벌금 포함 전체 수입은 1,190만달러였다.",
+    "14일 주민 회의에서는 41쪽짜리 제안이 사흘 전(11일)에야 공개됐다며 반발이 나왔다."
+   ],
+   "summary": "프로젝트 프림로즈는 포트워스와 애빌린 사이 3,500에이커 부지에 들어서며, 땅은 셰일 시추로 부를 쌓은 윌크스 형제 소유다(세마포 보도 인용). 카운티와 회사의 합의안은 세금을 면제하고 대신 고정액을 받는 구조다.\n\n주민들은 사전 공지가 부족했고 더 좋은 조건을 받아낼 수 있다고 주장했다. 오픈AI는 자체 전력 설비를 짓고 소음·빛 배출을 줄이며 폐쇄형 냉각으로 물 사용을 줄이겠다고 약속했다. 카운티의 합의안 승인 여부가 다음 단계다(야후파이낸스·KTXS).",
+   "title": "OpenAI offers to pay Texas county $12M/year to skip property taxes, more than the county collects from all taxpayers",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTEVKVk9WbThZNFFiNFZoWmEySkhhaHVsSUtXLWQ2NklyYmJQWEVUZ0RYaGJGY0N0VEZTWThqZW82OEVQeUZaQ3VLRFlKeWtYd0FIVzdfTUdFQVJOTVNIaTVfZTM0anlTNWxZM3FPRnZETGRaU2MyVjVnc3M1dnNNT1ZzQ3doQ3BhZWxVQkxfOEZ0WjBoTGlZ?oc=5",
+   "published": "2026-12-16 07:00 KST",
+   "written": "2026-12-16 08:20 KST"
+  },
+  {
    "id": "73cd10b08afd",
    "kind": "news",
    "headline": "오픈AI, 연쇄 사이버 공격 겪는 호주에 '최첨단 사이버보안 모델' 제공 약속 — 해커의 AI 모델 악용 경로도 분석 중(블룸버그)",
@@ -2163,5 +2195,5 @@
    "written": "2026-10-10 14:48 KST"
   }
  ],
- "updated": "2026-12-15 22:22 KST"
+ "updated": "2026-12-16 08:20 KST"
 }

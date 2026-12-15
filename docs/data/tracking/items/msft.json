@@ -3,6 +3,22 @@
  "slug": "msft",
  "items": [
   {
+   "id": "6b66d35eb601",
+   "kind": "news",
+   "headline": "마이크로소프트 코파일럿, 주간 이용자 8,000만명 넘었다(디인포메이션)",
+   "bullets": [
+    "디인포메이션이 마이크로소프트의 AI 비서 '코파일럿' 주간 이용자가 8,000만명을 넘었다고 보도했다.",
+    "유료 기사라 세부 산정 방식(소비자·기업용 포함 범위)은 확인되지 않았다.",
+    "마이크로소프트는 4월 기업용 코파일럿 유료 좌석이 2,000만개를 넘었다고 밝힌 바 있다."
+   ],
+   "summary": "코파일럿은 그동안 '넣기만 하고 쓰는 사람은 적다'는 지적을 받아 왔다. 나델라 최고경영자는 올해 기업용 코파일럿 주간 사용 빈도가 아웃룩·팀즈 수준이라고 했지만 구체적인 이용자 수는 내놓지 않았다. 이번 보도는 주간 이용자 규모를 숫자로 처음 제시했다는 점이 의미다.\n\n본문은 유료라 소비자용 코파일럿과 마이크로소프트365 코파일럿이 각각 얼마인지는 확인하지 못했다. 회사의 공식 확인 여부와 다음 실적 발표 때 나오는 수치가 체크포인트다.",
+   "title": "Microsoft Copilot Surpasses 80 Million Weekly Users",
+   "source": "The Information",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQU1VMZUxRZ0VkZFdnU1h5NjZ1Y3lKVzNHR1l2ck45OHMwcmxMM1QzdmgwZWR0NTJXanRwTHNRSXNVa1RKamk2MUt0em1ERFFfNWM1NmZZVXY1Q3ZVd3o0WUtWbkZndWRmMEN4UDdsaklqWjQwVWpfazFtUk9XT0czTU1vRkVXOUxhRW1oNmQ1SER0UHhXVmw4?oc=5",
+   "published": "2026-12-16 07:38 KST",
+   "written": "2026-12-16 08:20 KST"
+  },
+  {
    "id": "b4624484953c",
    "kind": "news",
    "headline": "마이크로소프트가 재계약 안 한 오라클 GPU 클러스터, 오라클이 6.5시간 만에 12% 비싸게 재임대 — 오라클 실적 발표에서 공개",
@@ -737,5 +753,5 @@
    "written": "2026-10-10 13:16 KST"
   }
  ],
- "updated": "2026-12-15 22:22 KST"
+ "updated": "2026-12-16 08:20 KST"
 }
