@@ -940,6 +940,7 @@
   "trk:ax:1fe4fae8f179",
   "trk:ax:37e04d53a1da",
   "trk:ax:382f477e8801",
+  "trk:ax:3a0ff2cfa4ad",
   "trk:ax:4527b9807421",
   "trk:ax:4bdb163b2b91",
   "trk:ax:5f6c6697d6c1",
@@ -1654,10 +1655,12 @@
   "trk:jp-reduced-tax:8d9109050760",
   "trk:jp-reduced-tax:8e9a77086278",
   "trk:jp-reduced-tax:96ec29a52a9d",
+  "trk:jp-reduced-tax:ad1648adbc73",
   "trk:jp-reduced-tax:ae599a270063",
   "trk:jp-reduced-tax:b18e8919a1aa",
   "trk:jp-reduced-tax:b462496ab501",
   "trk:jp-reduced-tax:b5ddc6ad345c",
+  "trk:jp-reduced-tax:c5335d3b7406",
   "trk:jp-reduced-tax:dbedfd8d5d74",
   "trk:jp-reduced-tax:e1ae2c7a3cb9",
   "trk:jp-reduced-tax:e63eaa931a2e",
@@ -1824,6 +1827,7 @@
   "trk:nvda:5d8d74036761",
   "trk:nvda:5f47c22935c6",
   "trk:nvda:6045c5d4e5a1",
+  "trk:nvda:61187b3aa10e",
   "trk:nvda:61fc234353ae",
   "trk:nvda:62883f46866d",
   "trk:nvda:646105f1ac02",
@@ -3017,18 +3021,6 @@
   "weekly:2026-12-07"
  ],
  "msg": {
-  "gpu:2026-12-03": [
-   800
-  ],
-  "trk:blog-semianalysis:565589e14993": [
-   2191
-  ],
-  "trk:jp-reduced-tax:e63eaa931a2e": [
-   2192
-  ],
-  "trk:jp-reduced-tax:8d9109050760": [
-   2193
-  ],
   "pod:2026-12-04-sixsigma--FSEMtFidN8": [
    2194
   ],
@@ -4567,6 +4559,18 @@
   ],
   "trk:jp-ldp-policy:e4f675358a69": [
    2602
+  ],
+  "trk:nvda:61187b3aa10e": [
+   2603
+  ],
+  "trk:ax:3a0ff2cfa4ad": [
+   2604
+  ],
+  "trk:jp-reduced-tax:ad1648adbc73": [
+   2605
+  ],
+  "trk:jp-reduced-tax:c5335d3b7406": [
+   2606
   ]
  },
  "topics": {},
