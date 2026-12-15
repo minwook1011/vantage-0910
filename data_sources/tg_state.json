@@ -520,6 +520,7 @@
   "nebius:2026-12-12",
   "nebius:2026-12-13",
   "nebius:2026-12-14",
+  "nebius:2026-12-15",
   "or:2026-10-06",
   "or:2026-10-07",
   "or:2026-10-08",
@@ -1605,6 +1606,7 @@
   "trk:jp-ldp-policy:8ccdd7d37a64",
   "trk:jp-ldp-policy:928f5b14a5b1",
   "trk:jp-ldp-policy:9558318a3891",
+  "trk:jp-ldp-policy:977c7883628c",
   "trk:jp-ldp-policy:aad26d72ca68",
   "trk:jp-ldp-policy:bcfb68a7cbe4",
   "trk:jp-ldp-policy:c377219443a0",
@@ -2022,6 +2024,7 @@
   "trk:t-0a23e71f:3c5950ed62a4",
   "trk:t-0a23e71f:43f8fe4d335a",
   "trk:t-0a23e71f:4b91ef92e837",
+  "trk:t-0a23e71f:4cb885a109bc",
   "trk:t-0a23e71f:5311031fdb15",
   "trk:t-0a23e71f:5d30f0c1b0ee",
   "trk:t-0a23e71f:6551f7f903b4",
@@ -2233,6 +2236,7 @@
   "trk:t-678e8450:9153c6adca15",
   "trk:t-678e8450:91f15768b4cd",
   "trk:t-678e8450:93abac1d2ef6",
+  "trk:t-678e8450:93c28b9e6e2f",
   "trk:t-678e8450:93c91d6a1cff",
   "trk:t-678e8450:93f1f3d19d8f",
   "trk:t-678e8450:94fdf147481f",
@@ -2274,6 +2278,7 @@
   "trk:t-678e8450:cdb8c8dfa733",
   "trk:t-678e8450:cef2a7300e4c",
   "trk:t-678e8450:d03ad002b2f3",
+  "trk:t-678e8450:d55e9e3864b8",
   "trk:t-678e8450:d76a6fe5732d",
   "trk:t-678e8450:d77f201b9ebe",
   "trk:t-678e8450:d80bf7c5941d",
@@ -2469,6 +2474,7 @@
   "trk:warren-buffett:2815c65d1cea",
   "trk:warren-buffett:3b81d6cc2433",
   "trk:warren-buffett:7943ad329ffa",
+  "trk:warren-buffett:f3a23443ea57",
   "trk:x-dylan522p:071cfc841ddb",
   "trk:x-dylan522p:145aef86a946",
   "trk:x-dylan522p:bada4ecb524b",
@@ -2980,24 +2986,6 @@
   "weekly:2026-12-07"
  ],
  "msg": {
-  "trk:amzn:c2af57a1c655": [
-   2160
-  ],
-  "trk:googl:301ee7abbe0f": [
-   2161
-  ],
-  "trk:blog-ranto28:0453e3318114": [
-   2162
-  ],
-  "trk:blog-ranto28:c6d36230ac31": [
-   2163
-  ],
-  "trk:yt-wy-8burq:521f37b1c6f3": [
-   2164
-  ],
-  "trk:yt-kyrxne0q:a6a288177417": [
-   2165
-  ],
   "trk:yt-kyrxne0q:6c61c0d57819": [
    2166
   ],
@@ -4532,8 +4520,26 @@
    940,
    941,
    942
+  ],
+  "nebius:2026-12-15": [
+   943
+  ],
+  "trk:t-0a23e71f:4cb885a109bc": [
+   2570
+  ],
+  "trk:warren-buffett:f3a23443ea57": [
+   2571
+  ],
+  "trk:t-678e8450:d55e9e3864b8": [
+   2572
+  ],
+  "trk:t-678e8450:93c28b9e6e2f": [
+   2573
+  ],
+  "trk:jp-ldp-policy:977c7883628c": [
+   2574
   ]
  },
  "topics": {},
- "topic_fail_at": 1797288599.886847
+ "topic_fail_at": 1797297736.80371
 }
