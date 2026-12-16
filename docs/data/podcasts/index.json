@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 23:55 KST",
+ "updated": "2026-12-17 00:02 KST",
  "episodes": [
   {
    "id": "2026-12-16-understanding-c3LmkmQUcCc",
@@ -32,11 +32,14 @@
    "audio": null,
    "duration": "",
    "desc": "💡내용 요약 노화를 치료의 대상으로 볼 수 있는지가 과학계의 새로운 쟁점이 되고 있다. 카이스트 뇌인지과학과 양재현 교수는 노화를 늦추거나 되돌릴 수 있다는 연구 결과들이 나오고 있다고 설명한다. 세포 손상이 쌓여 몸이 낡는다는 기존 관점과 달리, 양 교수 연구진은 DNA가 접히고 작동하는 방식을 결정하는 후성유전정보의 손실을 노화의 주된 원인으로 본다. 핵심은 잃어버린 정보를 복원하면 세포가 다시 젊어질 수 있다는 것이다. 세 가지 유전자를 단기간 작동시킨 실험에서는 손상된 생쥐의 시신경이 재생되고 시력이 일부 회복됐다. 사람을 대상으로 한 초기 임상시험도 시작됐지만, 대상자가 적고 대조군이 없어 효과를 판단하기는 이르다. 유전자 치료에는 과도하면 암을 유발할 수 있고 비용이 매우 높다는 한계가 있다. 저렴한 저분자 화합물이 대안으로 연구되고 있으나, 사람에게 적용하려면 안전성 검증이 선행돼야 한다. 노화를 되돌리는 치료가 가능해진다면 받을 의향이 있는가? 📌핵심 주제 • 노화는 치료할 수 있는 대상인가 • 후성유전정보 손실과 노화의 원인 • 시신경 재생 실험과 초기 임상 • 유전자 치료의 암 위험과 비용 • 저분자 화합물의 가능성과 안전성 [AI로 영상을…",
-   "status": "new",
-   "found": "2026-12-16 23:55 KST",
+   "status": "skip",
+   "found": "2026-12-16 22:25 KST",
    "image": "https://i4.ytimg.com/vi/sjt42zOsV_I/hqdefault.jpg",
    "show_image": null,
-   "lang": "ko"
+   "lang": "ko",
+   "title_ko": "우리가 늙는 이유를 완전히 잘못 알고 있었다 (KAIST 뇌인지과학과 양재현 교수)",
+   "desc_ko": "KAIST 뇌인지과학과 양재현 교수가 노화를 치료할 수 있는 대상으로 볼 수 있는지 설명합니다. 세포 손상이 쌓이는 것보다 후성유전정보를 잃는 것이 노화의 주된 원인이라는 관점을 소개하고, 유전자 세 개를 잠깐 켜서 생쥐 시신경을 재생한 실험과 초기 사람 임상을 다룹니다. 유전자 치료의 암 위험·비용 문제와 저분자 화합물 대안도 짚습니다.",
+   "reason": "주제 무관 — 노화 생물학·건강 과학 중심(특정 기업·투자 이야기 아님)"
   },
   {
    "id": "2026-12-16-sixsigma-S8TPBGkEInw",
@@ -76,12 +79,19 @@
    "audio": "https://sphinx.acast.com/p/open/s/68dbe57346a2532cdd5600b8/e/6b215fd1c923f293a16a380c/media.mp3",
    "duration": "27:11",
    "desc": "Jon Daplyn, is Chief Technology Officer of Clear Street. Clear Street is a sponsor of this program. Jon Daplyn, Clear Street’s CTO, discusses joining the firm after nearly 28 years at Morgan Stanley running prime brokerage technology across cash, swaps, derivatives clearing, and fund administration. He explains Clear Street was founded to fix slow, fragmented incumbent systems by rebuilding from clearing up, using a cloud-based single ledger across asset classes to provide continuous risk and capital views that scale for any client size. He outlines expansion over the past year including globa…",
-   "status": "new",
+   "status": "done",
    "found": "2026-12-16 20:25 KST",
    "image": "https://open-images.acast.com/shows/68dbe57346a2532cdd5600b8/1791300656478-fd76d1ed-c030-417d-86e1-284a9669c38c.jpeg?height=315",
    "show_image": "https://assets.pippa.io/shows/68dbe57346a2532cdd5600b8/1791300656478-fd76d1ed-c030-417d-86e1-284a9669c38c.jpeg",
    "title_ko": "Jon Daplyn — 월스트리트를 움직이는 기술 만들기 (Clear Street CTO)",
-   "desc_ko": "Clear Street의 최고기술책임자 Jon Daplyn이 모건스탠리에서 28년 가까이 프라임 브로커리지 기술을 이끌다 Clear Street로 옮긴 이야기를 합니다. Clear Street는 느리고 쪼개진 기존 증권사 시스템을 고치려고 청산(클리어링)부터 다시 만든 회사로, 모든 자산을 하나의 클라우드 원장에 올려 리스크와 자본을 실시간으로 봅니다. 지난 1년 사이의 해외 확장 등 사업 확대도 설명합니다. Clear Street는 이 방송의 후원사입니다."
+   "desc_ko": "Clear Street의 최고기술책임자 Jon Daplyn이 모건스탠리에서 28년 가까이 프라임 브로커리지 기술을 이끌다 Clear Street로 옮긴 이야기를 합니다. Clear Street는 느리고 쪼개진 기존 증권사 시스템을 고치려고 청산(클리어링)부터 다시 만든 회사로, 모든 자산을 하나의 클라우드 원장에 올려 리스크와 자본을 실시간으로 봅니다. 지난 1년 사이의 해외 확장 등 사업 확대도 설명합니다. Clear Street는 이 방송의 후원사입니다.",
+   "summary": {
+    "title_ko": "Jon Daplyn — 월스트리트를 움직이는 기술 만들기 (Clear Street 기술 총괄)",
+    "headline": "Clear Street \"토요일에 사서 토요일에 결제\" — NYSE 토큰화 주식의 청산을 맡은 신생 증권사가 대형 IB의 낡은 배관을 파고든다",
+    "image": "https://i.ytimg.com/vi/WjTyx9QEX_8/hqdefault.jpg",
+    "guest": "존 대플린(Jon Daplyn) — Clear Street 기술·제품·엔지니어링 총괄 — 모건스탠리 프라임 브로커리지 기술 책임자 출신",
+    "company": "Clear Street (비상장) (증권 인프라 · 청산 · 주식 토큰화)"
+   }
   },
   {
    "id": "2026-12-16-understanding-kSbMpfkltvc",
@@ -136,12 +146,19 @@
    "audio": "https://traffic.megaphone.fm/RRM6140029977.mp3",
    "duration": "1:15:19",
    "desc": "For your listening pleasure, we drop Tuesday's MRKT Call with Carter Worth into the feed. Watch episodes Monday-Thursday on our YouTube page HERE. After the break, Former CNBC tech reporter Deirdre Bosa, now host of Deirdre Bosa Live on Yahoo Finance, joins Dan Nathan to talk about who's really winning in AI. She explains why her interview with Palantir's Alex Karp convinced her that Anthropic is by far the most powerful player in AI right now, and Dan asks whether the company's rise from a $180 billion valuation to a $1.7 trillion market cap could turn into an Amazon or a Netscape. They also …",
-   "status": "new",
+   "status": "done",
    "found": "2026-12-16 20:25 KST",
    "image": "https://megaphone-images.spotifycdn.com/podcasts/9c9ab814-f8ab-11f1-bfb5-2b20b7ca9068/image/a475fac6853e7a64ff46a1b1413dec80.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "show_image": "https://megaphone-images.spotifycdn.com/podcasts/ca19feda-9d80-11eb-b14a-370397312000/image/d97c0647b679fdf2b4fe26069b6b2fc1.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
    "title_ko": "안전하다던 주식마저 무너진다 + Anthropic, 아마존이 될까 넷스케이프가 될까 (Deirdre Bosa 출연)",
-   "desc_ko": "앞부분은 Carter Worth와 함께한 화요일 MRKT Call로, 방어주로 여겨지던 종목까지 차트가 꺾이는 흐름을 짚습니다. 뒷부분에서는 CNBC 기술 기자 출신으로 지금 Yahoo Finance에서 진행을 맡은 Deirdre Bosa가 Dan Nathan과 AI 승자 구도를 이야기합니다. Bosa는 Palantir의 Alex Karp 인터뷰를 계기로 Anthropic을 지금 AI에서 가장 힘센 회사로 보게 됐다고 말합니다. 기업가치 1,800억 달러에서 1.7조 달러로 커진 Anthropic이 아마존의 길을 갈지, 넷스케이프처럼 꺼질지를 따져 봅니다."
+   "desc_ko": "앞부분은 Carter Worth와 함께한 화요일 MRKT Call로, 방어주로 여겨지던 종목까지 차트가 꺾이는 흐름을 짚습니다. 뒷부분에서는 CNBC 기술 기자 출신으로 지금 Yahoo Finance에서 진행을 맡은 Deirdre Bosa가 Dan Nathan과 AI 승자 구도를 이야기합니다. Bosa는 Palantir의 Alex Karp 인터뷰를 계기로 Anthropic을 지금 AI에서 가장 힘센 회사로 보게 됐다고 말합니다. 기업가치 1,800억 달러에서 1.7조 달러로 커진 Anthropic이 아마존의 길을 갈지, 넷스케이프처럼 꺼질지를 따져 봅니다.",
+   "summary": {
+    "title_ko": "안전하다던 주식마저 무너진다 + Anthropic, 아마존이 될까 넷스케이프가 될까 (Deirdre Bosa 출연)",
+    "headline": "Bosa \"Anthropic이 지금 AI에서 압도적으로 가장 힘센 회사\" — Carter Worth는 J&J·코스트코·월마트까지 꺾이는 '방어주 항복'을 약세장 다음 단계로 경고",
+    "image": null,
+    "guest": "디어드리 보사(Deirdre Bosa) · 카터 워스(Carter Worth) — Yahoo Finance AI 생방송 진행자(전 CNBC) · Worth Charting 창업자(차트 분석)",
+    "company": "Anthropic · Nvidia · 미국 주식시장 (AI 모델 · 반도체 · 미국 증시 전반)"
+   }
   },
   {
    "id": "2026-12-15-understanding-zihX9Uj7yDU",

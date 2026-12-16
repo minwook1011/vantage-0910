@@ -1,0 +1,246 @@
+{
+ "id": "2026-12-16-riskrev-even-safe-stocks-are-breaking-down-anthropic-s-a",
+ "title_ko": "안전하다던 주식마저 무너진다 + Anthropic, 아마존이 될까 넷스케이프가 될까 (Deirdre Bosa 출연)",
+ "guest": {
+  "name": "디어드리 보사(Deirdre Bosa) · 카터 워스(Carter Worth)",
+  "role": "Yahoo Finance AI 생방송 진행자(전 CNBC) · Worth Charting 창업자(차트 분석)"
+ },
+ "guest_profile": [
+  {
+   "name": "디어드리 보사(Deirdre Bosa)",
+   "title": "Yahoo Finance 'Deirdre Bosa Live' 진행자 · 전 CNBC 기술 앵커",
+   "what": "2026년 가을부터 Yahoo Finance와 손잡고 매일 1시간짜리 AI 전문 생방송을 진행한다. Yahoo Finance가 광고를 팔고 수익을 나누는 구조다(Axios).",
+   "career": "2012년부터 CNBC에서 일했고, 중국 특파원을 거쳐 샌프란시스코 지국에서 기술 뉴스 프로그램 TechCheck 앵커를 맡았다. 2026년 8월 말 CNBC를 떠나 독립 AI 방송을 시작했다.",
+   "track": "투자자가 아니라 기자라 수익률 같은 성과는 없다. 실리콘밸리 창업자·투자자 인터뷰를 오래 해 온 취재 경력이 이력의 핵심이다.",
+   "why": "최근 Palantir CEO Alex Karp, Instinct 창업자 Noah Shinn 등을 직접 인터뷰한 사람이 AI 업계 분위기를 전한다. 상장 시장과 실리콘밸리 사이의 온도 차를 들어 볼 수 있다."
+  },
+  {
+   "name": "카터 브랙스턴 워스(Carter Braxton Worth)",
+   "title": "Worth Charting 창업자 · WRTH ETF 운용",
+   "what": "차트 분석·시장 리서치 회사 Worth Charting을 운영하고, 2026년 4월 옵션 프리미엄을 받는 액티브 ETF WRTH(NYSE Arca)를 출시했다. 크게 움직인 종목에 외가격 콜·풋을 동시에 파는(스트랭글) 전략이다.",
+   "career": "월가 경력 35년의 기술적 분석가로 소개된다(Business Wire). RiskReversal의 MRKT Call에 화요일마다 차트 분석으로 나온다.",
+   "track": "WRTH는 2026년 4월 출시돼 운용 기간이 짧고 공식 연간 수익률은 확인 못 함. 첫 분기 분배금은 주당 0.4094달러였다. 진행자 Dan Nathan·Guy Adami는 WRTH를 보유하고 있다고 밝혔다.",
+   "why": "이번 편에서 S&P 500이 더 빠질 수 있는 구간과 '방어주 항복'이라는 약세장 단계 진단을 내놓는다."
+  },
+  {
+   "name": "댄 네이선(Dan Nathan)",
+   "title": "RiskReversal Advisors 대표 · RiskReversal Media 공동 창업자",
+   "what": "투자은행·자문사·비상장 기업에 컨설팅하는 RiskReversal Advisors(2016년 설립)를 이끌고, CNBC Fast Money 고정 패널이다.",
+   "career": "SAC Capital Advisors, Exis Capital, Cheyne Capital 같은 헤지펀드에서 주식·옵션 자기매매 트레이더로 일했다. 2009년부터 CNBC Options Action, 2011년부터 Fast Money 패널로 나왔다.",
+   "track": "공개된 펀드 수익률은 확인 못 함.",
+   "why": "기술주에 회의적인 시각으로 유명해, 실리콘밸리 낙관론과 부딪치는 질문을 던진다."
+  }
+ ],
+ "company": {
+  "name": "Anthropic · Nvidia · 미국 주식시장",
+  "sector": "AI 모델 · 반도체 · 미국 증시 전반",
+  "what": "방어주까지 꺾이는 미국 증시, Nvidia 급락, 상장 직후 1.7조 달러가 된 Anthropic의 위상"
+ },
+ "topic": "방어주마저 꺾이는 약세장 신호, Nvidia 반토막과 AI 신용, Anthropic이 AI 최강자가 된 이유와 그 위험",
+ "headline": "Bosa \"Anthropic이 지금 AI에서 압도적으로 가장 힘센 회사\" — Carter Worth는 J&J·코스트코·월마트까지 꺾이는 '방어주 항복'을 약세장 다음 단계로 경고",
+ "tldr": [
+  "Bosa: Palantir의 Karp조차 Anthropic 비판을 꺼렸다 — Anthropic이 지금 AI에서 압도적 최강자라는 결론",
+  "Carter Worth: J&J·애플·코스트코·월마트·대형 보험사까지 꺾이는 '방어주 항복'이 시작 — 현금 비중을 늘릴 때",
+  "Nvidia는 10월 고점 대비 반토막, 2027년 S&P 이익 증가의 큰 몫을 차지해 지수 이익 전망까지 흔든다",
+  "Anthropic은 2025년 9월 기업가치 1,800억 달러에서 상장 후 1.7조 달러 — 1999년 아마존처럼 될지가 질문",
+  "AI 위협은 오픈소스: 중국 DeepSeek 새 모델이 Huawei 칩에서 Opus에 가까운 성능, 모델 가격 전쟁 진행 중"
+ ],
+ "summary_md": "### 1. 시황 — S&P는 빠지고 나스닥은 겨우 버틴다\n- 화요일 MRKT Call은 Guy Adami와 Dan Nathan의 시황으로 시작했다. Oracle이 실적 발표 뒤 크게 올랐지만 Adami는 숏 커버링 성격이 짙다고 봤고, 반대편엔 매일 나쁜 뉴스가 쏟아지는 **Nvidia**가 있었다.\n- Adami는 10월 사상 최고가였던 Nvidia가 크리스마스 전에 반토막 날 줄 알았다면 S&P가 훨씬 낮을 거라 생각했을 거라며, 지수가 그나마 잘 버틴 셈이라고 했다. 다만 4월에 생긴 차트 갭(대략 6,600선)은 결국 메워질 것으로 봤다. 200일 이동평균을 다시 밑돌았고, 올해 상승률은 1.5% 수준이다.\n- Nathan은 Nvidia 문제가 올해 실적보다 **2027년 이익 성장 기대**에 있다고 짚었다. Nvidia는 S&P 기대 이익 증가의 큰 몫을 차지하는데, 중국 판매 중단, 대형 고객의 대금 지급 유예 같은 조치가 이어지면 그 기대가 깎여 지수 이익 전망 자체가 흔들린다는 논리다.\n- Adami는 Nvidia가 마진과 순환 금융으로 고객을 쥐어짠 만큼, 대안이 생기면 고객이 빠르게 떠날 것이라고 봤다. **125달러 지지선**이 깨졌고 다음은 4월 저점(88~93달러대)이라고 했다. Nathan은 Huang 복귀 뒤 30% 반등을 다 반납했다고 덧붙였다.\n- 2027년 이익 증가의 또 다른 축은 Micron이다. Nathan은 2023년 적자 마진이던 회사가 올해 매우 높은 매출총이익률을 기대받는다며, 메모리가 다시 **사이클 산업**으로 돌아갈 위험을 경계했다.\n\n### 2. Carter Worth — '버티던 종목이 무너질 때' 약세장은 다음 단계로\n- 기술주 되돌림은 6월부터 진행 중이지만, Worth가 강조한 진짜 변화는 **방어주의 항복**이다. J&J, 애플, 코스트코, MetLife·Prudential 같은 대형 보험사, 월마트까지 꺾이고 있다. 버티던 종목이 마지막에 무너지는 것이 약세장의 전형적인 다음 단계라는 설명이다.\n- 그래서 시장 전체가 더 내려갈 여지가 있다고 봤다. 올해 S&P·다우는 변동성만 크고 수익은 거의 없는 해였고, 더 큰 위험은 2027년 초 본격적인 매도다. 공매도·헤지를 안 하는 대다수 투자자에게는 비중을 줄이고 **현금**을 들고 있는 게 낫다고 했다.\n- 하락 시나리오도 제시했다. 4월 28일 휴전 기대 때 생긴 갭을 메우면 고점 대비 약 15%, 2025년 관세 급락 전 고점까지면 21%, 관세 급락 저점까지면 38% 하락이다. 역사적으로 2000~02년, 2007~09년, 1973~74년엔 50% 안팎 빠졌다.\n\n[[chart:2]]\n\n- 주가가 더 오르려면 이익이 크게 늘거나 주가수익비율이 높아져야 하는데 둘 다 근거가 약하다고 했다. 이번 반등이 이미 저점을 다시 시험하고 있어, 2025·2026년 3월처럼 **V자 반등** 시나리오는 무너졌다는 판단이다.\n- 롱온리 펀드는 현금을 들 수 없어 진퇴양난이다. 매출 성장 2%·이익 성장 4%인 P&G를 이익의 25배에 계속 살 수 없고, 월마트는 처음으로 **시가총액이 매출보다** 커졌다. 결국 모든 것이 함께 빠지는 국면이 시작되고 있다고 봤다.\n- 그의 ETF(WRTH) 사례로 Meta 스트랭글을 소개했다. 큰 변동 뒤 변동성이 줄어들 것에 베팅해 외가격 콜·풋을 팔아 17일 동안 약 1.1%의 프리미엄을 받는 거래다. 시총 2조 달러 가까운 Meta, Microsoft, Amazon, Google이 소형주처럼 출렁이는 것 자체가 이상 신호라고 진행자들은 덧붙였다.\n\n### 3. 개별 종목 — 인터넷주와 AI 피해주\n- **Spotify와 Netflix**의 5년 주가 차이가 너무 크다며 Nathan은 두 회사를 합치면 비용 절감 여지가 크다는 아이디어를 냈다. Netflix 매출총이익률은 올해 약 51%, Spotify는 33%라고 했다. Netflix의 월드컵 중계권 지출(40억 달러)로 자본 집약적 사업이 되고 있다는 시청자 지적도 소개했다.\n- Uber는 자율주행 대응 실패로 주가가 꺾였고 증권사 하향이 이어진다. Reddit은 언어 모델이 데이터 창구를 대신하면서 가장 나쁜 차트 중 하나가 됐다고 했다. 다만 매출총이익률 91.5%, 부채 없는 30억 달러 현금 같은 장점도 짚었다. Expedia 역시 **AI 중개 대체**로 크게 빠질 수 있다는 시청자 분석을 소개했다.\n\n### 4. 은행·소비자 금융·에너지\n- **KBW 은행지수**는 여름부터 조용히 빠졌다. 수익률 곡선 평탄화, AI·반도체 투자와 엮인 노출, 경기 민감성이 겹쳤다는 해석이다. JPMorgan은 고점 대비 20% 하락했고, 올해 주식자본시장 주관 순위가 SpaceX·Anthropic 상장을 맡은 Goldman·Morgan Stanley에 밀려 3위로 떨어졌다고 했다.\n- 금융사 해킹(Principal Financial 서비스 장기 장애 등)이 일반인에게도 불안을 주고 있다는 이야기도 나왔다. American Express·Capital One 차트도 200일선 아래로 무너져 소비자 양쪽 끝이 모두 약하다고 봤다.\n- 유가는 70달러를 향하는 것 같지만, Adami는 에너지주 급락이 지나쳤고 아직 상승 국면이 남았다고 주장했다.\n\n### 5. Deirdre Bosa — Anthropic이 가장 힘센 이유\n- 후반부는 Bosa와의 대담이다. 그는 Palantir CEO Alex Karp가 예전엔 '자기 데이터와 모델을 직접 가져야 한다'고 말했기에 그 입장을 더 세게 밀 줄 알았는데, 정반대로 Anthropic의 워싱턴 정책과 '모델은 빌려만 쓴다'는 사업 모델 비판을 꺼렸다고 전했다. 여기에 Anthropic 상장, 다른 정책을 밀던 Nvidia의 수세를 합치면 **Anthropic이 압도적 최강자**라는 결론이다.\n- Nathan은 Anthropic이 2025년 9월 1,800억 달러에서 시총 1.7조 달러가 된 것을 1999년 아마존(그 뒤 85% 하락)에 빗대며 과열을 물었다. Bosa는 여러 분야에서 동시에 잘 굴러가고 있어 아직 그렇게 보지 않는다고 답했다.\n\n[[chart:1]]\n\n- Bosa가 꼽은 진짜 위협은 **오픈소스**다. 같은 날 나온 DeepSeek 새 모델이 Huawei 칩에서 훨씬 적은 연산으로 Opus에 가까운 성능을 냈다며, 기업은 최고급 모델보다 싸고 충분히 좋은 모델을 내려받아 고쳐 쓰는 쪽으로 갈 수 있다고 봤다.\n\n### 6. 가격 전쟁·자금 조달·네오클라우드\n- OpenAI는 성능을 크게 올린 새 모델을 같은 값에 내놓으며 가격 전쟁을 벌이는 동시에 상장을 준비한다. Instinct 창업자 Noah Shinn은 연산 비용이 빠르게 떨어져 에이전트 운영 비용이 무시할 수준이 될 것이라 했지만, Bosa는 반신반의했다.\n- AI 투자의 가장 큰 병목은 전력보다 **자본**이라고 했다. Nvidia가 키운 네오클라우드 중 Nscale은 자금 조달 문제로 IPO와 현장 공사가 미뤄졌고, Nvidia가 다시 지원에 나설 수 있다는 보도가 나왔다. Nathan은 Nvidia가 직접 연산을 소유해 빌려주는 방안이 순환 금융을 더 키운다고 우려했다. 10년물 금리 5%, 추가 금리 인상 기대로 정크급 차입에 의존하는 회사들의 비용이 오른다는 점도 짚었다.\n- 상장 시장에선 나스닥100 주요 종목이 30~50% 빠졌지만 비상장 시장에선 아직 **다운라운드**가 거의 없다. Bosa는 이번 주에도 1억 달러 넘는 투자 유치 회사가 여럿 나온다며, 가치가 인프라에서 모델·앱 층으로 옮겨 갈 수 있다고 봤다.\n\n### 7. 개인 비서 에이전트 전쟁과 2026년 정리\n- 개인 비서 에이전트로는 Instinct와 Meta의 Muse가 앞서 있고, OpenAI Dots·Claude Duet은 업무용으로 쓰인다. Apple이 Instinct 같은 회사를 사서 iOS에 넣으면 판을 장악할 것이라는 의견을 나눴다. Perplexity는 Nvidia가 참여한 투자로 기업가치 350억 달러를 받았다.\n- Bosa는 SpaceX·Anthropic 상장으로 CEO들이 더 자주 공개 검증을 받게 된 것이 좋은 변화라며, 재귀적 자기 개선이 거론되는 2027년엔 올해가 얌전해 보일 것이라고 마무리했다.\n",
+ "insights_md": "### 투자 관점\n- 이 편은 두 개의 다른 신호를 담고 있다. 시장 쪽은 **방어주 항복**이라는 약세 신호, AI 쪽은 가치가 칩·인프라에서 모델 층(Anthropic)으로 옮겨 가는 흐름이다. 둘 다 출연자의 견해다.\n- **언급된 상장사**: Anthropic(ANT), Nvidia(NVDA), Micron(MU), Oracle(ORCL), Meta(META), Netflix(NFLX)·Spotify(SPOT), Uber(UBER)·Reddit(RDDT)·Expedia(EXPE), JPMorgan(JPM)·American Express(AXP)·Capital One(COF), 월마트(WMT)·코스트코(COST)·J&J(JNJ)·P&G(PG), MetLife(MET)·Prudential(PRU), Palantir(PLTR).\n- 한국·일본 연결: Nvidia·Micron 이익 기대가 깎이면 HBM을 공급하는 SK하이닉스·삼성전자와 일본 반도체 장비주(도쿄일렉트론 등)가 같은 영향권이다. Anthropic의 연산 수요와 네오클라우드 자금난은 전력·데이터센터 밸류체인과 이어진다. 업종 연결이며 방송에서 직접 거론한 종목은 아니다.\n\n### 숫자로 본 쟁점\n- Nvidia는 외부 자료 기준 10월 고점 대비 약 **47~49% 하락**이다. Anthropic은 상장 한 달 만에 시총 1.7조 달러대로 세계 7위권이지만, Damodaran은 내재가치를 약 1.44조 달러로 추정해 고평가 쪽이다.\n\n### 리스크와 체크포인트\n- Worth의 하락 시나리오가 맞는지는 S&P 4월 갭(약 6,600선)과 2027년 1~2월 흐름이 가른다.\n- Anthropic은 매출 성장 속도가 기업가치를 따라가는지, 오픈소스 모델의 가격 압박이 마진에 나타나는지 볼 것.\n- 네오클라우드 자금 조달(Nscale 등)과 Nvidia의 지원 확대 여부는 **AI 신용** 건전성을 보는 지표다.\n- 진행자 둘과 Worth는 모두 약세 쪽에 서 있고, Worth의 ETF는 진행자들이 보유한 상품이다. 한쪽 시각이 강한 편이라는 점을 감안해 읽는 것이 좋다.\n",
+ "deep_md": "### 1. 출연자·사실 확인\n- 대본에서: Bosa는 CNBC를 떠나 Yahoo Finance에서 'Deirdre Bosa Live'를 매일 오후 4시(미 동부) 1시간 진행한다.\n- 외부 자료로 확인: Bosa는 2012년부터 CNBC에서 일했고 2026년 8월 말 떠났다. 9월 Axios 보도로 Yahoo Finance와 손잡고 매일 1시간짜리 AI 생방송을 하며 광고 수익을 나누는 구조다. 발표 당시엔 프로그램 이름이 정해지지 않았다.\n- Carter Worth의 WRTH ETF는 2026년 4월 28일 상장했고, 크게 움직인 종목의 외가격 콜·풋을 파는 스트랭글 전략, 운용 보수 1%다(Business Wire). 진행자가 보유를 밝힌 상품이라 이해 상충을 감안해야 한다.\n\n### 2. 대본 수치 vs 외부 자료\n- Nvidia '반토막': 외부 자료로 10월 6일 종가 기준 최고가 239.24달러, 11월 20일 2026년 최저 종가 125.53달러다. 고점 대비 약 **47.5%** 하락이라 '반토막'은 약간 과장이지만 큰 틀은 맞다. 사라진 시총은 2.7~2.8조 달러로 추정되고, 늦게 낸 분기 보고서에서 SEC·법무부·상무부 조사가 드러났다.\n\n[[chart:3]]\n\n- Oracle: 대본은 '형편없는 분기인데 9% 급등'이라 했다. 외부 자료로는 12월 14일 회계 2분기 실적에서 주당순이익 2.04달러로 예상치(1.89달러)를 넘었고 클라우드 매출이 80% 늘었다. 시간외 상승폭은 약 5%로 보도됐고, 정규장 상승폭은 확인 못 함. '형편없다'는 Adami의 평가와 시장 반응은 다르다.\n- Anthropic: 대본의 '2025년 9월 1,800억 달러'는 당시 시리즈 F 기업가치(약 1,830억 달러)와 맞는다. 외부 자료로 11월 19일 나스닥에 상장했고(공모가 83달러 보도), 12월 15일 시총 약 **1.73조 달러**로 세계 7위권이 됐다(TokenPost). 마지막 비상장 라운드는 5월 9,650억 달러였다.\n- Anthropic 실적: S-1 기준 2026년 상반기 매출은 약 163억 달러, 순손실은 807억 달러였는데 손실 대부분(약 724억 달러)이 **비현금 평가손**, 즉 전환사채 등 공정가치 변동이다. 2025년 매출은 46억 달러, 2024년은 3.86억 달러로 정리한 2차 자료도 있다.\n\n[[chart:4]]\n\n- Perplexity: 대본의 '350억 달러, Nvidia 참여'는 12월 14일 CEO Aravind Srinivas의 발표와 맞는다. 2025년 5월 140억 → 7월 180억 → 8월 200억 달러에서 **75% 뛰었다**. 매출 4.5배 증가, 토큰의 74%가 에이전트 작업이라는 숫자는 회사 측 주장이다.\n\n[[chart:5]]\n\n- Nscale: 9월 말 **부채가 55억 달러**로 6월 말 1.37억 달러에서 급증했고, 웨스트버지니아 Monarch 캠퍼스 공사를 자금 조달 때까지 멈췄다. 상장은 2027년으로 미뤘다는 보도가 있다. 대본의 'AI 부채 2천억 달러가 Nvidia GPU 담보'라는 FT 인용 수치는 외부로 **확인 못 함**. The Information은 Nvidia가 네오클라우드·대형 고객에 약 1,700억 달러의 투자·신용 지원을 했다고 보도했다.\n\n### 3. 밸류체인 연결\n- 모델 층(Anthropic) 강세는 클라우드 파트너(Amazon·Google)와 연산 공급망에 수요로 이어지지만, 오픈소스 가격 압박이 커지면 **모델 가격**과 연산 단가가 함께 내려갈 수 있다.\n- Nvidia·Micron 이익 기대 하향은 한국 HBM(SK하이닉스·삼성전자)과 일본 장비주에 직결된다. 네오클라우드 자금난은 CoreWeave(CRWV) 같은 상장 네오클라우드, 전력·냉각 장비 업체에 부담이다.\n- 금융 쪽에선 대형 AI 상장(SpaceX·Anthropic) 주관이 Goldman·Morgan Stanley에 몰리며 **주관 순위**가 바뀌었다는 대본 언급이 있다. 2027년 OpenAI 상장이 실제로 나오면 투자은행 수수료 수익이 다시 커질 수 있다(시점은 확인 못 함).\n- 방어주 쪽은 월마트·코스트코처럼 가치평가가 높아진 종목이 금리 5% 환경에서 부담을 받는다는 논리로, 경기 방어 업종 전반(필수소비재·보험)의 주가 흐름과 연결된다.\n\n### 4. 반론과 리스크\n- Worth의 '방어주 항복'은 **기술적 분석**에 기댄 판단이다. 월마트·코스트코의 높은 가치평가는 맞지만, 실적이 견조하면 차트 신호가 틀릴 수 있다.\n- Bosa의 'Anthropic 최강' 판단은 인터뷰 인상에 기댄 해석이다. Damodaran은 내재가치를 약 1.44조 달러로 보고 완전 희석 기준 약 2.2조 달러 가치는 53% 고평가라고 분석했다. 상장 직후 종목은 **보호예수 해제**·애널리스트 커버리지 개시로 변동성이 크다.\n\n### 5. 앞으로 볼 것\n- S&P 500 4월 갭(약 6,600선)과 200일선, 방어주(WMT·COST·JNJ)의 추가 하락 여부.\n- Anthropic 상장 후 첫 분기 실적과 보호예수 해제 일정.\n- OpenAI 상장 준비, Nscale 자금 조달·Nvidia 보증, DeepSeek 등 오픈소스 모델의 기업 채택.\n",
+ "sources": [
+  {
+   "label": "Axios — Deirdre Bosa, Yahoo Finance와 AI 생방송(2026년 9월)",
+   "url": "https://www.axios.com/2026/09/08/yahoo-finance-ai-show-deirdre-bosa"
+  },
+  {
+   "label": "Barrett Media — Bosa, CNBC 퇴사(2012년 입사, 2026년 8월)",
+   "url": "https://barrettmedia.com/2026/08/10/cnbc-deirdre-bosa-exiting/"
+  },
+  {
+   "label": "Business Wire — Worth Charting, WRTH ETF 출시(2026년 4월 28일)",
+   "url": "https://www.businesswire.com/news/home/20260428620327/en/Worth-Charting-Launches-WRTH-Options-Income-ETF"
+  },
+  {
+   "label": "CNBC — Dan Nathan 약력(RiskReversal Advisors)",
+   "url": "https://www.cnbc.com/dan-nathan/"
+  },
+  {
+   "label": "FourWeekMBA — Nvidia 10월 최고가 239.24달러, 2026년 최저 종가 125.53달러",
+   "url": "https://fourweekmba.com/ai-nvidia-closes-4-cents-off-its-2026-low-5-worst-days-1-8t/"
+  },
+  {
+   "label": "Crypto Briefing — Nvidia 고점 대비 47% 하락",
+   "url": "https://cryptobriefing.com/nvidia-shares-drop-47-percent-record-high/"
+  },
+  {
+   "label": "SiliconANGLE — Oracle 회계 2분기 클라우드 매출 80% 증가",
+   "url": "https://siliconangle.com/2026/12/14/oracles-cloud-revenue-jumps-80-helping-it-to-another-solid-earnings-beat/"
+  },
+  {
+   "label": "FinanceFeeds — Oracle EPS 2.04달러, 시간외 5% 상승",
+   "url": "https://financefeeds.com/oracle-stock-jumps-5-after-2-04-eps-22-1b-revenue/"
+  },
+  {
+   "label": "TokenPost — Anthropic 시총 1.727조 달러, 세계 7위",
+   "url": "https://www.tokenpost.com/news/business/76215"
+  },
+  {
+   "label": "SEC — Anthropic S-1(2026년 상반기 순손실)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0002130357/000162828026067168/anthropicpbc-sx1.htm"
+  },
+  {
+   "label": "Kadoa — Anthropic S-1 요약(연도별 매출)",
+   "url": "https://www.kadoa.com/companies/ipos/anthropic"
+  },
+  {
+   "label": "Motley Fool — Damodaran의 Anthropic 가치 평가",
+   "url": "https://www.fool.com/investing/2026/12/04/here-s-what-anthropic-stock-is-really-worth-according-to-the-dean-of-valuation-hint-it-s-overvalued/"
+  },
+  {
+   "label": "The Next Web — Perplexity 기업가치 350억 달러, Nvidia 참여",
+   "url": "https://thenextweb.com/news/perplexity-35bn-valuation-nvidia-srinivas"
+  },
+  {
+   "label": "Fortune — Nscale 데이터센터 공사 중단과 Nvidia 자금 지원",
+   "url": "https://fortune.com/2026/12/12/nscale-data-center-stall-nvidia-financing-ai-boom-outlook/"
+  },
+  {
+   "label": "The Next Web — Nscale 부채 55억 달러",
+   "url": "https://thenextweb.com/news/nscale-ipo-filing-debt-nvidia-anthropic"
+  }
+ ],
+ "charts": [
+  {
+   "at": "tldr",
+   "title": "Anthropic 기업가치 — 15개월 사이",
+   "sub": "억 달러 · Dan Nathan이 방송에서 든 수치",
+   "type": "bar",
+   "unit": "억 달러",
+   "labels": [
+    "2025년 9월(비상장 투자)",
+    "2026년 12월(상장 후 시총)"
+   ],
+   "series": [
+    {
+     "name": "기업가치",
+     "values": [
+      1800,
+      17000
+     ]
+    }
+   ],
+   "note": "약 9배 — Nathan은 1999년 아마존(그 뒤 85% 하락)과 비교했다",
+   "source": "RiskReversal Pod(Dan Nathan 발언)"
+  },
+  {
+   "at": "summary",
+   "title": "Carter Worth의 S&P 500 하락 시나리오와 과거 약세장",
+   "sub": "% · 고점 대비 하락폭",
+   "type": "hbar",
+   "unit": "%",
+   "labels": [
+    "4월 28일 갭 메우기",
+    "2025년 관세 급락 전 고점",
+    "관세 급락 저점",
+    "1973~74년",
+    "2000~02년",
+    "2007~09년"
+   ],
+   "series": [
+    {
+     "name": "하락폭",
+     "values": [
+      15,
+      21,
+      38,
+      50,
+      50,
+      50
+     ]
+    }
+   ],
+   "note": "Worth는 갭 메우기(15%)를 기본, 더 깊은 하락은 가능성으로 제시 — 과거 약세장은 모두 2년 이상 걸렸다",
+   "source": "RiskReversal Pod(Carter Worth 발언)"
+  },
+  {
+   "at": "deep",
+   "title": "Nvidia 주가 — 10월 고점 이후",
+   "sub": "달러 · 종가",
+   "type": "line",
+   "unit": "달러",
+   "labels": [
+    "10/6 최고가",
+    "11/20 연저점",
+    "12/10"
+   ],
+   "series": [
+    {
+     "name": "NVDA",
+     "values": [
+      239.24,
+      125.53,
+      125.57
+     ]
+    }
+   ],
+   "note": "고점 대비 약 47.5% — Huang 복귀 반등을 거의 다 반납",
+   "source": "FourWeekMBA"
+  },
+  {
+   "at": "deep",
+   "title": "Anthropic 매출",
+   "sub": "억 달러 · S-1 요약(2차 자료)",
+   "type": "bar",
+   "unit": "억 달러",
+   "labels": [
+    "2024년",
+    "2025년",
+    "2026년 상반기"
+   ],
+   "series": [
+    {
+     "name": "매출",
+     "values": [
+      3.86,
+      46,
+      163
+     ]
+    }
+   ],
+   "note": "반년 매출이 전년 연간의 3.5배 — 같은 기간 순손실 807억 달러는 대부분 비현금 평가손",
+   "source": "Kadoa(Anthropic S-1 요약)"
+  },
+  {
+   "at": "deep",
+   "title": "Perplexity 기업가치 추이",
+   "sub": "억 달러",
+   "type": "line",
+   "unit": "억 달러",
+   "labels": [
+    "2025년 5월",
+    "2025년 7월",
+    "2025년 8월",
+    "2026년 12월"
+   ],
+   "series": [
+    {
+     "name": "기업가치",
+     "values": [
+      140,
+      180,
+      200,
+      350
+     ]
+    }
+   ],
+   "note": "상장 시장 AI주가 빠지는 동안에도 비상장 가치는 올랐다 — Bosa가 말한 상장·비상장 온도 차",
+   "source": "The Next Web"
+  }
+ ],
+ "tg": "Bosa: Palantir Karp조차 비판을 꺼린 Anthropic이 지금 AI 최강자.\nCarter Worth: J&J·코스트코·월마트까지 꺾이는 '방어주 항복' — 현금 늘릴 때.\nNvidia 10월 고점 대비 반토막, 2027년 S&P 이익 전망도 흔들.",
+ "tg_body": "Guy Adami와 Dan Nathan은 Nvidia가 10월 고점 대비 반토막 나며 2027년 S&P 이익 증가 기대까지 흔든다고 봤다. Adami는 S&P가 4월 갭(약 6,600선)을 메울 것으로 예상했다.\n\nCarter Worth는 기술주 조정을 넘어 J&J·코스트코·월마트·대형 보험사 같은 방어주까지 꺾이는 것이 약세장의 다음 단계라고 진단했다. 갭을 메우면 고점 대비 15%, 더 깊으면 21~38% 하락도 가능하다며 헤지를 안 하는 투자자는 현금 비중을 늘리라고 했다.\n\n인터넷주에선 Uber·Reddit·Expedia를 AI 피해주로 꼽았고, 은행지수와 JPMorgan, 카드사 차트도 약하다고 봤다.\n\nDeirdre Bosa는 Palantir의 Alex Karp조차 Anthropic 비판을 꺼리는 걸 보고 Anthropic이 압도적 최강자라고 판단했다. 진짜 위협은 Huawei 칩에서 도는 DeepSeek 같은 오픈소스이고, AI 투자 병목은 자본이라고 짚었다.\n\n외부 자료로 Nvidia는 고점 대비 약 47.5% 하락했고, Anthropic 시총은 12월 15일 약 1.73조 달러다. Damodaran은 내재가치를 약 1.44조 달러로 봐 고평가라고 분석했다.",
+ "transcript_source": "audio",
+ "no_transcript": false,
+ "written": "2026-12-17 00:40 KST"
+}
