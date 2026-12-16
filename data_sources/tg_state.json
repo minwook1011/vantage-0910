@@ -153,6 +153,7 @@
   "digest:2026-12-14:asia",
   "digest:2026-12-15:asia",
   "digest:2026-12-15:us",
+  "digest:2026-12-16:asia",
   "digest:2026-12-16:us",
   "gpu:2026-10-06",
   "gpu:2026-10-07",
@@ -3070,9 +3071,6 @@
   "weekly:2026-12-07"
  ],
  "msg": {
-  "trk:t-0a23e71f:7e3f7ad4013a": [
-   2226
-  ],
   "trk:amzn:dc5f0c5d7954": [
    2227
   ],
@@ -4619,6 +4617,10 @@
   ],
   "trk:jp-ldp-policy:a7e4f67ca99c": [
    2646
+  ],
+  "digest:2026-12-16:asia": [
+   965,
+   966
   ]
  },
  "topics": {},
