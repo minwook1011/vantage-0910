@@ -917,6 +917,7 @@
   "trk:amzn:792da524fecc",
   "trk:amzn:81408b9d6743",
   "trk:amzn:82a45e700461",
+  "trk:amzn:899d001b59f5",
   "trk:amzn:8a9f02748724",
   "trk:amzn:8ed66d74f5ae",
   "trk:amzn:929f293a4547",
@@ -958,6 +959,7 @@
   "trk:ax:0ee7f0e6d228",
   "trk:ax:1781bfe21d50",
   "trk:ax:18bd9137f3ad",
+  "trk:ax:1ce2a43e2388",
   "trk:ax:1fe4fae8f179",
   "trk:ax:37e04d53a1da",
   "trk:ax:382f477e8801",
@@ -1126,6 +1128,7 @@
   "trk:blog-ranto28:e28ef17622e9",
   "trk:blog-ranto28:e44af80ee32f",
   "trk:blog-ranto28:ea305bdf760c",
+  "trk:blog-ranto28:eb9b4a58f0af",
   "trk:blog-ranto28:ec5870e4dcd4",
   "trk:blog-ranto28:efc4f17723c2",
   "trk:blog-ranto28:f3ab7e879ed0",
@@ -1608,6 +1611,7 @@
   "trk:googl:9283564cf210",
   "trk:googl:9a8f80d7046e",
   "trk:googl:9b271069ca77",
+  "trk:googl:a22068314322",
   "trk:googl:a80ad3b93941",
   "trk:googl:a97d3bcc3b95",
   "trk:googl:aa8cf104769e",
@@ -1909,6 +1913,7 @@
   "trk:nvda:8f485a5c6b45",
   "trk:nvda:933fc9890948",
   "trk:nvda:944c53d6b0eb",
+  "trk:nvda:95ad4b0861be",
   "trk:nvda:9669898bf637",
   "trk:nvda:978579305d14",
   "trk:nvda:97c6f3e03e01",
@@ -3112,21 +3117,6 @@
   "weekly:2026-12-07"
  ],
  "msg": {
-  "trk:t-759fd052:212be2162d50": [
-   2262
-  ],
-  "trk:blog-ranto28:18cdb568a12e": [
-   2263
-  ],
-  "trk:yt-wy-8burq:16c24c6c02a5": [
-   2264
-  ],
-  "trk:t-678e8450:e5a68ac169ee": [
-   2265
-  ],
-  "trk:t-678e8450:2fe9ad54a64c": [
-   2266
-  ],
   "nebius:2026-12-08": [
    839
   ],
@@ -4663,8 +4653,23 @@
    975,
    976,
    977
+  ],
+  "trk:amzn:899d001b59f5": [
+   2684
+  ],
+  "trk:googl:a22068314322": [
+   2685
+  ],
+  "trk:blog-ranto28:eb9b4a58f0af": [
+   2686
+  ],
+  "trk:nvda:95ad4b0861be": [
+   2687
+  ],
+  "trk:ax:1ce2a43e2388": [
+   2688
   ]
  },
  "topics": {},
- "topic_fail_at": 1797459265.502791
+ "topic_fail_at": 1797462957.161101
 }
