@@ -3,6 +3,22 @@
  "slug": "nvda",
  "items": [
   {
+   "id": "e009cf02b282",
+   "kind": "news",
+   "headline": "유럽 일반법원, 엔비디아 손 들어줘 — EU 집행위의 '런에이아이' 인수 심사 결정 무효(로이터)",
+   "bullets": [
+    "유럽연합(EU) 일반법원이 16일 엔비디아가 낸 소송에서 엔비디아 편을 들었다(로이터).",
+    "쟁점은 EU 집행위원회가 이탈리아의 요청을 받아 엔비디아의 AI 스타트업 런에이아이(Run:ai) 인수를 심사하기로 한 결정이었고, 법원은 이 결정을 무효로 했다.",
+    "인수 자체는 2024년 12월 이미 승인돼 영향이 없지만, 신고 기준에 못 미치는 소규모 인수를 EU가 끌어와 심사하는 권한은 더 좁아진다."
+   ],
+   "summary": "엔비디아는 2025년 2월 EU 일반법원에 집행위를 상대로 소송(사건번호 T-15/25)을 냈다. 런에이아이 인수는 매출 기준으로 EU나 이탈리아 심사 대상이 아니었는데, 집행위가 이탈리아 경쟁당국의 회부 요청을 받아들여 심사에 나선 게 문제라는 주장이었다.\n\n엔비디아가 근거로 든 건 2024년 9월 유럽사법재판소 판결이다. 자국 법으로 심사할 권한이 없는 회원국 당국의 회부를 집행위가 받아들여선 안 된다는 내용이었다. 이번 판결로 집행위가 '킬러 인수(유망 스타트업을 사들여 경쟁을 없애는 인수)'를 잡으려고 써 온 회부 경로가 사실상 막힐 수 있다.\n\n집행위가 유럽사법재판소에 상소할지가 남은 쟁점이다. 판결문 세부는 아직 공개 보도로 확인되지 않았다.",
+   "title": "EU court backs Nvidia in fight against EU antitrust scrutiny of AI startup",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTXhrMEJJNDd3R0ozdEZYWWRZQUFkdUg5bzlPd2lyenlCaXBrY2hWNTlpX016akRKb2o3UDZveVpXNUNhd2xfRGxLZEFZaFFMWHBaLXNwN2xNd2JwUHNkand4Xzh4MUVLSldud051cExGcUV2MnE4angwUjFkNlJtaldPU1JNZDYta3pRck1WTUhmV0tjNEFwZXZmeENFSGRSbER4TFNkYnhXd1RQRS13?oc=5",
+   "published": "2026-12-16 17:45 KST",
+   "written": "2026-12-16 18:24 KST"
+  },
+  {
    "id": "604009b021da",
    "kind": "news",
    "headline": "뉴욕주 법무장관도 엔비디아 조사 착수(WSJ) — 이사회·경영진이 젠슨 황 혼외관계·메가스피드 거래를 얼마나 알았는지, 지난달 소환장",
@@ -1987,5 +2003,5 @@
    "written": "2026-10-13 11:47 KST"
   }
  ],
- "updated": "2026-12-16 16:27 KST"
+ "updated": "2026-12-16 18:24 KST"
 }
