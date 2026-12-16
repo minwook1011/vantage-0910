@@ -3047,6 +3047,7 @@
   "usdkrw:2026-12-13",
   "usdkrw:2026-12-14",
   "usdkrw:2026-12-15",
+  "usdkrw:2026-12-16",
   "weekly:2026-09-28",
   "weekly:2026-10-05",
   "weekly:2026-10-12",
@@ -3060,9 +3061,6 @@
   "weekly:2026-12-07"
  ],
  "msg": {
-  "pod:2026-12-06-riskrev-the-ai-capex-peak-is-behind-us-is-the-stock-mark": [
-   2217
-  ],
   "pod:2026-12-07-sixsigma-bwrv4wW4zTk": [
    2218
   ],
@@ -4609,8 +4607,11 @@
   ],
   "gpu:2026-12-15": [
    963
+  ],
+  "usdkrw:2026-12-16": [
+   964
   ]
  },
  "topics": {},
- "topic_fail_at": 1797395766.774085
+ "topic_fail_at": 1797401332.027523
 }
