@@ -3,6 +3,22 @@
  "slug": "meta",
  "items": [
   {
+   "id": "55a48bb163cb",
+   "kind": "news",
+   "headline": "메타, 내년 1월부터 직원별 AI 토큰 월 예산 도입 — 사내 AI 사용 비용 억제(디인포메이션)",
+   "bullets": [
+    "메타가 1월부터 정규직 직원에게 매달 쓸 수 있는 AI 토큰 예산을 정해 준다고 디인포메이션이 보도했다.",
+    "예산은 엔지니어링, 제품·디자인, 하드웨어, 데이터·연구, 일반 사무 등 직무별로 다르게 잡히며 1인당 한도는 공개되지 않았다.",
+    "사용량을 실시간으로 보고 예산을 관리하는 사내 도구 'AI 게이트웨이'도 함께 운영한다."
+   ],
+   "summary": "메타는 그동안 직원들에게 코딩 에이전트 등 AI 도구 사용을 적극 권장해 왔고, 사내 토큰 사용량이 급격히 늘면서 내부 AI 비용이 커졌다. 디인포메이션 보도에 따르면 회사는 1월부터 정규직 직원 단위로 월간 토큰 예산을 배정해 비용을 통제하기로 했다. 예산은 직무 범주별로 차등을 두며, 직원 1인당 구체적인 한도는 알려지지 않았다.\n\n사용 현황은 사내 도구 'AI 게이트웨이'로 실시간 추적·관리한다. 일부 다른 매체는 엄격한 예산 체계가 2027년에 본격화된다고 전해 시점에 차이가 있다. 빅테크가 AI 사용을 늘리라고 독려하던 단계에서 비용 관리 단계로 넘어가는 신호로 볼 수 있어, 외부 AI 모델 사용료와 사내 추론 수요에 미칠 영향이 남은 쟁점이다.",
+   "title": "Meta to Roll Out AI Token Budgets in January to Rein In Costs",
+   "source": "The Information",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU09JUWRPTk1HNHJvVFVlbXJZbEh5eWVrQ3B3VUZ0S05adHpzOU9CZTZ0VUxxeUxoc2ozVG9jRE5QTXplNlVYWjJMV2Z0SGlmbXQ0T1hGRGZPdXlPN1NKd2dUdFFWVmFNRnQ0WFFVS2ZFcTYxNDItQ1B1aDJoMHA4WVExWmk0TGxJOUJvVlVB?oc=5",
+   "published": "2026-12-17 05:59 KST",
+   "written": "2026-12-17 06:20 KST"
+  },
+  {
    "id": "b2e95c1bd72d",
    "kind": "news",
    "headline": "메타, AI 에이전트 '뮤즈' 인도 출시 — 왓츠앱 이용자 5억명 넘는 최대 시장, 유료 요금 월 1,599루피·8,999루피(약 17·98달러)",
@@ -897,5 +913,5 @@
    "written": "2026-10-10 13:48 KST"
   }
  ],
- "updated": "2026-12-17 04:20 KST"
+ "updated": "2026-12-17 06:20 KST"
 }

@@ -3,6 +3,22 @@
  "slug": "t-678e8450",
  "items": [
   {
+   "id": "9cbda8b8741f",
+   "kind": "news",
+   "headline": "[후속] 미국 법무부, AI 동원 해킹 피해 공식 확인 — '폐기 예정이던 구형 시스템' 침입, 현재 오프라인(블룸버그)",
+   "bullets": [
+    "미국 법무부가 사이버보안 사고로 '레거시(구형) 시스템'이 영향을 받았다고 공식 확인했다.",
+    "해당 시스템은 폐기 절차 중이었고 지금은 오프라인이며, 큰 업무 차질은 없었다는 게 법무부 설명이다.",
+    "해커는 MS 웹서버(IIS) 취약점 '네메시스'를 노렸고, 연방 직원에게 위기 상황 연락을 보내는 시스템이 뚫린 것으로 알려졌다."
+   ],
+   "summary": "앞서 마이크로소프트 웹서버 소프트웨어 취약점을 노린 AI 활용 해킹으로 미국 정부기관 80여 곳이 피해를 입었다는 보도가 나왔는데, 법무부가 자기 시스템 피해를 처음 공식 인정했다. 법무부는 침입 사실을 조사 중이며, 영향을 받은 시스템은 폐기 예정이던 구형 시스템으로 현재 차단됐다고 밝혔다.\n\n이스라엘 보안업체 갬빗 시큐리티는 해커가 이 취약점을 이용해 연방 직원에게 비상 연락을 보내는 시스템에 들어갔고, 전화번호와 문자 내용이 복사된 것으로 본다. 해커가 AI로 시스템 취약점을 분석하고 다른 공격 대상을 찾았다는 분석도 내놨다. 마이크로소프트는 12월 8일 이 취약점을 패치했다. 다만 법무부는 데이터 탈취 여부는 확인하지 않았고, 연방 수사 인력 정보 유출 가능성 보도도 아직 공식 확인 전이다.",
+   "title": "DOJ Says ‘Legacy System’ Was Impacted in Cybersecurity Incident",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObHFCdldFOVY5S3pKbExLMDJ0N3lzaXF2Z0EwZTkxRm5kQ2l5cUZNaTQzNjBVVkp1U0hkZ1B5UnlQOWtBME1sM0JJRU8xTTBibThOVThFR0pGZ0Q3UVFCdG1XNnVIMkRyVDhsWF9fZFR5OUowM0ZZZWRJQWFic2VxT05PaVdPOFI4SUpWbElCLXpmMjQ2WXZzUDBZa0pISkRkMFd5dzY5TzFhTjlrWms1alRn?oc=5",
+   "published": "2026-12-17 05:13 KST",
+   "written": "2026-12-17 06:20 KST"
+  },
+  {
    "id": "338ee766041b",
    "kind": "news",
    "headline": "티오리 \"AI로 해킹 공격 코드 만드는 데 8개월 전 25시간·350달러에도 실패 → 지금은 13분·4.24달러\" — 내년 보안 취약점 공개 더 쏟아진다",
@@ -3171,5 +3187,5 @@
    "written": "2026-10-26 20:55 KST"
   }
  ],
- "updated": "2026-12-16 18:24 KST"
+ "updated": "2026-12-17 06:20 KST"
 }
