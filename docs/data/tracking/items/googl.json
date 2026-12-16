@@ -3,6 +3,38 @@
  "slug": "googl",
  "items": [
   {
+   "id": "28ad52371466",
+   "kind": "news",
+   "headline": "구글, 미국 연방거래위원회(FTC)에 10억달러 내고 합의 — 학교·부모가 AI 모드 없는 검색 고를 수 있게, 아동온라인개인정보보호법 사상 최대 합의금(로이터 단독)",
+   "bullets": [
+    "구글이 FTC에 10억달러를 내고, 학교와 부모가 AI 요약·AI 모드가 빠진 '웹 검색 모드'를 쓸 수 있게 하기로 했다. 부모는 제미나이도 끌 수 있다.",
+    "13세 미만에게 부모 동의 없이 제미나이를 풀고 아동 데이터 수집 규정을 어겼다는 혐의를 정리하는 합의다. 아동온라인개인정보보호법 사상 최대 규모로, 기존 최대는 틱톡의 4억달러였다.",
+    "구글은 블로그에서 전 세계 초중고 관리자가 AI 요약·AI 모드·렌즈 없는 검색판을 고를 수 있게 하겠다고 확인했다."
+   ],
+   "summary": "발단은 지난달 구글이 학생 계정에서 제미나이 AI 도구를 기본으로 끄겠다고 하면서도, 검색창에 박힌 AI 기능은 끌 방법을 주지 않은 일이다. 학교가 학생에게 구글 검색을 쓰게 하려면 AI 기능까지 받아들여야 했고, 의원들 비판과 부모들 소송이 이어졌다.\n\n이번 합의로 학교와 부모는 AI 요약·AI 모드가 없는 웹 검색 모드로 바꿀 수 있다. 이 판에서도 웹 검색·이미지·영상·뉴스·구글 북스는 그대로 쓴다. 부모는 자녀 계정 관리 앱 '패밀리 링크'로 같은 설정을 할 수 있다. 합의안은 16일 법원에 제출될 예정이다.\n\n구글은 과거 유튜브의 아동 데이터 불법 수집 혐의로 1억7,000만달러를 낸 적이 있다. 퓨리서치 조사에서는 미국인 절반 이상, 18~29세의 64%가 AI가 앞으로 초중고 교육에 나쁜 영향을 줄 거라고 답했다.",
+   "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
+   "published": "2026-12-17 01:12 KST",
+   "written": "2026-12-17 02:28 KST"
+  },
+  {
+   "id": "ff9c5edf042a",
+   "kind": "news",
+   "headline": "구글, 사이버보안 전용 최강 AI 모델 '제미나이 티타늄' 출시 — 일반 공개 안 하고 소수 파트너·위즈 제품으로만, 외부 연구자 48시간에 미공개 치명 취약점 100개 넘게 찾아",
+   "bullets": [
+    "티타늄은 소프트웨어 취약점을 찾고, 실제 공격이 되는지 시험하고, 고치는 패치까지 쓴다. 직접 접근은 심사가 까다로운 새 등급 '페어윈드 비컨' 파트너에게만 준다.",
+    "기업 고객은 320억달러에 인수한 위즈의 AI 테스트 도구 '레드 에이전트'(비공개 미리보기) 등을 통해 쓴다. 가격은 안 밝혔다.",
+    "위즈가 범용 모델 '제미나이 4 네온'으로 400시간 넘게 훑어 더는 안 나오던 코드에서, 티타늄은 10시간 만에 취약점을 더 찾았다."
+   ],
+   "summary": "앤트로픽·오픈AI가 가장 강한 사이버 모델을 일부 파트너로 묶고, 이달 초엔 둘 다 암호 체계 탐색을 돕지 못하게 막은 와중에 구글은 더 강한 해킹 능력을 내놨다. 다만 일반 제미나이 모델에서는 가장 위험한 해킹 능력을 일부러 뺐고 티타늄을 주력 제미나이로 낼 계획도 없다고 했다.\n\n출시 전 구글 내부 10개 넘는 팀이 시험했고, 외부 보안 연구자 5명은 48시간 동안 오픈소스·웹 프레임워크 등에서 알려지지 않은 치명적 취약점을 100개 넘게 찾아 공개 절차를 밟고 있다. 체인가드 대표는 지금까지 써 본 최고 모델이라면서도 고칠 버그가 훨씬 많아졌다고 했다.\n\n돈 버는 구조도 눈에 띈다. 위즈를 통해 팔면 AI 투자와 사상 최대 인수 두 곳에서 수익을 낼 길이 생긴다. 웰스파고는 사이버 관련 AI 지출이 2031년까지 6배로 늘 것으로 봤다. 구글은 제미나이 4 계열을 영국 AI안전연구소와 미국 AI표준혁신센터에 제공했다고 밝혔다. 이번 주 월요일(현지시간)엔 가장 강력한 AI 모델 출시를 행정부가 일시 중단할 수 있게 하는 초당적 상원 법안도 나왔다.",
+   "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbzFXM0RiSGFQZ21KUXBfSm9mZGVmTlZ4MGtrdGVSNl8wd2h1Y195dHJWZDF4RkxFbUFTdEtJNGI3WWQzZDZ1ek9TajBFNTljYXdwTWJXcV9KdklleUtydWEtZFlQdzFuT2p6WlpJQW85VmpNQUlsMWhDMDRBcndHYVEtNEtZQXfSAYwBQVVfeXFMT0FiVjlFYmx0V2pBdkRfU1NIN2RXcTF0VnFjWGdoU3otb2VLV1Y4dVVpVGFkTEZRR05WY1JrNUdVNXB2NHZIOXJ6Z3pEUHNoY2RmR0V2ejF4NDdFOWpwSWp0UEx0bDZyMEd2cGtFTnQ0dUlDX0FWd3paTTJJSlZHZjlqU3ZUSzlHY3N0cEw?oc=5",
+   "published": "2026-12-17 01:00 KST",
+   "written": "2026-12-17 02:28 KST"
+  },
+  {
    "id": "9a8f80d7046e",
    "kind": "news",
    "headline": "구글, AI 영상 도구 '플로우'에 에이전트 추가 — 최대 60초 영상 기획·제작·음악·편집까지 한 번에",
@@ -1025,5 +1057,5 @@
    "written": "2026-10-10 13:16 KST"
   }
  ],
- "updated": "2026-12-16 18:24 KST"
+ "updated": "2026-12-17 02:28 KST"
 }
