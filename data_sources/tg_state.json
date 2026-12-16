@@ -1566,6 +1566,7 @@
   "trk:googl:1dd4d3b49ae5",
   "trk:googl:255d2eb70000",
   "trk:googl:287d82e4cee5",
+  "trk:googl:28ad52371466",
   "trk:googl:2f8a7afdb341",
   "trk:googl:301ee7abbe0f",
   "trk:googl:38e312e8be5c",
@@ -1625,6 +1626,7 @@
   "trk:googl:ef700bd34dcd",
   "trk:googl:f0f8072a33a3",
   "trk:googl:fb79f95874bc",
+  "trk:googl:ff9c5edf042a",
   "trk:howard-marks:1ee9b3a2267b",
   "trk:howard-marks:783c303fb6bc",
   "trk:jp-ldp-policy:0550e4d76a65",
@@ -1781,6 +1783,7 @@
   "trk:msft:669b89551e21",
   "trk:msft:6b66d35eb601",
   "trk:msft:71454855cbe6",
+  "trk:msft:71b020e720d9",
   "trk:msft:728ccc2dfc27",
   "trk:msft:73e4765ccd15",
   "trk:msft:7721f3c64c6b",
@@ -1830,6 +1833,7 @@
   "trk:nvda:0e9665e6feb9",
   "trk:nvda:176af04d0ff9",
   "trk:nvda:185ec668e6ca",
+  "trk:nvda:1a17a9c54230",
   "trk:nvda:1a27e78f183a",
   "trk:nvda:1e9650e2a2cb",
   "trk:nvda:26cb168cd0cf",
@@ -1938,6 +1942,7 @@
   "trk:nvda:eb353bf2cf96",
   "trk:nvda:ef2624c0c655",
   "trk:nvda:efb4099d0a4f",
+  "trk:nvda:f0150507feb5",
   "trk:nvda:f068ee9c730d",
   "trk:nvda:f171f2d9a0a5",
   "trk:nvda:f3d3bda3355b",
@@ -2011,6 +2016,7 @@
   "trk:open-ai:7521108539a7",
   "trk:open-ai:75de85fe9a47",
   "trk:open-ai:7cf8d0e1eebc",
+  "trk:open-ai:7ef8e3819d8f",
   "trk:open-ai:81608e2d4900",
   "trk:open-ai:844a0168e5fd",
   "trk:open-ai:8500e779ca3f",
@@ -2044,6 +2050,7 @@
   "trk:open-ai:b15be3a87789",
   "trk:open-ai:b42a8fedfb8e",
   "trk:open-ai:b5844e24decd",
+  "trk:open-ai:b89e84064373",
   "trk:open-ai:b8cc7b24c7fe",
   "trk:open-ai:bdbc67fd9f01",
   "trk:open-ai:be25f8bae946",
@@ -2429,6 +2436,7 @@
   "trk:t-759fd052:1da9742bfe9e",
   "trk:t-759fd052:1dc261f489f1",
   "trk:t-759fd052:1e411d9cbea0",
+  "trk:t-759fd052:1fb9e7e660d5",
   "trk:t-759fd052:2010c6097924",
   "trk:t-759fd052:210c84775c79",
   "trk:t-759fd052:212be2162d50",
@@ -2488,6 +2496,7 @@
   "trk:t-759fd052:8418c26de56b",
   "trk:t-759fd052:868b4de728f2",
   "trk:t-759fd052:87ebe4508dfe",
+  "trk:t-759fd052:8cb351a297c2",
   "trk:t-759fd052:8d1e405a626f",
   "trk:t-759fd052:8d6d18863984",
   "trk:t-759fd052:8e1d05ed0781",
@@ -2583,6 +2592,7 @@
   "trk:x-dylan522p:f2a8e65525dc",
   "trk:x-rihardjarc:028eb1e58ace",
   "trk:x-rihardjarc:103383f8fa8d",
+  "trk:x-rihardjarc:32edf73d40b1",
   "trk:x-rihardjarc:3abb2a9c176f",
   "trk:x-rihardjarc:3dfa14c49d99",
   "trk:x-rihardjarc:5a68a7cd9b68",
@@ -3091,37 +3101,6 @@
   "weekly:2026-12-07"
  ],
  "msg": {
-  "jpm:2026-12-07 21:34 KST": [
-   830
-  ],
-  "trk:nbis:41dcc5717a8e": [
-   2246
-  ],
-  "trk:amzn:977eeba29912": [
-   2247
-  ],
-  "trk:meta:548204cd8c8a": [
-   2248
-  ],
-  "trk:googl:c9b66041cc84": [
-   2249
-  ],
-  "trk:meta:6c153a2d32a2": [
-   2250
-  ],
-  "trk:googl:8619d55a71e1": [
-   2251
-  ],
-  "trk:blog-ranto28:83e4132eef57": [
-   2252
-  ],
-  "trk:blog-ssh-fedinsight:a2cc726bafd7": [
-   2253
-  ],
-  "bond:2026-12-04": [
-   831,
-   832
-  ],
   "trk:t-678e8450:91f15768b4cd": [
    2254
   ],
@@ -4641,6 +4620,36 @@
   ],
   "trk:cathie-wood:a257086658a6": [
    2665
+  ],
+  "trk:msft:71b020e720d9": [
+   2666
+  ],
+  "trk:googl:28ad52371466": [
+   2667
+  ],
+  "trk:googl:ff9c5edf042a": [
+   2668
+  ],
+  "trk:open-ai:7ef8e3819d8f": [
+   2669
+  ],
+  "trk:open-ai:b89e84064373": [
+   2670
+  ],
+  "trk:t-759fd052:8cb351a297c2": [
+   2671
+  ],
+  "trk:t-759fd052:1fb9e7e660d5": [
+   2672
+  ],
+  "trk:nvda:f0150507feb5": [
+   2673
+  ],
+  "trk:nvda:1a17a9c54230": [
+   2674
+  ],
+  "trk:x-rihardjarc:32edf73d40b1": [
+   2675
   ]
  },
  "topics": {},
