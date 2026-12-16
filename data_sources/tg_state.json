@@ -927,6 +927,7 @@
   "trk:amzn:dc5f0c5d7954",
   "trk:amzn:e0a5e8769f47",
   "trk:amzn:e12bd02ce29b",
+  "trk:amzn:e4edf8ea7ffd",
   "trk:amzn:ee4cb48ba1d5",
   "trk:amzn:f085d3f75f79",
   "trk:amzn:f091ef1b9757",
@@ -959,6 +960,7 @@
   "trk:ax:69eff68418a4",
   "trk:ax:6bdabe9ebffe",
   "trk:ax:6ea5b328b307",
+  "trk:ax:74fde3d86d6f",
   "trk:ax:7916c8205ccb",
   "trk:ax:809cff583eff",
   "trk:ax:8180980bb25d",
@@ -1013,6 +1015,7 @@
   "trk:blog-egzion:ec424224f1c6",
   "trk:blog-egzion:ecfaad854cad",
   "trk:blog-pillion21:03c47efe284a",
+  "trk:blog-pillion21:774a88fbca68",
   "trk:blog-pillion21:7c05d4b9b9f9",
   "trk:blog-pillion21:7f48eba5bd5c",
   "trk:blog-pillion21:824b2c53616f",
@@ -1588,6 +1591,7 @@
   "trk:googl:91f1db2d36b4",
   "trk:googl:92316856f7f2",
   "trk:googl:9283564cf210",
+  "trk:googl:9a8f80d7046e",
   "trk:googl:9b271069ca77",
   "trk:googl:a80ad3b93941",
   "trk:googl:a97d3bcc3b95",
@@ -1622,6 +1626,7 @@
   "trk:jp-ldp-policy:1bf3eefd0d02",
   "trk:jp-ldp-policy:1c8fbff0ac82",
   "trk:jp-ldp-policy:1f5c74e281e0",
+  "trk:jp-ldp-policy:2062cf23ddd3",
   "trk:jp-ldp-policy:229412da8622",
   "trk:jp-ldp-policy:24408eb67fc7",
   "trk:jp-ldp-policy:289865005431",
@@ -1668,6 +1673,7 @@
   "trk:jp-reduced-tax:3a9d1881aead",
   "trk:jp-reduced-tax:4679d49c1592",
   "trk:jp-reduced-tax:5d17d4c3b684",
+  "trk:jp-reduced-tax:628349ecdbf8",
   "trk:jp-reduced-tax:63c4f53be963",
   "trk:jp-reduced-tax:7077a02bb5e3",
   "trk:jp-reduced-tax:7e873e28ffa0",
@@ -1914,6 +1920,7 @@
   "trk:nvda:d72ed4298b08",
   "trk:nvda:dbee4179f51d",
   "trk:nvda:dd60d6777bcb",
+  "trk:nvda:e009cf02b282",
   "trk:nvda:e5546ac9f17d",
   "trk:nvda:e67abae1c76a",
   "trk:nvda:e7dd7289e820",
@@ -2207,6 +2214,7 @@
   "trk:t-678e8450:0b0e54066438",
   "trk:t-678e8450:0e2b1ffb49e9",
   "trk:t-678e8450:0ef46d2893b5",
+  "trk:t-678e8450:1096164419df",
   "trk:t-678e8450:13172f63321f",
   "trk:t-678e8450:18b8ff96738b",
   "trk:t-678e8450:19a321b1ce42",
@@ -2236,6 +2244,7 @@
   "trk:t-678e8450:318c4ca3e30f",
   "trk:t-678e8450:31b26aff29a2",
   "trk:t-678e8450:332493dca85d",
+  "trk:t-678e8450:338ee766041b",
   "trk:t-678e8450:37c427c4dcfa",
   "trk:t-678e8450:38161a0d3ba5",
   "trk:t-678e8450:3bcdef5f8904",
@@ -3071,34 +3080,6 @@
   "weekly:2026-12-07"
  ],
  "msg": {
-  "trk:amzn:dc5f0c5d7954": [
-   2227
-  ],
-  "trk:open-ai:61146f9326f1": [
-   2228
-  ],
-  "trk:nvda:d72b1b7fd610": [
-   2229
-  ],
-  "trk:jp-ldp-policy:aad26d72ca68": [
-   2230
-  ],
-  "trk:jp-reduced-tax:4679d49c1592": [
-   2231
-  ],
-  "digest:2026-12-07:asia": [
-   828,
-   829
-  ],
-  "trk:t-759fd052:34932413f09c": [
-   2232
-  ],
-  "trk:cxmt:100e3aa3eb3c": [
-   2233
-  ],
-  "trk:t-678e8450:1fd7feaa3ca3": [
-   2234
-  ],
   "trk:ax:6ea5b328b307": [
    2235
   ],
@@ -4621,6 +4602,33 @@
   "digest:2026-12-16:asia": [
    965,
    966
+  ],
+  "trk:amzn:e4edf8ea7ffd": [
+   2647
+  ],
+  "trk:googl:9a8f80d7046e": [
+   2648
+  ],
+  "trk:blog-pillion21:774a88fbca68": [
+   2649
+  ],
+  "trk:nvda:e009cf02b282": [
+   2650
+  ],
+  "trk:t-678e8450:338ee766041b": [
+   2651
+  ],
+  "trk:t-678e8450:1096164419df": [
+   2652
+  ],
+  "trk:ax:74fde3d86d6f": [
+   2653
+  ],
+  "trk:jp-ldp-policy:2062cf23ddd3": [
+   2654
+  ],
+  "trk:jp-reduced-tax:628349ecdbf8": [
+   2655
   ]
  },
  "topics": {},
