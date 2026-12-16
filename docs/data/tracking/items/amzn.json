@@ -3,6 +3,22 @@
  "slug": "amzn",
  "items": [
   {
+   "id": "d71ab3936aca",
+   "kind": "news",
+   "headline": "아마존(AWS), ST마이크로에서 AI 데이터센터용 레이저 칩 수십억달러어치 산다 — 신주인수권 1,360만주 추가로 지분 최대 4.3%까지",
+   "bullets": [
+    "ST마이크로일렉트로닉스가 아마존 클라우드(AWS)에 광연결용 레이저 칩을 여러 해 공급하는 수십억달러 규모 계약을 발표했다. 정확한 금액은 공개하지 않았다.",
+    "ST는 아마존에 약 5억5,500만달러 규모로 1,360만주를 더 살 수 있는 신주인수권을 줬다. 앞서 준 것과 합치면 아마존 지분은 최대 4.3%가 된다.",
+    "ST는 프랑스 레이저 업체 알마에(Almae Technologies)의 기술·생산능력을 사들이고, 프랑스 투르 공장에 2억5,000만달러 넘게 투자해 앞으로 수억 개 레이저를 만든다."
+   ],
+   "summary": "두 회사 사이 세 번째 계약이다. 올해 2월에도 여러 제품군에 걸친 수십억달러 규모 공급 계약을 맺으며 신주인수권을 준 바 있다. 이번에는 인공지능 데이터센터에서 구리선을 대신해 가는 광연결 쪽, 그중 칩과 광부품을 한 패키지에 넣는 '코패키지드 옵틱스'의 광원으로 쓰이는 인화인듐 연속파 레이저가 대상이다. 발표 뒤 ST 주가는 유럽 장 초반 5% 넘게 올랐다.\n\n이번 계약으로 ST는 엔비디아가 올해 20억달러를 투자한 코히어런트·루멘텀과 정면으로 경쟁하게 된다. JP모건은 생산 투자 확대 덕분에 ST의 아마존 관련 매출이 빠르게 늘 것으로 봤다.\n\n남은 쟁점은 기존 아마존 레이저 공급사다. 어플라이드옵토일렉트로닉스(AAOI)는 아마존 구매액에 따라 행사되는 신주인수권(최대 40억달러 구매 연동)을 줬지만 의무 구매는 아니어서, 아마존이 물량을 ST로 돌리면 타격이 가장 크다는 분석이 나왔다. 다만 레이저 공급 부족이 2027년까지 이어진다는 코히어런트 경영진 판단대로라면 아마존이 공급처를 하나 더 확보한 것에 그칠 수 있다.",
+   "title": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbnBBWFd6c2dERmY3cXoyM3JiTFgxV3RSaVdoUTVnemd3Y21xM0R3YmN0S2ZMSm1Sb3pIa2JLN3FGWTh3ME1ENFFyZE5WZWhMd29EQm5vbnJ2VEFuUWY1WEExTkpoa2dIZDFMci1oaTllS3VoRDA2STFXMjNoV2hhdTdHYUtsLTh6UHNWV1FkbHVUcGh6X09fTENpUllsYjBVci1Od1NwZ3BLam53SDlaMlJzdy1KYVMySXhMaVpXdERTNlBHQll3eWlWV2lGX1RVSkRSWFhVMA?oc=5",
+   "published": "2026-12-16 16:16 KST",
+   "written": "2026-12-17 00:29 KST"
+  },
+  {
    "id": "e4edf8ea7ffd",
    "kind": "news",
    "headline": "아마존, 30분 배송 '아마존 나우' 미국 300곳으로 확대(야후 파이낸스)",
@@ -834,5 +850,5 @@
    "written": "2026-10-10 13:48 KST"
   }
  ],
- "updated": "2026-12-16 18:24 KST"
+ "updated": "2026-12-17 00:29 KST"
 }
