@@ -996,6 +996,7 @@
   "trk:blog-egzion:1a92542fb28d",
   "trk:blog-egzion:36398881cd63",
   "trk:blog-egzion:4249c7e05721",
+  "trk:blog-egzion:55335a31a108",
   "trk:blog-egzion:5840358121a1",
   "trk:blog-egzion:676b9ad4b918",
   "trk:blog-egzion:7c3f734f1f53",
@@ -1639,6 +1640,7 @@
   "trk:jp-ldp-policy:928f5b14a5b1",
   "trk:jp-ldp-policy:9558318a3891",
   "trk:jp-ldp-policy:977c7883628c",
+  "trk:jp-ldp-policy:a7e4f67ca99c",
   "trk:jp-ldp-policy:aad26d72ca68",
   "trk:jp-ldp-policy:b5c555fe552e",
   "trk:jp-ldp-policy:bcfb68a7cbe4",
@@ -1848,6 +1850,7 @@
   "trk:nvda:5bf19c005275",
   "trk:nvda:5d8d74036761",
   "trk:nvda:5f47c22935c6",
+  "trk:nvda:604009b021da",
   "trk:nvda:6045c5d4e5a1",
   "trk:nvda:61187b3aa10e",
   "trk:nvda:61fc234353ae",
@@ -1892,6 +1895,7 @@
   "trk:nvda:a65f1cca1e9d",
   "trk:nvda:a8697eac921c",
   "trk:nvda:aa19da81fc59",
+  "trk:nvda:abb81572ec48",
   "trk:nvda:aca50a466dfb",
   "trk:nvda:b1b672acc8bb",
   "trk:nvda:b23cc0a8713e",
@@ -1945,6 +1949,7 @@
   "trk:open-ai:207cd9e8256a",
   "trk:open-ai:244dcb335cc7",
   "trk:open-ai:258ac49c822b",
+  "trk:open-ai:269273d2969f",
   "trk:open-ai:2710184608eb",
   "trk:open-ai:273a3a60418b",
   "trk:open-ai:29c8973038a2",
@@ -2218,6 +2223,7 @@
   "trk:t-678e8450:2a7fb34a31fa",
   "trk:t-678e8450:2b37a7b5cb9f",
   "trk:t-678e8450:2c0b0a8104cc",
+  "trk:t-678e8450:2c1f04c86e27",
   "trk:t-678e8450:2c42c90e4777",
   "trk:t-678e8450:2c4a2ff5b59a",
   "trk:t-678e8450:2ca87909b515",
@@ -2255,8 +2261,10 @@
   "trk:t-678e8450:59e1daf8f81e",
   "trk:t-678e8450:5adeb138d87e",
   "trk:t-678e8450:5d9cd213588c",
+  "trk:t-678e8450:5dbfb44c1a18",
   "trk:t-678e8450:5fee5b664975",
   "trk:t-678e8450:61b08c000d4d",
+  "trk:t-678e8450:661164b5053d",
   "trk:t-678e8450:692149035b80",
   "trk:t-678e8450:6a31cf43afff",
   "trk:t-678e8450:6adb1a23e531",
@@ -2387,6 +2395,7 @@
   "trk:t-759fd052:05bcc7f6a103",
   "trk:t-759fd052:05e50319e05b",
   "trk:t-759fd052:0746eb3029fe",
+  "trk:t-759fd052:077208f3c3a7",
   "trk:t-759fd052:093ef517a4de",
   "trk:t-759fd052:0a2f1d141c5d",
   "trk:t-759fd052:0b58a51e6efb",
@@ -3061,33 +3070,6 @@
   "weekly:2026-12-07"
  ],
  "msg": {
-  "pod:2026-12-07-sixsigma-bwrv4wW4zTk": [
-   2218
-  ],
-  "gpu:2026-12-06": [
-   826
-  ],
-  "trk:open-ai:67de3853d1e7": [
-   2219
-  ],
-  "trk:nvda:292d42761f3e": [
-   2220
-  ],
-  "trk:t-f05c5b60:8acc01dd0192": [
-   2221
-  ],
-  "trk:t-f05c5b60:6eb521a3ed9c": [
-   2222
-  ],
-  "trk:t-678e8450:81f5c6f6d8d4": [
-   2223
-  ],
-  "trk:jp-reduced-tax:b5ddc6ad345c": [
-   2224
-  ],
-  "pod:2026-12-07-acquired-lego": [
-   2225
-  ],
   "trk:t-0a23e71f:7e3f7ad4013a": [
    2226
   ],
@@ -4610,6 +4592,33 @@
   ],
   "usdkrw:2026-12-16": [
    964
+  ],
+  "trk:open-ai:269273d2969f": [
+   2638
+  ],
+  "trk:t-759fd052:077208f3c3a7": [
+   2639
+  ],
+  "trk:blog-egzion:55335a31a108": [
+   2640
+  ],
+  "trk:nvda:604009b021da": [
+   2641
+  ],
+  "trk:nvda:abb81572ec48": [
+   2642
+  ],
+  "trk:t-678e8450:661164b5053d": [
+   2643
+  ],
+  "trk:t-678e8450:2c1f04c86e27": [
+   2644
+  ],
+  "trk:t-678e8450:5dbfb44c1a18": [
+   2645
+  ],
+  "trk:jp-ldp-policy:a7e4f67ca99c": [
+   2646
   ]
  },
  "topics": {},
