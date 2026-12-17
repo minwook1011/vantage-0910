@@ -1013,6 +1013,7 @@
   "trk:bill-ackman:df65e583b8ba",
   "trk:bill-ackman:f0f8a4d5a779",
   "trk:blog-egzion:08950890e6d6",
+  "trk:blog-egzion:17ff211b7c7e",
   "trk:blog-egzion:1a92542fb28d",
   "trk:blog-egzion:36398881cd63",
   "trk:blog-egzion:4249c7e05721",
@@ -1657,6 +1658,7 @@
   "trk:jp-ldp-policy:24408eb67fc7",
   "trk:jp-ldp-policy:289865005431",
   "trk:jp-ldp-policy:3167fe36feae",
+  "trk:jp-ldp-policy:3c7cd18a19e6",
   "trk:jp-ldp-policy:425c462082da",
   "trk:jp-ldp-policy:47e0f80dbddf",
   "trk:jp-ldp-policy:48fd739e801d",
@@ -1689,6 +1691,7 @@
   "trk:jp-ldp-policy:e5ab7dccb3ab",
   "trk:jp-ldp-policy:e9fffa62b122",
   "trk:jp-ldp-policy:edd896198d9a",
+  "trk:jp-ldp-policy:f00068bbdd95",
   "trk:jp-ldp-policy:fc389703ed56",
   "trk:jp-reduced-tax:1e32a8c455d7",
   "trk:jp-reduced-tax:2363180cfb6d",
@@ -1993,6 +1996,7 @@
   "trk:open-ai:244dcb335cc7",
   "trk:open-ai:258ac49c822b",
   "trk:open-ai:269273d2969f",
+  "trk:open-ai:26f63fe2f006",
   "trk:open-ai:2710184608eb",
   "trk:open-ai:273a3a60418b",
   "trk:open-ai:29c8973038a2",
@@ -2061,6 +2065,7 @@
   "trk:open-ai:a23ec47e45ed",
   "trk:open-ai:a27563f2909d",
   "trk:open-ai:a497a903670d",
+  "trk:open-ai:a51fba730542",
   "trk:open-ai:a5b75d7e7c47",
   "trk:open-ai:aa1d6e7990dd",
   "trk:open-ai:aa781aa0a3b3",
@@ -2091,6 +2096,7 @@
   "trk:open-ai:d6f153e296eb",
   "trk:open-ai:d924e9bdae60",
   "trk:open-ai:d9bc52089408",
+  "trk:open-ai:da412180e95e",
   "trk:open-ai:db1647bf15ba",
   "trk:open-ai:dba6ab351bbc",
   "trk:open-ai:dc01c4a11cec",
@@ -2384,6 +2390,7 @@
   "trk:t-678e8450:b97d0add14bd",
   "trk:t-678e8450:b9ceef067cbd",
   "trk:t-678e8450:ba11950f8773",
+  "trk:t-678e8450:bb5cb098bbfa",
   "trk:t-678e8450:bc4651f59e56",
   "trk:t-678e8450:bd46dc309fe5",
   "trk:t-678e8450:bec9211c3edb",
@@ -2419,6 +2426,7 @@
   "trk:t-678e8450:e6cf0710c151",
   "trk:t-678e8450:e7394e1794bd",
   "trk:t-678e8450:e78f604c0692",
+  "trk:t-678e8450:e97b35bda1e0",
   "trk:t-678e8450:ea887721ae4c",
   "trk:t-678e8450:ead3de0c9500",
   "trk:t-678e8450:eb0dd4d699b7",
@@ -2571,6 +2579,7 @@
   "trk:t-759fd052:ed56ed5eaff5",
   "trk:t-759fd052:f19b7f6450a0",
   "trk:t-759fd052:f6b9ffca71d2",
+  "trk:t-759fd052:f74359c280a1",
   "trk:t-759fd052:fa55f3ef21a0",
   "trk:t-759fd052:fc0f3401f8af",
   "trk:t-759fd052:fc7ec41ca43a",
@@ -3128,33 +3137,6 @@
   "weekly:2026-12-07"
  ],
  "msg": {
-  "trk:open-ai:9c9aaf133fe9": [
-   2275
-  ],
-  "trk:blog-travelingcompanion:7c6759ef3ef3": [
-   2276
-  ],
-  "trk:cathie-wood:ab1bf3a7fc6e": [
-   2277
-  ],
-  "trk:t-678e8450:6dca783b72c1": [
-   2278
-  ],
-  "trk:t-678e8450:d9d61aca8faa": [
-   2279
-  ],
-  "trk:t-678e8450:5d9cd213588c": [
-   2280
-  ],
-  "trk:t-678e8450:763eae4239fc": [
-   2281
-  ],
-  "trk:jp-reduced-tax:3a3fc692dae2": [
-   2282
-  ],
-  "gpu:2026-12-07": [
-   844
-  ],
   "trk:open-ai:6821395abe93": [
    2283
   ],
@@ -4677,6 +4659,33 @@
   ],
   "gpu:2026-12-16": [
    981
+  ],
+  "trk:open-ai:a51fba730542": [
+   2696
+  ],
+  "trk:open-ai:26f63fe2f006": [
+   2697
+  ],
+  "trk:open-ai:da412180e95e": [
+   2698
+  ],
+  "trk:t-759fd052:f74359c280a1": [
+   2699
+  ],
+  "trk:blog-egzion:17ff211b7c7e": [
+   2700
+  ],
+  "trk:t-678e8450:bb5cb098bbfa": [
+   2701
+  ],
+  "trk:t-678e8450:e97b35bda1e0": [
+   2702
+  ],
+  "trk:jp-ldp-policy:3c7cd18a19e6": [
+   2703
+  ],
+  "trk:jp-ldp-policy:f00068bbdd95": [
+   2704
   ]
  },
  "topics": {},
