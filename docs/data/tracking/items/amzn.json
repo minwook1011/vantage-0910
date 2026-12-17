@@ -3,6 +3,22 @@
  "slug": "amzn",
  "items": [
   {
+   "id": "603913baeca6",
+   "kind": "news",
+   "headline": "아마존(AWS), 이스라엘군에 인터넷을 거치지 않는 '격리형(월드 가든)' 클라우드 맞춤 판매(블룸버그)",
+   "bullets": [
+    "블룸버그가 입수한 문서에 따르면 아마존은 이스라엘군의 보안 요구에 맞춘 전용 클라우드 도구를 만들었다.",
+    "이 기술은 고객이 인터넷 경로를 거치지 않고 클라우드에 접속하게 해 준다. 덕분에 AWS가 이스라엘 국방 조직 안에서 맡는 몫이 커지고 있다.",
+    "AWS는 2021년 구글과 함께 이스라엘 정부·군 클라우드 사업 '프로젝트 님버스'(약 12억달러)를 따냈다."
+   ],
+   "summary": "블룸버그 보도(유료)로 본문 전체는 확인하지 못했고, 위 내용은 공개된 요지 기준이다. 텔아비브 데이터센터 안 군 전용 구역('월드 가든')의 존재는 11월 가디언 보도로 먼저 알려졌는데, 이번 보도는 아마존이 그 구조를 맞춤형 제품으로 만들어 팔았고 국방 쪽 고객을 넓히고 있다는 점이 새로 나온 부분이다.\n\n님버스 계약은 이스라엘의 사용 방식을 회사가 제한하지 못하게 하는 조항 때문에 직원·시민단체 반발이 계속돼 왔다. 아마존 측은 법적 의무를 피한 적 없다는 입장이다. 정부·국방용 격리 클라우드는 AWS가 각국에서 키우는 사업이라 수주 확대 측면과 평판 리스크가 함께 걸린 이슈다.",
+   "title": "Amazon Sells ‘Walled Garden’ Cloud Technology to Israel Military",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ3JCNXl2SjFJSE5KaGZVWVFsZ0xsRmdFc3pJYmJPdERTSXdEaWJsUF8xQTcyajJkSi1lb1EtdGxwVkNpaU9IRWRUd2FUbl9YY0lpdW9QU0ZybkVGSU85X1RzOU9jN052M1B6SUlnRGJOZUZ0dE51VFgxWHhPUmlwcG1LZEZQcHlCejdKSnVtaVU0XzA1b3RxSktqaXFjMW53N18xMl9lNzdtU1E1RFpFYlpIRQ?oc=5",
+   "published": "2026-12-17 21:00 KST",
+   "written": "2026-12-17 22:20 KST"
+  },
+  {
    "id": "41b41b5ecec0",
    "kind": "news",
    "headline": "트럼프 \"아마존·마이크로소프트도 백악관 초지능 협약 서명 허용\"(로이터)",
@@ -882,5 +898,5 @@
    "written": "2026-10-10 13:48 KST"
   }
  ],
- "updated": "2026-12-17 10:21 KST"
+ "updated": "2026-12-17 22:20 KST"
 }
