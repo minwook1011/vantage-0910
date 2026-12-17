@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-17 19:37 KST",
+ "updated": "2026-12-17 20:35 KST",
  "episodes": [
+  {
+   "id": "2026-12-17-sixsigma-GYz0zkJ_kqQ",
+   "show": "sixsigma",
+   "show_name": "식스시그마 Six Sigma",
+   "title": "D램 현물가 40% 추락… 그런데 애플은 왜 2년 뒤 메모리 부족에 베팅했나",
+   "date": "2026-12-17",
+   "published": "2026-12-17 20:00 KST",
+   "link": "https://www.youtube.com/watch?v=GYz0zkJ_kqQ",
+   "youtube": "https://www.youtube.com/watch?v=GYz0zkJ_kqQ",
+   "audio": null,
+   "duration": "",
+   "desc": "DDR5 서버 메모리 현물가는 10월 고점 약 2,190달러에서 12월 약 1,330달러로 약 40% 내렸습니다. 같은 12월 16일, 애플은 마이크론과 약 85억 달러 규모의 메모리 구매 약정을 맺었습니다. AI 서버와 상관없는 아이폰용 LPDDR을 2028년부터 받는 계약입니다. 같은 날 삼성전자는 KV캐시 수요가 해마다 2.5배 늘어, 줄이는 기술 없이 계산하면 2026~2027년에 이미 전 세계에서 만드는 D램과 낸드를 다 합친 용량을 넘는다고 발표했습니다. 이 계산에는 에이전트 수요가 빠져 있습니다. 마이크론은 2027년 물량의 75%를 이미 팔았습니다. 현물가가 내린 걸 보고 메모리 부족이 끝났다고 판단하면 틀립니다. [원본] 1. Cheeky Pint, 샘 올트먼 출연 (2026.10.29 공개) https://www.youtube.com/watch?v=iMsUcCYNKqY 2. CNBC CFO Council Summit, 로니 채터지 (2026.12.02 촬영, 12.04 공개) https://www.youtube.com/watch?v=ercHB4yO92w 3. Lenny's Podcast, 멜빈 존슨 (2026.12.09 촬영, 12.15 공…",
+   "status": "done",
+   "found": "2026-12-17 20:24 KST",
+   "image": "https://i4.ytimg.com/vi/GYz0zkJ_kqQ/hqdefault.jpg",
+   "show_image": null,
+   "lang": "ko",
+   "title_ko": "D램 현물가 40% 추락… 그런데 애플은 왜 2년 뒤 메모리 부족에 베팅했나",
+   "desc_ko": "DDR5 서버 메모리 현물가가 10월 고점에서 12월까지 약 40% 내린 가운데, 애플이 마이크론과 2028년부터 받는 아이폰용 LPDDR 구매 약정을 맺은 배경을 짚는다. 삼성전자가 내놓은 KV캐시 수요 전망과 마이크론의 2027년 물량 선판매 현황을 함께 살핀다. 현물가 하락만 보고 메모리 부족이 끝났다고 보기 어려운 이유를 여러 인터뷰를 엮어 설명한다.",
+   "summary": {
+    "title_ko": "D램 현물가 40% 추락… 그런데 애플은 왜 2년 뒤 메모리 부족에 베팅했나",
+    "headline": "서버 D램 현물가는 40% 내렸지만 Apple은 2028년 물량을 85억 달러에 샀다 — 영상은 '부족 끝' 판단이 이르다고 본다",
+    "image": "https://i.ytimg.com/vi/GYz0zkJ_kqQ/hqdefault.jpg",
+    "guest": "Sam Altman · Sanjay Mehrotra · 최장석 — OpenAI CEO, Micron CEO, 삼성전자 메모리 상품기획 상무의 발언을 엮은 해설 영상(식스시그마)",
+    "company": "Micron · 삼성전자 · SK하이닉스 · Apple · Cloudflare (메모리 반도체 · D램 · AI 인프라)"
+   }
+  },
   {
    "id": "2026-12-17-oddlots-what-a-major-compute-buyer-is-seeing-in-the-mark",
    "show": "oddlots",
@@ -69,7 +96,34 @@
    "found": "2026-12-17 19:36 KST",
    "image": "https://i4.ytimg.com/vi/31jD4BoAPU0/hqdefault.jpg",
    "show_image": null,
-   "lang": "ko"
+   "lang": "ko",
+   "title_ko": "2027년 증시 주인공은 올해와 다를 것 (김학주 교수 / 한동대 AI 융합학부)",
+   "desc_ko": "한동대 AI 융합학부 김학주 교수가 출연해 2027년 증시를 이끌 업종이 올해와 어떻게 달라질지 전망한다. 올해 시장을 끌어온 AI·반도체 흐름을 돌아보고 다음 주도주 후보를 짚는다. 언더스탠딩 생방송 편이다."
+  },
+  {
+   "id": "2026-12-17-nopriors-what-s-next-in-ai-for-2027-rsi-biology-robotics",
+   "show": "nopriors",
+   "show_name": "No Priors",
+   "title": "What's Next in AI for 2027? RSI, Biology, Robotics & Cybersecurity",
+   "date": "2026-12-17",
+   "published": "2026-12-17 11:00 KST",
+   "link": "",
+   "audio": "https://traffic.megaphone.fm/PDP3056685044.mp3",
+   "duration": "28:07",
+   "desc": "AI didn’t just get faster this year—we may have seen decades, if not a century, of progress in a single month. So what happens when that speed hits biology, robotics, hardware, and cybersecurity all at once? In this end-of-year episode, Elad Gil and Sarah Guo look back at advancements in AI in 2026 and look forward to 2027 and beyond. They cover AI-native drug discovery and why regulation, not science, may be pharma's real bottleneck. They also discuss biohacking and DIY treatment, Claude teaching itself to use a robotic arm in 30 minutes, and AI-driven hardware design. They also touch on the …",
+   "status": "done",
+   "found": "2026-12-17 20:24 KST",
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/803e0244-9d0f-11ed-923a-4bb54bf77468/image/NO_PRIORS_ALBUM_and_PROFILE_PIC-01.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "show_image": "https://megaphone-images.spotifycdn.com/podcasts/803e0244-9d0f-11ed-923a-4bb54bf77468/image/NO_PRIORS_ALBUM_and_PROFILE_PIC-01.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "title_ko": "2027년 AI는 어디로? 재귀적 자기개선·바이오·로봇·사이버보안",
+   "desc_ko": "Elad Gil과 Sarah Guo가 2026년 AI의 진전을 돌아보고 2027년 이후를 내다보는 연말 특집이다. AI 기반 신약 개발과 과학보다 규제가 병목일 수 있다는 점, 바이오해킹을 다룬다. Claude가 30분 만에 로봇 팔 쓰는 법을 익힌 사례와 AI 기반 하드웨어 설계, 사이버보안까지 짚는다.",
+   "summary": {
+    "title_ko": "2027년 AI는 어디로? 재귀적 자기개선·바이오·로봇·사이버보안",
+    "headline": "'느리다가 한꺼번에' — 바이오는 규제가, 보안은 패치 역량이 병목이고, 1~2년간 99%는 그대로·1%만 폭발 가속",
+    "image": "https://i.ytimg.com/vi/mWmSEsssR9Y/hqdefault.jpg",
+    "guest": "일라드 길(Elad Gil) · 사라 구오(Sarah Guo) — No Priors 공동진행자 — 게스트 없는 연말 특집",
+    "company": "Anthropic · OpenAI · Chai Discovery · Physical Intelligence (AI 연구소 · AI 신약 · 로봇 · 사이버보안)"
+   }
   },
   {
    "id": "2026-12-17-dumbmoney-WbqaKKLNlaI",
