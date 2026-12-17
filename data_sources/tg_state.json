@@ -1015,6 +1015,7 @@
   "trk:ax:f4258536f2cb",
   "trk:ax:f430c5044c98",
   "trk:ax:f972f20d9822",
+  "trk:bill-ackman:258608e48911",
   "trk:bill-ackman:35cbcc93bb36",
   "trk:bill-ackman:8b5c4c18c150",
   "trk:bill-ackman:a1b8ad155758",
@@ -1046,6 +1047,7 @@
   "trk:blog-pillion21:7f48eba5bd5c",
   "trk:blog-pillion21:824b2c53616f",
   "trk:blog-pillion21:8bff0780300e",
+  "trk:blog-pillion21:a13fd1fa71f6",
   "trk:blog-pillion21:caf11a33e761",
   "trk:blog-pillion21:d7b2ece66888",
   "trk:blog-pillion21:e8dc564d0974",
@@ -1142,6 +1144,7 @@
   "trk:blog-ranto28:e44af80ee32f",
   "trk:blog-ranto28:ea305bdf760c",
   "trk:blog-ranto28:eb9b4a58f0af",
+  "trk:blog-ranto28:ebf2b33eb7b5",
   "trk:blog-ranto28:ec5870e4dcd4",
   "trk:blog-ranto28:efc4f17723c2",
   "trk:blog-ranto28:f3ab7e879ed0",
@@ -1153,6 +1156,7 @@
   "trk:blog-semianalysis:0ed4a766722a",
   "trk:blog-semianalysis:0fcfcbc692f8",
   "trk:blog-semianalysis:3fd25aa5f7e6",
+  "trk:blog-semianalysis:4086f909b84d",
   "trk:blog-semianalysis:565589e14993",
   "trk:blog-semianalysis:721a7766d834",
   "trk:blog-semianalysis:88f5d8a57f73",
@@ -1620,6 +1624,7 @@
   "trk:googl:8596f30e7e02",
   "trk:googl:8619d55a71e1",
   "trk:googl:8852af2bc7fd",
+  "trk:googl:8878aa01a294",
   "trk:googl:8a09d6248fe9",
   "trk:googl:8a3eddda7769",
   "trk:googl:91f1db2d36b4",
@@ -1814,6 +1819,7 @@
   "trk:msft:4dc95d702090",
   "trk:msft:4fc72832a301",
   "trk:msft:5bba3a188602",
+  "trk:msft:620695fc1933",
   "trk:msft:635988ee8ebe",
   "trk:msft:63f2e4fcda5c",
   "trk:msft:669b89551e21",
@@ -2309,6 +2315,7 @@
   "trk:t-678e8450:31b26aff29a2",
   "trk:t-678e8450:332493dca85d",
   "trk:t-678e8450:338ee766041b",
+  "trk:t-678e8450:349bb1b72aae",
   "trk:t-678e8450:37c427c4dcfa",
   "trk:t-678e8450:38161a0d3ba5",
   "trk:t-678e8450:3bcdef5f8904",
@@ -2606,6 +2613,7 @@
   "trk:t-759fd052:fc7ec41ca43a",
   "trk:t-759fd052:fd5f1f261d97",
   "trk:t-759fd052:fe0fa17f5736",
+  "trk:t-c3c842c3:1fa3d8b6de0e",
   "trk:t-c3c842c3:4e876d2614e6",
   "trk:t-c3c842c3:868ad36f8bea",
   "trk:t-c3c842c3:b4247b8fc218",
@@ -3158,31 +3166,6 @@
   "weekly:2026-12-07"
  ],
  "msg": {
-  "trk:ax:382f477e8801": [
-   2303
-  ],
-  "trk:jp-ldp-policy:1f5c74e281e0": [
-   2304
-  ],
-  "trk:jp-ldp-policy:24408eb67fc7": [
-   2305
-  ],
-  "pod:2026-12-08-sixsigma-6DV5P19AxxU": [
-   2306
-  ],
-  "bond:2026-12-07": [
-   848,
-   849
-  ],
-  "jpm:2026-12-08 21:36 KST": [
-   850
-  ],
-  "trk:msft:02d43af45964": [
-   2307
-  ],
-  "trk:meta:2044fd43d8f2": [
-   2308
-  ],
   "trk:t-759fd052:2d8e91d74383": [
    2309
   ],
@@ -4708,6 +4691,30 @@
   "bond:2026-12-16": [
    985,
    986
+  ],
+  "trk:msft:620695fc1933": [
+   2723
+  ],
+  "trk:googl:8878aa01a294": [
+   2724
+  ],
+  "trk:blog-ranto28:ebf2b33eb7b5": [
+   2725
+  ],
+  "trk:blog-pillion21:a13fd1fa71f6": [
+   2726
+  ],
+  "trk:t-c3c842c3:1fa3d8b6de0e": [
+   2727
+  ],
+  "trk:bill-ackman:258608e48911": [
+   2728
+  ],
+  "trk:blog-semianalysis:4086f909b84d": [
+   2729
+  ],
+  "trk:t-678e8450:349bb1b72aae": [
+   2730
   ]
  },
  "topics": {},
