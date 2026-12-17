@@ -3,6 +3,22 @@
  "slug": "t-c3c842c3",
  "items": [
   {
+   "id": "bfc89127dc97",
+   "kind": "news",
+   "headline": "엔비디아, 클라우드 업체에 '칩은 우리가 소유하고 임대료를 나누자' 새 조건 제안(블룸버그) — GPU 시간당 첫 약 5달러는 엔비디아 몫",
+   "bullets": [
+    "엔비디아가 차세대 '베라 루빈 200' 칩을 여러 해 쓰기로 약정하는 클라우드 업체에 수익 배분형 계약을 제안했다. 미국 밖에 깔리는 서버는 엔비디아가 소유한다.",
+    "초안 기준으로 GPU 시간당 임대료 중 첫 약 5달러는 엔비디아, 약 8달러까지는 클라우드 업체가 갖고, 그 위는 나눈다. 조건은 아직 바뀔 수 있다.",
+    "젠슨 황 대표는 지난주 이 방식이 중국으로의 칩 불법 유출을 막는다고 설명했다. 일부 미국 내 설치에도 적용을 검토 중이다."
+   ],
+   "summary": "블룸버그 보도로, 다른 매체(쿼츠 등)가 전한 내용이다. 배분 기준은 클라우드 업체가 고객에게 받는 GPU 시간당 임대료다. 서버가 놀면 엔비디아가 업체로부터 다시 빌려 쓰는 선택권도 거론된다. 엔비디아는 논평을 거부했다.\n\n젠슨 황은 미국 의원들에게 이 방식이었다면 메가스피드 같은 회사가 칩을 중국으로 빼돌리기 훨씬 어려웠을 것이라고 말했다. 칩을 파는 회사에서 AI 인프라를 직접 소유·금융·운영하는 회사로 역할이 바뀐다는 의미가 있다.\n\n엔비디아는 7월 비슷한 수익 배분 금융 프로그램('AI 컴퓨트 파트너십', 기준 임대료 초과분의 50% 수취)을 내놨다가 반독점 우려가 나오자 8월 한발 물러선 바 있다. 분기 보고서에는 이런 계약 관련 약정이 총 360억달러(통상 6년 계약)로 공시돼 있다.",
+   "title": "Nvidia Proposes New Revenue-Sharing Terms to Cloud Providers",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNFBuUlZBanYyazdCU0ZSbjJrUXprWFdPQnE1c3RLZTZJYVczMnpWY0l0dXpIbWFiUVcxNHFMTC1XMFJSTzRiMlBWWUxpVlFiaDNXbzVUZ01Ja09oN250VXNlbXNlbUdveHg1d1BjRTY0aTB3dDNUR21CcnkwTFpHcHYtY2Z6Ymt2ZDBDcjlJbm1CREVhNmgtUjdCQk81UldRdVhkMHh1NkdkTkJ4SDVrZQ?oc=5",
+   "published": "2026-12-18 03:40 KST",
+   "written": "2026-12-18 04:21 KST"
+  },
+  {
    "id": "1fa3d8b6de0e",
    "kind": "news",
    "headline": "러트닉 미국 상무장관 \"엔비디아 스캔들의 중국인 사업가 앨리스 황, 곧 기소된다\" — 상원 은행위 청문회",
@@ -83,5 +99,5 @@
    "written": "2026-10-13 08:18 KST"
   }
  ],
- "updated": "2026-12-18 00:21 KST"
+ "updated": "2026-12-18 04:21 KST"
 }

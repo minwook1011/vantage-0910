@@ -3,6 +3,38 @@
  "slug": "t-759fd052",
  "items": [
   {
+   "id": "9c7585839aca",
+   "kind": "news",
+   "headline": "앤트로픽, 클로드가 찾은 생물학 미검증 가설 수백 개 공개 — 검증 연구에 최대 1억달러 지원",
+   "bullets": [
+    "앤트로픽이 클로드 에이전트 수천 개가 두 달간 공개 유전체·단백질 구조 데이터를 뒤져 찾은 생물학 가설 목록 '클로드 컨젝처스'를 공개했다.",
+    "검증에 나서는 대학·비영리 연구실에 과제당 현금 12만달러와 클로드 사용 크레딧 10만달러를 주고, 전체 지원 규모는 최대 1억달러다.",
+    "자체 실험실에서 4개 가설은 초기 증거를 확인했다 — RNA가 안내해 DNA를 자르는 새 효소 계열 포함."
+   ],
+   "summary": "후보 발견은 수만 건이었고, 목록에는 그중 유망한 수백 건만 담았다. 예로 사람 뇌에서 활동하는데 간과된 유전자, 세 글자가 아닌 여덟 글자 단위로 읽히는 유전 암호, 자연에 있는 유전자 편집 도구, 상어 후각을 설명할 수 있는 새 냄새 수용체 계열 등이 있다.\n\n지원 조건은 학술·비영리 기관 소속이고 클로드를 엔터프라이즈·팀 요금제로 쓰는 것이다. 가설 하나당 과제 하나만 지원하고, 실험 결과는 연구실이 소유한다. 6개월 안에 진행 상황을 공개하면 추가 자금을 신청할 수 있다. 마감은 없고 1월 첫 주부터 심사한다.\n\n앤트로픽은 일부 가설은 틀린 것으로 드러나고 일부는 이미 알려진 것일 수 있다고 밝혔다. 단백질 구조를 빠르게 비교하는 오픈소스 도구 'VIA-align'도 함께 공개했다.",
+   "title": "Anthropic offers scientists up to $100 million in grants to test biology 'conjectures'",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbHZkV3owd1B2cE5PWEJFenpUUHBwaEVRc1AtWGQwS1BYeVJuVnB4MU5XZ1N3RFFxVzBNSDRnalV2TVh0ckl1c0RYMWVZVDZkSGxoYzlGbmJGRXVFVmFjbFZCZFNIRDR1dFI5dWZNOWkwMUtVX2lqSUZPM2d6dWUtV1pwd2s1anBTN3Q5VzVBekMwVHNfWENub3pqMWw2ekViTU01TTBIYzVUa1pfdXEzRHhEXzBQWl8ySFE?oc=5",
+   "published": "2026-12-18 03:40 KST",
+   "written": "2026-12-18 04:21 KST"
+  },
+  {
+   "id": "22d9be91f6cf",
+   "kind": "news",
+   "headline": "앤트로픽, 거의 모든 PC 앱에서 받아쓰기 되는 클로드 '퀵 라이트' 출시 — 음성모드 지원 언어 15개→50개, 실시간 통역도",
+   "bullets": [
+    "클로드 데스크톱 앱(맥·윈도·리눅스)에서 단축키를 누른 채 말하면 이메일 등 아무 입력창에나 글이 바로 써지는 '퀵 라이트'(베타)를 내놨다. 무료·프로·맥스·울트라 요금제 대상.",
+    "받아쓰기 지원 언어는 23개→60개, 음성모드는 15개→50개로 늘었다. 음성모드는 대화 중 발표자료·문서·스프레드시트 작업도 시킬 수 있다.",
+    "아이폰·안드로이드에선 두 사람이 폰 하나로 대화하면 클로드가 소리 내 통역하는 '라이브 번역'(베타)을 시작했다. 오픈AI가 음성 PC 조작 '스카이다이브'를 낸 지 사흘 만."
+   ],
+   "summary": "퀵 라이트는 말하다 바꾼 문장도 정리해 준다(예: '3시, 아니 4시'를 '4시'로). 다른 단축키로는 하고 싶은 말을 지시해 답장을 쓰게 하거나, 선택한 글을 짧게·부드럽게 고쳐 쓰게 할 수 있다. 팀·엔터프라이즈 요금제는 아직 안 되고, 터미널·비밀번호 칸에서는 작동하지 않는다.\n\n앤트로픽은 단축키를 누를 때만 듣고 화면 캡처는 하지 않으며 음성은 저장하지 않는다고 밝혔다. 다만 요청과 정리된 받아쓰기는 글로 저장되고, 안전 검토 대상이 아니면 학습에 쓰지 않는다.\n\n음성 작업 기능은 프로·맥스·울트라·팀 요금제, 라이브 번역은 프로·맥스·울트라에서 쓸 수 있다. 이번 주 초에는 코딩 도구 클로드 코드에도 음성 대화를 베타로 넣었다.",
+   "title": "Anthropic unveils new dictation tool for Claude after OpenAi launches 'Skydive'",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOa0NKUEZaay1lVElwME1uRUpVT2V4TWo2cFNhNmFJb0lvdG5WaUwyZU9xYklJaFp1YjN4dmJ0UWhBa0tURmltS2ZycTJ6amhxWnFXZzNnU1FvQ0JBTEhndWxaS1N0Qm1fTURmcjc3b3lzNXdIbHI3cGpGYXVCQjNQNHd1ejc4MVp4SUIzVjBmYll5dlpMVE5aSmxjQTVyb3I1T3VueXVhazEyeVZrdXctUjNZamVCOEFqZkt6NA?oc=5",
+   "published": "2026-12-18 03:33 KST",
+   "written": "2026-12-18 04:21 KST"
+  },
+  {
    "id": "98c4d1027fe6",
    "kind": "news",
    "headline": "박스(Box), 앤트로픽과 협력 확대 — 클로드 플러그인이 회사 파일을 권한 그대로 찾아 고치고 다시 저장, 생명과학·법률·금융용 '클로드 스킬'도 출시",
@@ -2225,5 +2257,5 @@
    "written": "2026-10-10 13:50 KST"
   }
  ],
- "updated": "2026-12-18 02:19 KST"
+ "updated": "2026-12-18 04:21 KST"
 }
