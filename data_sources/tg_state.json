@@ -1835,6 +1835,7 @@
   "trk:msft:87b646b01315",
   "trk:msft:8e59f5dd69e7",
   "trk:msft:9483459fa930",
+  "trk:msft:973acf24eb62",
   "trk:msft:991db743ddfa",
   "trk:msft:9b58029d2107",
   "trk:msft:9b63a28b18a7",
@@ -1889,6 +1890,7 @@
   "trk:nvda:2b8c8ff16632",
   "trk:nvda:3004ce8dd320",
   "trk:nvda:32b2f6814cb5",
+  "trk:nvda:33c3a8c7624a",
   "trk:nvda:377e064537ab",
   "trk:nvda:39274e573872",
   "trk:nvda:3b4b031e9cbe",
@@ -2504,6 +2506,7 @@
   "trk:t-759fd052:2010c6097924",
   "trk:t-759fd052:210c84775c79",
   "trk:t-759fd052:212be2162d50",
+  "trk:t-759fd052:22d9be91f6cf",
   "trk:t-759fd052:25f779bfe028",
   "trk:t-759fd052:263f859fd838",
   "trk:t-759fd052:27ecb1561f7e",
@@ -2574,6 +2577,7 @@
   "trk:t-759fd052:98c661336610",
   "trk:t-759fd052:9b515219a8b3",
   "trk:t-759fd052:9b8e348531aa",
+  "trk:t-759fd052:9c7585839aca",
   "trk:t-759fd052:a03a31ed7ad1",
   "trk:t-759fd052:a59d16002c48",
   "trk:t-759fd052:a763e8c2a059",
@@ -2622,6 +2626,7 @@
   "trk:t-c3c842c3:4e876d2614e6",
   "trk:t-c3c842c3:868ad36f8bea",
   "trk:t-c3c842c3:b4247b8fc218",
+  "trk:t-c3c842c3:bfc89127dc97",
   "trk:t-c3c842c3:c2825195ad33",
   "trk:t-c44f9b86:82a8de3af5a1",
   "trk:t-dbe684bf:2069d3446172",
@@ -2680,6 +2685,7 @@
   "trk:x-rihardjarc:d3dbe5b4f45d",
   "trk:x-rihardjarc:d6607d21b348",
   "trk:x-rihardjarc:dd6117548372",
+  "trk:x-rihardjarc:f7b0b73f128e",
   "trk:ymtc:2f1a15426f78",
   "trk:ymtc:3b0057f63d8e",
   "trk:ymtc:517890c9f69d",
@@ -3089,6 +3095,7 @@
   "trk:yt-wy-8burq:854bc744c22b",
   "trk:yt-wy-8burq:9ce530cbc7a5",
   "trk:yt-wy-8burq:9f393f6902bf",
+  "trk:yt-wy-8burq:9fb3dcfb6cba",
   "trk:yt-wy-8burq:9fc842c9ef69",
   "trk:yt-wy-8burq:a5453bc74451",
   "trk:yt-wy-8burq:a6beffa92ee6",
@@ -3172,27 +3179,6 @@
   "weekly:2026-12-07"
  ],
  "msg": {
-  "trk:blog-ssh-fedinsight:867fa68485d8": [
-   2315
-  ],
-  "trk:nvda:1e9650e2a2cb": [
-   2316
-  ],
-  "trk:t-678e8450:02d2c0c09334": [
-   2317
-  ],
-  "trk:amzn:8ed66d74f5ae": [
-   2318
-  ],
-  "trk:meta:f7eb2aee6203": [
-   2319
-  ],
-  "trk:nvda:0e8acf54a4de": [
-   2320
-  ],
-  "pod:2026-12-09-camillo-chris-camillo-the-80m-trader-betting-on-the-end": [
-   2321
-  ],
   "digest:2026-12-09:us": [
    851,
    852
@@ -4721,6 +4707,27 @@
   ],
   "trk:t-678e8450:5683943e7e75": [
    2736
+  ],
+  "trk:msft:973acf24eb62": [
+   2737
+  ],
+  "trk:t-759fd052:9c7585839aca": [
+   2738
+  ],
+  "trk:t-759fd052:22d9be91f6cf": [
+   2739
+  ],
+  "trk:yt-wy-8burq:9fb3dcfb6cba": [
+   2740
+  ],
+  "trk:nvda:33c3a8c7624a": [
+   2741
+  ],
+  "trk:t-c3c842c3:bfc89127dc97": [
+   2742
+  ],
+  "trk:x-rihardjarc:f7b0b73f128e": [
+   2743
   ]
  },
  "topics": {},
