@@ -1563,6 +1563,7 @@
   "trk:cxmt:c786be2462dc",
   "trk:cxmt:d2808aa74046",
   "trk:cxmt:dfc16b1dc575",
+  "trk:cxmt:e20535c47ee8",
   "trk:cxmt:efef8f81940a",
   "trk:cxmt:f14693d74aec",
   "trk:gartner:00d231f4d4a6",
@@ -1677,6 +1678,7 @@
   "trk:jp-ldp-policy:977c7883628c",
   "trk:jp-ldp-policy:a7e4f67ca99c",
   "trk:jp-ldp-policy:aad26d72ca68",
+  "trk:jp-ldp-policy:ac317a6b3bd8",
   "trk:jp-ldp-policy:b5c555fe552e",
   "trk:jp-ldp-policy:bcfb68a7cbe4",
   "trk:jp-ldp-policy:c377219443a0",
@@ -1718,6 +1720,7 @@
   "trk:jp-reduced-tax:b462496ab501",
   "trk:jp-reduced-tax:b5ddc6ad345c",
   "trk:jp-reduced-tax:c5335d3b7406",
+  "trk:jp-reduced-tax:c7c387b05680",
   "trk:jp-reduced-tax:dbedfd8d5d74",
   "trk:jp-reduced-tax:e1ae2c7a3cb9",
   "trk:jp-reduced-tax:e63eaa931a2e",
@@ -2251,6 +2254,7 @@
   "trk:t-678e8450:041b4199fa8e",
   "trk:t-678e8450:04f71ed06be3",
   "trk:t-678e8450:055e8cc7dc45",
+  "trk:t-678e8450:061ca131739b",
   "trk:t-678e8450:0755f183b638",
   "trk:t-678e8450:07e70dfcfe4b",
   "trk:t-678e8450:0872518c12d9",
@@ -3138,18 +3142,6 @@
   "weekly:2026-12-07"
  ],
  "msg": {
-  "trk:cxmt:8fda7809e991": [
-   2284
-  ],
-  "trk:nvda:7bd9aea44144": [
-   2285
-  ],
-  "trk:michael-burry:50a8a7c4c49b": [
-   2286
-  ],
-  "trk:t-678e8450:db43c53e0df7": [
-   2287
-  ],
   "trk:t-678e8450:434d6c93d984": [
    2288
   ],
@@ -4688,8 +4680,20 @@
   "digest:2026-12-17:asia": [
    982,
    983
+  ],
+  "trk:cxmt:e20535c47ee8": [
+   2705
+  ],
+  "trk:t-678e8450:061ca131739b": [
+   2706
+  ],
+  "trk:jp-ldp-policy:ac317a6b3bd8": [
+   2707
+  ],
+  "trk:jp-reduced-tax:c7c387b05680": [
+   2708
   ]
  },
  "topics": {},
- "topic_fail_at": 1797492144.602955
+ "topic_fail_at": 1797499314.394325
 }
