@@ -3,6 +3,22 @@
  "slug": "googl",
  "items": [
   {
+   "id": "8878aa01a294",
+   "kind": "news",
+   "headline": "세미애널리시스 \"구글 TPU7x, 같은 FP8 조건에서 엔비디아 GB300보다 1달러당 토큰 최대 3.24배\" — 다만 GB300이 FP4로 돌리면 2.2배 앞서",
+   "bullets": [
+    "세미애널리시스가 16일 에이전트 추론 벤치마크 'AgentX'에서 구글 TPU7x(SGLang)가 GB300 NVL72를 같은 8비트(FP8) 조건에서 1달러당 토큰 최대 3.24배로 앞섰다고 밝혔다.",
+    "하루 전엔 TPU7x가 vLLM 소프트웨어에서 사흘 만에 칩당 초당 토큰 41,948개→137,338개로 최대 3.3배 좋아졌다고 했다.",
+    "단서도 붙였다: GB300이 엔비디아가 미는 4비트(FP4)로 돌리면 TPU7x(FP8)보다 1달러당 토큰이 최대 2.2배 많다."
+   ],
+   "summary": "반도체·AI 리서치 회사 세미애널리시스가 X에 공개한 추론 비용 비교다. 모델은 GLM-5.3 플래시, 기준은 같은 숫자 형식(FP8)에서 1달러로 뽑을 수 있는 토큰 수다. 이 조건에서 구글 TPU7x가 엔비디아 GB300 랙보다 최대 3.24배 많았다.\n\n다만 엔비디아가 주력으로 미는 FP4 형식에 다이나모·SGLang을 쓰면 GB300이 TPU7x(FP8)보다 최대 2.2배 앞선다고 같은 스레드에서 밝혔다. 모델 하나, 벤치마크 하나 결과이고, vLLM 사례처럼 소프트웨어 최적화로 며칠 만에 숫자가 크게 바뀔 수 있다.\n\nTPU 설계를 돕는 브로드컴은 2026회계연도 4분기 AI 반도체 매출 223억달러(+245%)를 냈고 다음 분기 260억달러를 제시했다. 구글은 올해 설비투자 1,950억~2,050억달러를 계획하고 있고, 구글 클라우드 3분기 매출은 307억달러(+103%)였다. 다음 확인 지점은 2월 초 알파벳 4분기 실적에서 TPU 판매가 클라우드 성장에 얼마나 기여하는지다.",
+   "title": "Google’s TPU Beats Nvidia’s GB300 by Up to “3.24x the Tokens per Dollar,” per SemiAnalysis. Good News for Alphabet and Broadcom",
+   "source": "Yahoo Finance",
+   "url": "https://www.tikr.com/blog/googles-tpu-beats-nvidias-gb300-by-up-to-3-24x-the-tokens-per-dollar-per-semianalysis-good-news-for-alphabet-and-broadcom?ref=yahoofinance&tlnk=yf-261217-f8vpx9pv&.tsrc=rss",
+   "published": "2026-12-17 23:48 KST",
+   "written": "2026-12-18 00:21 KST"
+  },
+  {
    "id": "a22068314322",
    "kind": "news",
    "headline": "구글, 샌프란시스코 링컨센터 사무실 51만9,000제곱피트 재계약·확장 — 두 건물 사무공간 전부를 2038년까지 쓴다",
@@ -1073,5 +1089,5 @@
    "written": "2026-10-10 13:16 KST"
   }
  ],
- "updated": "2026-12-17 08:15 KST"
+ "updated": "2026-12-18 00:21 KST"
 }
