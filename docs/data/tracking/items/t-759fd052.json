@@ -3,6 +3,22 @@
  "slug": "t-759fd052",
  "items": [
   {
+   "id": "98c4d1027fe6",
+   "kind": "news",
+   "headline": "박스(Box), 앤트로픽과 협력 확대 — 클로드 플러그인이 회사 파일을 권한 그대로 찾아 고치고 다시 저장, 생명과학·법률·금융용 '클로드 스킬'도 출시",
+   "bullets": [
+    "클라우드 문서 관리 회사 박스가 17일 앤트로픽과 협력 확대를 발표하고, 클로드용 박스 플러그인을 강화해 모든 박스 고객에게 열었다.",
+    "클로드 에이전트가 접근 권한이 있는 박스 파일을 직접 불러와 편집하고 결과물을 다시 박스에 저장한다 — 파일을 직접 가져와 토큰 사용을 줄인다는 게 회사 설명이다.",
+    "생명과학·법률·금융 서비스용 클로드 스킬(반복 업무 지침)을 함께 내놨고, 산업별 스킬을 더 추가할 계획이다."
+   ],
+   "summary": "이번 업데이트는 앤트로픽의 새 모델 컨텍스트 프로토콜(MCP) 기반 파일 업로드 기능을 쓴다. 박스가 클로드 에이전트의 '보안 콘텐츠 계층' 역할을 맡아, 세밀한 권한·거버넌스를 유지한 채 기업 문서 전체에 접근하게 하는 구조다. 영업팀이 지정한 가격표로 맞춤 제안서를 쓰게 하거나, 인사팀이 온보딩 안내서를 현지화하는 식의 쓰임새를 예로 들었다.\n\n산업별 스킬로는 보험 심사에서 청구 서류 누락 확인, 임상 연구 보고서 비교, 법률 업무용 가상 데이터룸(폴더 구조·접근 권한 설정)이 소개됐다. 박스는 이미 데이터 추출 에이전트 '박스 익스트랙트'에 앤트로픽 모델을 쓰고 있고, 클로드 스킬 API로 슬라이드·스프레드시트·PDF를 만들어 왔다. 계약 금액 같은 재무 조건은 공개되지 않았다.",
+   "title": "Box and Anthropic Expand Partnership to Power Secure Agentic Work Across Enterprise Content",
+   "source": "Yahoo! Finance Canada",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUEpMNi1oalJPeFBJV1dHX3pxVkVHUG1VZkhpQVg3VS02UHFfTERiX3lCZXFHdEE1NTJ6NEViRUtyWUtPR0VLb05GdWxhWEVGeFhwbWw0WDZIWmU3UFM0Wm1lY2lBWVpxUVU3OTZ1enRwdnlYR24zM2x1UlJhQVZZN3R2b0tKbkR4SkpEUFdJU20?oc=5",
+   "published": "2026-12-18 02:00 KST",
+   "written": "2026-12-18 02:19 KST"
+  },
+  {
    "id": "f74359c280a1",
    "kind": "news",
    "headline": "앤트로픽이 막은 중국에 '클로드 계정' 암거래 성행 — 한국·동남아 현지인 명의로 만들어 정가 2~4배에 되판다(파이낸셜타임스)",
@@ -2209,5 +2225,5 @@
    "written": "2026-10-10 13:50 KST"
   }
  ],
- "updated": "2026-12-17 16:26 KST"
+ "updated": "2026-12-18 02:19 KST"
 }

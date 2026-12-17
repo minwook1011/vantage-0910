@@ -3,6 +3,22 @@
  "slug": "open-ai",
  "items": [
   {
+   "id": "404c4d8beaf2",
+   "kind": "news",
+   "headline": "미국 연방에너지규제위원회(FERC), 오라클-오픈AI 뉴멕시코 '프로젝트 주피터' 데이터센터용 가스관 5대0 승인 — 오라클 6.2%·블룸에너지 12.1% 상승",
+   "bullets": [
+    "FERC가 17일 에너지트랜스퍼의 17.8마일(28.7km) '그린 칠레' 가스관을 만장일치로 승인했다(블룸버그).",
+    "이 가스관은 오라클이 오픈AI를 위해 뉴멕시코 도냐아나 카운티에 짓는 최대 1,650억달러 규모 데이터센터의 블룸에너지 연료전지에 가스를 댄다.",
+    "가동 목표는 내년 2월 1일이지만, 연료전지 대기 허가는 뉴멕시코 환경부가 2027년까지 심사한다."
+   ],
+   "summary": "프로젝트 주피터는 오픈AI·오라클·소프트뱅크의 5,000억달러 AI 인프라 계획 '스타게이트'의 일부다. 뉴멕시코주 토지청이 주 소유 토지 통과를 두 번 거부해 가스관은 연방 토지로 돌아가야 했고, 그 때문에 가동 시점이 8월 15일에서 2월 1일로 밀렸다. 제프리스는 지난주 4월이 더 현실적이라고 봤다.\n\n뉴멕시코주 법무장관 등 반대 측은 가스관이 공급할 데이터센터의 배출량까지 따져야 한다고 주장했지만, 로라 스웻 FERC 위원장은 표결 전 이를 일축했다. 컨설팅사 캡스톤은 이번 승인이 연료전지 대기 허가에 대한 반대 논리를 약하게 만든다고 분석했다. 오라클은 캠퍼스가 2028년 가동 목표를 놓치면 지급을 미룰 수 있도록 이미 불가항력 통지를 보낸 상태다.",
+   "title": "Gas Pipe for Oracle-OpenAI New Mexico Data Center Wins Approval",
+   "source": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTjZ1QjQxOUs2NkowaXY3b3VGR3IxZ2FYRGlzTVhzeHR4ZGRhQ09PV0tyTndDTEV4N190NFlxM2Nuc1V2ek1DZVVxVFJweXF1SkNBOTFXZ21EUzJXMEpKV3dmRzdwQ25EVVZ2MmVMbHVIMlE5RmV6RFN2RTB6TWJVLTFJTUtrU2RyYVFzUG5KRXluZ01JWnNmUUhBZ2RSTHFPQjlSUkw3ZDRpWUJBX0dSUTN3M2M?oc=5",
+   "published": "2026-12-18 00:58 KST",
+   "written": "2026-12-18 02:19 KST"
+  },
+  {
    "id": "a51fba730542",
    "kind": "news",
    "headline": "중국 칭화대 수학자, 오픈AI 'GPT-6.3 아스트라'로 비트코인 암호(타원곡선) 공격 새 이론 제시 — 다만 기존 방법보다 840만배 연산 필요",
@@ -2307,5 +2323,5 @@
    "written": "2026-10-10 14:48 KST"
   }
  ],
- "updated": "2026-12-17 16:26 KST"
+ "updated": "2026-12-18 02:19 KST"
 }

@@ -3,6 +3,22 @@
  "slug": "amzn",
  "items": [
   {
+   "id": "7482ab16ff28",
+   "kind": "news",
+   "headline": "미국 항소법원, 아마존(AWS)에 내려진 5억2,500만달러 특허 배상 평결 뒤집어 — 코브 특허 '추상적 아이디어' 판단, 1심 재심리 환송",
+   "bullets": [
+    "미국 연방순회항소법원이 17일(현지시간) 시카고 데이터 저장 기술 회사 코브(Kove)가 아마존웹서비스(AWS)를 상대로 따낸 5억2,500만달러 특허 침해 평결을 뒤집었다(로이터).",
+    "항소법원은 문제의 특허가 추상적 아이디어를 다룬다고 보고 특허 적격성을 다시 판단하라며 사건을 일리노이 1심 법원으로 돌려보냈다.",
+    "1심이 코브 쪽 손해배상 전문가 증언을 받아들인 것도 잘못이라며, 특허가 살아남더라도 배상액은 새 재판으로 다시 정하도록 했다."
+   ],
+   "summary": "코브는 2018년 일리노이 북부 연방지법에 소송을 내 자사 고성능 데이터 저장 특허가 AWS의 저장 서비스 S3와 데이터베이스 서비스 다이나모DB에 쓰였다고 주장했다. 2024년 배심원단은 침해를 인정하고 5억2,500만달러 배상을 평결했고, 1심 판사는 선판결 이자를 더해 판결액을 약 6억7,300만달러로 키웠다. 아마존은 특허가 추상적 아이디어라 무효라며 항소해 왔다.\n\n이번 판결로 아마존은 2024년 기술 업계 최대급 지식재산권 판결 가운데 하나를 일단 벗었다. 다만 사건이 끝난 것은 아니다. 1심 법원이 특허 적격성을 다시 따지고, 특허가 유효하다고 보면 배상액 재판을 새로 연다. 양측 모두 판결 직후 논평 요청에 답하지 않았다. 로이터 본문은 유료라 세부 판단 내용은 다른 매체 보도를 기준으로 정리했다.",
+   "title": "US appeals court overturns $525 million patent verdict against Amazon",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ0RjQ2J4Z0ZaNEgtM3VFQ0JMZEtyUU9GWTYzTEpUb08xZEZ6c3c5X050eDRoQWxGX0xIUUFVVS1GQ0xfTGdpQnBvM1k5WVdfcjd2czY3cmF1enVhbGhRdWxBdmVGOUFGeXpfaWJCU0g1bDQ5TUNRQnVvSmdDVDdpZ1BnclZXd2xTYjBiRDlYTDVEeElNMjg5dE9yT0RyNUEzQnoxQ2swREhYZlRhemNN?oc=5",
+   "published": "2026-12-18 02:07 KST",
+   "written": "2026-12-18 02:19 KST"
+  },
+  {
    "id": "603913baeca6",
    "kind": "news",
    "headline": "아마존(AWS), 이스라엘군에 인터넷을 거치지 않는 '격리형(월드 가든)' 클라우드 맞춤 판매(블룸버그)",
@@ -898,5 +914,5 @@
    "written": "2026-10-10 13:48 KST"
   }
  ],
- "updated": "2026-12-17 22:20 KST"
+ "updated": "2026-12-18 02:19 KST"
 }
