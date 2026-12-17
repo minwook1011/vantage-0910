@@ -3,6 +3,22 @@
  "slug": "t-759fd052",
  "items": [
   {
+   "id": "4a402c5e66ea",
+   "kind": "news",
+   "headline": "[후속] AI 데이터 회사 머코어, 올해 두 번째 사이버 공격 공식 확인 — 앤트로픽은 협업 일시 중단(로이터)",
+   "bullets": [
+    "앤트로픽에 AI 학습 데이터를 대는 스타트업 머코어가 올해 두 번째 사이버 공격을 당했다고 공식 확인했다(로이터).",
+    "앞서 포브스는 공격 뒤 앤트로픽이 머코어와의 작업을 멈췄다고 보도했고, 다른 매체들은 구글·메타도 협업을 멈췄다고 전했다.",
+    "머코어는 일부 프로젝트 중단은 인정했지만, 어떤 데이터가 얼마나 노출됐는지는 밝히지 않았다."
+   ],
+   "summary": "머코어는 전문가를 모아 AI 모델 학습·평가용 데이터를 만들어 주는 회사로, 앤트로픽·오픈AI·구글 등 주요 AI 기업이 고객이다. 이번 해킹은 디인포메이션이 먼저 보도했는데, 이번에 회사가 직접 사실을 인정하면서 사건이 확인 단계로 넘어갔다.\n\n포브스 보도 이후 앤트로픽이 머코어와 작업을 멈췄고, 메타·구글도 협력을 동결했다는 보도가 이어졌다. 머코어는 프로젝트 중단은 확인했지만 고객 데이터 노출 범위는 공개하지 않았다.\n\n남은 쟁점은 노출된 데이터에 AI 기업들의 학습·평가 자료가 포함됐는지, 그리고 중단된 고객사들이 언제 작업을 재개할지다. 로이터 원문은 열리지 않아 제목과 다른 매체 보도로만 정리했다.",
+   "title": "AI startup Mercor confirms second cyberattack this year after Anthropic pause",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYktnNGVWVmZVTWhBWDNmalhKYWtLWTF5S0tIMUo2amtWRGY4SGFIWU8tYVJvczI2VDE3RmRWTXNRRWZpQWVvZ2QzMUtJSC1iNmlZeXFMTkpFT3FvZ09FdFZnQVFMTU5kNHpwV2RHYkxld1dzZzJockM0cFk4MU5teVJVaklSZ0trZnlKZ0J1YjF6RDJCaHVMV3Vsc2RIYW9oZkxRSjc0TWRZWkJVNnN3N1BlNUhNbTd3QzdUclVpcnVOUTM2UzJfUUFB?oc=5",
+   "published": "2026-12-18 07:05 KST",
+   "written": "2026-12-18 08:19 KST"
+  },
+  {
    "id": "9c7585839aca",
    "kind": "news",
    "headline": "앤트로픽, 클로드가 찾은 생물학 미검증 가설 수백 개 공개 — 검증 연구에 최대 1억달러 지원",
@@ -2257,5 +2273,5 @@
    "written": "2026-10-10 13:50 KST"
   }
  ],
- "updated": "2026-12-18 04:21 KST"
+ "updated": "2026-12-18 08:19 KST"
 }
