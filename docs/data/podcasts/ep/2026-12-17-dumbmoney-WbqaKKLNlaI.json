@@ -1,0 +1,285 @@
+{
+ "id": "2026-12-17-dumbmoney-WbqaKKLNlaI",
+ "title_ko": "이제 도대체 무엇을 사야 하나 — Chris Camillo, 레버리지 줄이고 Amazon에 절반",
+ "guest": {
+  "name": "크리스 카밀로(Chris Camillo)",
+  "role": "Dumb Money 공동 진행자 · 개인 투자자 — 진행 Jordan McLain·Dave Hanson"
+ },
+ "guest_profile": [
+  {
+   "name": "크리스 카밀로(Chris Camillo)",
+   "title": "Dumb Money 공동창업자 · 개인 투자자",
+   "what": "자기 돈으로 투자하는 개인 투자자이며 유튜브·팟캐스트 Dumb Money를 공동 진행한다. SNS·소비자 대화에서 월가보다 먼저 변화를 읽는 '소셜 아비트리지' 방식으로 알려져 있다. 이번 편에서 한 AI 예측 회사에 자문하고 있다고 밝혔다.",
+   "career": "정식 금융 경력 없이 독학으로 투자를 시작했다. 2015년 주식 관련 키워드 대화를 추적하는 소셜 리스닝 도구 TickerTags를 만들었고 2018년 Jefferies 계열 MScience에 매각했다. 같은 해 Dave Hanson·Jordan McLain과 Dumb Money를 공동 창업했다.",
+   "track": "Jack Schwager의 책 'Unknown Market Wizards'에서 2006~2020년 연평균 복리 약 77% 수익률이 소개됐다(옵션·레버리지를 활용한 수익). 최근 Amazon·Bloom Energy·Robinhood 매매로 1,000만 달러 넘게 벌었다는 보도(IBTimes)가 있다.",
+   "why": "자기 포트폴리오(유동 자산의 약 절반이 Amazon)를 공개하고 말하기 때문에, 이번 편의 레버리지 축소와 종목 선택은 실제 돈이 걸린 판단이다."
+  },
+  {
+   "name": "조던 매클레인(Jordan McLain)",
+   "title": "Dumb Money 공동창업자 · 진행자",
+   "what": "Dumb Money 공동 진행자로, 시장 구조(옵션 감마·딜러 포지션)와 데이터센터 금융 같은 기술적 설명을 주로 맡는다.",
+   "career": "Camillo와 함께 2018년 Dumb Money를 만들었다. 그 밖의 경력은 이번 조사에서 확인 못 함.",
+   "track": "공개된 수익률 없음. 방송에서 Google을 Amazon의 4분의 1 비중으로 들고 있고, 최근 공매도 헤지를 청산해 이익을 냈다고 밝혔다.",
+   "why": "Neocloud 대출 금리처럼 Camillo의 큰 그림을 숫자로 받쳐 주는 역할이라, 둘의 시각 차이를 함께 보면 판단에 도움이 된다."
+  },
+  {
+   "name": "데이브 핸슨(Dave Hanson)",
+   "title": "Dumb Money 공동창업자 · 진행자",
+   "what": "Dumb Money 공동 진행자로 방송 진행과 질문을 맡는다.",
+   "career": "대본에서 Yahoo에서 10년간 일했다고 직접 밝혔다. 그 밖의 경력은 외부 자료로 확인 못 함.",
+   "track": "공개된 수익률 없음.",
+   "why": "대기업 내부 경험을 근거로 Google 같은 거대 기업의 의사결정 속도에 대한 논의를 보탠다."
+  }
+ ],
+ "company": {
+  "name": "AI 불확실성 국면의 포트폴리오",
+  "sector": "클라우드 · 반도체·메모리 · 크립토 · 로봇",
+  "what": "Nvidia 반토막·Bitcoin 급락 속에서 개인 투자자가 레버리지와 종목 비중을 어떻게 조정하는지에 대한 토론"
+ },
+ "topic": "Nvidia 반토막·Bitcoin -65% 뒤 반등한 날, Camillo가 말한 투자자의 세 선택지와 Amazon 집중 논리",
+ "headline": "Camillo \"지금은 사상 최대의 불확실성\" — 레버리지 대폭 축소, 유동 자산 절반은 Amazon",
+ "tldr": [
+  "Camillo, 단기 방향 확신 없다며 레버리지 대폭 축소 — 유동 자산 약 절반을 Amazon에",
+  "투자자 선택지 셋: 지수 펀드 · 살아남을 기업 장기 보유 · 뉴스 단타(이젠 AI 예측 모델과 경쟁)",
+  "데이터센터 자금난 오면 Amazon 같은 자본 강자가 막힌 프로젝트를 싸게 사들일 것이라는 시나리오",
+  "Bitcoin 급락은 해킹·양자 공포로 '보안 인식'이 무너진 탓 — 소액만 유지",
+  "로봇·로보택시 보급은 수십 년 단위, Google은 검색 균열·대기업 관성이 위험",
+  "외부 자료: 3개월간 Nvidia -37%, Bitcoin -44%, Amazon +3% · Anthropic 지분은 14.7%(대본 20%)"
+ ],
+ "summary_md": "### 1. 출발점 — 반토막 난 Nvidia, 그리고 하루 만의 반등\n- 방송은 극적인 대비로 시작한다. 방송 직전까지 **Nvidia는 고점 대비 절반**, Bitcoin은 고점 대비 65% 빠진 상태였는데, 녹화 당일 Nvidia가 하루 두 자릿수 상승을 기록했다. 마침 상무장관이 Nvidia 칩의 중국 유입 문제로 상원 청문회에 선 날이었다.\n- Dave Hanson은 이것이 연말 랠리의 시작인지, 하락장 속 반짝 반등인지 모르겠다고 운을 뗀다. AI가 범용 지능을 향해 가는 가운데 사상 최대 규모의 설비투자 사이클, 이미 긴장한 신용시장에서의 긴축, 지친 소비자가 한꺼번에 겹쳤다는 진단이다.\n- 이날 방송은 장 마감 직전에 생방송으로 진행됐고, 제목 그대로 \"지금 무엇을 사야 하나\"를 Chris Camillo·Jordan McLain·Dave Hanson 세 사람이 1시간 반 넘게 이야기한다.\n\n### 2. 레버리지 고백 — \"7배 레버리지 청년\"의 교훈\n- Jordan은 이틀 전이 매수 기회였다며, 공매도 헤지를 그 다음 날 아침 청산해 이익을 냈다고 말한다.\n- Camillo는 최근 출연한 다른 방송에서 만난 청년 이야기를 꺼낸다. 8~9년 모은 140만 달러 가운데 120만 달러를 잃은 사례로, AI 주식과 Bitcoin에 7배가량 레버리지를 걸었다가 바닥 직전에 무너졌다. 세 사람은 Charlie Munger가 경계했다는 '세 가지 L(술·이성·레버리지)'을 농담 섞어 거론한다.\n- Camillo 자신은 상반기에 신용(마진)과 주간 옵션까지 겹쳐 **극단적인 레버리지**를 썼다가, 시장이 되돌아오기 시작할 무렵 옵션 대부분과 마진 상당 부분을 걷어냈다고 밝힌다. 이후 헤지 대신 레버리지를 낮추고 포트폴리오 대부분을 Amazon에 두는 방식으로 버텼는데, Amazon의 최대 낙폭이 10% 남짓에 그쳐 버팀목이 됐다고 했다.\n\n[[chart:1]]\n\n### 3. Bitcoin — \"보안에 대한 인식\"이 무너졌다\n- Camillo는 8년째 같은 논리를 편다. 자신은 Bitcoin 자체보다 **남들이 Bitcoin을 어떻게 보느냐**에 관심이 있고, 다음 세대로 넘어갈 막대한 부가 일부를 '젊은 세대의 금'에 담을 것이라는 게 원래 가설이었다. 예외 조건은 두 가지, 정부 규제와 보안이었다.\n- 규제 걱정은 1년 반 전쯤 걷혔지만, 지금은 두 번째 조건인 보안이 흔들린다. AI 해킹과 양자컴퓨터 공포가 퍼지면서 실제로 뚫리느냐와 별개로 '뚫릴 수 있다'는 인식이 가격을 끌어내렸다는 해석이다. Dave는 실제 해킹 가능성은 낮다고 반박하지만, Camillo는 시장을 움직이는 것은 개인의 판단이 아니라 대중의 인식이라고 맞선다.\n- 여기에 위험을 좋아하는 크립토 투자자들이 AI·로봇·딥테크로 옮겨 가는 흐름도 겹쳤다고 본다. Camillo는 Bitcoin을 소액만 유지하며, 기관이 자산의 3~5%를 넣기보다 0.5~1% 수준에 머물 가능성이 높다고 봤다.\n\n### 4. 시장 진단 — 불확실성과 헤드라인 매매\n- Camillo는 단기·중기 시장을 움직이는 가장 큰 요인이 **불확실성**이라고 정리한다. 지금은 다음 두 달뿐 아니라 다음 20년에 대해서도 합의가 없다. 일자리가 어떻게 될지, 어떤 산업이 사라질지 아무도 모른다는 것이다.\n- 대화 중 한 대형 퇴직연금 회사의 계좌가 약 12일간 잠긴 해킹 사건이 언급된다(자막상 회사명이 흐려져 있으나, 외부 보도로 보면 Principal Financial 사례다). 세 사람은 AI 보안 위협이 은행·금융기관까지 흔드는 국면이라고 본다.\n- Camillo는 시장이 '사실 확인'보다 **헤드라인**에 반응하는 구조로 바뀌었다고 개탄한다. 일부 금융 인플루언서가 자기 포지션을 위해 잘못된 정보를 부풀린다는 비판도 했다.\n\n### 5. 투자자의 세 가지 선택지\n- 첫째, 모든 돈을 S&P 500·나스닥 지수 펀드에 넣고 스트레스를 끈다.\n- 둘째, 몇 년 뒤에도 살아남아 성장할 회사를 확률과 위험 대비 보상으로 골라 오래 들고 가며, 시장 밖의 삶을 지킨다. Camillo는 가장 공격적인 기술 기업에 돈을 두는 이 길을 택했다.\n- 셋째, 매일 쏟아지는 뉴스의 정보 격차를 단타로 노린다. 하지만 Camillo는 자신이 자문하는 한 AI 예측 회사와 헤지펀드들이 이미 최첨단 모델로 이 과정을 자동화하고 있다며, 개인이 **AI 예측 모델과 경쟁**해야 하는 구조가 될 것이라고 경고했다.\n\n### 6. 왜 Amazon인가 — CEO의 확신과 '독수리' 시나리오\n- Camillo는 Amazon이 2년간 250달러에 머물러도 상관없다고 말한다. Jordan은 Andy Jassy가 최근 인터뷰에서 AWS의 장기 매출 1조 달러 가능성을 말했다고 소개하고, 자사주 매입 대신 빚까지 내 인프라를 늘리는 행동이 그 믿음을 보여 준다고 거든다.\n- Camillo가 꼽은 '놓치고 있는 이야기'는 **데이터센터 자금난**이다. 대형 클라우드는 연 5% 안팎으로 돈을 빌리지만, Neocloud는 우량 임차인이 없으면 11~12%, Amazon 같은 임차인이 있어도 7% 안팎을 낸다고 Jordan이 설명한다. 자금 조달이 막힌 프로젝트를 앞으로 2~4년 동안 Amazon·Google 같은 곳이 싸게 사들일 수 있다는 게 Camillo의 시나리오다.\n- 그는 같은 맥락에서 Tesla 이야기를 꺼낸다. 몇 달 전 Tesla 가치가 이미 보이는 것을 다 반영했다고 지적했는데, 최근 SpaceX와의 합병 논의가 가치 산정 차이로 무산됐다는 것이다. Optimus를 가장 잘 아는 SpaceX 이사회가 그 가격을 받아들이지 않았다는 점을 근거로 들었다.\n\n### 7. 물리학·에너지 돌파 — \"아무도 말하지 않는 가장 강세인 이야기\"\n- Camillo는 최근 몇 주간 AI가 수학에서 큰 돌파를 이뤘다며, 다음은 물리학이고 1~2년 안에 **에너지 문제**를 풀 실마리가 나올 수 있다고 주장한다. 단기에는 시장 붕괴가 여러 번 올 수 있지만 장기 생산성은 상상 이상으로 커진다는 두 갈래 전망을 동시에 품어야 한다는 결론이다.\n- 그는 과거 기술 변곡점에서 미래를 맞힌 사람은 거의 없었다며, 지나친 확신을 보이는 논평가들을 경계하라고 강조한다.\n\n### 8. 포트폴리오 공개와 Google·Meta 논쟁\n- Camillo의 유동 자산 중 약 절반이 Amazon이고, 나머지는 Nvidia·Vivve·Micron·Robinhood·Anthropic·Apple 등이다. 앞서 사지 않겠다던 **Anthropic 지분**은 응용 소프트웨어 층에서 이길 신호를 보고 의미 있게 열었다고 했다.\n- Jordan은 Google을 Amazon의 4분의 1가량 들고 있다. Camillo는 매출의 대부분인 검색 사업의 균열이 단기 위험이고, 거대 기업은 스타트업처럼 과감할 수 없다고 본다. Yahoo에서 10년 일했다는 Dave도 사업부끼리 서로 얽혀 결정이 느려진다고 거든다.\n- 반면 Meta는 AI가 광고 효율을 두세 배 끌어올릴 수 있는 수혜자로 꼽힌다. 핵심 조건은 **추론 비용**이 100배 더 떨어지는 것이며, 그때 새 산업이 생긴다는 것이 Camillo의 생각이다.\n- Amazon 논리는 Trainium 칩·광고·컴퓨팅 인프라, Anthropic 지분(대본에선 약 20%, 4,000억 달러 수준), 그리고 OpenAI와의 컴퓨팅 계약까지 묶인다. Camillo는 Amazon을 Anthropic과 OpenAI로 들어가는 '뒷문'이라고 표현했다.\n\n### 9. 로봇·자율주행은 \"생각보다 훨씬 느리다\"\n- 물리 AI의 현장 배치는 몇 년이 아니라 **수십 년**의 일이라는 게 Camillo의 일관된 주장이다. 창고마다 구조와 안전 기준이 다르고, 설치·유지보수 비용이 크다.\n- Tesla의 대규모 Optimus 공장 소식도 지금 세대 로봇이 곧 대량 배치된다는 뜻이 아니라고 선을 긋는다. Boston Dynamics가 실제 현장 데이터를 내며 경제성 기준의 절반쯤 왔다고 밝힌 점을 들었다.\n- 다만 Austin 현장에서 젊은 이용자들이 Tesla 로보택시를 좋아하는 모습은 인상적이었다고 인정한다. 진행 중 Dave가 앱 가입에 실패하는 장면이 오히려 '행동 변화의 마찰'을 보여 주는 사례가 됐다.\n\n### 10. 마무리 — 변동성은 사라지지 않는다\n- 방송 말미 Micron이 실적과 가이던스 모두 기대를 넘었는데도 시간외에서 하락했다는 소식이 전해진다. Camillo는 앞으로 90일 동안 공개 모델, 규제, 사이버 공격, 경기 침체 우려 같은 뉴스로 변동성이 계속될 것이라며, 좋은 날 레버리지를 늘리는 것을 경계하라고 당부한다.\n- Jordan은 딜러들의 **음(-)의 감마** 포지션이 오르내림을 키운다는 시장 구조 설명을 덧붙였다.\n\n[[chart:2]]",
+ "insights_md": "### 투자 관점\n- 이번 편은 특정 종목 추천보다 **불확실성 국면의 포지션 관리**가 핵심이다. Camillo는 단기 방향에 확신이 없다고 인정하고, 레버리지를 크게 줄인 채 시나리오별 손실이 작은 종목(Amazon)에 집중하는 방식을 택했다.\n- 방송 시점 실제 시세로 보면 이 선택은 최근 몇 달간 방어적으로 작동했다. 12월 17일 종가 기준 3개월 등락률은 Nvidia -37%, Bitcoin -44%, CoreWeave -35%, Alphabet -19%였고 **Amazon은 +3%**였다.\n- 언급된 밸류체인: 미국은 Amazon(AWS·Trainium), Nvidia, Micron, Alphabet, Meta, Robinhood, Tesla, CoreWeave 같은 Neocloud. 한국은 Micron과 같은 메모리 사이클을 타는 SK하이닉스(000660)·삼성전자(005930), 일본은 Kioxia(285A)와 데이터센터 전력·냉각 장비 쪽이 같은 흐름에 묶인다.\n- Micron은 방송 당일 장 마감 뒤 분기 매출 636억 달러(+366%)와 다음 분기 680억 달러 가이던스를 냈다. 숫자는 기록적이었지만 주가는 시간외에서 밀렸다. **메모리 사이클 정점** 논쟁이 끝나지 않았다는 뜻이다.\n\n[[chart:5]]\n\n### 반론과 리스크\n- Amazon 논리의 전제는 막대한 설비투자가 결국 수익으로 돌아온다는 것이다. 올해 **설비투자가 약 2,200억 달러**이고 내년엔 더 늘어난다는 보도가 있어, 현금흐름 부담은 여전히 열린 질문이다.\n- 대본의 Anthropic 지분 '20%·4,000억 달러'는 외부 자료와 차이가 있다. 상장 서류 기준 **지분은 14.7%**이고 평가액은 주가에 따라 1,700억~2,250억 달러 수준이었다. 전환사채를 모두 반영한 낙관적 추정만 4,000억 달러에 가깝다.\n- 데이터센터 '헐값 인수' 시나리오는 Camillo가 업계에서 들었다는 정보에 기댄 것이라 외부로 검증하기 어렵다. 다만 Neocloud의 자금 조달이 늦어지고 있다는 경고는 공시로 확인된다.\n\n### 체크포인트\n- **AWS 성장률**이 40% 안팎을 유지하는지, 설비투자 가이던스, Neocloud 신규 대출 금리, Bitcoin 양자 내성 서명 제안 진행, 다음 분기 Google 검색 매출이 볼 숫자다.",
+ "deep_md": "### 1. 출연자·주장 팩트 체크\n- 대본에서 말한 것: 방송 직전 Nvidia는 반토막, Bitcoin은 고점 대비 65% 하락. 외부 자료로 확인한 것: Nvidia 종가는 10월 6일 238.86달러에서 12월 15일 119.22달러로 **최대 낙폭 -50.1%**였다. Bitcoin은 12월 18일 약 4만 5,200달러로 2025년 10월 고점(약 12만 6,000달러) 대비 64% 안팎 아래다. 양자컴퓨팅 위협 경고가 매도의 직접 계기로 보도됐고, 반대로 지금 양자컴퓨터로는 암호를 깰 수 없다는 반론과 금리 등 거시 요인을 함께 지목하는 분석도 있다.\n- 녹화 당일 Nvidia 급등은 Howard Lutnick 상무장관의 상원 은행위원회 청문회와 맞물렸다. Yahoo Finance는 하루 약 12% 상승을 보도했고, Anthropic이 Nvidia 칩 구매를 위해 약 170억 달러의 대출을 추진한다는 소식도 호재로 꼽혔다.\n- 자막의 퇴직연금 해킹 회사명은 흐리게 받아쓰였지만, NPR 등은 **Principal Financial** 계좌가 9일 이상 잠긴 사건을 보도했다. 대본의 '약 12일'과 기간이 맞는다. 미 노동부가 조사 중이며, AI 연루는 공시로 확인되지 않았다는 분석(Cloud Security Alliance)이 있다.\n- Tesla·SpaceX 합병 논의는 12월 7일 가치 산정 차이로 끝났고 Tesla 주가는 그날 10.4% 떨어졌다(CNBC). Camillo의 \"SpaceX 이사회가 가격을 받아들이지 않았다\"는 해석은 양사 특별위원회가 조건에 합의하지 못했다는 공시 내용과 방향이 같다.\n\n### 2. Amazon 주장의 숫자\n- 대본: Jassy가 AWS 매출 1조 달러를 말했다. 외부 확인: Jassy는 12월 16일 All-In 인터뷰에서 AWS가 10~20년 안에 연 매출 1조 달러를 넘을 수 있다고 했다(일부 보도는 5~10년으로 전함). AWS 3분기 매출 460억 달러를 연환산하면 약 1,840억 달러라 **약 5배 성장**이 필요하다. 일부 보도는 Amazon의 **두 번째 1조 달러 사업**이라는 표현을 썼다.\n\n[[chart:3]]\n\n- 대본: Amazon이 Anthropic 지분 약 20%, 가치 4,000억 달러. 외부 확인: Anthropic 상장 서류 기준 **지분은 14.7%**이며, 평가액은 Anthropic 주가가 117.35달러일 때 2,254억 달러, 87.59달러로 내려갔을 때 1,696억 달러였다. 전환사채까지 반영해 24%·4,050억 달러로 본 추정도 있어, 대본 숫자는 가장 낙관적인 계산에 가깝다. Anthropic은 AWS에 10년간 최소 1,100억 달러를 쓰기로 약정했다.\n\n[[chart:4]]\n\n### 3. 데이터센터 자금 비용 — 대본 vs 공시\n- 대본에서 Jordan은 대형 클라우드 약 5%, 우량 임차인이 있는 Neocloud 약 7%, 없으면 11~12%라고 설명했다. CoreWeave 공시로 보면 평균 부채 비용은 2025년 3월 상장 때 12.2%에서 2026년 3분기 말 7.9%로 내려왔고, 12월 새로 받은 43억 달러 대출의 **내재 수익률은 7.4%**다. 장기 고객 계약을 담보로 한 대출은 대본의 '7% 안팎' 설명과 대체로 맞는다.\n- 다만 같은 시기 **Neocloud 자금 조달 지연**이 Nvidia 10-Q에서 위험 요인으로 언급됐고, CoreWeave의 올해 차입금은 469억 달러로 두 배 이상 늘었다는 분석(TIKR)이 있다. 비용은 내려왔지만 차입 규모가 커졌다는 점이 Camillo가 말한 '자금 경색'과 맞닿아 있다.\n\n### 4. 밸류체인과 관련 상장사\n- 클라우드·칩: Amazon(Trainium), Alphabet(TPU), Microsoft, Nvidia, AMD. 메모리: Micron, SK하이닉스(000660), 삼성전자(005930), Kioxia(285A).\n- Neocloud: **CoreWeave, Nebius** 등. 자금난이 길어지면 대형 클라우드의 인수 기회가 되지만, Nvidia 입장에선 고객 다변화가 약해지는 위험이다.\n- 로봇·자율주행: Tesla, Alphabet(Waymo). 한국 감속기·부품, 일본 Fanuc(6954)·Harmonic Drive Systems(6324) 같은 로봇 부품주는 Camillo 말대로 보급이 느리다면 기대가 앞서 있는 셈이다.\n\n### 5. 반론과 리스크\n- Amazon 집중의 가장 큰 위험은 **설비투자 회수 속도**다. 올해 약 2,200억 달러 이상을 쓰고 내년에 더 늘린다는 계획이라, AI 수요가 꺾이면 수익성과 현금흐름이 동시에 압박받는다.\n- Google 검색 균열 주장은 Camillo의 해석이다. Alphabet 주가는 3개월 -19%로 시장이 이 우려를 일부 반영했지만, **검색 매출**이 실제로 줄었는지는 이번 조사에서 확인 못 함.\n- 대본의 Meta 'Muse' 서비스와 Gmail 약관 변경 이야기는 외부 자료로 확인 못 함.\n\n### 6. 앞으로 볼 것\n- 2027년 1월 말 전후 **Bitcoin 양자 내성 서명** 제안 초안, 1~2월 Amazon·Alphabet 4분기 실적(AWS 성장률, 설비투자, 검색 매출), Micron 다음 분기 680억 달러 가이던스 달성 여부, Neocloud 신규 대출 금리와 프로젝트 매각 사례가 Camillo 시나리오를 검증할 지표다.",
+ "sources": [
+  {
+   "label": "Yahoo Finance — 12/17 Nvidia 급등·Lutnick 청문회·Micron 실적 전 시황",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+  },
+  {
+   "label": "CNBC — Howard Lutnick 청문회 실시간(Nvidia 칩 수출)",
+   "url": "https://cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html"
+  },
+  {
+   "label": "StockAnalysis — Micron 매출 636억 달러(+366%)·가이던스 680억 달러",
+   "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"
+  },
+  {
+   "label": "Seeking Alpha — Micron 실적 뒤 시간외 하락",
+   "url": "https://seekingalpha.com/news/4684155-micron-retreats-6-after-hours-following-earnings-giving-back-some-recent-gains"
+  },
+  {
+   "label": "Benzinga — Jassy, AWS·리테일 두 개의 1조 달러 사업",
+   "url": "https://www.benzinga.com/markets/equities/26/12/64236088/amazon-ceo-andy-jassy-sees-two-1-trillion-revenue-businesses-aws"
+  },
+  {
+   "label": "FourWeekMBA — AWS가 1조 달러에 가려면 필요한 성장률",
+   "url": "https://fourweekmba.com/ai-aws-needs-18-a-year-for-10-years-to-hit-jassys-1t/"
+  },
+  {
+   "label": "Benzinga — Amazon의 Anthropic 지분 14.7%(상장 서류)",
+   "url": "https://www.benzinga.com/markets/ipos/26/11/62817121/amazon-anthropic-investment-ipo"
+  },
+  {
+   "label": "TradingNews — Anthropic 지분 평가액 2,254억→1,696억 달러",
+   "url": "https://www.tradingnews.com/news/amazon-stock-slides-to-248-31-as-anthropic-stake-shrinks-to-169-6b-269-usd-upside-target-on-aws-strength"
+  },
+  {
+   "label": "BigGo Finance — 전환 시 24%·4,050억 달러 추정",
+   "url": "https://finance.biggo.com/news/e1f49d00-5905-43a3-b4b6-cbf368842fbd"
+  },
+  {
+   "label": "CoreWeave 8-K — DDTL 4.5 대출, 평균 부채 비용 7.9%",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001769628/000176962826000496/ex991ddtl45.htm"
+  },
+  {
+   "label": "TIKR — CoreWeave 차입금 469억 달러, Neocloud 자금 조달 지연",
+   "url": "https://www.tikr.com/blog/the-sec-loosened-the-rules-for-data-center-bonds-more-debt-is-coming-for-oracle-and-coreweave"
+  },
+  {
+   "label": "NPR — Principal 퇴직연금 계좌 접속 장애",
+   "url": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage"
+  },
+  {
+   "label": "Cloud Security Alliance — 보험사 퇴직연금 장애 연구 노트(AI 연루 미확인)",
+   "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-insurer-retirement-cluster-correlated-risk/"
+  },
+  {
+   "label": "ynetnews — Bitcoin 고점 대비 66% 하락·양자 공포",
+   "url": "https://www.ynetnews.com/article/sj4g1vzexe"
+  },
+  {
+   "label": "Yahoo Finance — Bitcoin 양자 내성 서명 제안 일정",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-languishes-below-45k-security-071735856.html"
+  },
+  {
+   "label": "CNBC — SpaceX·Tesla 합병 논의 종료",
+   "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+  },
+  {
+   "label": "IBTimes — Camillo, Amazon·Bloom·Robinhood로 1,000만 달러+",
+   "url": "https://www.ibtimes.co.uk/chris-camillo-10-million-stock-success-1798668"
+  },
+  {
+   "label": "Wikipedia — Chris Camillo(TickerTags·Dumb Money 경력)",
+   "url": "https://en.wikipedia.org/wiki/Chris_Camillo"
+  },
+  {
+   "label": "Yahoo Finance 시세 — 12/17 종가 기준 등락률(NVDA·AMZN·MU·GOOGL·META·TSLA·CRWV·BTC)",
+   "url": "https://finance.yahoo.com/quote/NVDA/"
+  }
+ ],
+ "charts": [
+  {
+   "at": "tldr",
+   "title": "3개월 등락률 — Amazon만 버텼다",
+   "sub": "% · 2026-09-17 → 12-17 종가(Bitcoin은 9-18 → 12-18)",
+   "type": "hbar",
+   "unit": "%",
+   "labels": [
+    "Bitcoin",
+    "Nvidia",
+    "CoreWeave",
+    "Alphabet",
+    "Micron",
+    "Amazon",
+    "Meta",
+    "Tesla"
+   ],
+   "series": [
+    {
+     "name": "3개월 등락률",
+     "values": [
+      -44.1,
+      -37.1,
+      -35.4,
+      -19.3,
+      -12.0,
+      3.3,
+      3.3,
+      2.7
+     ]
+    }
+   ],
+   "note": "Camillo가 포트폴리오 절반을 둔 Amazon은 AI·크립토 급락 속에서도 플러스를 지켰다",
+   "source": "Yahoo Finance 시세"
+  },
+  {
+   "at": "summary",
+   "title": "Nvidia 종가 추이 — 고점 대비 반토막",
+   "sub": "달러 · 월별 표본, 2025-12 ~ 2026-12",
+   "type": "line",
+   "unit": "달러",
+   "labels": [
+    "25.12",
+    "26.01",
+    "26.02",
+    "26.03",
+    "26.04",
+    "26.05",
+    "26.06",
+    "26.07",
+    "26.08",
+    "26.09",
+    "26.10",
+    "26.11",
+    "26.12"
+   ],
+   "series": [
+    {
+     "name": "Nvidia",
+     "values": [
+      170.3,
+      177.4,
+      187.2,
+      172.0,
+      199.1,
+      222.6,
+      208.1,
+      211.5,
+      216.3,
+      227.0,
+      216.1,
+      150.7,
+      137.8
+     ]
+    }
+   ],
+   "note": "10월 6일 고점 238.86달러 → 12월 15일 119.22달러(-50.1%) 뒤 청문회 날 반등",
+   "source": "Yahoo Finance 시세"
+  },
+  {
+   "at": "deep",
+   "title": "AWS — 지금과 Jassy의 1조 달러",
+   "sub": "억 달러 · 연 매출",
+   "type": "bar",
+   "unit": "억 달러",
+   "labels": [
+    "AWS 연환산 매출(3분기×4)",
+    "Jassy가 말한 장기 매출"
+   ],
+   "series": [
+    {
+     "name": "AWS 매출",
+     "values": [
+      1840,
+      10000
+     ]
+    }
+   ],
+   "note": "10~20년에 약 5배 — 연 10~18% 성장이 필요한 거리",
+   "source": "Benzinga — Jassy All-In 인터뷰 보도"
+  },
+  {
+   "at": "deep",
+   "title": "Amazon의 Anthropic 지분 평가액",
+   "sub": "억 달러 · 지분 14.7% 기준, Anthropic 주가별",
+   "type": "bar",
+   "unit": "억 달러",
+   "labels": [
+    "주가 117.35달러일 때",
+    "주가 87.59달러일 때"
+   ],
+   "series": [
+    {
+     "name": "지분 평가액",
+     "values": [
+      2254,
+      1696
+     ]
+    }
+   ],
+   "note": "대본의 '약 4,000억 달러'는 전환사채까지 넣은 낙관적 계산에 가깝다",
+   "source": "TradingNews — Amazon의 Anthropic 지분 가치"
+  },
+  {
+   "at": "insights",
+   "title": "Micron 분기 매출 — 사상 최대에도 시간외 하락",
+   "sub": "억 달러 · 회계 1분기(12월 3일 마감) 기준",
+   "type": "bar",
+   "unit": "억 달러",
+   "labels": [
+    "1년 전 분기",
+    "이번 분기",
+    "다음 분기 가이던스"
+   ],
+   "series": [
+    {
+     "name": "매출",
+     "values": [
+      136,
+      636,
+      680
+     ]
+    }
+   ],
+   "note": "1년 전 분기는 +366% 성장률로 역산한 추정치",
+   "source": "StockAnalysis — Micron 1분기 실적"
+  }
+ ],
+ "tg": "Camillo, 단기 확신 없다며 레버리지 대폭 축소 — 유동 자산 절반은 Amazon.\n투자자 선택지: 지수 펀드 · 장기 보유 · 뉴스 단타(이젠 AI와 경쟁).\n데이터센터 자금난 시 Amazon이 막힌 프로젝트를 싸게 살 것이라는 시나리오.\n외부 자료: 3개월 Nvidia -37%, Amazon +3%.",
+ "tg_body": "Nvidia가 고점 대비 반토막, Bitcoin이 65% 빠진 직후 Nvidia가 하루 두 자릿수 반등한 날의 생방송이다. Chris Camillo는 지금이 다음 두 달은 물론 다음 20년에 대해서도 합의가 없는 사상 최대의 불확실성 국면이라고 진단했다.\n\n그래서 상반기에 쓰던 신용과 주간 옵션을 대부분 걷어냈고, 유동 자산 약 절반을 Amazon에 두고 있다고 밝혔다. 투자자 선택지는 지수 펀드, 살아남을 기업의 장기 보유, 뉴스 단타 세 가지인데, 단타는 이미 AI 예측 모델과 겨뤄야 하는 게임이 됐다고 봤다.\n\nAmazon 논리의 핵심은 데이터센터 자금난이다. 대형 클라우드는 5% 안팎에 돈을 빌리지만 Neocloud는 7~12%를 내므로, 자금이 막힌 프로젝트를 Amazon 같은 자본 강자가 싸게 사들일 수 있다는 시나리오다.\n\nBitcoin 급락은 해킹·양자 공포로 보안에 대한 인식이 무너진 탓이라고 봤고, 로봇과 로보택시 보급은 수십 년이 걸린다고 했다. Google은 검색 균열과 대기업 관성을 위험으로 꼽았다.\n\n외부 자료로 보면 3개월간 Nvidia는 37%, Bitcoin은 44% 내렸고 Amazon은 3% 올랐다. 다만 Amazon의 Anthropic 지분은 상장 서류 기준 14.7%로 대본의 20%보다 작고, Jassy의 AWS 1조 달러는 10~20년 시계의 목표다.",
+ "youtube": "https://www.youtube.com/watch?v=WbqaKKLNlaI",
+ "image": "https://i.ytimg.com/vi/WbqaKKLNlaI/hqdefault.jpg",
+ "transcript_source": "youtube",
+ "no_transcript": false,
+ "written": "2026-12-18 KST"
+}
