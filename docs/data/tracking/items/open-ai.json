@@ -3,6 +3,22 @@
  "slug": "open-ai",
  "items": [
   {
+   "id": "ef5135054fcf",
+   "kind": "news",
+   "headline": "뉴스위크, 오픈AI 상대 언론계 첫 집단소송 — 저작물 건당 최대 15만달러 배상·AI 모델 파기 요구",
+   "bullets": [
+    "뉴스위크가 17일(현지시간) 뉴욕 연방남부지법에 오픈AI와 재단 등을 상대로 저작권 침해 집단소송을 냈다. 오픈AI와 라이선스 계약이 없는 미국 신문·잡지·학술 출판사 전체를 대리하는 형태다.",
+    "오픈AI가 기사 수만 건을 무단 복제·저장하고 저자·제목·저작권 고지 같은 저작권관리정보를 일부러 지웠다고 주장했다.",
+    "저작물 한 건당 최대 15만달러, 디지털밀레니엄저작권법 위반 건당 최대 2만5,000달러 배상과 해당 데이터로 만든 모델·데이터 세트 파기를 청구했다."
+   ],
+   "summary": "뉴욕타임스 등 개별 언론사가 오픈AI를 고소한 적은 있지만, 업계 전체를 묶은 집단소송은 이번이 처음이다. 하루 전에는 포스트 앤드 쿠리어 등 미국 지역 언론사 50여 곳이 같은 법원에 오픈AI와 마이크로소프트를 상대로 소송을 냈다.\n\n뉴스위크 편집장은 성명에서 오픈AI가 기사를 대체하는 제품을 만들어 언론의 경제적 기반을 무너뜨린다고 비판했다. 오픈AI는 지금까지 AP통신·악셀 슈프링어·뉴스코프 등 일부 대형사와만 유료 계약을 맺었다.\n\n오픈AI는 로이터에 모델이 공개 데이터로 학습됐고 '공정 이용'에 해당한다고 밝혔다. 남은 쟁점은 법원이 집단소송 자격을 인정할지, 그리고 모델 파기 청구가 받아들여질지다. 상장을 준비하는 오픈AI에는 소송 부담이 커지는 셈이다.",
+   "title": "美 뉴스위크, 오픈AI 상대 집단소송 제기…\"뉴스 무단 학습\"",
+   "source": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4SE9Oa19yVHJsV2kySGJ2OUEyWHZFdng2bFU1cXV6aDdMbnk2UlZaWmc1OHlxTmRFeVFrR09iVVpULW5CdGo2R1oxUEhzZzFob0w3YkI5ajl6UFJHOU11edIBeEFVX3lxTE1tSzFoazhzY2pSRHBMcmp3U1V5a05adU5mTVctZDlUUFNsY0w1S2Z1anhQTG5haThmREdRNUR4bnp6MjhXcWZmTjhQTXY1R1hNb1hLMXUwU09QSHJNWFFURDQyaElQQlIwUTdtSDR5WERkTU9MYm90Tg?oc=5",
+   "published": "2026-12-18 15:21 KST",
+   "written": "2026-12-18 16:23 KST"
+  },
+  {
    "id": "404c4d8beaf2",
    "kind": "news",
    "headline": "미국 연방에너지규제위원회(FERC), 오라클-오픈AI 뉴멕시코 '프로젝트 주피터' 데이터센터용 가스관 5대0 승인 — 오라클 6.2%·블룸에너지 12.1% 상승",
@@ -2323,5 +2339,5 @@
    "written": "2026-10-10 14:48 KST"
   }
  ],
- "updated": "2026-12-18 02:19 KST"
+ "updated": "2026-12-18 16:23 KST"
 }
