@@ -543,6 +543,7 @@
   "nebius:2026-12-15",
   "nebius:2026-12-16",
   "nebius:2026-12-17",
+  "nebius:2026-12-18",
   "or:2026-10-06",
   "or:2026-10-07",
   "or:2026-10-08",
@@ -876,6 +877,7 @@
   "pod:2026-12-17-oddlots-what-a-major-compute-buyer-is-seeing-in-the-mark",
   "pod:2026-12-17-sixsigma-GYz0zkJ_kqQ",
   "pod:2026-12-17-understanding-qU8Kp0bcN9Y",
+  "pod:2026-12-18-synopsis-dialogue-when-to-reposition-for-a-bear-market-ra",
   "price:2026-10-06",
   "trk:007810:bcca56c701f9",
   "trk:009150:035d98272c4d",
@@ -3188,12 +3190,6 @@
   "weekly:2026-12-07"
  ],
  "msg": {
-  "trk:t-759fd052:4a53ec8616c6": [
-   2328
-  ],
-  "trk:blog-ranto28:16c4cbf60c7b": [
-   2329
-  ],
   "trk:nvda:f3d3bda3355b": [
    2330
   ],
@@ -4737,8 +4733,14 @@
    992,
    993,
    994
+  ],
+  "nebius:2026-12-18": [
+   995
+  ],
+  "pod:2026-12-18-synopsis-dialogue-when-to-reposition-for-a-bear-market-ra": [
+   2750
   ]
  },
  "topics": {},
- "topic_fail_at": 1797546615.135189
+ "topic_fail_at": 1797552613.962586
 }
