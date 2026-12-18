@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-18 12:25 KST",
+ "updated": "2026-12-18 14:29 KST",
  "episodes": [
+  {
+   "id": "2026-12-18-sixsigma-CAWZ4bJkVQ4",
+   "show": "sixsigma",
+   "show_name": "식스시그마 Six Sigma",
+   "title": "서버는 2~3년이면 본전, 모자란 건 전력과 칩 | 아마존 앤디 재시 올인 인터뷰",
+   "date": "2026-12-18",
+   "published": "2026-12-18 12:03 KST",
+   "link": "https://www.youtube.com/watch?v=CAWZ4bJkVQ4",
+   "youtube": "https://www.youtube.com/watch?v=CAWZ4bJkVQ4",
+   "audio": null,
+   "duration": "",
+   "desc": "아마존은 9월까지 1년 동안 설비에 쓴 돈이 영업으로 번 현금보다 424억 달러 많았습니다. 그런데도 앤디 재시 최고경영자는 올인 인터뷰에서 내년 설비투자를 올해 약 2,200억 달러보다 상당히 더 늘린다고 했습니다. 재시가 댄 근거는 이렇습니다. AWS의 AI 매출은 3년 만에 연환산 250억 달러를 넘었고, 아직 AI를 본격적으로 쓰지 않는 기업 앱 대부분이 다시 만들어집니다. 약 5,800억 달러 수주잔고는 여러 기업에 나뉘어 있습니다. 서버와 네트워크 장비는 수요가 확인된 뒤에 사서 2~3년이면 본전을 찾습니다. 성장을 막는 것은 수요가 아니라 전력과 메모리, 칩입니다. 재시가 댄 숫자로는 아마존이 설비투자를 줄일 이유가 없습니다. [원본] 1. All-In 「Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight」 (2026.12 촬영 · 2026.12.16 공개) https://www.youtube.com/watch?v=cvQpGNXe4kw 2. 아마존 2026년 3분기 실적 발표 (2026.10.29) https://ir.aboutam…",
+   "status": "done",
+   "found": "2026-12-18 14:25 KST",
+   "image": "https://i4.ytimg.com/vi/CAWZ4bJkVQ4/hqdefault.jpg",
+   "show_image": null,
+   "lang": "ko",
+   "title_ko": "서버는 2~3년이면 본전, 모자란 건 전력과 칩 — Amazon Andy Jassy 올인 인터뷰",
+   "desc_ko": "Amazon은 9월까지 1년 동안 설비투자가 영업현금흐름보다 424억 달러 많았지만, Andy Jassy 최고경영자는 내년 설비투자를 올해 약 2,200억 달러보다 크게 늘리겠다고 밝혔다. 근거로 AWS AI 매출이 3년 만에 연환산 250억 달러를 넘었고, 약 5,800억 달러 수주잔고가 여러 고객에 분산돼 있다는 점을 든다. 서버·네트워크 장비는 수요 확인 뒤 사들여 2~3년이면 투자금을 회수하며, 성장의 걸림돌은 수요가 아니라 전력·메모리·칩 공급이라고 정리한다.",
+   "summary": {
+    "title_ko": "서버는 2~3년이면 본전, 모자란 건 전력과 칩 — Amazon Andy Jassy 올인 인터뷰",
+    "headline": "현금흐름 −424억 달러에도 설비투자 확대 — Jassy는 '서버는 2~3년이면 본전, 막는 건 전력·메모리·칩'이라고 답했다",
+    "image": "https://i.ytimg.com/vi/CAWZ4bJkVQ4/hqdefault.jpg",
+    "guest": "앤디 재시(Andy Jassy) — Amazon CEO — All-In 인터뷰 발언을 식스시그마가 해설",
+    "company": "Amazon(AMZN) · AWS · Anthropic · Ergo (클라우드 · AI 인프라 · 데이터센터 설비투자)"
+   }
+  },
   {
    "id": "2026-12-18-synopsis-dialogue-when-to-reposition-for-a-bear-market-ra",
    "show": "synopsis",
@@ -177,7 +204,7 @@
    "audio": null,
    "duration": "",
    "desc": "제작 지원 (주) 고래사 / 듀오 주식회사 / 어슈런스(주) / 한화자산운용(주) / 한국언론진흥재단 ▶ https://www.musinsa.com/curator/shop/GyVEuRcF *본 링크는 무신사 큐레이터 활동의 일환으로 링크를 통해 구매가 발생할 경우 일정 수수료를 제공 받습니다",
-   "status": "new",
+   "status": "done",
    "found": "2026-12-17 19:36 KST",
    "image": "https://i4.ytimg.com/vi/31jD4BoAPU0/hqdefault.jpg",
    "show_image": null,
@@ -185,7 +212,14 @@
    "title_ko": "2027년 증시 주인공은 올해와 다를 것 (김학주 교수 / 한동대 AI 융합학부)",
    "desc_ko": "한동대 AI 융합학부 김학주 교수가 출연해 2027년 증시를 이끌 업종이 올해와 어떻게 달라질지 전망한다. 올해 시장을 끌어온 AI·반도체 흐름을 돌아보고 다음 주도주 후보를 짚는다. 언더스탠딩 생방송 편이다.",
    "transcript_fails": 2,
-   "transcript_error": "유튜브 자막 없음 — 멤버십 전용 영상 (2026-12-18 12:30)"
+   "transcript_error": "유튜브 자막 없음 — 멤버십 전용 영상 (2026-12-18 12:30)",
+   "summary": {
+    "title_ko": "2027년 증시의 주인공은 올해와 다르다 — 한동대 AI융합학부 김학주 교수 (12/17 라이브)",
+    "headline": "회원 전용이라 대본 없음 — 이틀 전 기고: 2027년 데이터센터 부실 충격 뒤 금리 하락, 원전·AI 병목 기술로 관심 이동 가능",
+    "image": "https://i.ytimg.com/vi/31jD4BoAPU0/hqdefault.jpg",
+    "guest": "김학주 — 한동대 AI융합학부 교수 — 전 삼성증권 리서치센터장·우리자산운용 CIO, 매일경제 칼럼 연재",
+    "company": "마벨테크놀로지(MRVL) · ASML · 엔비디아(NVDA) · 카메코(CCJ) · 콘스텔레이션 에너지(CEG) · 두산에너빌리티(034020) · 코스피 (시장 전략 · AI 인프라 · 원전 · 금리)"
+   }
   },
   {
    "id": "2026-12-17-nopriors-what-s-next-in-ai-for-2027-rsi-biology-robotics",
