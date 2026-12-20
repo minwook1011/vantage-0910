@@ -1,0 +1,235 @@
+{
+ "id": "2026-12-18-riskrev-gary-marcus-why-openai-may-never-go-public",
+ "title_ko": "Gary Marcus — OpenAI 는 왜 상장하지 못할 수도 있나",
+ "guest": {
+  "name": "Gary Marcus",
+  "role": "AI 회의론자·인지과학자, 뉴욕대 명예교수 — 진행 Dan Nathan(RiskReversal Pod)"
+ },
+ "guest_profile": [
+  {
+   "name": "게리 마커스(Gary Marcus)",
+   "title": "뉴욕대(NYU) 심리학·신경과학 명예교수, 뉴스레터 'Marcus on AI' 필자",
+   "what": "생성형 AI 의 한계와 AI 산업의 경제성을 비판하는 글과 방송 활동을 한다. 신뢰할 수 있는 AI 를 연구하는 Center for the Advancement of Trustworthy AI 를 세웠다.",
+   "career": "MIT 에서 박사 학위를 받고 UMass Amherst 를 거쳐 뉴욕대에서 약 25년 가르쳤다. 2014년 무렵 머신러닝 스타트업 Geometric Intelligence 를 세워 2016년 12월 Uber 에 팔았고, Uber AI Labs 를 넉 달가량 이끌다 2017년 3월 물러났다. 『The Algebraic Mind』(2001), 『Rebooting AI』(2019, Ernest Davis 공저)를 썼고 2023년 미국 상원 AI 청문회에 Sam Altman 과 함께 증언했다.",
+   "track": "투자자가 아니라 공개된 수익률은 없다. 2023년부터 '생성형 AI 는 기술적 해자가 없어 가격 경쟁으로 간다'고 주장해 왔고, 2025년 9월 Oracle–OpenAI 계약 직후 '거품 꼭대기로 기억될 것'이라고 썼다(본인 설명). 주식은 거의 하지 않는다고 방송에서 말했다.",
+   "why": "AI 낙관론 반대편에서 가장 일관된 목소리 가운데 하나다. 기술(신경망 대 기호 AI) 논쟁과 산업 경제성을 함께 보는 시각이라, 프런티어 랩의 밸류에이션을 따져 볼 때 반대 논리를 정리하는 데 쓸모가 있다."
+  },
+  {
+   "name": "댄 네이선(Dan Nathan)",
+   "title": "RiskReversal Media 공동 창업자, CNBC 'Fast Money' 고정 출연자",
+   "what": "투자 팟캐스트 RiskReversal Pod 를 진행하고 CNBC 에서 시장 해설을 한다.",
+   "career": "헤지펀드 업계에서 일한 뒤 옵션 트레이딩 자문사 RiskReversal Advisors 를 공동 창업했다. 방송에서는 주로 대형 기술주와 AI 투자 사이클에 회의적인 시각을 낸다.",
+   "track": "공개된 운용 수익률은 확인 못 함.",
+   "why": "시장 쪽 질문(사모·신용시장, 엔비디아, 오라클)을 던져 Marcus 의 기술 논리를 투자 언어로 옮겨 준다."
+  }
+ ],
+ "company": {
+  "name": "OpenAI · Anthropic · Nvidia · Oracle · Microsoft",
+  "sector": "프런티어 AI 랩 · AI 인프라 · 반도체",
+  "what": "Anthropic 상장 이후 OpenAI 의 상장 가능성, 프런티어 랩의 해자, 엔비디아·오라클로 번진 AI 거품 논쟁"
+ },
+ "topic": "Gary Marcus 가 보는 OpenAI 상장 불확실성, 해자 없는 LLM 경제학, Altman·Amodei 평가, 엔비디아 조정과 중국",
+ "headline": "\"OpenAI 는 AI 판 WeWork\" — 해자 없는 모델 경쟁과 Anthropic 상장이 OpenAI 상장을 더 어렵게 만든다",
+ "tldr": [
+  "Marcus 는 OpenAI 가 상장하지 못할 확률을 '적어도 40%'로 보고, 그럴 경우 Microsoft 등 빅테크에 3천억~4천억 달러 수준으로 팔릴 수 있다고 추측했다",
+  "근거는 기술적 해자 부재 — 쉬운 작업 80%는 누구나 하고, 프런티어 랩이 앞서는 건 고난도 10% 틈새뿐이라 가격 경쟁을 피할 수 없다는 것",
+  "외부 보도: OpenAI 는 11월 말 연환산 매출 약 500억 달러로 내부 4분기 목표에 약 20% 못 미쳤고, 300억 달러 목표 펀딩은 약 110억 달러(기업가치 1.25조 달러)만 1차 마감",
+  "Anthropic 은 11월 공모가 83달러로 상장해 사상 최대 공모(813억 달러)를 기록했고 이후 시가총액 2조 달러를 넘었다 — Marcus 는 이 흐름이 꺾이면 OpenAI 에 악재라고 봤다",
+  "엔비디아 조정은 '아무도 예상 못 한 거품의 첫 균열'이라며 수출 통제·중국 출하 문제와 고객사 현금흐름 악화를 원인으로 꼽았다",
+  "2027년 가장 큰 오해는 'AGI 가 온다'는 전제 — 신뢰성 문제는 그대로 남는다는 것이 Marcus 의 결론"
+ ],
+ "summary_md": "### 0. 이 편은\n- RiskReversal Pod 진행자 Dan Nathan 이 9월에 이어 Gary Marcus 를 다시 불러, Anthropic 상장 직후의 AI 판을 훑는다. 주제는 OpenAI 상장 가능성, 프런티어 랩의 해자, Altman·Amodei 평가, 엔비디아·오라클, 중국 순이다.\n\n### 1. Marcus 는 어떻게 AI 회의론자가 됐나\n- 1980년대 초부터 AI 에 빠졌고, 고교를 일찍 그만두고 대학에 간 데도 라틴어를 영어로 옮기는 AI 프로그램을 만든 경험이 도움이 됐다고 한다. 대학원 이후에는 인간 지능 연구와 AI 를 오갔다.\n- 그의 오랜 기술적 주장은 **신경망과 기호 AI 를 결합**해야 한다는 것이다. 2019년 『Rebooting AI』, 2020년 논문 'The Next Decade in AI'에서 이를 강조했다.\n- 그는 지금 업계가 실제로 그 길로 갔다고 주장한다. 코딩 에이전트는 신경망이 코드를 쓰고 고전 컴퓨터과학 도구가 맞는지 검사하는 구조이고, 수학 증명도 신경망 출력을 기호 증명 검사기 Lean 으로 확인한다. '규모만 키우면 된다'는 생각은 통하지 않았다는 것이다.\n- 경제성 비판은 2023년 시작했다. 모두가 같은 구조(LLM)에 몰리면 **기술적 해자가 없고**, 상품화와 가격 전쟁으로 이익 내기가 어렵다는 논리였다. 2014~2016년 AI 회사를 세워 Uber 에 판 경험도 산업을 가까이서 본 근거로 든다.\n\n### 2. AI 는 큰돈이 되겠지만 지금 AI 는 아니다\n- Nathan 이 회의론자를 광대 취급하는 벤처 업계 분위기를 묻자, Marcus 는 2025년 9월 Oracle 이 OpenAI 와 대형 계약을 맺고 주가가 뛰었을 때 '거품 꼭대기로 기억될 것'이라고 썼던 일을 꺼낸다. 그는 당시 310달러였던 주가가 지금 105달러라고 말했다.\n\n[[chart:2]]\n\n- 그는 진짜로 작동하는 AI 라면 지식 노동 전체를 대신할 만큼 가치가 크다고 인정한다. 문제는 **지금 AI 가 틀린 AI**라는 것이다. 닷컴 초기 MySpace 에 돈이 몰린 것처럼, 누군가 큰돈을 벌겠지만 생성형 AI 로는 아닐 것이라고 본다.\n- LLM 은 지시를 따르게 하거나 고치는 방법을 모르는 블랙박스이고, 일부 사이버 공격도 거기서 나온다고 했다. 용감한 벤처캐피털이라면 대안 기술에 돈을 넣어야 한다는 주장이다.\n\n### 3. OpenAI — AI 판 WeWork 가 될까\n- Nathan 은 공개시장 AI 주식이 30~50% 빠졌는데도 사모시장에서는 의미 있는 다운라운드가 없었고, 신용시장은 1조5천억~2조 달러 규모의 장부 밖 부채에 지쳐 간다고 짚는다. OpenAI 가 300억 달러를 1조3천억~1조4천억 달러 가치로 모으려다 덜 모은 것은 처음으로 '아니오'를 들은 사례라고 봤다.\n- Marcus 는 OpenAI 가 **4분기 매출 전망을 놓쳤고**, 이야기 전체가 초고속 성장에 기대는데 그게 안 되면 쏟아부은 돈을 갚을 수 없다고 했다. 2조 달러 안팎의 약정을 거론하며 '숫자가 맞지 않는다'고 정리했다.\n- 해자도 없다고 봤다. OpenAI 가 하는 것은 Anthropic·Google 도 하고 중국 회사와 Amazon 도 따라온다. 가격은 크게 내렸고, 새 모델은 수십억 달러가 들지만 일주일 반짝하고 만다. 사용량을 세 배로 늘린 것도 이름만 다른 가격 인하라는 것이다.\n- **Anthropic 이 먼저 상장**한 것도 OpenAI 에 불리하다고 본다. 이제 OpenAI 는 Anthropic 주가에 운명이 걸렸다. 공모가보다 50% 올라 있는 지금은 좋지만, 꺾이면 투자자들이 OpenAI 상장에 응할 이유가 없어진다는 것이다.\n- 그는 Anthropic 에도 뚜렷한 틈새가 없다며, 독점을 가졌던 Meta·Amazon 처럼 공모 뒤 천 배 오르는 그림은 1조 달러대에서 상장한 회사에는 불가능하다고 했다.\n\n### 4. Altman 은 Travis Kalanick 과 닮았다\n- Marcus 는 Altman 을 Uber 의 Kalanick 에 비유한다. 한 시기에는 맞는 CEO였다. 남들이 신뢰성 문제로 망설일 때 ChatGPT 를 과감히 내놓은 것은 옳은 선택이었다. 하지만 제품화와 기술 비전이 약했고, B2B 로 방향을 잡은 Dario Amodei 쪽이 더 선명했다고 평가한다.\n- 2023년 상원 청문회 때 모두가 Altman 을 떠받들었지만 지금은 신뢰를 잃었고, Altman 교체 **소문이 돈다**고 말했다(확인되지 않은 소문이라는 전제로).\n- Nathan 이 SoftBank 와 Microsoft 의 인내심을 묻자, Marcus 는 OpenAI 가 결국 팔릴 것으로 본다. 관계가 예전 같지 않지만 Microsoft 가 가장 자연스러운 인수자이고, 규제 승인은 별개 문제다.\n- 값은 직접 '막 던지는 추측'이라며 **3천억~4천억 달러**, 즉 지난 기업가치보다 크게 깎인 부실 매각을 그렸다. 상장하지 못할 확률은 적어도 40%라고 했다.\n\n[[chart:1]]\n\n- 그는 시장을 층으로 나눈다. 쉬운 작업 80%는 중국 모델·Amazon·Google 도 해서 이익이 안 나고, 가장 어려운 10%는 어느 모델도 못 한다. 프런티어 랩의 틈새는 그 사이 10%뿐인데, 고객은 자기 일이 그 10%에 드는지 미리 알 수 없다.\n- Nathan 은 개인 AI 비서 여러 개에 매달 돈을 내며 만족한다고 반박했다. Marcus 는 에이전트는 계속 감시·시도·폐기를 반복해 운영비가 훨씬 비싸고, 경쟁사가 한 달 안팎이면 따라 하니 값을 받기 어렵다고 맞섰다. 소비자에게는 좋지만 회사 경제성은 여전히 어렵다는 것이다.\n- 코딩은 **킬러 앱에 가장 가깝다**고 인정했다. 다만 코딩 매출이 수천억 달러 수준이라면 업계 전체 지출은 조 단위라 숫자가 맞지 않는다고 했다.\n\n### 5. Amodei — 남을 속이는 Altman, 자신을 속이는 Amodei\n- Marcus 는 Amodei 가 회사를 '인류 멸종 위험'을 막는 곳으로 세우고 10~25% 같은 확률을 말해 왔는데, 상장 직후 60 Minutes 에서는 그럴 일 없다는 식으로 말을 바꿨다고 비판했다. 공동 창업자 Jack Clark 도 비슷하게 돌아섰다고 주장한다.\n- 그는 Amodei 가 기술적으로는 Altman 보다 훨씬 깊지만 둘 다 저작권 자료를 대가 없이 썼고 AGI 가 곧 온다는 말을 반복하는 과장꾼이라고 했다. 암을 5년 안에 고친다는 Amodei 의 말도 의료계 반론을 들어 과장이라고 봤다.\n- 본인은 인류 멸종 확률은 거의 0이지만, 사이버 공격 같은 **'재앙' 확률은 높다**고 본다. 프랑스 혈액은행·식품 냉장 시설 공격 같은 사건이 이미 있었고, 일주일짜리 정전 같은 더 큰 사건이 올 수 있다고 경고했다. 덕분에 9개월 전 헐값이던 사이버보안 주식이 2026년 반등했다는 데 두 사람이 공감했다.\n\n### 6. 엔비디아 — 가장 늦게 무너질 줄 알았는데\n- Marcus 는 Jensen Huang 이 2014년부터 AI 를 내다보고 회사를 돌려 실제로 이익 내는 회사를 만든 점은 인정한다. 그래서 엔비디아는 거품이 꺼질 때 가장 마지막일 거라 생각했는데, 오히려 **첫 균열**이 됐다고 했다.\n- 두 사람은 수출 통제를 둘러싼 논란과 중국 출하 문제를 원인으로 짚었다. Nathan 은 빅테크 고객의 잉여현금흐름이 마이너스로 돌고, 장부 밖 구조로 데이터센터를 짓고, 칩을 담보로 한 자산유동화까지 나온 것을 꼭대기 신호로 봤다.\n- Marcus 가 꼽은 관전 포인트는 엔비디아가 정말 공급 부족이었는지, 아니면 중국에 많이 팔았던 것인지다. 중국 판매가 막히면 **칩 과잉**이 올 수 있다고 했다. Nathan 은 엔비디아의 내년 성장 전망치가 한때 보수적이라 여겨졌지만 이제는 공격적일 수 있다고 덧붙였다.\n\n### 7. 중국과 2027년\n- 중국은 화웨이 칩으로 버티면서도 생각보다 GPU 를 많이 확보했고, AGI 에 덜 집착하고 공장 개선 같은 실용에 집중한다고 봤다. 투자를 덜 해 거품도 작게 꺼졌다.\n- 장기적으로는 모델이 싸져 휴대폰·사무실 서버에서 돌아가는 **로컬 오픈 웨이트 모델**이 대세가 되고, 이는 데이터센터 투자에 나쁘고 중국에 유리하다고 내다봤다. 로봇 생산은 중국이 크게 앞섰지만 로봇 소프트웨어는 생각보다 오래 걸린다고 했다.\n- 마지막으로 2027년의 가장 큰 오해는 AGI 가 온다는 전제라고 했다. 모델은 학습 데이터 분포 안에서만 잘하고, 수학을 잘한다고 특이점이 오는 건 아니라는 것이다.\n",
+ "insights_md": "### 투자 관점\n- **사모·공모 가격의 괴리.** 대화의 축은 공개시장(엔비디아·오라클·코어위브)은 크게 조정됐는데 사모시장 가격은 덜 움직였다는 점이다. OpenAI 펀딩 목표 축소(300억→약 110억 달러 1차 마감)는 그 괴리가 좁혀지기 시작한 신호로 읽힌다.\n- **Anthropic 주가가 OpenAI 상장의 기준점.** Anthropic 은 상장 뒤 공모가 대비 크게 올랐다. Marcus 논리대로라면 Anthropic 주가가 꺾일 때 OpenAI 상장 여건이 가장 먼저 나빠진다. OpenAI 에 매출을 기대는 Oracle·CoreWeave·Cerebras 같은 회사도 같은 변수를 공유한다.\n- **해자 논쟁은 가격으로 확인된다.** Marcus 의 '해자 없음' 주장은 토큰 단가 하락과 같은 값에 사용량을 늘리는 사실상 가격 인하로 드러난다. 모델 회사의 매출총이익률 추이가 가장 직접적인 검증 지표다.\n- **밸류체인.** 엔비디아(NVDA)와 그 고객인 하이퍼스케일러(MSFT·GOOGL·AMZN·META), 네오클라우드(CRWV·NBIS), Oracle(ORCL)이 같은 사슬에 묶여 있다. 한국에서는 HBM 을 공급하는 SK하이닉스·삼성전자, 일본에서는 SoftBank 그룹(OpenAI 최대 투자자 가운데 하나)이 직접 연결된다. 사이버보안(CRWD·PANW 등)은 AI 발 공격 증가의 반사 수혜로 거론됐다.\n\n[[chart:4]]\n\n### 반론·리스크\n- Marcus 는 2023년부터 일관되게 비관론을 펴 왔다. 그 사이 Anthropic 이 2조 달러 회사가 됐다는 점에서 '틀린 AI' 주장에도 시험대가 있다.\n- OpenAI 인수가 3천억~4천억 달러, 상장 실패 40% 같은 숫자는 본인도 인정한 추측이다. 그는 주식 투자를 거의 하지 않는다고 했고, 사이버보안주 반등을 놓쳤다고 스스로 말했다.\n\n### 체크포인트\n- OpenAI 의 비공개 상장 신청 진행과 펀딩 2차 마감 여부(2027년 초).\n- Anthropic 첫 분기 실적과 보호예수 해제 시점.\n- 엔비디아 중국 출하 재개 여부와 다음 분기 가이던스.\n",
+ "deep_md": "### 1. 팩트 체크 — 대본과 외부 자료\n- OpenAI 4분기 매출: WSJ 보도(Investing.com 인용)로는 OpenAI 가 11월 말 연환산 매출 약 500억 달러로 내부 4분기 목표보다 **약 20% 낮았고**, GPT-6.2 출시 반응이 미지근해 3분기 말 이후 성장이 멈췄다. 기업용 매출 목표를 42% 밑돌았다는 보도도 있지만 수치 해석이 매체마다 다르다. Marcus 의 '4분기 전망 미달' 발언과 맞는다.\n\n[[chart:5]]\n\n- 펀딩 라운드: 대본에서 Nathan 은 '300억 달러를 1.3~1.4조 달러에 모으려다 120억 달러를 1.1~1.2조 달러쯤에' 모았다고 기억했다. 외부 보도로는 9월 1.4조 달러 가치에 300억 달러를 추진했고, 10월 30일 FT 보도로 목표가 200억 달러·1.25조 달러로 줄었으며, 11월 초 **약 110억 달러**가 1.25조 달러 가치에 1차 마감됐다. 직전 기준점은 2026년 3월 SoftBank 주도로 1,220억 달러를 모은 8,520억 달러 라운드다.\n\n[[chart:3]]\n\n- Anthropic 상장: 11월 공모가 83달러(희망 범위 70~78달러 상단 초과)로 9억8천만 주를 팔아 **813억 달러**를 모은 사상 최대 공모였다. 첫날 97.17달러(+17%)로 마감했고, 이후 155.07달러로 공모가 대비 87% 오른 사상 최고 종가를 기록하며 시가총액 2조 달러를 처음 넘었다. 대본의 '공모가 대비 50% 상승'은 녹음 시점 기준으로 보인다.\n- Oracle: Marcus 는 310달러→105달러라고 했다. 12월 중순 보도로는 2025년 9월 9일 OpenAI 대형 계약 발표 직전보다 약 42% 낮고, 12월 14일 실적 뒤 반등해 12월 17일 120.01달러로 5거래일 연속 올랐다. 녹음 시점에 따라 숫자가 다르다.\n- 엔비디아: 12월 10일 CNBC 보도를 인용한 기사로는 주가가 10월 사상 최고가 대비 40% 넘게 떨어졌다. 엔비디아가 수출 규정상 허용된 일부 AI 칩의 **중국 출하도 멈췄다**는 Reuters 보도가 있었고, SEC·법무부·상무부가 수출 통제 준수와 내부 통제·이사회 감독 등을 들여다보고 있다고 보도됐다. 12월 17일에는 137.77달러로 반등했다. 대화 속 개인 관련 의혹은 이 정리에서 다루지 않는다.\n- 게스트 경력: Geometric Intelligence 의 Uber 매각(2016년 12월)과 Uber AI Labs 4개월 재직은 Uber 발표·Fortune 보도로 확인된다.\n\n### 2. 밸류체인과 관련 상장사\n- 모델 회사: Anthropic(ANT, 나스닥) 상장으로 프런티어 랩 가격의 공개 기준점이 생겼다. OpenAI 는 비상장이고, 주요 주주 Microsoft(MSFT)·SoftBank 그룹(9984)이 지분 가치 변동을 떠안는다.\n- 인프라 공급: Oracle(ORCL)은 OpenAI 와 **5년 3천억 달러** 규모 계약을 맺은 대표 수혜·위험 종목이다. OpenAI 매출 부진은 Cerebras 처럼 OpenAI 비중이 큰 회사에 더 큰 변수라는 분석도 있다. GPU 는 엔비디아(NVDA), HBM 은 SK하이닉스·삼성전자·Micron 으로 이어진다.\n\n### 3. 숫자의 맥락\n- Marcus 는 코딩 매출을 '수천억 달러', 업계 지출을 '조 단위'로 대비했다. OpenAI 연환산 매출 500억 달러와 1.25조 달러 기업가치를 나란히 놓으면 **매출 대비 약 25배**다. 초고속 성장이 멈추면 이 배수를 정당화하기 어렵다는 것이 그의 논리다.\n\n### 4. 반론과 리스크\n- Anthropic 의 반례: 해자가 없다는 주장과 달리 Anthropic 은 기업 시장에서 빠르게 커 공모 뒤 시가총액 2조 달러를 넘었다. 시장은 적어도 지금은 **차별화가 있다**고 값을 매기고 있다. 다만 상장 직후 유통 물량이 적은 상태의 주가라, 보호예수가 풀린 뒤에도 같은 평가가 유지되는지는 따로 봐야 한다.\n- 비관론의 시간표: Marcus 는 2023년부터 거품 붕괴를 말해 왔다. 방향이 맞더라도 **시점을 맞히지 못하면** 투자 판단에는 쓰기 어렵다.\n- 수치의 불확실성: OpenAI 실적·펀딩 수치는 대부분 익명 소식통 보도이고 회사는 논평하지 않았다.\n\n### 5. 앞으로 볼 것\n- OpenAI 비공개 상장 신청서 제출과 2027년 초 상장 일정, 펀딩 잔여분 마감 여부.\n- Anthropic 상장 뒤 첫 실적과 보호예수 해제 물량.\n- 엔비디아 다음 분기 가이던스(중국 데이터센터 매출 0 반영)와 중국 출하 재개 여부.\n- 하이퍼스케일러 2027년 설비투자 가이던스(1~2월 실적 발표). 대화에서 Nathan 은 고객사 잉여현금흐름이 마이너스로 돌고 장부 밖 구조로 데이터센터를 짓는 흐름을 꼭대기 신호로 봤는데, 설비투자 증가율이 꺾이는지가 이 주장을 가늠할 첫 숫자다.\n- 칩 담보 자산유동화 시장 — 대화에서 거론된 GPU·TPU 담보 대출이 감가상각 속도 논쟁과 함께 어떻게 평가되는지. 칩 가치가 빨리 떨어지면 담보 가치와 대출 여력이 함께 줄어든다.\n",
+ "sources": [
+  {
+   "label": "Investing.com(WSJ 인용) — OpenAI 4분기 매출 목표 미달, 연환산 약 500억 달러",
+   "url": "https://www.investing.com/news/stock-market-news/openai-falls-short-of-q4-revenue-targets-amid-gpt62-slowdown-wsj-5065995"
+  },
+  {
+   "label": "Gizmodo — OpenAI 매출 목표 42% 미달 보도",
+   "url": "https://gizmodo.com/openai-has-reportedly-had-a-bad-couple-months-business-wise-2000852109"
+  },
+  {
+   "label": "Yahoo Finance — OpenAI 4분기 미달이 Cerebras·Nvidia 에 주는 영향",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/openai-reportedly-missing-q4-targets-153819019.html"
+  },
+  {
+   "label": "The Paypers — OpenAI 펀딩 목표 200억 달러로 축소(FT 인용)",
+   "url": "https://thepaypers.com/fintech/news/openai-reportedly-cuts-funding-round-target-to-usd-20-billion"
+  },
+  {
+   "label": "Let's Data Science — OpenAI 300억 목표, 110억 달러 1차 마감",
+   "url": "https://letsdatascience.com/blog/openai-wanted-30-billion-closed-11-billion-lower-price"
+  },
+  {
+   "label": "Yahoo Finance — OpenAI 1,220억 달러·8,520억 달러 라운드(2026년 3월)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/openai-closes-122bn-funding-round-093126735.html"
+  },
+  {
+   "label": "CBS News — Anthropic 나스닥 상장 첫날 17% 상승",
+   "url": "https://www.cbsnews.com/news/anthropic-ipo-nasdaq-debut-claude-ai/"
+  },
+  {
+   "label": "Yahoo Finance — Anthropic 813억 달러 공모·시가총액 2조 달러",
+   "url": "https://ca.finance.yahoo.com/news/anthropic-raises-81-3-billion-123000699.html"
+  },
+  {
+   "label": "CNN — Anthropic 첫날 종가 기준 1.76조 달러",
+   "url": "https://www.cnn.com/2026/11/19/business/live-news/anthropic-ipo"
+  },
+  {
+   "label": "24/7 Wall St. — Oracle 12월 실적 뒤 5일 연속 상승",
+   "url": "https://247wallst.com/investing/2026/12/18/oracle-stock-has-risen-for-5-straight-days-buy-or-take-profits/"
+  },
+  {
+   "label": "Morningstar(Dow Jones) — Oracle 2023년 5월 이후 최저 종가 흐름",
+   "url": "https://www.morningstar.com/news/dow-jones/202612046015/oracle-down-over-9-on-pace-for-lowest-close-since-may-2023-data-talk"
+  },
+  {
+   "label": "Yahoo Finance — Nvidia 고점 대비 40% 하락, 수출 규정·연방 조사",
+   "url": "https://finance.yahoo.com/technology/articles/nvidia-shares-fall-40-export-180352410.html"
+  },
+  {
+   "label": "Investing.com(Reuters) — Nvidia 일부 AI 칩 중국 출하 중단",
+   "url": "https://www.investing.com/news/stock-market-news/exclusivenvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-5086400"
+  },
+  {
+   "label": "Uber Newsroom — Geometric Intelligence 인수와 Uber AI Labs",
+   "url": "https://www.uber.com/newsroom/ailabs/"
+  },
+  {
+   "label": "Fortune — Marcus, Uber AI Labs 넉 달 만에 사임",
+   "url": "https://fortune.com/2017/03/09/head-of-ubers-artificial-intelligence-labs-steps-down-after-four-months/"
+  },
+  {
+   "label": "Wikipedia — Gary Marcus(경력·저서)",
+   "url": "https://en.wikipedia.org/wiki/Gary_Marcus"
+  }
+ ],
+ "charts": [
+  {
+   "at": "tldr",
+   "title": "Marcus 가 본 AI 작업 시장의 세 층",
+   "sub": "%, 작업 난이도별 비중(대담 속 어림)",
+   "type": "hbar",
+   "unit": "%",
+   "labels": [
+    "쉬운 작업 — 누구나 가능",
+    "고난도 틈새 — 프런티어 랩만",
+    "최고난도 — 어느 모델도 못 함"
+   ],
+   "series": [
+    {
+     "name": "비중",
+     "values": [
+      80,
+      10,
+      10
+     ]
+    }
+   ],
+   "note": "프런티어 랩이 돈을 더 받을 수 있는 곳은 가운데 10%뿐이라는 주장 — 정확한 통계가 아니라 Marcus 의 어림이다.",
+   "source": "대본(RiskReversal Pod, Gary Marcus)"
+  },
+  {
+   "at": "summary",
+   "title": "Marcus 가 든 Oracle 주가",
+   "sub": "달러, 2025년 9월 계약 발표 무렵과 녹음 시점",
+   "type": "bar",
+   "unit": "달러",
+   "labels": [
+    "계약 발표 무렵",
+    "1주 뒤 고점",
+    "녹음 시점"
+   ],
+   "series": [
+    {
+     "name": "주가",
+     "values": [
+      310,
+      325,
+      105
+     ]
+    }
+   ],
+   "note": "본인 기억에 기댄 숫자다. 외부 보도로는 12월 17일 120달러까지 반등했다.",
+   "source": "대본(RiskReversal Pod, Gary Marcus)"
+  },
+  {
+   "at": "deep",
+   "title": "OpenAI 최근 펀딩 — 목표와 실제",
+   "sub": "억 달러, 2026년 9~11월",
+   "type": "bar",
+   "unit": "억 달러",
+   "labels": [
+    "9월 최초 목표",
+    "10월 축소 목표",
+    "11월 1차 마감"
+   ],
+   "series": [
+    {
+     "name": "금액",
+     "values": [
+      300,
+      200,
+      110
+     ]
+    }
+   ],
+   "note": "기업가치도 1.4조에서 1.25조 달러로 낮아졌다 — 처음으로 원하는 값에 원하는 만큼 못 모은 라운드.",
+   "source": "Let's Data Science(FT·Bloomberg·Reuters 보도 정리)"
+  },
+  {
+   "at": "insights",
+   "title": "Anthropic 주가 — 공모가에서 최고가까지",
+   "sub": "달러/주, 2026년 11월 상장 이후",
+   "type": "bar",
+   "unit": "달러",
+   "labels": [
+    "공모가",
+    "첫날 종가",
+    "사상 최고 종가"
+   ],
+   "series": [
+    {
+     "name": "주가",
+     "values": [
+      83,
+      97.17,
+      155.07
+     ]
+    }
+   ],
+   "note": "공모가 대비 87% 상승 — Marcus 는 이 주가가 꺾이면 OpenAI 상장 여건이 먼저 나빠진다고 봤다.",
+   "source": "Yahoo Finance(Anthropic IPO 보도)"
+  },
+  {
+   "at": "deep",
+   "title": "OpenAI 연환산 매출 vs 내부 4분기 목표",
+   "sub": "억 달러, 2026년 11월 말",
+   "type": "bar",
+   "unit": "억 달러",
+   "labels": [
+    "11월 말 연환산 매출",
+    "내부 4분기 목표(역산)"
+   ],
+   "series": [
+    {
+     "name": "금액",
+     "values": [
+      500,
+      625
+     ]
+    }
+   ],
+   "note": "목표는 '약 20% 미달' 보도로 역산한 추정치다.",
+   "source": "Investing.com(WSJ 인용)"
+  }
+ ],
+ "tg": "Gary Marcus 는 OpenAI 가 상장하지 못할 확률을 적어도 40%로 보고, 해자 없는 모델 경쟁과 먼저 상장한 Anthropic 이 OpenAI 를 압박한다고 주장했다. 외부 보도로 OpenAI 는 4분기 매출 목표에 약 20% 못 미쳤고 300억 달러 목표 펀딩은 약 110억 달러만 1차 마감했다.",
+ "tg_body": "RiskReversal Pod 의 Dan Nathan 이 AI 회의론자 Gary Marcus 를 다시 불렀다. Marcus 는 2023년부터 LLM 은 기술적 해자가 없어 상품화와 가격 전쟁으로 간다고 말해 왔고, 업계가 결국 신경망에 기호 AI 를 붙이는 쪽으로 갔다고 주장했다.\n\nOpenAI 에 대해서는 'AI 판 WeWork'가 될 수 있다고 했다. 4분기 매출 전망을 놓쳤고, 초고속 성장 없이는 약정을 감당할 수 없으며, Anthropic 이 먼저 상장해 그 주가에 운명이 걸렸다는 것이다. 상장하지 못할 확률은 적어도 40%, 그 경우 Microsoft 등에 3천억~4천억 달러 수준으로 팔릴 수 있다고 추측했다.\n\n쉬운 작업 80%는 누구나 하고 가장 어려운 10%는 아무도 못 해, 프런티어 랩의 틈새는 그 사이 10%뿐이라고 봤다. 코딩이 킬러 앱에 가장 가깝지만 업계 지출에 비하면 작다고 했다. Altman 은 Kalanick 에, Amodei 는 자기를 속이는 사람에 빗댔다.\n\n엔비디아는 가장 늦게 무너질 줄 알았는데 첫 균열이 됐다며, 중국 판매가 막히면 칩 과잉이 올 수 있다고 했다. 장기적으로는 싸진 로컬 오픈 모델이 데이터센터 투자에 불리하다고 봤다.\n\n외부 보도로 OpenAI 는 11월 말 연환산 매출 약 500억 달러로 목표에 약 20% 못 미쳤고, 펀딩은 약 110억 달러만 1차 마감했다. 반면 Anthropic 은 공모가 대비 87% 올라 시가총액 2조 달러를 넘겨, 해자 없음 주장의 반례로도 읽힌다.",
+ "transcript_source": "audio",
+ "no_transcript": false,
+ "written": "2026-12-20 22:10 KST"
+}
