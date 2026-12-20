@@ -2104,6 +2104,7 @@
   "trk:open-ai:543be7fd58cd",
   "trk:open-ai:55567e213929",
   "trk:open-ai:55e6d10937a9",
+  "trk:open-ai:5630f2ad7646",
   "trk:open-ai:56a0d9201157",
   "trk:open-ai:58cd80f1e510",
   "trk:open-ai:59c53554092a",
@@ -2711,6 +2712,7 @@
   "trk:t-dbe684bf:e5cbac0a0716",
   "trk:t-f05c5b60:05f7447e1bdf",
   "trk:t-f05c5b60:0760d986ecae",
+  "trk:t-f05c5b60:1bf0474876e0",
   "trk:t-f05c5b60:43bdc19fc157",
   "trk:t-f05c5b60:45c1b13c3541",
   "trk:t-f05c5b60:6eb521a3ed9c",
@@ -2725,6 +2727,7 @@
   "trk:warren-buffett:2815c65d1cea",
   "trk:warren-buffett:3b81d6cc2433",
   "trk:warren-buffett:7943ad329ffa",
+  "trk:warren-buffett:9467fcf50fe0",
   "trk:warren-buffett:f3a23443ea57",
   "trk:x-dylan522p:071cfc841ddb",
   "trk:x-dylan522p:145aef86a946",
@@ -3251,15 +3254,6 @@
   "weekly:2026-12-07"
  ],
  "msg": {
-  "pod:2026-12-10-sixsigma-aObmx_qthYM": [
-   2376
-  ],
-  "pod:2026-12-10-nopriors-how-devin-hit-1-3b-in-2-years-cognition-ceo-scot": [
-   2377
-  ],
-  "jpm:2026-12-10 21:26 KST": [
-   884
-  ],
   "pod:2026-12-10-ilb-ben-asher-spector-inside-the-ai-lab-teaching-mod": [
    2378
   ],
@@ -4799,8 +4793,17 @@
   ],
   "trk:jp-reduced-tax:bd4fd32a4eac": [
    2795
+  ],
+  "trk:open-ai:5630f2ad7646": [
+   2796
+  ],
+  "trk:warren-buffett:9467fcf50fe0": [
+   2797
+  ],
+  "trk:t-f05c5b60:1bf0474876e0": [
+   2798
   ]
  },
  "topics": {},
- "topic_fail_at": 1797780231.049152
+ "topic_fail_at": 1797787627.541383
 }
