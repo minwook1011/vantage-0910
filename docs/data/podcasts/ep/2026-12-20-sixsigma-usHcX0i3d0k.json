@@ -1,0 +1,236 @@
+{
+ "id": "2026-12-20-sixsigma-usHcX0i3d0k",
+ "title_ko": "2008년 금융위기 때 무너질 뻔한 Ken Griffin 은 어떻게 폭락장의 최강 포식자가 됐나",
+ "guest": {
+  "name": "Ken Griffin",
+  "role": "Citadel 창업자·CEO — 본인 강연·대담 발언을 엮은 해설 영상(식스시그마)"
+ },
+ "guest_profile": [
+  {
+   "name": "켄 그리핀(Ken Griffin)",
+   "title": "Citadel 창업자·CEO, Citadel Securities 최대주주",
+   "what": "멀티 전략 헤지펀드 Citadel 을 이끈다. Forbes 는 2026년 3월 기준 운용자산을 680억 달러로 집계했다. 시장조성 회사 Citadel Securities 도 지배한다.",
+   "career": "1986년 하버드에 입학해 기숙사 방에서 전환사채 차익거래를 시작했고, 1987년 가족·지인 돈 26만5천 달러로 첫 펀드를 꾸렸다. 1989년 졸업 뒤 시카고로 옮겨 1990년 스물두 살에 Citadel 을 세웠다. 2002년 Citadel Securities 를 만들었고, 2022년 본사를 마이애미로 옮겼다.",
+   "track": "Citadel 펀드는 2022년 투자자에게 약 160억 달러를 벌어 줘 헤지펀드 연간 수익 금액 최고 기록을 세웠다(LCH Investments 추정, Fortune 보도). 반대로 2008년에는 주력 펀드 Kensington·Wellington 이 약 55% 잃었다. Forbes 2026년 3월 순자산 추정 498억 달러.",
+   "why": "레버리지 펀드가 한 번 무너질 뻔했다가 반대로 남의 강제 매도 물량을 받아 가는 쪽이 된 과정을 본인이 직접 설명한다. 2026년 7월 AI 주식 급락의 반대편에 섰던 당사자다."
+  },
+  {
+   "name": "레오폴드 아셴브레너(Leopold Aschenbrenner)",
+   "title": "헤지펀드 Situational Awareness 창업자",
+   "what": "AI 인프라·반도체에 집중 투자하는 헤지펀드 Situational Awareness 를 운용한다. 영상과 보도에 따르면 상장 주식 규모가 약 160억 달러였다.",
+   "career": "OpenAI 초정렬(superalignment) 팀 연구원으로 일하다 2024년 회사를 떠났고, 같은 해 AI 발전 경로를 다룬 장문 에세이 'Situational Awareness' 를 내고 같은 이름의 펀드를 세웠다.",
+   "track": "2026년 6월 말 13F 기준 최대 보유 종목은 Sandisk(56.7억 달러)·Micron(55.7억 달러)으로 둘이 전체의 55.6%였다. 7월 한 달 약 67% 손실이 보도됐고, 9월 말 13F 에서는 두 종목이 모두 사라졌다.",
+   "why": "이 영상에서 '빌린 돈 때문에 팔아야 했던' 쪽의 사례다. 메모리 주식 쏠림과 레버리지가 어떻게 강제 매도로 이어지는지 보여 준다."
+  }
+ ],
+ "company": {
+  "name": "Citadel · Situational Awareness · SK하이닉스 · Micron · Sandisk",
+  "sector": "헤지펀드 · 레버리지 · 메모리 반도체 주식",
+  "what": "2008년 강제 매도로 무너질 뻔했던 Citadel 이 2026년 AI 주식 급락 때 남의 강제 매도 물량을 받아 간 과정과 그 교훈"
+ },
+ "topic": "Ken Griffin 이 1987년 폭락, 2008년 위기, 2026년 7월 Situational Awareness 매입을 거치며 레버리지에 대해 배운 것",
+ "headline": "2008년엔 팔아야 했고 2026년엔 남이 판 걸 샀다 — 차이는 '강제 매도당하지 않는 구조'",
+ "tldr": [
+  "2026년 7월 AI 주식 급락 때 Citadel 주식 펀드는 출범 뒤 최대인 약 14% 수익, 같은 달 Situational Awareness 는 약 67% 손실",
+  "Citadel 은 SA 의 상장 주식(약 160억 달러) 대부분을 24시간 안에 시세보다 10% 넘게 싸게 샀고, 100건 넘는 블록딜로 위험의 80% 이상을 덜어냈다",
+  "2008년 Citadel 은 리먼 파산 뒤 16주 만에 자본 절반을 잃고 환매를 멈췄다 — 주력 펀드 연간 손실 약 55%",
+  "Griffin 의 교훈: 은행이 아니면 은행처럼 굴지 마라 — 위기 때 바로 팔 수 있는 자산, 빌린 돈에 휘둘리지 않는 자금 구조",
+  "SA 가 많이 들고 있던 SK하이닉스·Micron·Sandisk 같은 메모리 주식이 쏠림 매매의 직격탄을 맞았다",
+  "2026년 10월에도 Citadel Wellington 은 +1.7%, Millennium 은 −2.3% 로 갈렸다(보도)"
+ ],
+ "summary_md": "### 0. 이 영상은\n- 식스시그마가 Ken Griffin 의 공개 강연·대담(2013년 시카고 이코노믹 클럽, 2022년 블룸버그 대담, 2026년 5월 스탠퍼드 경영대학원 등) 발언을 엮어, Citadel 이 **2008년의 피해자에서 2026년의 포식자**로 바뀐 과정을 따라가는 해설 편이다.\n- 질문은 하나다. 18년 전 살아남으려고 자산을 팔던 회사가 왜 2026년에는 남이 팔 수밖에 없던 주식을 하루 만에 살 수 있었나.\n\n### 1. 2026년 7월, 같은 달 정반대의 두 펀드\n- 영상은 2026년 7월에서 시작한다. AI 주식이 한꺼번에 떨어진 달에 Citadel 의 주식 펀드는 약 14%를 벌어 출범 뒤 가장 좋은 달을 보냈다.\n- 같은 달 OpenAI 연구원 출신 Leopold Aschenbrenner 의 펀드 Situational Awareness 는 **약 67%를 잃었다**. 이 펀드는 돈을 빌려 SK하이닉스·Micron·Sandisk 같은 메모리 주식을 사 두었는데, 주가가 빠지자 증권사가 증거금을 더 요구했고 결국 상장 주식을 거의 다 내놓아야 했다.\n- 약 160억 달러 규모였던 그 상장 주식 대부분을 24시간 안에 시세보다 10% 넘게 싸게 사 간 곳이 Citadel 이다. Griffin 은 나중에 하룻밤에 사기엔 복잡한 포트폴리오였지만 결과는 괜찮았다는 식으로 담담하게 말했다.\n\n[[chart:1]]\n\n- 석 달 뒤 이 거래를 설명하던 Griffin 이 먼저 꺼낸 이야기는 2008년이었다. Morgan Stanley 가 일본 쪽 자금을 구하지 못하고 무너졌다면 자신도 지금 무대에 없었을 것이라는 취지다.\n\n### 2. 기숙사 방에서 시작한 펀드와 '운 좋은 소년'\n- Griffin 은 1986년 하버드에 들어가 1학년 때 잡지 기사를 보고 홈쇼핑 회사 주가 하락에 거는 계약을 사서 몇천 달러를 벌었다.\n- 1987년 친구 둘과 가족·지인 돈 **26만5천 달러**로 작은 헤지펀드를 만들었다. 실시간 시세를 받으려고 건물 옥상에 위성 안테나를 달고 케이블을 기숙사 방까지 끌어온 일화도 직접 말한다.\n- 전략은 **전환사채 차익거래**다. 주식으로 바꿀 수 있는 회사채를 사고 같은 회사 주식은 빌려서 팔아 두어 두 값의 차이로 번다.\n- 그는 오르는 장에서는 포트폴리오가 어떻게 움직일지 계산이 섰지만 떨어지는 장에서는 계산이 흐릿했다고 했다. 그래서 대충 계산한 것보다 주식을 더 많이 빌려 팔아 두었다.\n- 한 달 뒤 1987년 10월 19일 다우지수가 하루에 22.6% 빠졌고, 그의 펀드는 돈을 벌었다. 바깥에서는 천재라 불렀지만 Griffin 스스로는 폭락을 내다본 게 아니라 운이 좋았다고 정리한다. 이 기록 덕분에 곧 100만 달러를 굴리게 됐다.\n\n### 3. 20년 무패, 그리고 과신\n- 1990년 시카고에서 Citadel 을 세웠고, 1990~2007년 **고점 대비 10% 넘게** 떨어진 적이 한 번도 없었다. 직원은 3명에서 1,300~1,400명으로 늘었다.\n- 2006~2007년 24개월 동안 매매로 **130억 달러**를 벌었다. Griffin 은 이 숫자가 당시 Amazon 이 창업 이후 번 돈 전부보다 많았다고 비교한다.\n- Citadel 은 은행처럼 돈을 빌려 자기 자본보다 훨씬 큰 자산을 들고 있었다. 그는 은행 밖에서 가장 큰 대차대조표 가운데 하나를 운영했고, 그 성공이 자신감을 넘어 **과신**을 키웠다고 했다. 2008년 위기를 내다보지 못한 것을 경력 최대의 실수로 꼽는다.\n\n### 4. 2008년, 16주 만에 자본 절반\n- 2008년 9월 15일 리먼 브라더스가 파산하자 은행끼리 돈을 빌려주지 않았고, Citadel 이 쥐고 있던 회사채·전환사채 값이 같이 떨어졌다. 한 주에 수억 달러씩 잃었고, CNBC 중계차가 회사 앞에서 파산 소식을 기다렸다고 Griffin 은 회상한다.\n- 10월 24일 투자자 약 1,000명과 전화 회의를 열어 펀드 자본의 30% 넘게를 현금으로 들고 있다고 밝혔지만, 11월에 주력 펀드는 12.7%를 더 잃었다. 경쟁 헤지펀드가 돌린 **'파산 가능성 큰 다섯 곳'** 명단에도 들었다.\n- 12월 초 투자자들이 두 주력 펀드에서 12억 달러 환매를 요청했고, 12월 5일 기준 두 펀드는 연초보다 49.5% 줄어 있었다. 12월 12일 Griffin 은 연말 **환매를 멈췄다**. 돈을 돌려주는 날은 빨라야 이듬해 3월 31일이었다.\n- 그는 자산을 팔고, 사업부를 닫고, 사람을 내보내고, 경영진이 투자자 대신 5억 달러 비용을 떠안으면서 하루씩 시간을 벌었다고 말한다. 그해 주력 펀드는 **약 55% 손실**로 마감했고 투자자 손실은 80억 달러였다.\n\n[[chart:2]]\n\n- 2009년 주력 펀드는 약 60%를 벌어 손실 일부를 되찾았고, 그해 11월 말 환매도 다시 받았다.\n\n### 5. 은행이 아니면 은행처럼 굴지 마라\n- 2008년 미국 정부는 무너지는 은행에는 돈을 댔지만 은행이 아닌 Citadel 에는 그런 안전망이 없었다. Griffin 의 결론은 단순하다. 연준 창구가 없는 회사는 은행처럼 빌린 돈으로 오래 들고 있어야 하는 자산을 쥐면 안 된다.\n- 그 뒤 Citadel 은 위기에도 바로 팔 수 있는 자산, 매일 많이 거래돼 값이 보이는 시장으로 돈을 옮기고, 빌린 돈으로 오래 버텨야 하는 자산은 줄였다고 영상은 설명한다.\n- 2022년 Citadel 펀드는 투자자에게 **160억 달러**를 벌어 줘 헤지펀드 한 해 수익 금액으로 역대 최대를 기록했다.\n- 같은 해 대담에서 Griffin 은 잘못된 일은 책임지고 객관적으로 돌아보고, 잘된 일은 운과 실력을 나눠 따져 보라고 했다. 그리고 **시장이 완전히 틀리는 일은 드물다**며, 투자가 안 풀리면 내가 무엇을 모르는지부터 물으라고 강조했다.\n\n### 6. 다시 2026년 — 세 개의 중간 크기 폭풍\n- 2026년 7월 Situational Awareness 가 증거금을 맞추지 못하자 Citadel 은 상장 주식 대부분을 하루 만에 넘겨받았다. Griffin 은 이런 국면에 포트폴리오를 사면 '급하게 쏟아질 물량' 걱정이 사라지면서 값이 꽤 빠르게 되돌아오는 경우가 많았다고 설명한다.\n- Citadel 은 넘겨받은 주식을 100건 넘는 대량 매매로 40억 달러어치 넘게 나눠 팔아 **8월 중순까지 위험의 80% 이상**을 덜어냈다.\n- Griffin 은 SA 가 완벽한 폭풍이 아니라 중간 크기 폭풍 세 개를 한꺼번에 맞았고, 고점에서 레버리지가 너무 컸던 것이 문제였다고 봤다.\n- 영상의 정리는 이렇다. 빚이 많은 펀드는 값이 빠질 때 팔지 말지를 스스로 정하지 못한다. 2008년의 Citadel 이 그랬고 2026년의 SA 가 그랬다. 2026년 10월에도 Millennium 은 2.3%, Point72 는 2%를 잃은 반면 Citadel Wellington 은 1.7%를 벌었다.\n- 마무리로 Griffin 은 오래 살아남은 레버리지 금융회사라면 누구나 벼랑 끝에 몰렸던 순간이 역사에 각주로 남는다고 말한다. 폭락장에서 남의 주식을 싸게 사는 회사는, 빌린 돈 때문에 팔아야 하는 처지를 미리 없앤 회사라는 것이 영상의 결론이다.\n",
+ "insights_md": "### 투자 관점\n- **강제 매도는 가격이 아니라 구조에서 나온다.** 영상의 핵심은 '무엇을 샀나'보다 '언제 팔지를 누가 정하나'다. 레버리지를 쓴 펀드는 증거금 요구가 오면 가격과 상관없이 팔아야 하고, 그 물량은 유동성을 가진 쪽에 할인된 값으로 넘어간다. 2026년 7월 SA 물량을 약 10% 할인에 받아 간 Citadel 이 그 사례다.\n- **쏠림 종목의 위험.** SA 는 6월 말 기준 Sandisk·Micron 두 종목이 미국 보유분의 55.6%였다(13F). 같은 종목을 여러 레버리지 펀드가 함께 들고 있으면, 한 곳의 강제 매도가 다른 곳의 손실로 번진다. 메모리 주식(SK하이닉스·삼성전자·Micron·Sandisk·Western Digital)은 2026년 하반기 이런 쏠림 매매의 영향을 크게 받은 업종이다.\n\n[[chart:5]]\n\n- **한국 투자자에게 주는 시사점.** SA 의 SK하이닉스 보유분은 미국 13F 에 잡히지 않는다. 외국계 헤지펀드의 한국 주식 레버리지 포지션은 공시로 확인하기 어렵다는 점을 염두에 둘 필요가 있다. 대신 외국인 순매도 급증·공매도 잔고·블록딜 공시가 간접 신호가 된다.\n- **멀티 전략 펀드의 성과 분산.** 같은 달에도 Citadel(+1.7%)과 Millennium(−2.3%)의 결과가 갈렸다(2026년 10월 보도). 대형 헤지펀드 성과는 시장 방향보다 위험 관리·자금 조달 구조의 차이를 반영한다.\n\n### 반론·리스크\n- Citadel 의 2026년 수익은 SA 매입이라는 일회성 거래 덕이 컸다. 같은 기회가 반복된다는 보장은 없다.\n- 영상은 Griffin 본인 발언 위주라 Citadel 에 우호적이다. 2008년 손실을 메우기까지(최고 수익 기준선 회복) 2012년 1월까지 걸렸다는 점도 함께 봐야 한다.\n\n### 체크포인트\n- 대형 헤지펀드 분기 13F(2월 중순 제출) — 메모리·AI 인프라 종목 쏠림이 다시 커지는지.\n- 프라임 브로커(Goldman Sachs·Morgan Stanley) 헤지펀드 레버리지 지표 보도.\n- 메모리 업종의 외국인 수급·블록딜 공시.\n",
+ "deep_md": "### 1. 팩트 체크 — 대본 수치와 외부 자료\n- 2026년 7월 거래 — 대본과 외부 보도를 맞춰 봤다: CNBC 는 Griffin 이 8월 21일 고객 서한에서 **100건 넘는 블록딜**, 시가 40억 달러 이상을 팔아 원래 매입한 포트폴리오 위험의 80% 넘게를 덜어냈다고 밝혔다고 보도했다. 대본의 설명과 일치한다. 매입 범위는 보도마다 '대부분'과 '전부'로 엇갈리고, 거래일은 7월 30일 개장 전 블록 거래로 보도됐다. Citadel·SA 모두 당시 공식 논평은 하지 않았다.\n- **Citadel 7월 성과**: The Daily Upside 보도로는 주식 펀드 14.2%(출범 뒤 최대), 전술 매매 펀드 약 11%, 주력 Wellington 5.9%(2022년 이후 최고의 달)였다. 대본의 '주식 펀드 14%'와 같다. 다만 Reuters 계열 초기 보도는 Wellington 7월 수익을 0.74% 로 전해, 거래 반영 전후로 수치가 달라진 것으로 보인다. **익명 소식통 기반 수치**라 Citadel 이 공식 확인한 것은 아니다.\n\n[[chart:3]]\n\n- SA 의 7월 손실 67%: 여러 매체가 같은 수치를 전했지만 펀드 서한 원문은 확인하지 못했다. SA 에는 비상장 지분, 특히 Anthropic 지분(FT 추정 약 50억 달러)이 남았다는 보도가 있다.\n- 2008년 수치: 두 주력 펀드(Kensington·Wellington) 12월 5일까지 −49.5%, 12억 달러 환매 요청, 12월 12일 연말 환매 중단, 재개 가능 시점 2009년 3월 31일 — 모두 당시 보도와 일치한다. 연간 손실 약 55% 도 Bloomberg 등 여러 보도와 같다. 두 펀드가 최고 기준선을 회복한 시점은 2012년 1월로 전해진다.\n- 2022년 160억 달러: LCH Investments 추정으로 John Paulson 의 2007년 서브프라임 공매도 수익(약 150억~156억 달러)을 넘는 헤지펀드 사상 최대 연간 수익이었다(Fortune).\n- 2026년 10월: AlphaMaven 이 전한 보도로 Wellington +1.7%(연초 대비 15.3%), Millennium −2.3%(연초 대비 5.7%). 대본의 Point72 −2% 는 외부 자료로 **확인 못 함**.\n\n[[chart:4]]\n\n### 2. 밸류체인과 관련 상장사\n- **메모리 반도체**: SA 의 6월 말 13F 상위 종목은 Sandisk(SNDK)·Micron(MU)이었고, 영상은 SK하이닉스(000660)도 주요 보유 종목으로 든다. 9월 말 13F 에서는 Sandisk·Micron·Bloom Energy 보유가 사라졌다. TIKR 는 9월 말 이후 Sandisk 가 64%, Micron 이 38% 떨어졌다고 집계했고, FourWeekMBA 는 SK하이닉스가 11월 27일 6월 고점보다 약 63% 낮았다고 전했다. 삼성전자·Western Digital 도 같은 업종 흐름의 영향권이다.\n- 유동성 공급자: Citadel·Citadel Securities 는 비상장이다. 상장사 가운데선 프라임 브로커인 Goldman Sachs·Morgan Stanley·JPMorgan 이 헤지펀드 레버리지의 공급자로, 강제 청산 국면의 상대방이다. 2008년 Griffin 이 언급한 'Morgan Stanley 의 일본 자금'은 Mitsubishi UFJ 의 출자를 가리킨다.\n\n### 3. 숫자의 맥락\n- SA 상장 주식 약 160억 달러는 6월 말 13F 의 Sandisk·Micron 합계(약 112억 달러)와 견주면 두 종목 의존도가 얼마나 컸는지 드러난다. **두 종목이 55.6%**인 포트폴리오는 업종 하나가 꺾이면 펀드 전체가 흔들린다.\n- Citadel 이 10% 할인에 사서 40억 달러 넘게를 나눠 판 구조는, 할인 폭이 곧 유동성 공급의 대가라는 점을 보여 준다. 시장이 안정되자 값이 되돌아왔다는 Griffin 설명과 7월 성과 급등이 맞물린다.\n\n### 4. 반론과 리스크\n- **생존자 편향**: 영상은 살아남은 Citadel 의 회고다. 2008년 같은 구조로 무너진 펀드도 많았고, Citadel 이 버틴 데는 Morgan Stanley 구제 같은 외부 변수가 있었다고 Griffin 스스로 인정한다.\n- **Citadel 도 레버리지를 쓴다**: 멀티 전략 펀드는 여전히 높은 총 익스포저를 쓴다. '강제 매도를 없앴다'는 것은 자금 조달 만기·환매 조건·유동 자산 비중을 관리했다는 뜻이지 레버리지를 안 쓴다는 뜻이 아니다.\n- **보도 수치의 한계**: 7월·10월 월간 수익률은 대부분 익명 소식통 보도다. 헤지펀드는 공시 의무가 없어 월간 성과를 외부에서 검증할 길이 마땅치 않고, 같은 달 수치도 보도 시점에 따라 달라질 수 있다(7월 Wellington 0.74% 대 5.9%).\n\n### 5. 앞으로 볼 것\n- 2027년 2월 중순 4분기 13F — SA 의 남은 미국 상장 주식과 다른 AI 집중 펀드의 메모리 쏠림.\n- Citadel 2026년 연간 성과 발표(1월 초 보도 관행) — SA 거래가 연간 실적에 얼마나 기여했는지.\n- 메모리 업종 외국인 수급과 블록딜 — 레버리지 해소 물량이 다시 나오는지.\n",
+ "sources": [
+  {
+   "label": "CNBC — Griffin 고객 서한: SA 포트폴리오 위험 80% 이상 해소, 100건 넘는 블록딜",
+   "url": "https://www.cnbc.com/2026/08/21/citadel-situational-awareness-ken-griffin.html"
+  },
+  {
+   "label": "The Daily Upside — Citadel 7월 펀드별 수익률(주식 14.2%·전술 약 11%·Wellington 5.9%), 160억 달러·10% 할인",
+   "url": "https://www.thedailyupside.com/finance/hedge-funds/citadels-flagship-fund-posts-best-month-in-years-after-buying-ai-hedge-funds-distressed-book/"
+  },
+  {
+   "label": "Yahoo Finance — Citadel 의 SA 포트폴리오 매입과 강제 청산 배경",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/citadel-buys-ai-fund-situational-013015815.html"
+  },
+  {
+   "label": "Yahoo Finance(Reuters) — Wellington 7월 0.74% 초기 보도",
+   "url": "https://sg.finance.yahoo.com/news/citadels-flagship-fund-wellington-0-164319864.html"
+  },
+  {
+   "label": "AlphaMaven — 2026년 10월 Wellington +1.7%, Millennium −2.3%",
+   "url": "https://alpha-maven.com/story/hedge-fund/citadels-wellington-fund-rose-17-in-october-as-peers-slid"
+  },
+  {
+   "label": "Traders Union — SA 6월 말 13F: Sandisk 56.7억·Micron 55.7억 달러",
+   "url": "https://tradersunion.com/news/financial-news/show/3012013-situational-awareness-sandisk-micron-ai-bets/"
+  },
+  {
+   "label": "TIKR — SA 9월 말 13F 매도, 이후 Sandisk·Micron 하락률",
+   "url": "https://www.tikr.com/blog/leopold-aschenbrenner-dumps-these-3-stocks"
+  },
+  {
+   "label": "FourWeekMBA — SK하이닉스 6월 고점 대비 약 63% 하락",
+   "url": "https://fourweekmba.com/ai-aschenbrenners-sk-hynix-bet-rose-16-fold-then-fell-63/"
+  },
+  {
+   "label": "Business Standard — 2008년 12월 Citadel 두 펀드 환매 중단, −49.5%, 12억 달러 요청",
+   "url": "https://www.business-standard.com/amp/article/markets/citadel-stops-withdrawals-from-two-hedge-funds-108121401044_1.html"
+  },
+  {
+   "label": "Bloomberg — Citadel's Year to Forget(2008년 손실)",
+   "url": "https://www.bloomberg.com/news/articles/2008-12-30/citadels-year-to-forget"
+  },
+  {
+   "label": "Fortune — Citadel 2022년 160억 달러, 헤지펀드 사상 최대",
+   "url": "https://fortune.com/2023/01/23/how-ken-griffins-citadel-beat-the-rest-of-the-hedge-fund-industry-and-soared-to-a-16-billion-return-in-2022/"
+  },
+  {
+   "label": "Wikipedia — Citadel LLC(설립·연혁·2008년 손실과 회복)",
+   "url": "https://en.wikipedia.org/wiki/Citadel_LLC"
+  },
+  {
+   "label": "Wikipedia — Leopold Aschenbrenner(경력·펀드)",
+   "url": "https://en.wikipedia.org/wiki/Leopold_Aschenbrenner"
+  },
+  {
+   "label": "Forbes — Ken Griffin 프로필(순자산·운용자산)",
+   "url": "https://www.forbes.com/profile/ken-griffin/"
+  },
+  {
+   "label": "영상 원본 — Stanford GSB, Conversation with Ken Griffin(2026.05)",
+   "url": "https://youtu.be/Csjy_A3Kj9s"
+  }
+ ],
+ "charts": [
+  {
+   "at": "tldr",
+   "title": "2026년 7월, 같은 급락장 정반대 결과",
+   "sub": "%, 2026년 7월 한 달 수익률",
+   "type": "bar",
+   "unit": "%",
+   "labels": [
+    "Citadel 주식 펀드",
+    "Situational Awareness"
+   ],
+   "series": [
+    {
+     "name": "7월 수익률",
+     "values": [
+      14,
+      -67
+     ]
+    }
+   ],
+   "note": "레버리지로 메모리 주식에 쏠린 펀드의 강제 매도 물량을 유동성 있는 쪽이 받아 갔다.",
+   "source": "대본(식스시그마)"
+  },
+  {
+   "at": "summary",
+   "title": "2008~2009년 Citadel 주력 펀드",
+   "sub": "%, 연초 대비 누적 / 연간 수익률",
+   "type": "bar",
+   "unit": "%",
+   "labels": [
+    "2008.12.5 누적",
+    "2008 연간",
+    "2009 연간"
+   ],
+   "series": [
+    {
+     "name": "수익률",
+     "values": [
+      -49.5,
+      -55,
+      60
+     ]
+    }
+   ],
+   "note": "−55% 뒤 +60% 를 벌어도 원금 회복엔 못 미친다(0.45×1.6=0.72).",
+   "source": "대본(식스시그마)"
+  },
+  {
+   "at": "deep",
+   "title": "Citadel 펀드별 2026년 7월 수익률",
+   "sub": "%, SA 포트폴리오 매입이 반영된 달",
+   "type": "hbar",
+   "unit": "%",
+   "labels": [
+    "주식 펀드",
+    "전술 매매 펀드",
+    "Wellington(주력)"
+   ],
+   "series": [
+    {
+     "name": "7월",
+     "values": [
+      14.2,
+      11,
+      5.9
+     ]
+    }
+   ],
+   "note": "주식 펀드는 출범 뒤 최대, Wellington 은 2022년 이후 최고의 달 — 익명 소식통 보도.",
+   "source": "The Daily Upside"
+  },
+  {
+   "at": "deep",
+   "title": "2026년 10월 대형 멀티 전략 펀드 성과",
+   "sub": "%, 10월 한 달과 연초 대비",
+   "type": "bar",
+   "unit": "%",
+   "labels": [
+    "Citadel Wellington",
+    "Millennium"
+   ],
+   "series": [
+    {
+     "name": "10월",
+     "values": [
+      1.7,
+      -2.3
+     ]
+    },
+    {
+     "name": "연초 대비",
+     "values": [
+      15.3,
+      5.7
+     ]
+    }
+   ],
+   "note": "같은 흔들림 속에서도 결과가 갈렸다 — Point72 수치는 외부 자료로 확인 못 함.",
+   "source": "AlphaMaven(Hedgeweek·Opalesque 인용)"
+  },
+  {
+   "at": "insights",
+   "title": "SA 미국 상장 주식 상위 2종목(2026년 6월 말)",
+   "sub": "억 달러, 13F 기준",
+   "type": "hbar",
+   "unit": "억 달러",
+   "labels": [
+    "Sandisk",
+    "Micron"
+   ],
+   "series": [
+    {
+     "name": "보유 평가액",
+     "values": [
+      56.7,
+      55.7
+     ]
+    }
+   ],
+   "note": "두 종목이 미국 보유분의 55.6% — 메모리 업종 하나에 펀드가 걸려 있었다. SK하이닉스는 13F 에 안 잡힌다.",
+   "source": "Traders Union(13F)"
+  }
+ ],
+ "tg": "2026년 7월 AI 주식 급락 때 Citadel 주식 펀드는 약 14%를 벌었고 Situational Awareness 는 약 67%를 잃었다. Citadel 은 SA 상장 주식 대부분을 하루 만에 10% 넘게 싸게 사 위험 80% 이상을 되팔았다. 2008년 16주 만에 자본 절반을 잃었던 Griffin 이 얻은 교훈은 '빌린 돈에 휘둘려 팔지 않는 구조'다.",
+ "tg_body": "식스시그마가 Ken Griffin 의 강연·대담을 엮어 Citadel 의 18년을 따라갔다. 2026년 7월 AI 주식이 한꺼번에 빠진 달, Citadel 주식 펀드는 약 14%를 벌었고 메모리 주식을 빚내 사 둔 Situational Awareness 는 약 67%를 잃었다. Citadel 은 SA 상장 주식 약 160억 달러어치 대부분을 하루 만에 시세보다 10% 넘게 싸게 샀다.\n\nGriffin 은 1987년 하버드 기숙사에서 26만5천 달러로 펀드를 시작했고, 하락장 계산이 서지 않아 공매도를 늘려 둔 덕에 그해 폭락에서 돈을 벌었다. 본인은 이를 실력이 아닌 운으로 센다.\n\n1990년 세운 Citadel 은 2007년까지 10% 넘게 빠진 적이 없었고 2년간 130억 달러를 벌었다. 하지만 2008년 리먼 파산 뒤 16주 만에 자본 절반을 잃고 환매를 멈췄으며 그해 주력 펀드는 약 55% 손실을 냈다.\n\n그가 얻은 교훈은 은행이 아니면 은행처럼 굴지 말라는 것이다. 위기에도 팔 수 있는 자산으로 옮기고 빚 때문에 강제로 팔 일을 없앴다. 2022년에는 투자자에게 160억 달러를 벌어 줘 업계 기록을 세웠다.\n\n외부 보도로는 Citadel 이 8월까지 100건 넘는 블록딜로 넘겨받은 위험의 80% 이상을 덜어냈다. 다만 7월 펀드 수익률 등은 익명 소식통 보도이고, SA 의 Sandisk·Micron 쏠림(미국 보유분의 55.6%)이 강제 매도를 키웠다.",
+ "youtube": "https://www.youtube.com/watch?v=usHcX0i3d0k",
+ "image": "https://i.ytimg.com/vi/usHcX0i3d0k/hqdefault.jpg",
+ "transcript_source": "youtube",
+ "no_transcript": false,
+ "written": "2026-12-20 21:10 KST"
+}
