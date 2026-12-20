@@ -1,1806 +1,1806 @@
 {
- "updated": "2026-12-14 18:12 KST",
+ "updated": "2026-12-21 08:58 KST",
  "count": 300,
  "stocks": [
   {
    "ticker": "AAPL",
    "name": "애플",
    "sector": "IT하드웨어",
-   "mcap_usd": 4921323159552
+   "mcap_usd": 4908390023168
   },
   {
    "ticker": "GOOGL",
    "name": "알파벳",
    "sector": "인터넷·플랫폼",
-   "mcap_usd": 3305241837568
-  },
-  {
-   "ticker": "MSFT",
-   "name": "마이크로소프트",
-   "sector": "소프트웨어·클라우드",
-   "mcap_usd": 3266857140224
+   "mcap_usd": 3472931946496
   },
   {
    "ticker": "NVDA",
    "name": "엔비디아",
    "sector": "반도체",
-   "mcap_usd": 3060719943680
+   "mcap_usd": 3389279961088
+  },
+  {
+   "ticker": "MSFT",
+   "name": "마이크로소프트",
+   "sector": "소프트웨어·클라우드",
+   "mcap_usd": 3357753737216
   },
   {
    "ticker": "AMZN",
    "name": "아마존",
    "sector": "인터넷·플랫폼",
-   "mcap_usd": 2729127968768
-  },
-  {
-   "ticker": "META",
-   "name": "메타플랫폼스",
-   "sector": "인터넷·플랫폼",
-   "mcap_usd": 1757006921728
-  },
-  {
-   "ticker": "TSM",
-   "name": "TSMC(ADR)",
-   "sector": "반도체",
-   "mcap_usd": 1716567015424
-  },
-  {
-   "ticker": "2222.SR",
-   "name": "사우디아람코",
-   "sector": "에너지",
-   "mcap_usd": 1699743533900
+   "mcap_usd": 2858777575424
   },
   {
    "ticker": "AVGO",
    "name": "브로드컴",
    "sector": "반도체",
-   "mcap_usd": 1674589372416
+   "mcap_usd": 1870773878784
+  },
+  {
+   "ticker": "TSM",
+   "name": "TSMC(ADR)",
+   "sector": "반도체",
+   "mcap_usd": 1841509040128
+  },
+  {
+   "ticker": "META",
+   "name": "메타플랫폼스",
+   "sector": "인터넷·플랫폼",
+   "mcap_usd": 1821219618816
+  },
+  {
+   "ticker": "2222.SR",
+   "name": "사우디아람코",
+   "sector": "에너지",
+   "mcap_usd": 1685626402716
   },
   {
    "ticker": "TSLA",
    "name": "테슬라",
    "sector": "경기소비재·자동차",
-   "mcap_usd": 1380184621056
-  },
-  {
-   "ticker": "LLY",
-   "name": "일라이릴리",
-   "sector": "헬스케어",
-   "mcap_usd": 1224649736192
+   "mcap_usd": 1554738315264
   },
   {
    "ticker": "BRK-B",
    "name": "버크셔해서웨이",
    "sector": "금융",
-   "mcap_usd": 1191260454912
+   "mcap_usd": 1224084291584
+  },
+  {
+   "ticker": "LLY",
+   "name": "일라이릴리",
+   "sector": "헬스케어",
+   "mcap_usd": 1171329646592
   },
   {
    "ticker": "WMT",
    "name": "월마트",
    "sector": "필수소비재",
-   "mcap_usd": 983236411392
-  },
-  {
-   "ticker": "005930.KS",
-   "name": "삼성전자",
-   "sector": "반도체",
-   "mcap_usd": 861840249269
+   "mcap_usd": 964311252992
   },
   {
    "ticker": "MU",
    "name": "마이크론",
    "sector": "반도체",
-   "mcap_usd": 858861535232
+   "mcap_usd": 911726346240
   },
   {
-   "ticker": "JPM",
-   "name": "JP모건",
-   "sector": "금융",
-   "mcap_usd": 804384145408
-  },
-  {
-   "ticker": "V",
-   "name": "비자",
-   "sector": "금융",
-   "mcap_usd": 800530038784
+   "ticker": "005930.KS",
+   "name": "삼성전자",
+   "sector": "반도체",
+   "mcap_usd": 864548329060
   },
   {
    "ticker": "AMD",
    "name": "AMD",
    "sector": "반도체",
-   "mcap_usd": 695590977536
+   "mcap_usd": 848783867904
+  },
+  {
+   "ticker": "JPM",
+   "name": "JP모건",
+   "sector": "금융",
+   "mcap_usd": 807916142592
+  },
+  {
+   "ticker": "V",
+   "name": "비자",
+   "sector": "금융",
+   "mcap_usd": 798311514112
   },
   {
    "ticker": "000660.KS",
    "name": "SK하이닉스",
    "sector": "반도체",
-   "mcap_usd": 633355738552
+   "mcap_usd": 643943475808
   },
   {
    "ticker": "XOM",
    "name": "엑슨모빌",
    "sector": "에너지",
-   "mcap_usd": 622244593664
+   "mcap_usd": 629464825856
   },
   {
    "ticker": "JNJ",
    "name": "존슨앤드존슨",
    "sector": "헬스케어",
-   "mcap_usd": 622241579008
+   "mcap_usd": 611721609216
   },
   {
    "ticker": "MA",
    "name": "마스터카드",
    "sector": "금융",
-   "mcap_usd": 576134905856
-  },
-  {
-   "ticker": "ABBV",
-   "name": "애브비",
-   "sector": "헬스케어",
-   "mcap_usd": 513987444736
+   "mcap_usd": 570446118912
   },
   {
    "ticker": "ASML.AS",
    "name": "ASML",
    "sector": "반도체",
-   "mcap_usd": 508358035533
-  },
-  {
-   "ticker": "COST",
-   "name": "코스트코",
-   "sector": "필수소비재",
-   "mcap_usd": 465493983232
+   "mcap_usd": 544550274609
   },
   {
    "ticker": "CSCO",
    "name": "시스코",
    "sector": "IT하드웨어",
-   "mcap_usd": 463553069056
+   "mcap_usd": 516342448128
+  },
+  {
+   "ticker": "ABBV",
+   "name": "애브비",
+   "sector": "헬스케어",
+   "mcap_usd": 504071159808
   },
   {
    "ticker": "PLTR",
    "name": "팔란티어",
    "sector": "소프트웨어·클라우드",
-   "mcap_usd": 433299947520
+   "mcap_usd": 492163956736
   },
   {
-   "ticker": "KO",
-   "name": "코카콜라",
+   "ticker": "COST",
+   "name": "코스트코",
    "sector": "필수소비재",
-   "mcap_usd": 405153153024
-  },
-  {
-   "ticker": "0700.HK",
-   "name": "텐센트",
-   "sector": "인터넷·플랫폼",
-   "mcap_usd": 403764653383
+   "mcap_usd": 461976829952
   },
   {
    "ticker": "PG",
    "name": "P&G",
    "sector": "필수소비재",
-   "mcap_usd": 401115512832
+   "mcap_usd": 403943227392
   },
   {
-   "ticker": "CVX",
-   "name": "셰브론",
-   "sector": "에너지",
-   "mcap_usd": 387265298432
+   "ticker": "KO",
+   "name": "코카콜라",
+   "sector": "필수소비재",
+   "mcap_usd": 401711628288
   },
   {
    "ticker": "PANW",
    "name": "팔로알토네트웍스",
    "sector": "소프트웨어·클라우드",
-   "mcap_usd": 361092218880
+   "mcap_usd": 400196468736
   },
   {
-   "ticker": "GE",
-   "name": "GE에어로스페이스",
-   "sector": "산업재·방산",
-   "mcap_usd": 357736120320
+   "ticker": "0700.HK",
+   "name": "텐센트",
+   "sector": "인터넷·플랫폼",
+   "mcap_usd": 391932429393
   },
   {
-   "ticker": "HD",
-   "name": "홈디포",
-   "sector": "경기소비재·자동차",
-   "mcap_usd": 345276809216
-  },
-  {
-   "ticker": "MRK",
-   "name": "머크",
-   "sector": "헬스케어",
-   "mcap_usd": 343088234496
-  },
-  {
-   "ticker": "1398.HK",
-   "name": "중국공상은행",
-   "sector": "금융",
-   "mcap_usd": 340828683125
-  },
-  {
-   "ticker": "0939.HK",
-   "name": "중국건설은행",
-   "sector": "금융",
-   "mcap_usd": 323312666852
-  },
-  {
-   "ticker": "BAC",
-   "name": "뱅크오브아메리카",
-   "sector": "금융",
-   "mcap_usd": 312786485248
-  },
-  {
-   "ticker": "UNH",
-   "name": "유나이티드헬스",
-   "sector": "헬스케어",
-   "mcap_usd": 306161975296
+   "ticker": "CVX",
+   "name": "셰브론",
+   "sector": "에너지",
+   "mcap_usd": 391362969600
   },
   {
    "ticker": "ORCL",
    "name": "오라클",
    "sector": "소프트웨어·클라우드",
-   "mcap_usd": 302978859008
+   "mcap_usd": 378177781760
+  },
+  {
+   "ticker": "GE",
+   "name": "GE에어로스페이스",
+   "sector": "산업재·방산",
+   "mcap_usd": 350760992768
+  },
+  {
+   "ticker": "1398.HK",
+   "name": "중국공상은행",
+   "sector": "금융",
+   "mcap_usd": 347560741187
+  },
+  {
+   "ticker": "MRK",
+   "name": "머크",
+   "sector": "헬스케어",
+   "mcap_usd": 335322742784
+  },
+  {
+   "ticker": "0939.HK",
+   "name": "중국건설은행",
+   "sector": "금융",
+   "mcap_usd": 335246420153
+  },
+  {
+   "ticker": "HD",
+   "name": "홈디포",
+   "sector": "경기소비재·자동차",
+   "mcap_usd": 331486527488
+  },
+  {
+   "ticker": "BAC",
+   "name": "뱅크오브아메리카",
+   "sector": "금융",
+   "mcap_usd": 321273757696
   },
   {
    "ticker": "INTC",
    "name": "인텔",
    "sector": "반도체",
-   "mcap_usd": 290464759808
+   "mcap_usd": 312521981952
   },
   {
-   "ticker": "AZN.L",
-   "name": "아스트라제네카",
+   "ticker": "UNH",
+   "name": "유나이티드헬스",
    "sector": "헬스케어",
-   "mcap_usd": 287884119213
-  },
-  {
-   "ticker": "NOVN.SW",
-   "name": "노바티스",
-   "sector": "헬스케어",
-   "mcap_usd": 285876433315
-  },
-  {
-   "ticker": "PM",
-   "name": "필립모리스",
-   "sector": "필수소비재",
-   "mcap_usd": 279716331520
-  },
-  {
-   "ticker": "RTX",
-   "name": "RTX",
-   "sector": "산업재·방산",
-   "mcap_usd": 278038708224
-  },
-  {
-   "ticker": "HSBA.L",
-   "name": "HSBC",
-   "sector": "금융",
-   "mcap_usd": 269666375773
-  },
-  {
-   "ticker": "OR.PA",
-   "name": "로레알",
-   "sector": "필수소비재",
-   "mcap_usd": 265308267269
-  },
-  {
-   "ticker": "SHEL.L",
-   "name": "셸",
-   "sector": "에너지",
-   "mcap_usd": 261896902737
-  },
-  {
-   "ticker": "NESN.SW",
-   "name": "네슬레",
-   "sector": "필수소비재",
-   "mcap_usd": 261401676955
-  },
-  {
-   "ticker": "IBM",
-   "name": "IBM",
-   "sector": "소프트웨어·클라우드",
-   "mcap_usd": 260191748096
-  },
-  {
-   "ticker": "AMGN",
-   "name": "암젠",
-   "sector": "헬스케어",
-   "mcap_usd": 255483314176
-  },
-  {
-   "ticker": "NFLX",
-   "name": "넷플릭스",
-   "sector": "인터넷·플랫폼",
-   "mcap_usd": 254140514304
-  },
-  {
-   "ticker": "MS",
-   "name": "모건스탠리",
-   "sector": "금융",
-   "mcap_usd": 253463199744
-  },
-  {
-   "ticker": "TXN",
-   "name": "텍사스인스트루먼트",
-   "sector": "반도체",
-   "mcap_usd": 252063547392
-  },
-  {
-   "ticker": "RY",
-   "name": "로열뱅크오브캐나다(ADR)",
-   "sector": "금융",
-   "mcap_usd": 250700333056
-  },
-  {
-   "ticker": "7203.T",
-   "name": "도요타",
-   "sector": "경기소비재·자동차",
-   "mcap_usd": 250106539614
-  },
-  {
-   "ticker": "TMO",
-   "name": "써모피셔",
-   "sector": "헬스케어",
-   "mcap_usd": 248742133760
-  },
-  {
-   "ticker": "AMAT",
-   "name": "어플라이드머티어리얼즈",
-   "sector": "반도체",
-   "mcap_usd": 245912027136
-  },
-  {
-   "ticker": "CAT",
-   "name": "캐터필러",
-   "sector": "산업재·방산",
-   "mcap_usd": 242524913664
+   "mcap_usd": 311170727936
   },
   {
    "ticker": "ANET",
    "name": "아리스타네트웍스",
    "sector": "IT하드웨어",
-   "mcap_usd": 239490547712
+   "mcap_usd": 285781622784
+  },
+  {
+   "ticker": "NOVN.SW",
+   "name": "노바티스",
+   "sector": "헬스케어",
+   "mcap_usd": 282815082765
+  },
+  {
+   "ticker": "PM",
+   "name": "필립모리스",
+   "sector": "필수소비재",
+   "mcap_usd": 282023165952
+  },
+  {
+   "ticker": "TXN",
+   "name": "텍사스인스트루먼트",
+   "sector": "반도체",
+   "mcap_usd": 274039701504
+  },
+  {
+   "ticker": "RTX",
+   "name": "RTX",
+   "sector": "산업재·방산",
+   "mcap_usd": 272182149120
+  },
+  {
+   "ticker": "AZN.L",
+   "name": "아스트라제네카",
+   "sector": "헬스케어",
+   "mcap_usd": 270639656649
+  },
+  {
+   "ticker": "TMO",
+   "name": "써모피셔",
+   "sector": "헬스케어",
+   "mcap_usd": 263951810560
   },
   {
    "ticker": "CRWD",
    "name": "크라우드스트라이크",
    "sector": "소프트웨어·클라우드",
-   "mcap_usd": 238480031744
+   "mcap_usd": 262946406400
   },
   {
-   "ticker": "3988.HK",
-   "name": "중국은행",
+   "ticker": "MS",
+   "name": "모건스탠리",
    "sector": "금융",
-   "mcap_usd": 232845408032
+   "mcap_usd": 262919618560
   },
   {
-   "ticker": "LIN",
-   "name": "린데",
-   "sector": "소재·화학",
-   "mcap_usd": 231635304448
+   "ticker": "SHEL.L",
+   "name": "셸",
+   "sector": "에너지",
+   "mcap_usd": 262443552161
   },
   {
-   "ticker": "SAP.DE",
-   "name": "SAP",
+   "ticker": "IBM",
+   "name": "IBM",
    "sector": "소프트웨어·클라우드",
-   "mcap_usd": 229374657893
+   "mcap_usd": 261401509888
   },
   {
-   "ticker": "GS",
-   "name": "골드만삭스",
+   "ticker": "CAT",
+   "name": "캐터필러",
+   "sector": "산업재·방산",
+   "mcap_usd": 261336596480
+  },
+  {
+   "ticker": "HSBA.L",
+   "name": "HSBC",
    "sector": "금융",
-   "mcap_usd": 228593074176
+   "mcap_usd": 260040485973
+  },
+  {
+   "ticker": "AMAT",
+   "name": "어플라이드머티어리얼즈",
+   "sector": "반도체",
+   "mcap_usd": 258382495744
+  },
+  {
+   "ticker": "OR.PA",
+   "name": "로레알",
+   "sector": "필수소비재",
+   "mcap_usd": 257314082111
+  },
+  {
+   "ticker": "AMGN",
+   "name": "암젠",
+   "sector": "헬스케어",
+   "mcap_usd": 257225048064
+  },
+  {
+   "ticker": "NFLX",
+   "name": "넷플릭스",
+   "sector": "인터넷·플랫폼",
+   "mcap_usd": 252662235136
+  },
+  {
+   "ticker": "NESN.SW",
+   "name": "네슬레",
+   "sector": "필수소비재",
+   "mcap_usd": 252038461310
   },
   {
    "ticker": "LRCX",
    "name": "램리서치",
    "sector": "반도체",
-   "mcap_usd": 227536486400
+   "mcap_usd": 246311518208
+  },
+  {
+   "ticker": "RY",
+   "name": "로열뱅크오브캐나다(ADR)",
+   "sector": "금융",
+   "mcap_usd": 245981020160
+  },
+  {
+   "ticker": "7203.T",
+   "name": "도요타",
+   "sector": "경기소비재·자동차",
+   "mcap_usd": 240465690978
+  },
+  {
+   "ticker": "3988.HK",
+   "name": "중국은행",
+   "sector": "금융",
+   "mcap_usd": 237718048887
+  },
+  {
+   "ticker": "GS",
+   "name": "골드만삭스",
+   "sector": "금융",
+   "mcap_usd": 237358596096
   },
   {
    "ticker": "WFC",
    "name": "웰스파고",
    "sector": "금융",
-   "mcap_usd": 226969911296
+   "mcap_usd": 235345068032
   },
   {
-   "ticker": "DIS",
-   "name": "디즈니",
-   "sector": "통신·미디어",
-   "mcap_usd": 224947503104
+   "ticker": "SAP.DE",
+   "name": "SAP",
+   "sector": "소프트웨어·클라우드",
+   "mcap_usd": 230816194609
   },
   {
-   "ticker": "9988.HK",
-   "name": "알리바바",
-   "sector": "인터넷·플랫폼",
-   "mcap_usd": 216647754441
-  },
-  {
-   "ticker": "0941.HK",
-   "name": "차이나모바일",
-   "sector": "통신·미디어",
-   "mcap_usd": 215388197630
-  },
-  {
-   "ticker": "SIE.DE",
-   "name": "지멘스",
-   "sector": "산업재·방산",
-   "mcap_usd": 215138515907
-  },
-  {
-   "ticker": "0857.HK",
-   "name": "페트로차이나",
-   "sector": "에너지",
-   "mcap_usd": 210773710692
-  },
-  {
-   "ticker": "8306.T",
-   "name": "미쓰비시UFJ",
-   "sector": "금융",
-   "mcap_usd": 210545257281
-  },
-  {
-   "ticker": "SHOP",
-   "name": "쇼피파이",
-   "sector": "인터넷·플랫폼",
-   "mcap_usd": 207490269184
-  },
-  {
-   "ticker": "GILD",
-   "name": "길리어드",
-   "sector": "헬스케어",
-   "mcap_usd": 206181466112
-  },
-  {
-   "ticker": "MC.PA",
-   "name": "LVMH",
-   "sector": "경기소비재·자동차",
-   "mcap_usd": 204697733050
-  },
-  {
-   "ticker": "AXP",
-   "name": "아메리칸익스프레스",
-   "sector": "금융",
-   "mcap_usd": 201514287104
-  },
-  {
-   "ticker": "MCD",
-   "name": "맥도날드",
-   "sector": "경기소비재·자동차",
-   "mcap_usd": 200287600640
-  },
-  {
-   "ticker": "VZ",
-   "name": "버라이즌",
-   "sector": "통신·미디어",
-   "mcap_usd": 198650593280
-  },
-  {
-   "ticker": "ITX.MC",
-   "name": "인디텍스",
-   "sector": "경기소비재·자동차",
-   "mcap_usd": 197182188230
-  },
-  {
-   "ticker": "BHP",
-   "name": "BHP(ADR)",
+   "ticker": "LIN",
+   "name": "린데",
    "sector": "소재·화학",
-   "mcap_usd": 187891384320
+   "mcap_usd": 226856239104
   },
   {
    "ticker": "DELL",
    "name": "델테크놀로지스",
    "sector": "IT하드웨어",
-   "mcap_usd": 187558461440
+   "mcap_usd": 220886269952
   },
   {
-   "ticker": "KLAC",
-   "name": "KLA",
-   "sector": "반도체",
-   "mcap_usd": 185150963712
+   "ticker": "DIS",
+   "name": "디즈니",
+   "sector": "통신·미디어",
+   "mcap_usd": 220540780544
   },
   {
-   "ticker": "WELL",
-   "name": "웰타워",
-   "sector": "유틸리티·부동산",
-   "mcap_usd": 184370839552
-  },
-  {
-   "ticker": "APH",
-   "name": "암페놀",
-   "sector": "IT하드웨어",
-   "mcap_usd": 184058740736
-  },
-  {
-   "ticker": "PEP",
-   "name": "펩시코",
-   "sector": "필수소비재",
-   "mcap_usd": 182566436864
-  },
-  {
-   "ticker": "ALV.DE",
-   "name": "알리안츠",
-   "sector": "금융",
-   "mcap_usd": 181541615207
+   "ticker": "0857.HK",
+   "name": "페트로차이나",
+   "sector": "에너지",
+   "mcap_usd": 217491666335
   },
   {
    "ticker": "GEV",
    "name": "GE버노바",
    "sector": "산업재·방산",
-   "mcap_usd": 181285257216
+   "mcap_usd": 216415846400
   },
   {
-   "ticker": "ABT",
-   "name": "애보트",
-   "sector": "헬스케어",
-   "mcap_usd": 180295122944
+   "ticker": "0941.HK",
+   "name": "차이나모바일",
+   "sector": "통신·미디어",
+   "mcap_usd": 216122915830
   },
   {
-   "ticker": "TTE.PA",
-   "name": "토탈에너지스",
-   "sector": "에너지",
-   "mcap_usd": 180028322023
-  },
-  {
-   "ticker": "NVO",
-   "name": "노보노디스크(ADR)",
-   "sector": "헬스케어",
-   "mcap_usd": 179112361984
-  },
-  {
-   "ticker": "C",
-   "name": "씨티그룹",
-   "sector": "금융",
-   "mcap_usd": 178232426496
-  },
-  {
-   "ticker": "AIR.PA",
-   "name": "에어버스",
-   "sector": "산업재·방산",
-   "mcap_usd": 172329958645
-  },
-  {
-   "ticker": "UNP",
-   "name": "유니언퍼시픽",
-   "sector": "산업재·방산",
-   "mcap_usd": 170312171520
-  },
-  {
-   "ticker": "DE",
-   "name": "디어",
-   "sector": "산업재·방산",
-   "mcap_usd": 169653698560
+   "ticker": "SHOP",
+   "name": "쇼피파이",
+   "sector": "인터넷·플랫폼",
+   "mcap_usd": 213189574656
   },
   {
    "ticker": "ARM",
    "name": "ARM홀딩스",
    "sector": "반도체",
-   "mcap_usd": 167936491520
+   "mcap_usd": 208917495808
   },
   {
-   "ticker": "BLK",
-   "name": "블랙록",
+   "ticker": "SIE.DE",
+   "name": "지멘스",
+   "sector": "산업재·방산",
+   "mcap_usd": 208789593826
+  },
+  {
+   "ticker": "8306.T",
+   "name": "미쓰비시UFJ",
    "sector": "금융",
-   "mcap_usd": 167876788224
+   "mcap_usd": 208407518249
   },
   {
-   "ticker": "NEE",
-   "name": "넥스트에라",
-   "sector": "유틸리티·부동산",
-   "mcap_usd": 167868383232
-  },
-  {
-   "ticker": "TMUS",
-   "name": "T모바일",
+   "ticker": "VZ",
+   "name": "버라이즌",
    "sector": "통신·미디어",
-   "mcap_usd": 167651082240
+   "mcap_usd": 207685828608
   },
   {
-   "ticker": "2454.TW",
-   "name": "미디어텍",
+   "ticker": "9988.HK",
+   "name": "알리바바",
+   "sector": "인터넷·플랫폼",
+   "mcap_usd": 207056434815
+  },
+  {
+   "ticker": "AXP",
+   "name": "아메리칸익스프레스",
+   "sector": "금융",
+   "mcap_usd": 202654220288
+  },
+  {
+   "ticker": "MCD",
+   "name": "맥도날드",
+   "sector": "경기소비재·자동차",
+   "mcap_usd": 199454785536
+  },
+  {
+   "ticker": "KLAC",
+   "name": "KLA",
    "sector": "반도체",
-   "mcap_usd": 166568851377
+   "mcap_usd": 199118733312
+  },
+  {
+   "ticker": "ITX.MC",
+   "name": "인디텍스",
+   "sector": "경기소비재·자동차",
+   "mcap_usd": 196863543050
+  },
+  {
+   "ticker": "GILD",
+   "name": "길리어드",
+   "sector": "헬스케어",
+   "mcap_usd": 194187395072
+  },
+  {
+   "ticker": "APH",
+   "name": "암페놀",
+   "sector": "IT하드웨어",
+   "mcap_usd": 194133327872
+  },
+  {
+   "ticker": "MC.PA",
+   "name": "LVMH",
+   "sector": "경기소비재·자동차",
+   "mcap_usd": 192902941484
+  },
+  {
+   "ticker": "PEP",
+   "name": "펩시코",
+   "sector": "필수소비재",
+   "mcap_usd": 189925228544
+  },
+  {
+   "ticker": "BHP",
+   "name": "BHP(ADR)",
+   "sector": "소재·화학",
+   "mcap_usd": 188120104960
+  },
+  {
+   "ticker": "WELL",
+   "name": "웰타워",
+   "sector": "유틸리티·부동산",
+   "mcap_usd": 185948094464
+  },
+  {
+   "ticker": "ALV.DE",
+   "name": "알리안츠",
+   "sector": "금융",
+   "mcap_usd": 184546576074
+  },
+  {
+   "ticker": "C",
+   "name": "씨티그룹",
+   "sector": "금융",
+   "mcap_usd": 182800793600
+  },
+  {
+   "ticker": "RELIANCE.NS",
+   "name": "릴라이언스",
+   "sector": "에너지",
+   "mcap_usd": 182691845772
+  },
+  {
+   "ticker": "ABT",
+   "name": "애보트",
+   "sector": "헬스케어",
+   "mcap_usd": 181732638720
   },
   {
    "ticker": "QCOM",
    "name": "퀄컴",
    "sector": "반도체",
-   "mcap_usd": 166545489920
+   "mcap_usd": 180669513728
   },
   {
-   "ticker": "IBE.MC",
-   "name": "이베르드롤라",
-   "sector": "유틸리티·부동산",
-   "mcap_usd": 163720395119
+   "ticker": "TTE.PA",
+   "name": "토탈에너지스",
+   "sector": "에너지",
+   "mcap_usd": 178348134597
   },
   {
    "ticker": "ADI",
    "name": "아나로그디바이시스",
    "sector": "반도체",
-   "mcap_usd": 163439050752
+   "mcap_usd": 177214636032
   },
   {
-   "ticker": "SAN.MC",
-   "name": "산탄데르",
+   "ticker": "2454.TW",
+   "name": "미디어텍",
+   "sector": "반도체",
+   "mcap_usd": 175232931782
+  },
+  {
+   "ticker": "TMUS",
+   "name": "T모바일",
+   "sector": "통신·미디어",
+   "mcap_usd": 174737604608
+  },
+  {
+   "ticker": "NEE",
+   "name": "넥스트에라",
+   "sector": "유틸리티·부동산",
+   "mcap_usd": 172482445312
+  },
+  {
+   "ticker": "BLK",
+   "name": "블랙록",
    "sector": "금융",
-   "mcap_usd": 160885640362
+   "mcap_usd": 170840195072
   },
   {
-   "ticker": "PFE",
-   "name": "화이자",
+   "ticker": "NVO",
+   "name": "노보노디스크(ADR)",
    "sector": "헬스케어",
-   "mcap_usd": 158569938944
+   "mcap_usd": 169469444096
+  },
+  {
+   "ticker": "AIR.PA",
+   "name": "에어버스",
+   "sector": "산업재·방산",
+   "mcap_usd": 168163538044
+  },
+  {
+   "ticker": "DE",
+   "name": "디어",
+   "sector": "산업재·방산",
+   "mcap_usd": 167897595904
+  },
+  {
+   "ticker": "UNP",
+   "name": "유니언퍼시픽",
+   "sector": "산업재·방산",
+   "mcap_usd": 167531085824
+  },
+  {
+   "ticker": "IBE.MC",
+   "name": "이베르드롤라",
+   "sector": "유틸리티·부동산",
+   "mcap_usd": 166503172460
   },
   {
    "ticker": "DHR",
    "name": "다나허",
    "sector": "헬스케어",
-   "mcap_usd": 156444147712
-  },
-  {
-   "ticker": "SCHW",
-   "name": "찰스슈왑",
-   "sector": "금융",
-   "mcap_usd": 155962048512
-  },
-  {
-   "ticker": "COP",
-   "name": "코노코필립스",
-   "sector": "에너지",
-   "mcap_usd": 151776346112
-  },
-  {
-   "ticker": "T",
-   "name": "AT&T",
-   "sector": "통신·미디어",
-   "mcap_usd": 151772758016
-  },
-  {
-   "ticker": "BUD",
-   "name": "AB인베브(ADR)",
-   "sector": "필수소비재",
-   "mcap_usd": 150382379008
-  },
-  {
-   "ticker": "6758.T",
-   "name": "소니그룹",
-   "sector": "IT하드웨어",
-   "mcap_usd": 150115495734
-  },
-  {
-   "ticker": "RR.L",
-   "name": "롤스로이스",
-   "sector": "산업재·방산",
-   "mcap_usd": 149584361675
+   "mcap_usd": 164042276864
   },
   {
    "ticker": "APP",
    "name": "앱러빈",
    "sector": "소프트웨어·클라우드",
-   "mcap_usd": 148607893504
+   "mcap_usd": 162914369536
   },
   {
-   "ticker": "6501.T",
-   "name": "히타치",
-   "sector": "산업재·방산",
-   "mcap_usd": 148102569357
-  },
-  {
-   "ticker": "TJX",
-   "name": "TJX",
-   "sector": "경기소비재·자동차",
-   "mcap_usd": 147862503424
-  },
-  {
-   "ticker": "9983.T",
-   "name": "패스트리테일링",
-   "sector": "경기소비재·자동차",
-   "mcap_usd": 147041599266
-  },
-  {
-   "ticker": "HDFCBANK.NS",
-   "name": "HDFC은행",
+   "ticker": "SCHW",
+   "name": "찰스슈왑",
    "sector": "금융",
-   "mcap_usd": 145917150953
+   "mcap_usd": 160138985472
   },
   {
-   "ticker": "SAF.PA",
-   "name": "사프란",
-   "sector": "산업재·방산",
-   "mcap_usd": 144286332601
-  },
-  {
-   "ticker": "ABBN.SW",
-   "name": "ABB",
-   "sector": "산업재·방산",
-   "mcap_usd": 143322430115
-  },
-  {
-   "ticker": "SU.PA",
-   "name": "슈나이더일렉트릭",
-   "sector": "산업재·방산",
-   "mcap_usd": 143286580540
-  },
-  {
-   "ticker": "6098.T",
-   "name": "리크루트",
-   "sector": "인터넷·플랫폼",
-   "mcap_usd": 141920541967
-  },
-  {
-   "ticker": "ULVR.L",
-   "name": "유니레버",
-   "sector": "필수소비재",
-   "mcap_usd": 141774466510
-  },
-  {
-   "ticker": "ACN",
-   "name": "액센츄어",
-   "sector": "소프트웨어·클라우드",
-   "mcap_usd": 141144899584
-  },
-  {
-   "ticker": "LMT",
-   "name": "록히드마틴",
-   "sector": "산업재·방산",
-   "mcap_usd": 140991381504
-  },
-  {
-   "ticker": "DTE.DE",
-   "name": "도이체텔레콤",
+   "ticker": "T",
+   "name": "AT&T",
    "sector": "통신·미디어",
-   "mcap_usd": 140404546946
+   "mcap_usd": 159115509760
   },
   {
-   "ticker": "BX",
-   "name": "블랙스톤",
+   "ticker": "SAN.MC",
+   "name": "산탄데르",
    "sector": "금융",
-   "mcap_usd": 139792793600
-  },
-  {
-   "ticker": "ISRG",
-   "name": "인튜이티브서지컬",
-   "sector": "헬스케어",
-   "mcap_usd": 139583029248
-  },
-  {
-   "ticker": "RMS.PA",
-   "name": "에르메스",
-   "sector": "경기소비재·자동차",
-   "mcap_usd": 138509707110
-  },
-  {
-   "ticker": "CB",
-   "name": "처브",
-   "sector": "금융",
-   "mcap_usd": 136108089344
-  },
-  {
-   "ticker": "8316.T",
-   "name": "미쓰이스미토모FG",
-   "sector": "금융",
-   "mcap_usd": 135744591775
-  },
-  {
-   "ticker": "BHARTIARTL.NS",
-   "name": "바르티에어텔",
-   "sector": "통신·미디어",
-   "mcap_usd": 135562510246
-  },
-  {
-   "ticker": "UCG.MI",
-   "name": "우니크레디트",
-   "sector": "금융",
-   "mcap_usd": 135051764191
+   "mcap_usd": 157770715387
   },
   {
    "ticker": "MRVL",
    "name": "마벨테크놀로지",
    "sector": "반도체",
-   "mcap_usd": 133970722816
+   "mcap_usd": 157555392512
   },
   {
-   "ticker": "SPGI",
-   "name": "S&P글로벌",
-   "sector": "금융",
-   "mcap_usd": 133322113024
+   "ticker": "6501.T",
+   "name": "히타치",
+   "sector": "산업재·방산",
+   "mcap_usd": 155738042081
   },
   {
-   "ticker": "VRTX",
-   "name": "버텍스",
-   "sector": "헬스케어",
-   "mcap_usd": 132189478912
-  },
-  {
-   "ticker": "CRM",
-   "name": "세일즈포스",
-   "sector": "소프트웨어·클라우드",
-   "mcap_usd": 130981806080
-  },
-  {
-   "ticker": "UBSG.SW",
-   "name": "UBS",
-   "sector": "금융",
-   "mcap_usd": 130791820694
-  },
-  {
-   "ticker": "ICICIBANK.NS",
-   "name": "ICICI은행",
-   "sector": "금융",
-   "mcap_usd": 130362961533
-  },
-  {
-   "ticker": "SPOT",
-   "name": "스포티파이",
-   "sector": "인터넷·플랫폼",
-   "mcap_usd": 130292867072
-  },
-  {
-   "ticker": "PDD",
-   "name": "PDD홀딩스(ADR)",
-   "sector": "인터넷·플랫폼",
-   "mcap_usd": 130269241344
-  },
-  {
-   "ticker": "PGR",
-   "name": "프로그레시브",
-   "sector": "금융",
-   "mcap_usd": 128959963136
-  },
-  {
-   "ticker": "0883.HK",
-   "name": "CNOOC",
+   "ticker": "COP",
+   "name": "코노코필립스",
    "sector": "에너지",
-   "mcap_usd": 128529366752
+   "mcap_usd": 153478922240
   },
   {
-   "ticker": "LOW",
-   "name": "로우스",
+   "ticker": "TJX",
+   "name": "TJX",
    "sector": "경기소비재·자동차",
-   "mcap_usd": 128272392192
-  },
-  {
-   "ticker": "SAN.PA",
-   "name": "사노피",
-   "sector": "헬스케어",
-   "mcap_usd": 127492529881
-  },
-  {
-   "ticker": "FTNT",
-   "name": "포티넷",
-   "sector": "소프트웨어·클라우드",
-   "mcap_usd": 127185608704
-  },
-  {
-   "ticker": "BA",
-   "name": "보잉",
-   "sector": "산업재·방산",
-   "mcap_usd": 126688968704
-  },
-  {
-   "ticker": "AI.PA",
-   "name": "에어리퀴드",
-   "sector": "소재·화학",
-   "mcap_usd": 126516606848
-  },
-  {
-   "ticker": "RIO.L",
-   "name": "리오틴토",
-   "sector": "소재·화학",
-   "mcap_usd": 126348626388
-  },
-  {
-   "ticker": "MO",
-   "name": "알트리아",
-   "sector": "필수소비재",
-   "mcap_usd": 125439787008
-  },
-  {
-   "ticker": "ETN",
-   "name": "이튼",
-   "sector": "산업재·방산",
-   "mcap_usd": 124463742976
+   "mcap_usd": 153190973440
   },
   {
    "ticker": "9984.T",
    "name": "소프트뱅크그룹",
    "sector": "인터넷·플랫폼",
-   "mcap_usd": 123673667899
+   "mcap_usd": 149057914287
   },
   {
-   "ticker": "MCK",
-   "name": "맥케슨",
-   "sector": "헬스케어",
-   "mcap_usd": 123654086656
-  },
-  {
-   "ticker": "UBER",
-   "name": "우버",
-   "sector": "인터넷·플랫폼",
-   "mcap_usd": 123269390336
-  },
-  {
-   "ticker": "ADP",
-   "name": "ADP",
-   "sector": "소프트웨어·클라우드",
-   "mcap_usd": 122888601600
-  },
-  {
-   "ticker": "BMY",
-   "name": "브리스톨마이어스",
-   "sector": "헬스케어",
-   "mcap_usd": 122440744960
-  },
-  {
-   "ticker": "PLD",
-   "name": "프로로지스",
-   "sector": "유틸리티·부동산",
-   "mcap_usd": 121806110720
-  },
-  {
-   "ticker": "6857.T",
-   "name": "어드반테스트",
-   "sector": "반도체",
-   "mcap_usd": 118614302591
-  },
-  {
-   "ticker": "2318.HK",
-   "name": "핑안보험",
-   "sector": "금융",
-   "mcap_usd": 118022996833
-  },
-  {
-   "ticker": "PH",
-   "name": "파커하니핀",
+   "ticker": "RR.L",
+   "name": "롤스로이스",
    "sector": "산업재·방산",
-   "mcap_usd": 117978677248
+   "mcap_usd": 148447991242
   },
   {
-   "ticker": "CFR.SW",
-   "name": "리치몬트",
-   "sector": "경기소비재·자동차",
-   "mcap_usd": 117669651588
+   "ticker": "BUD",
+   "name": "AB인베브(ADR)",
+   "sector": "필수소비재",
+   "mcap_usd": 147212091392
   },
   {
-   "ticker": "SBUX",
-   "name": "스타벅스",
+   "ticker": "PFE",
+   "name": "화이자",
+   "sector": "헬스케어",
+   "mcap_usd": 146999230464
+  },
+  {
+   "ticker": "6758.T",
+   "name": "소니그룹",
+   "sector": "IT하드웨어",
+   "mcap_usd": 146953888419
+  },
+  {
+   "ticker": "HDFCBANK.NS",
+   "name": "HDFC은행",
+   "sector": "금융",
+   "mcap_usd": 146584918020
+  },
+  {
+   "ticker": "9983.T",
+   "name": "패스트리테일링",
    "sector": "경기소비재·자동차",
-   "mcap_usd": 117156675584
+   "mcap_usd": 145277468961
+  },
+  {
+   "ticker": "SU.PA",
+   "name": "슈나이더일렉트릭",
+   "sector": "산업재·방산",
+   "mcap_usd": 144863462324
+  },
+  {
+   "ticker": "ISRG",
+   "name": "인튜이티브서지컬",
+   "sector": "헬스케어",
+   "mcap_usd": 144720281600
+  },
+  {
+   "ticker": "ABBN.SW",
+   "name": "ABB",
+   "sector": "산업재·방산",
+   "mcap_usd": 143618136307
+  },
+  {
+   "ticker": "DTE.DE",
+   "name": "도이체텔레콤",
+   "sector": "통신·미디어",
+   "mcap_usd": 142798817454
+  },
+  {
+   "ticker": "6098.T",
+   "name": "리크루트",
+   "sector": "인터넷·플랫폼",
+   "mcap_usd": 142478715613
   },
   {
    "ticker": "STX",
    "name": "씨게이트",
    "sector": "IT하드웨어",
-   "mcap_usd": 116970569728
+   "mcap_usd": 140851806208
   },
   {
-   "ticker": "8058.T",
-   "name": "미쓰비시상사",
+   "ticker": "BX",
+   "name": "블랙스톤",
+   "sector": "금융",
+   "mcap_usd": 140311232512
+  },
+  {
+   "ticker": "FTNT",
+   "name": "포티넷",
+   "sector": "소프트웨어·클라우드",
+   "mcap_usd": 139462606848
+  },
+  {
+   "ticker": "LMT",
+   "name": "록히드마틴",
    "sector": "산업재·방산",
-   "mcap_usd": 116479598996
+   "mcap_usd": 138870751232
   },
   {
-   "ticker": "BKNG",
-   "name": "부킹홀딩스",
-   "sector": "인터넷·플랫폼",
-   "mcap_usd": 115623231488
+   "ticker": "SAF.PA",
+   "name": "사프란",
+   "sector": "산업재·방산",
+   "mcap_usd": 138233359050
   },
   {
-   "ticker": "SYK",
-   "name": "스트라이커",
-   "sector": "헬스케어",
-   "mcap_usd": 114439520256
+   "ticker": "ULVR.L",
+   "name": "유니레버",
+   "sector": "필수소비재",
+   "mcap_usd": 137926296608
   },
   {
    "ticker": "WDC",
    "name": "웨스턴디지털",
    "sector": "IT하드웨어",
-   "mcap_usd": 113753104384
+   "mcap_usd": 136665423872
   },
   {
-   "ticker": "ZURN.SW",
-   "name": "취리히보험",
+   "ticker": "8316.T",
+   "name": "미쓰이스미토모FG",
    "sector": "금융",
-   "mcap_usd": 113670242738
+   "mcap_usd": 135614562724
   },
   {
-   "ticker": "ABNB",
-   "name": "에어비앤비",
-   "sector": "인터넷·플랫폼",
-   "mcap_usd": 113148289024
-  },
-  {
-   "ticker": "CME",
-   "name": "CME그룹",
+   "ticker": "CB",
+   "name": "처브",
    "sector": "금융",
-   "mcap_usd": 112616742912
+   "mcap_usd": 135470014464
   },
   {
-   "ticker": "NEM",
-   "name": "뉴몬트",
-   "sector": "소재·화학",
-   "mcap_usd": 112399138816
-  },
-  {
-   "ticker": "MDT",
-   "name": "메드트로닉",
-   "sector": "헬스케어",
-   "mcap_usd": 111969902592
-  },
-  {
-   "ticker": "6861.T",
-   "name": "키엔스",
-   "sector": "IT하드웨어",
-   "mcap_usd": 111952617048
+   "ticker": "BHARTIARTL.NS",
+   "name": "바르티에어텔",
+   "sector": "통신·미디어",
+   "mcap_usd": 135368886703
   },
   {
    "ticker": "NET",
    "name": "클라우드플레어",
    "sector": "소프트웨어·클라우드",
-   "mcap_usd": 110897315840
+   "mcap_usd": 134336167936
+  },
+  {
+   "ticker": "SPGI",
+   "name": "S&P글로벌",
+   "sector": "금융",
+   "mcap_usd": 133739560960
+  },
+  {
+   "ticker": "VRTX",
+   "name": "버텍스",
+   "sector": "헬스케어",
+   "mcap_usd": 133097144320
+  },
+  {
+   "ticker": "0883.HK",
+   "name": "CNOOC",
+   "sector": "에너지",
+   "mcap_usd": 131406815871
+  },
+  {
+   "ticker": "ACN",
+   "name": "액센츄어",
+   "sector": "소프트웨어·클라우드",
+   "mcap_usd": 131021692928
+  },
+  {
+   "ticker": "RMS.PA",
+   "name": "에르메스",
+   "sector": "경기소비재·자동차",
+   "mcap_usd": 130652901476
+  },
+  {
+   "ticker": "PGR",
+   "name": "프로그레시브",
+   "sector": "금융",
+   "mcap_usd": 130515976192
+  },
+  {
+   "ticker": "ETN",
+   "name": "이튼",
+   "sector": "산업재·방산",
+   "mcap_usd": 130279587840
+  },
+  {
+   "ticker": "6857.T",
+   "name": "어드반테스트",
+   "sector": "반도체",
+   "mcap_usd": 129927462302
+  },
+  {
+   "ticker": "UBSG.SW",
+   "name": "UBS",
+   "sector": "금융",
+   "mcap_usd": 129912977930
+  },
+  {
+   "ticker": "ICICIBANK.NS",
+   "name": "ICICI은행",
+   "sector": "금융",
+   "mcap_usd": 127422760670
+  },
+  {
+   "ticker": "MO",
+   "name": "알트리아",
+   "sector": "필수소비재",
+   "mcap_usd": 127069945856
+  },
+  {
+   "ticker": "UCG.MI",
+   "name": "우니크레디트",
+   "sector": "금융",
+   "mcap_usd": 126795791627
+  },
+  {
+   "ticker": "CRM",
+   "name": "세일즈포스",
+   "sector": "소프트웨어·클라우드",
+   "mcap_usd": 125497360384
+  },
+  {
+   "ticker": "PLD",
+   "name": "프로로지스",
+   "sector": "유틸리티·부동산",
+   "mcap_usd": 125286842368
+  },
+  {
+   "ticker": "RIO.L",
+   "name": "리오틴토",
+   "sector": "소재·화학",
+   "mcap_usd": 124803348323
+  },
+  {
+   "ticker": "PDD",
+   "name": "PDD홀딩스(ADR)",
+   "sector": "인터넷·플랫폼",
+   "mcap_usd": 124561432576
+  },
+  {
+   "ticker": "SAN.PA",
+   "name": "사노피",
+   "sector": "헬스케어",
+   "mcap_usd": 124324285867
+  },
+  {
+   "ticker": "BA",
+   "name": "보잉",
+   "sector": "산업재·방산",
+   "mcap_usd": 123891613696
+  },
+  {
+   "ticker": "AI.PA",
+   "name": "에어리퀴드",
+   "sector": "소재·화학",
+   "mcap_usd": 123263482645
+  },
+  {
+   "ticker": "SPOT",
+   "name": "스포티파이",
+   "sector": "인터넷·플랫폼",
+   "mcap_usd": 123066580992
+  },
+  {
+   "ticker": "ADP",
+   "name": "ADP",
+   "sector": "소프트웨어·클라우드",
+   "mcap_usd": 122778075136
+  },
+  {
+   "ticker": "LOW",
+   "name": "로우스",
+   "sector": "경기소비재·자동차",
+   "mcap_usd": 122420658176
+  },
+  {
+   "ticker": "MCK",
+   "name": "맥케슨",
+   "sector": "헬스케어",
+   "mcap_usd": 122265141248
+  },
+  {
+   "ticker": "UBER",
+   "name": "우버",
+   "sector": "인터넷·플랫폼",
+   "mcap_usd": 122166771712
   },
   {
    "ticker": "8035.T",
    "name": "도쿄일렉트론",
    "sector": "반도체",
-   "mcap_usd": 109069018542
+   "mcap_usd": 120125470497
   },
   {
-   "ticker": "BP.L",
-   "name": "BP",
-   "sector": "에너지",
-   "mcap_usd": 108838560511
+   "ticker": "SBUX",
+   "name": "스타벅스",
+   "sector": "경기소비재·자동차",
+   "mcap_usd": 119573684224
   },
   {
-   "ticker": "BNP.PA",
-   "name": "BNP파리바",
+   "ticker": "PH",
+   "name": "파커하니핀",
+   "sector": "산업재·방산",
+   "mcap_usd": 118491897856
+  },
+  {
+   "ticker": "ZURN.SW",
+   "name": "취리히보험",
    "sector": "금융",
-   "mcap_usd": 108738679394
+   "mcap_usd": 115759466948
   },
   {
-   "ticker": "REGN",
-   "name": "리제네론",
+   "ticker": "6861.T",
+   "name": "키엔스",
+   "sector": "IT하드웨어",
+   "mcap_usd": 115664201060
+  },
+  {
+   "ticker": "2318.HK",
+   "name": "핑안보험",
+   "sector": "금융",
+   "mcap_usd": 114686077856
+  },
+  {
+   "ticker": "MDT",
+   "name": "메드트로닉",
    "sector": "헬스케어",
-   "mcap_usd": 107699560448
+   "mcap_usd": 114312314880
+  },
+  {
+   "ticker": "BKNG",
+   "name": "부킹홀딩스",
+   "sector": "인터넷·플랫폼",
+   "mcap_usd": 113949908992
+  },
+  {
+   "ticker": "CFR.SW",
+   "name": "리치몬트",
+   "sector": "경기소비재·자동차",
+   "mcap_usd": 113302413933
+  },
+  {
+   "ticker": "BMY",
+   "name": "브리스톨마이어스",
+   "sector": "헬스케어",
+   "mcap_usd": 112383844352
+  },
+  {
+   "ticker": "8058.T",
+   "name": "미쓰비시상사",
+   "sector": "산업재·방산",
+   "mcap_usd": 112202158446
+  },
+  {
+   "ticker": "CME",
+   "name": "CME그룹",
+   "sector": "금융",
+   "mcap_usd": 111775596544
+  },
+  {
+   "ticker": "SYK",
+   "name": "스트라이커",
+   "sector": "헬스케어",
+   "mcap_usd": 110533640192
+  },
+  {
+   "ticker": "NEM",
+   "name": "뉴몬트",
+   "sector": "소재·화학",
+   "mcap_usd": 110279188480
+  },
+  {
+   "ticker": "ABNB",
+   "name": "에어비앤비",
+   "sector": "인터넷·플랫폼",
+   "mcap_usd": 110021361664
   },
   {
    "ticker": "8411.T",
    "name": "미즈호FG",
    "sector": "금융",
-   "mcap_usd": 107676627305
+   "mcap_usd": 109592864438
+  },
+  {
+   "ticker": "BNP.PA",
+   "name": "BNP파리바",
+   "sector": "금융",
+   "mcap_usd": 108054532149
+  },
+  {
+   "ticker": "BP.L",
+   "name": "BP",
+   "sector": "에너지",
+   "mcap_usd": 107836608269
   },
   {
    "ticker": "SO",
    "name": "서던컴퍼니",
    "sector": "유틸리티·부동산",
-   "mcap_usd": 107659214848
+   "mcap_usd": 106855874560
   },
   {
-   "ticker": "MAR",
-   "name": "메리어트",
-   "sector": "경기소비재·자동차",
-   "mcap_usd": 107590492160
-  },
-  {
-   "ticker": "ENEL.MI",
-   "name": "에넬",
-   "sector": "유틸리티·부동산",
-   "mcap_usd": 105742800901
-  },
-  {
-   "ticker": "ISP.MI",
-   "name": "인테사산파올로",
-   "sector": "금융",
-   "mcap_usd": 104693574063
-  },
-  {
-   "ticker": "CS.PA",
-   "name": "악사",
-   "sector": "금융",
-   "mcap_usd": 104621275629
+   "ticker": "REGN",
+   "name": "리제네론",
+   "sector": "헬스케어",
+   "mcap_usd": 106540949504
   },
   {
    "ticker": "ENB",
    "name": "엔브리지(ADR)",
    "sector": "에너지",
-   "mcap_usd": 104187707392
-  },
-  {
-   "ticker": "CVS",
-   "name": "CVS헬스",
-   "sector": "헬스케어",
-   "mcap_usd": 102562652160
-  },
-  {
-   "ticker": "COF",
-   "name": "캐피털원",
-   "sector": "금융",
-   "mcap_usd": 102062137344
-  },
-  {
-   "ticker": "GSK.L",
-   "name": "GSK",
-   "sector": "헬스케어",
-   "mcap_usd": 101736110658
-  },
-  {
-   "ticker": "ICE",
-   "name": "인터컨티넨탈익스체인지",
-   "sector": "금융",
-   "mcap_usd": 100616871936
-  },
-  {
-   "ticker": "GD",
-   "name": "제너럴다이내믹스",
-   "sector": "산업재·방산",
-   "mcap_usd": 100588068864
-  },
-  {
-   "ticker": "HCA",
-   "name": "HCA헬스케어",
-   "sector": "헬스케어",
-   "mcap_usd": 100539957248
-  },
-  {
-   "ticker": "DUK",
-   "name": "듀크에너지",
-   "sector": "유틸리티·부동산",
-   "mcap_usd": 98905997312
-  },
-  {
-   "ticker": "EQIX",
-   "name": "에퀴닉스",
-   "sector": "유틸리티·부동산",
-   "mcap_usd": 97583677440
-  },
-  {
-   "ticker": "MMM",
-   "name": "3M",
-   "sector": "산업재·방산",
-   "mcap_usd": 96395902976
-  },
-  {
-   "ticker": "8766.T",
-   "name": "도쿄해상",
-   "sector": "금융",
-   "mcap_usd": 95844042360
-  },
-  {
-   "ticker": "8001.T",
-   "name": "이토추상사",
-   "sector": "산업재·방산",
-   "mcap_usd": 95694937183
-  },
-  {
-   "ticker": "WM",
-   "name": "웨이스트매니지먼트",
-   "sector": "산업재·방산",
-   "mcap_usd": 95643123712
-  },
-  {
-   "ticker": "MPC",
-   "name": "마라톤페트롤리엄",
-   "sector": "에너지",
-   "mcap_usd": 94675263488
+   "mcap_usd": 105950199808
   },
   {
    "ticker": "SNOW",
    "name": "스노우플레이크",
    "sector": "소프트웨어·클라우드",
-   "mcap_usd": 94392999936
+   "mcap_usd": 105036259328
   },
   {
-   "ticker": "CMCSA",
-   "name": "컴캐스트",
-   "sector": "통신·미디어",
-   "mcap_usd": 93675544576
+   "ticker": "EQIX",
+   "name": "에퀴닉스",
+   "sector": "유틸리티·부동산",
+   "mcap_usd": 104364384256
   },
   {
-   "ticker": "UPS",
-   "name": "UPS",
-   "sector": "산업재·방산",
-   "mcap_usd": 93346586624
+   "ticker": "ENEL.MI",
+   "name": "에넬",
+   "sector": "유틸리티·부동산",
+   "mcap_usd": 104314819676
   },
   {
-   "ticker": "1299.HK",
-   "name": "AIA",
+   "ticker": "MAR",
+   "name": "메리어트",
+   "sector": "경기소비재·자동차",
+   "mcap_usd": 103766548480
+  },
+  {
+   "ticker": "ISP.MI",
+   "name": "인테사산파올로",
    "sector": "금융",
-   "mcap_usd": 93333593160
+   "mcap_usd": 103703513201
   },
   {
-   "ticker": "HWM",
-   "name": "하우멧에어로스페이스",
-   "sector": "산업재·방산",
-   "mcap_usd": 93159923712
+   "ticker": "COF",
+   "name": "캐피털원",
+   "sector": "금융",
+   "mcap_usd": 102832095232
+  },
+  {
+   "ticker": "HCA",
+   "name": "HCA헬스케어",
+   "sector": "헬스케어",
+   "mcap_usd": 102411640832
+  },
+  {
+   "ticker": "CS.PA",
+   "name": "악사",
+   "sector": "금융",
+   "mcap_usd": 102186186017
+  },
+  {
+   "ticker": "CVS",
+   "name": "CVS헬스",
+   "sector": "헬스케어",
+   "mcap_usd": 101091254272
   },
   {
    "ticker": "VLO",
    "name": "발레로",
    "sector": "에너지",
-   "mcap_usd": 92717907968
+   "mcap_usd": 99662127104
   },
   {
-   "ticker": "BN",
-   "name": "브룩필드",
-   "sector": "금융",
-   "mcap_usd": 92643385344
+   "ticker": "TCS.NS",
+   "name": "TCS",
+   "sector": "소프트웨어·클라우드",
+   "mcap_usd": 99571402205
   },
   {
-   "ticker": "PSX",
-   "name": "필립스66",
-   "sector": "에너지",
-   "mcap_usd": 92220907520
-  },
-  {
-   "ticker": "CNQ",
-   "name": "캐나디안내추럴(ADR)",
-   "sector": "에너지",
-   "mcap_usd": 90074849280
+   "ticker": "GD",
+   "name": "제너럴다이내믹스",
+   "sector": "산업재·방산",
+   "mcap_usd": 99285598208
   },
   {
    "ticker": "PWR",
    "name": "콴타서비스",
    "sector": "산업재·방산",
-   "mcap_usd": 89814130688
+   "mcap_usd": 99147071488
   },
   {
-   "ticker": "CSX",
-   "name": "CSX",
-   "sector": "산업재·방산",
-   "mcap_usd": 89165168640
-  },
-  {
-   "ticker": "2317.TW",
-   "name": "혼하이정밀",
-   "sector": "IT하드웨어",
-   "mcap_usd": 88921424620
-  },
-  {
-   "ticker": "CTAS",
-   "name": "신타스",
-   "sector": "산업재·방산",
-   "mcap_usd": 88583487488
-  },
-  {
-   "ticker": "RCL",
-   "name": "로열캐리비언",
-   "sector": "경기소비재·자동차",
-   "mcap_usd": 88516829184
-  },
-  {
-   "ticker": "9432.T",
-   "name": "NTT",
-   "sector": "통신·미디어",
-   "mcap_usd": 87931088765
-  },
-  {
-   "ticker": "ATCO-A.ST",
-   "name": "아틀라스콥코",
-   "sector": "산업재·방산",
-   "mcap_usd": 87834263849
-  },
-  {
-   "ticker": "GLW",
-   "name": "코닝",
-   "sector": "IT하드웨어",
-   "mcap_usd": 87759544320
-  },
-  {
-   "ticker": "AMT",
-   "name": "아메리칸타워",
-   "sector": "유틸리티·부동산",
-   "mcap_usd": 87744061440
-  },
-  {
-   "ticker": "EQNR.OL",
-   "name": "에퀴노르",
-   "sector": "에너지",
-   "mcap_usd": 87655388950
-  },
-  {
-   "ticker": "TT",
-   "name": "트레인테크놀로지스",
-   "sector": "산업재·방산",
-   "mcap_usd": 87625998336
-  },
-  {
-   "ticker": "SPG",
-   "name": "사이먼프로퍼티",
-   "sector": "유틸리티·부동산",
-   "mcap_usd": 86222512128
-  },
-  {
-   "ticker": "WMB",
-   "name": "윌리엄스",
-   "sector": "에너지",
-   "mcap_usd": 85813895168
-  },
-  {
-   "ticker": "SHW",
-   "name": "셔윈윌리엄스",
-   "sector": "소재·화학",
-   "mcap_usd": 85029330944
-  },
-  {
-   "ticker": "ECL",
-   "name": "에코랩",
-   "sector": "소재·화학",
-   "mcap_usd": 84992958464
-  },
-  {
-   "ticker": "EMR",
-   "name": "에머슨",
-   "sector": "산업재·방산",
-   "mcap_usd": 84692869120
-  },
-  {
-   "ticker": "SNPS",
-   "name": "시놉시스",
-   "sector": "반도체",
-   "mcap_usd": 82878373888
-  },
-  {
-   "ticker": "KKR",
-   "name": "KKR",
+   "ticker": "ICE",
+   "name": "인터컨티넨탈익스체인지",
    "sector": "금융",
-   "mcap_usd": 82720309248
+   "mcap_usd": 98532327424
   },
   {
-   "ticker": "1810.HK",
-   "name": "샤오미",
-   "sector": "IT하드웨어",
-   "mcap_usd": 82716472743
+   "ticker": "MPC",
+   "name": "마라톤페트롤리엄",
+   "sector": "에너지",
+   "mcap_usd": 97969881088
   },
   {
-   "ticker": "CDNS",
-   "name": "케이던스",
-   "sector": "반도체",
-   "mcap_usd": 82393276416
-  },
-  {
-   "ticker": "MCO",
-   "name": "무디스",
-   "sector": "금융",
-   "mcap_usd": 81899708416
-  },
-  {
-   "ticker": "MDLZ",
-   "name": "몬델리즈",
-   "sector": "필수소비재",
-   "mcap_usd": 81760493568
-  },
-  {
-   "ticker": "HLT",
-   "name": "힐튼",
-   "sector": "경기소비재·자동차",
-   "mcap_usd": 81254137856
-  },
-  {
-   "ticker": "ADBE",
-   "name": "어도비",
-   "sector": "소프트웨어·클라우드",
-   "mcap_usd": 80910786560
-  },
-  {
-   "ticker": "NOC",
-   "name": "노스롭그루먼",
-   "sector": "산업재·방산",
-   "mcap_usd": 80762241024
-  },
-  {
-   "ticker": "NG.L",
-   "name": "내셔널그리드",
+   "ticker": "DUK",
+   "name": "듀크에너지",
    "sector": "유틸리티·부동산",
-   "mcap_usd": 80669214175
+   "mcap_usd": 97837801472
   },
   {
-   "ticker": "JCI",
-   "name": "존슨컨트롤스",
-   "sector": "산업재·방산",
-   "mcap_usd": 80540803072
+   "ticker": "8766.T",
+   "name": "도쿄해상",
+   "sector": "금융",
+   "mcap_usd": 96863882754
   },
   {
-   "ticker": "8031.T",
-   "name": "미쓰이물산",
-   "sector": "산업재·방산",
-   "mcap_usd": 80047141161
-  },
-  {
-   "ticker": "ELV",
-   "name": "엘레번스헬스",
+   "ticker": "GSK.L",
+   "name": "GSK",
    "sector": "헬스케어",
-   "mcap_usd": 79871541248
-  },
-  {
-   "ticker": "BA.L",
-   "name": "BAE시스템즈",
-   "sector": "산업재·방산",
-   "mcap_usd": 79661405739
+   "mcap_usd": 96659597630
   },
   {
    "ticker": "CEG",
    "name": "컨스텔레이션에너지",
    "sector": "유틸리티·부동산",
-   "mcap_usd": 79438905344
+   "mcap_usd": 96224706560
+  },
+  {
+   "ticker": "GLW",
+   "name": "코닝",
+   "sector": "IT하드웨어",
+   "mcap_usd": 96149594112
+  },
+  {
+   "ticker": "PSX",
+   "name": "필립스66",
+   "sector": "에너지",
+   "mcap_usd": 96141131776
+  },
+  {
+   "ticker": "8001.T",
+   "name": "이토추상사",
+   "sector": "산업재·방산",
+   "mcap_usd": 95909303644
+  },
+  {
+   "ticker": "MMM",
+   "name": "3M",
+   "sector": "산업재·방산",
+   "mcap_usd": 95817162752
+  },
+  {
+   "ticker": "HWM",
+   "name": "하우멧에어로스페이스",
+   "sector": "산업재·방산",
+   "mcap_usd": 95589629952
+  },
+  {
+   "ticker": "2317.TW",
+   "name": "혼하이정밀",
+   "sector": "IT하드웨어",
+   "mcap_usd": 94650862780
+  },
+  {
+   "ticker": "CMCSA",
+   "name": "컴캐스트",
+   "sector": "통신·미디어",
+   "mcap_usd": 94527791104
+  },
+  {
+   "ticker": "WM",
+   "name": "웨이스트매니지먼트",
+   "sector": "산업재·방산",
+   "mcap_usd": 93988962304
+  },
+  {
+   "ticker": "UPS",
+   "name": "UPS",
+   "sector": "산업재·방산",
+   "mcap_usd": 93576486912
+  },
+  {
+   "ticker": "BN",
+   "name": "브룩필드",
+   "sector": "금융",
+   "mcap_usd": 92042379264
+  },
+  {
+   "ticker": "AMT",
+   "name": "아메리칸타워",
+   "sector": "유틸리티·부동산",
+   "mcap_usd": 91945762816
+  },
+  {
+   "ticker": "1299.HK",
+   "name": "AIA",
+   "sector": "금융",
+   "mcap_usd": 91664550278
+  },
+  {
+   "ticker": "SNPS",
+   "name": "시놉시스",
+   "sector": "반도체",
+   "mcap_usd": 91506065408
+  },
+  {
+   "ticker": "CNQ",
+   "name": "캐나디안내추럴(ADR)",
+   "sector": "에너지",
+   "mcap_usd": 90420822016
+  },
+  {
+   "ticker": "WMB",
+   "name": "윌리엄스",
+   "sector": "에너지",
+   "mcap_usd": 90152099840
+  },
+  {
+   "ticker": "EMR",
+   "name": "에머슨",
+   "sector": "산업재·방산",
+   "mcap_usd": 89229484032
+  },
+  {
+   "ticker": "CTAS",
+   "name": "신타스",
+   "sector": "산업재·방산",
+   "mcap_usd": 89170575360
+  },
+  {
+   "ticker": "EQNR.OL",
+   "name": "에퀴노르",
+   "sector": "에너지",
+   "mcap_usd": 89163601077
+  },
+  {
+   "ticker": "ATCO-A.ST",
+   "name": "아틀라스콥코",
+   "sector": "산업재·방산",
+   "mcap_usd": 89120108002
+  },
+  {
+   "ticker": "CDNS",
+   "name": "케이던스",
+   "sector": "반도체",
+   "mcap_usd": 88989343744
+  },
+  {
+   "ticker": "CSX",
+   "name": "CSX",
+   "sector": "산업재·방산",
+   "mcap_usd": 88722759680
+  },
+  {
+   "ticker": "9432.T",
+   "name": "NTT",
+   "sector": "통신·미디어",
+   "mcap_usd": 87811680699
+  },
+  {
+   "ticker": "RCL",
+   "name": "로열캐리비언",
+   "sector": "경기소비재·자동차",
+   "mcap_usd": 86989570048
+  },
+  {
+   "ticker": "TT",
+   "name": "트레인테크놀로지스",
+   "sector": "산업재·방산",
+   "mcap_usd": 86748225536
+  },
+  {
+   "ticker": "JCI",
+   "name": "존슨컨트롤스",
+   "sector": "산업재·방산",
+   "mcap_usd": 85462441984
+  },
+  {
+   "ticker": "ECL",
+   "name": "에코랩",
+   "sector": "소재·화학",
+   "mcap_usd": 84706877440
+  },
+  {
+   "ticker": "KKR",
+   "name": "KKR",
+   "sector": "금융",
+   "mcap_usd": 84685029376
+  },
+  {
+   "ticker": "SPG",
+   "name": "사이먼프로퍼티",
+   "sector": "유틸리티·부동산",
+   "mcap_usd": 83902095360
   },
   {
    "ticker": "NOW",
    "name": "서비스나우",
    "sector": "소프트웨어·클라우드",
-   "mcap_usd": 78414635008
-  },
-  {
-   "ticker": "ITW",
-   "name": "일리노이툴웍스",
-   "sector": "산업재·방산",
-   "mcap_usd": 77998694400
-  },
-  {
-   "ticker": "MUV2.DE",
-   "name": "뮌헨재보험",
-   "sector": "금융",
-   "mcap_usd": 77284671477
-  },
-  {
-   "ticker": "CL",
-   "name": "콜게이트",
-   "sector": "필수소비재",
-   "mcap_usd": 76829065216
-  },
-  {
-   "ticker": "DASH",
-   "name": "도어대시",
-   "sector": "인터넷·플랫폼",
-   "mcap_usd": 75149238272
-  },
-  {
-   "ticker": "TGT",
-   "name": "타깃",
-   "sector": "필수소비재",
-   "mcap_usd": 74385539072
+   "mcap_usd": 82504015872
   },
   {
    "ticker": "2308.TW",
    "name": "델타전자",
    "sector": "IT하드웨어",
-   "mcap_usd": 73811685031
+   "mcap_usd": 82436774487
   },
   {
-   "ticker": "4519.T",
-   "name": "주가이제약",
-   "sector": "헬스케어",
-   "mcap_usd": 73796528239
-  },
-  {
-   "ticker": "PRX.AS",
-   "name": "프로수스",
-   "sector": "인터넷·플랫폼",
-   "mcap_usd": 73483654938
-  },
-  {
-   "ticker": "REL.L",
-   "name": "렐엑스",
-   "sector": "소프트웨어·클라우드",
-   "mcap_usd": 73380663122
-  },
-  {
-   "ticker": "FCX",
-   "name": "프리포트맥모란",
+   "ticker": "SHW",
+   "name": "셔윈윌리엄스",
    "sector": "소재·화학",
-   "mcap_usd": 73239134208
+   "mcap_usd": 82325962752
   },
   {
-   "ticker": "INTU",
-   "name": "인튜이트",
-   "sector": "소프트웨어·클라우드",
-   "mcap_usd": 73110110208
+   "ticker": "MCO",
+   "name": "무디스",
+   "sector": "금융",
+   "mcap_usd": 81258291200
   },
   {
-   "ticker": "ORLY",
-   "name": "오라일리",
-   "sector": "경기소비재·자동차",
-   "mcap_usd": 72657592320
-  },
-  {
-   "ticker": "EOG",
-   "name": "EOG리소시스",
-   "sector": "에너지",
-   "mcap_usd": 72587788288
-  },
-  {
-   "ticker": "HON",
-   "name": "하니웰",
-   "sector": "산업재·방산",
-   "mcap_usd": 72281579520
-  },
-  {
-   "ticker": "ENI.MI",
-   "name": "ENI",
-   "sector": "에너지",
-   "mcap_usd": 71833177283
-  },
-  {
-   "ticker": "4502.T",
-   "name": "다케다약품",
+   "ticker": "ELV",
+   "name": "엘레번스헬스",
    "sector": "헬스케어",
-   "mcap_usd": 71608587603
+   "mcap_usd": 80111362048
   },
   {
-   "ticker": "RACE",
-   "name": "페라리",
-   "sector": "경기소비재·자동차",
-   "mcap_usd": 71604584448
+   "ticker": "NG.L",
+   "name": "내셔널그리드",
+   "sector": "유틸리티·부동산",
+   "mcap_usd": 80030510291
   },
   {
-   "ticker": "9999.HK",
-   "name": "넷이즈",
-   "sector": "인터넷·플랫폼",
-   "mcap_usd": 71251285995
-  },
-  {
-   "ticker": "GM",
-   "name": "제너럴모터스",
-   "sector": "경기소비재·자동차",
-   "mcap_usd": 70967812096
-  },
-  {
-   "ticker": "GLEN.L",
-   "name": "글렌코어",
-   "sector": "소재·화학",
-   "mcap_usd": 70687128411
-  },
-  {
-   "ticker": "TDG",
-   "name": "트랜스다임",
-   "sector": "산업재·방산",
-   "mcap_usd": 70184517632
-  },
-  {
-   "ticker": "FDX",
-   "name": "페덱스",
-   "sector": "산업재·방산",
-   "mcap_usd": 69711781888
-  },
-  {
-   "ticker": "1211.HK",
-   "name": "BYD",
-   "sector": "경기소비재·자동차",
-   "mcap_usd": 69144365711
-  },
-  {
-   "ticker": "KMI",
-   "name": "킨더모건",
-   "sector": "에너지",
-   "mcap_usd": 69126004736
-  },
-  {
-   "ticker": "CI",
-   "name": "시그나",
-   "sector": "헬스케어",
-   "mcap_usd": 68233990144
-  },
-  {
-   "ticker": "2914.T",
-   "name": "JT",
+   "ticker": "MDLZ",
+   "name": "몬델리즈",
    "sector": "필수소비재",
-   "mcap_usd": 67761312499
+   "mcap_usd": 79887056896
   },
   {
-   "ticker": "VOLV-B.ST",
-   "name": "볼보",
+   "ticker": "ADBE",
+   "name": "어도비",
+   "sector": "소프트웨어·클라우드",
+   "mcap_usd": 79821029376
+  },
+  {
+   "ticker": "NOC",
+   "name": "노스롭그루먼",
    "sector": "산업재·방산",
-   "mcap_usd": 66905822298
+   "mcap_usd": 79651299328
+  },
+  {
+   "ticker": "1810.HK",
+   "name": "샤오미",
+   "sector": "IT하드웨어",
+   "mcap_usd": 79478315903
+  },
+  {
+   "ticker": "8031.T",
+   "name": "미쓰이물산",
+   "sector": "산업재·방산",
+   "mcap_usd": 79442254674
+  },
+  {
+   "ticker": "HLT",
+   "name": "힐튼",
+   "sector": "경기소비재·자동차",
+   "mcap_usd": 78007803904
+  },
+  {
+   "ticker": "ITW",
+   "name": "일리노이툴웍스",
+   "sector": "산업재·방산",
+   "mcap_usd": 77777018880
+  },
+  {
+   "ticker": "MUV2.DE",
+   "name": "뮌헨재보험",
+   "sector": "금융",
+   "mcap_usd": 77711707719
+  },
+  {
+   "ticker": "BA.L",
+   "name": "BAE시스템즈",
+   "sector": "산업재·방산",
+   "mcap_usd": 76160886193
+  },
+  {
+   "ticker": "CL",
+   "name": "콜게이트",
+   "sector": "필수소비재",
+   "mcap_usd": 75676426240
+  },
+  {
+   "ticker": "TGT",
+   "name": "타깃",
+   "sector": "필수소비재",
+   "mcap_usd": 75530969088
   },
   {
    "ticker": "MPWR",
    "name": "모놀리식파워",
    "sector": "반도체",
-   "mcap_usd": 66383486976
+   "mcap_usd": 74989092864
+  },
+  {
+   "ticker": "DASH",
+   "name": "도어대시",
+   "sector": "인터넷·플랫폼",
+   "mcap_usd": 74844135424
   },
   {
    "ticker": "VRT",
    "name": "버티브",
    "sector": "IT하드웨어",
-   "mcap_usd": 66342055936
-  },
-  {
-   "ticker": "AEP",
-   "name": "AEP",
-   "sector": "유틸리티·부동산",
-   "mcap_usd": 65980256256
-  },
-  {
-   "ticker": "APD",
-   "name": "에어프로덕츠",
-   "sector": "소재·화학",
-   "mcap_usd": 65543356416
-  },
-  {
-   "ticker": "APO",
-   "name": "아폴로글로벌",
-   "sector": "금융",
-   "mcap_usd": 65449451520
-  },
-  {
-   "ticker": "SLB",
-   "name": "슐룸버거",
-   "sector": "에너지",
-   "mcap_usd": 65107664896
-  },
-  {
-   "ticker": "9433.T",
-   "name": "KDDI",
-   "sector": "통신·미디어",
-   "mcap_usd": 64864723818
-  },
-  {
-   "ticker": "KMB",
-   "name": "킴벌리클라크",
-   "sector": "필수소비재",
-   "mcap_usd": 64221122560
-  },
-  {
-   "ticker": "BSX",
-   "name": "보스턴사이언티픽",
-   "sector": "헬스케어",
-   "mcap_usd": 63718842368
-  },
-  {
-   "ticker": "IFX.DE",
-   "name": "인피니언",
-   "sector": "반도체",
-   "mcap_usd": 63639559048
-  },
-  {
-   "ticker": "NXPI",
-   "name": "NXP반도체",
-   "sector": "반도체",
-   "mcap_usd": 63517351936
-  },
-  {
-   "ticker": "DLR",
-   "name": "디지털리얼티",
-   "sector": "유틸리티·부동산",
-   "mcap_usd": 62618763264
-  },
-  {
-   "ticker": "7011.T",
-   "name": "미쓰비시중공업",
-   "sector": "산업재·방산",
-   "mcap_usd": 62417497999
-  },
-  {
-   "ticker": "TRGP",
-   "name": "타르가리소시스",
-   "sector": "에너지",
-   "mcap_usd": 62370541568
-  },
-  {
-   "ticker": "PSA",
-   "name": "퍼블릭스토리지",
-   "sector": "유틸리티·부동산",
-   "mcap_usd": 61762973696
-  },
-  {
-   "ticker": "4063.T",
-   "name": "신에츠화학",
-   "sector": "소재·화학",
-   "mcap_usd": 61227915460
-  },
-  {
-   "ticker": "373220.KS",
-   "name": "LG에너지솔루션",
-   "sector": "소재·화학",
-   "mcap_usd": 61056520591
-  },
-  {
-   "ticker": "7974.T",
-   "name": "닌텐도",
-   "sector": "인터넷·플랫폼",
-   "mcap_usd": 60892522754
-  },
-  {
-   "ticker": "HO.PA",
-   "name": "탈레스",
-   "sector": "산업재·방산",
-   "mcap_usd": 60475598601
-  },
-  {
-   "ticker": "HOOD",
-   "name": "로빈후드",
-   "sector": "금융",
-   "mcap_usd": 60449976320
-  },
-  {
-   "ticker": "6503.T",
-   "name": "미쓰비시전기",
-   "sector": "산업재·방산",
-   "mcap_usd": 60054938316
+   "mcap_usd": 73858441216
   },
   {
    "ticker": "DDOG",
    "name": "데이터독",
    "sector": "소프트웨어·클라우드",
-   "mcap_usd": 59698388992
+   "mcap_usd": 73334964224
   },
   {
-   "ticker": "TEL",
-   "name": "TE커넥티비티",
-   "sector": "IT하드웨어",
-   "mcap_usd": 59116527616
+   "ticker": "EOG",
+   "name": "EOG리소시스",
+   "sector": "에너지",
+   "mcap_usd": 73334407168
   },
   {
-   "ticker": "6981.T",
-   "name": "무라타제작소",
-   "sector": "IT하드웨어",
-   "mcap_usd": 58629012344
+   "ticker": "INTU",
+   "name": "인튜이트",
+   "sector": "소프트웨어·클라우드",
+   "mcap_usd": 73181249536
   },
   {
-   "ticker": "CMI",
-   "name": "커민스",
-   "sector": "산업재·방산",
-   "mcap_usd": 58300346368
-  },
-  {
-   "ticker": "0388.HK",
-   "name": "홍콩거래소",
-   "sector": "금융",
-   "mcap_usd": 57581167784
-  },
-  {
-   "ticker": "DGE.L",
-   "name": "디아지오",
-   "sector": "필수소비재",
-   "mcap_usd": 57107420423
-  },
-  {
-   "ticker": "BAYN.DE",
-   "name": "바이엘",
-   "sector": "헬스케어",
-   "mcap_usd": 56561566151
-  },
-  {
-   "ticker": "NUE",
-   "name": "뉴코",
+   "ticker": "FCX",
+   "name": "프리포트맥모란",
    "sector": "소재·화학",
-   "mcap_usd": 56553218048
+   "mcap_usd": 73023897600
   },
   {
-   "ticker": "3690.HK",
-   "name": "메이투안",
+   "ticker": "PRX.AS",
+   "name": "프로수스",
    "sector": "인터넷·플랫폼",
-   "mcap_usd": 56499275322
+   "mcap_usd": 72551640133
   },
   {
-   "ticker": "O",
-   "name": "리얼티인컴",
-   "sector": "유틸리티·부동산",
-   "mcap_usd": 56066781184
+   "ticker": "KMI",
+   "name": "킨더모건",
+   "sector": "에너지",
+   "mcap_usd": 72467578880
   },
   {
-   "ticker": "D",
-   "name": "도미니언",
-   "sector": "유틸리티·부동산",
-   "mcap_usd": 56045953024
+   "ticker": "HON",
+   "name": "하니웰",
+   "sector": "산업재·방산",
+   "mcap_usd": 72199061504
   },
   {
-   "ticker": "207940.KS",
-   "name": "삼성바이오로직스",
+   "ticker": "4519.T",
+   "name": "주가이제약",
    "sector": "헬스케어",
-   "mcap_usd": 55604592889
+   "mcap_usd": 72192588082
+  },
+  {
+   "ticker": "REL.L",
+   "name": "렐엑스",
+   "sector": "소프트웨어·클라우드",
+   "mcap_usd": 72010038409
+  },
+  {
+   "ticker": "GM",
+   "name": "제너럴모터스",
+   "sector": "경기소비재·자동차",
+   "mcap_usd": 71786053632
+  },
+  {
+   "ticker": "ENI.MI",
+   "name": "ENI",
+   "sector": "에너지",
+   "mcap_usd": 71690241804
+  },
+  {
+   "ticker": "FDX",
+   "name": "페덱스",
+   "sector": "산업재·방산",
+   "mcap_usd": 70531481600
+  },
+  {
+   "ticker": "GLEN.L",
+   "name": "글렌코어",
+   "sector": "소재·화학",
+   "mcap_usd": 70434292578
+  },
+  {
+   "ticker": "IFX.DE",
+   "name": "인피니언",
+   "sector": "반도체",
+   "mcap_usd": 69472035215
+  },
+  {
+   "ticker": "RACE",
+   "name": "페라리",
+   "sector": "경기소비재·자동차",
+   "mcap_usd": 69276786688
+  },
+  {
+   "ticker": "TDG",
+   "name": "트랜스다임",
+   "sector": "산업재·방산",
+   "mcap_usd": 69247205376
+  },
+  {
+   "ticker": "ORLY",
+   "name": "오라일리",
+   "sector": "경기소비재·자동차",
+   "mcap_usd": 69160665088
+  },
+  {
+   "ticker": "NXPI",
+   "name": "NXP반도체",
+   "sector": "반도체",
+   "mcap_usd": 68959174656
+  },
+  {
+   "ticker": "9999.HK",
+   "name": "넷이즈",
+   "sector": "인터넷·플랫폼",
+   "mcap_usd": 67820100211
+  },
+  {
+   "ticker": "AEP",
+   "name": "AEP",
+   "sector": "유틸리티·부동산",
+   "mcap_usd": 67521265664
+  },
+  {
+   "ticker": "APO",
+   "name": "아폴로글로벌",
+   "sector": "금융",
+   "mcap_usd": 67380166656
+  },
+  {
+   "ticker": "CI",
+   "name": "시그나",
+   "sector": "헬스케어",
+   "mcap_usd": 67119374336
+  },
+  {
+   "ticker": "4502.T",
+   "name": "다케다약품",
+   "sector": "헬스케어",
+   "mcap_usd": 67050215689
+  },
+  {
+   "ticker": "DLR",
+   "name": "디지털리얼티",
+   "sector": "유틸리티·부동산",
+   "mcap_usd": 66545676288
+  },
+  {
+   "ticker": "SLB",
+   "name": "슐룸버거",
+   "sector": "에너지",
+   "mcap_usd": 66155642880
+  },
+  {
+   "ticker": "HOOD",
+   "name": "로빈후드",
+   "sector": "금융",
+   "mcap_usd": 65861931008
+  },
+  {
+   "ticker": "7011.T",
+   "name": "미쓰비시중공업",
+   "sector": "산업재·방산",
+   "mcap_usd": 65738292761
+  },
+  {
+   "ticker": "9433.T",
+   "name": "KDDI",
+   "sector": "통신·미디어",
+   "mcap_usd": 65561537105
+  },
+  {
+   "ticker": "TRGP",
+   "name": "타르가리소시스",
+   "sector": "에너지",
+   "mcap_usd": 65553195008
+  },
+  {
+   "ticker": "2914.T",
+   "name": "JT",
+   "sector": "필수소비재",
+   "mcap_usd": 65330471414
+  },
+  {
+   "ticker": "BSX",
+   "name": "보스턴사이언티픽",
+   "sector": "헬스케어",
+   "mcap_usd": 65240788992
+  },
+  {
+   "ticker": "VOLV-B.ST",
+   "name": "볼보",
+   "sector": "산업재·방산",
+   "mcap_usd": 64689286508
+  },
+  {
+   "ticker": "APD",
+   "name": "에어프로덕츠",
+   "sector": "소재·화학",
+   "mcap_usd": 64429883392
+  },
+  {
+   "ticker": "7974.T",
+   "name": "닌텐도",
+   "sector": "인터넷·플랫폼",
+   "mcap_usd": 64170674947
+  },
+  {
+   "ticker": "1211.HK",
+   "name": "BYD",
+   "sector": "경기소비재·자동차",
+   "mcap_usd": 63947135057
   },
   {
    "ticker": "HPE",
    "name": "HPE",
    "sector": "IT하드웨어",
-   "mcap_usd": 55456239616
+   "mcap_usd": 63472033792
   },
   {
-   "ticker": "0981.HK",
-   "name": "SMIC",
-   "sector": "반도체",
-   "mcap_usd": 55316794531
+   "ticker": "4063.T",
+   "name": "신에츠화학",
+   "sector": "소재·화학",
+   "mcap_usd": 63327861025
+  },
+  {
+   "ticker": "KMB",
+   "name": "킴벌리클라크",
+   "sector": "필수소비재",
+   "mcap_usd": 63104233472
+  },
+  {
+   "ticker": "6503.T",
+   "name": "미쓰비시전기",
+   "sector": "산업재·방산",
+   "mcap_usd": 62596831744
+  },
+  {
+   "ticker": "6981.T",
+   "name": "무라타제작소",
+   "sector": "IT하드웨어",
+   "mcap_usd": 62068043307
+  },
+  {
+   "ticker": "373220.KS",
+   "name": "LG에너지솔루션",
+   "sector": "소재·화학",
+   "mcap_usd": 61488055274
+  },
+  {
+   "ticker": "TEL",
+   "name": "TE커넥티비티",
+   "sector": "IT하드웨어",
+   "mcap_usd": 61467426816
+  },
+  {
+   "ticker": "PSA",
+   "name": "퍼블릭스토리지",
+   "sector": "유틸리티·부동산",
+   "mcap_usd": 60546621440
+  },
+  {
+   "ticker": "NUE",
+   "name": "뉴코",
+   "sector": "소재·화학",
+   "mcap_usd": 59983613952
+  },
+  {
+   "ticker": "CMI",
+   "name": "커민스",
+   "sector": "산업재·방산",
+   "mcap_usd": 59353878528
+  },
+  {
+   "ticker": "HO.PA",
+   "name": "탈레스",
+   "sector": "산업재·방산",
+   "mcap_usd": 59000403607
+  },
+  {
+   "ticker": "D",
+   "name": "도미니언",
+   "sector": "유틸리티·부동산",
+   "mcap_usd": 57506029568
+  },
+  {
+   "ticker": "BAYN.DE",
+   "name": "바이엘",
+   "sector": "헬스케어",
+   "mcap_usd": 57092055208
+  },
+  {
+   "ticker": "0388.HK",
+   "name": "홍콩거래소",
+   "sector": "금융",
+   "mcap_usd": 56726705530
+  },
+  {
+   "ticker": "KEYS",
+   "name": "키사이트",
+   "sector": "IT하드웨어",
+   "mcap_usd": 56692539392
+  },
+  {
+   "ticker": "O",
+   "name": "리얼티인컴",
+   "sector": "유틸리티·부동산",
+   "mcap_usd": 55446888448
+  },
+  {
+   "ticker": "DGE.L",
+   "name": "디아지오",
+   "sector": "필수소비재",
+   "mcap_usd": 54909319985
   }
  ]
 }
