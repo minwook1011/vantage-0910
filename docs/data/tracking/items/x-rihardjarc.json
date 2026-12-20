@@ -3,6 +3,22 @@
  "slug": "x-rihardjarc",
  "items": [
   {
+   "id": "6b47bc6a94c3",
+   "kind": "x",
+   "headline": "사이버 보안은 AI 모델 회사의 가장 비싼 토큰이 된다 — 나델라의 '원가 제공' 제안은 현실성 없다",
+   "bullets": [
+    "나델라가 보안용 AI를 원가에 풀자고 했는데, 바라는 건 이해하지만 안 될 거다.",
+    "모델은 새로 나올수록 학습비가 더 드니, 사이버 보안이 최전선 모델 회사들의 마진이 가장 높은 토큰 사용처가 된다.",
+    "기업들은 이 '새 세금'에 맞춰 AI 덕에 아끼는 소프트웨어 구독(SaaS) 예산을, AI 해커 때문에 늘어나는 보안 예산으로 옮길 거다."
+   ],
+   "summary": "나델라가 X에 '불의 비대칭과 사이버의 새 물리학'이라는 글을 올려, 더 센 모델이 나올 때마다 기업이 같은 보안을 지키려고 돈을 더 내는 구조를 경계하고 보안용 AI를 원가에 쓰게 하자고 한 데 대한 반박이다. 공격자가 AI를 쓰면 방어도 최신 모델을 써야 하고, 모델 회사 입장에선 학습비를 회수할 가장 확실한 곳이 보안이라는 논리다. 돈의 흐름으로 보면 AI가 줄이는 쪽은 SaaS 지출, 늘리는 쪽은 보안 지출이라는 게 핵심이다.",
+   "title": "I understand that $MSFT’s Satya wishes this but I fear that it is not viable. Cyber will be the highest margin frontier ",
+   "source": "Rihard Jarc (UncoverAlpha)",
+   "url": "https://x.com/RihardJarc/status/2134704614976942125",
+   "published": "2026-12-21 02:36 KST",
+   "written": "2026-12-21 07:54 KST"
+  },
+  {
    "id": "f7b0b73f128e",
    "kind": "x",
    "headline": "아마존-메타 '뮤즈' 쇼핑 에이전트 제휴 임박 — 대신 아마존은 몫을 요구, 에이전트 커머스 수익 배분의 기준이 될 거래",
@@ -355,5 +371,5 @@
    "written": "2026-11-05 09:50 KST"
   }
  ],
- "updated": "2026-12-18 04:21 KST"
+ "updated": "2026-12-21 07:54 KST"
 }

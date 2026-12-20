@@ -3,6 +3,22 @@
  "slug": "nvda",
  "items": [
   {
+   "id": "ce6c3461cef7",
+   "kind": "news",
+   "headline": "미국 상원, 대중국 AI 칩·장비 수출통제 패키지 만장일치 통과 — 블랙웰급 칩 수출 제한·동맹국 장비 규제 '매치법' 포함, 하원 21일 심의",
+   "bullets": [
+    "미국 상원이 20일(현지시간) 새벽 첨단 반도체와 관련 기술의 중국 유입을 막는 수출통제 법안 패키지를 만장일치로 통과시켰다.",
+    "블랙웰급 고성능 AI 칩의 우려국 수출을 막는 'AI 감시법', 제3국 우회 유출을 막는 '칩 보안법', 동맹국 장비 수출 규제를 미국 수준으로 맞추라는 '매치법', 모델 증류 차단 '블레이드법'이 묶였다.",
+    "하원은 21일 출석 3분의 2 찬성이 필요한 신속처리절차로 심의할 전망이고, 통과하면 트럼프 대통령 결정이 남는다."
+   ],
+   "summary": "이 조항들은 원래 국방수권법(NDAA)에 들어갈 예정이었지만 국방수권법 처리가 무산되자 상원이 수출통제 부분만 따로 묶어 의결했다. 젠슨 황 엔비디아 최고경영자와 중국 정보기관 연계 의혹 인물의 사적 관계가 드러나면서 엔비디아 칩의 중국 유출 논란이 커진 것이 배경이다. 공화당 짐 뱅크스 의원은 '역대 가장 강력한 수출통제 패키지'라고 했고, 민주당 엘리자베스 워런 의원도 진전이라며 추가 규제를 요구했다.\n\n블룸버그에 따르면 법안에는 네덜란드 ASML·일본 도쿄일렉트론 같은 장비업체의 대중국 판매를 제한하고, 규제 대상 장비의 유지·보수에도 미국 정부 허가를 받게 하는 조항이 남았다. 중국 공장을 운영하는 삼성전자·SK하이닉스와 중국에 장비·소재를 대는 한국 소부장 업체도 영향권이라는 분석이다.\n\n남은 쟁점은 하원 표결과 대통령 서명 여부, 그리고 내년 1월 10일 끝나는 미중 무역 휴전이다. 규제가 크게 강화되면 중국이 희토류 수출 제한 등으로 맞대응할 수 있다는 관측도 나온다.",
+   "title": "US Senate passes export-control legislation amid Nvidia concerns",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
+   "published": "2026-12-21 04:57 KST",
+   "written": "2026-12-21 07:54 KST"
+  },
+  {
    "id": "ce0d7f69c24f",
    "kind": "news",
    "headline": "엔비디아, 수출통제 완화 위해 로비스트·홍보회사 동원(뉴욕타임스) — 올해 연방 로비 469만달러, 2024년의 7배",
@@ -2211,5 +2227,5 @@
    "written": "2026-10-13 11:47 KST"
   }
  ],
- "updated": "2026-12-18 18:20 KST"
+ "updated": "2026-12-21 07:54 KST"
 }
