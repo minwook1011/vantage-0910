@@ -165,6 +165,7 @@
   "digest:2026-12-17:us",
   "digest:2026-12-18:asia",
   "digest:2026-12-18:us",
+  "digest:2026-12-20",
   "gpu:2026-10-06",
   "gpu:2026-10-07",
   "gpu:2026-10-08",
@@ -3234,9 +3235,6 @@
   "weekly:2026-12-07"
  ],
  "msg": {
-  "trk:yt-wy-8burq:c43ca94af965": [
-   2367
-  ],
   "trk:jp-ldp-policy:e5ab7dccb3ab": [
    2368
   ],
@@ -4787,6 +4785,10 @@
   ],
   "pod:2026-12-18-riskrev-gary-marcus-why-openai-may-never-go-public": [
    2779
+  ],
+  "digest:2026-12-20": [
+   1019,
+   1020
   ]
  },
  "topics": {},
