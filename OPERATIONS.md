@@ -20,7 +20,7 @@
    git clone https://github.com/minwook1011/vantage-0910.git   # 처음이면
    git pull --rebase --autostash origin main                  # 이미 있으면
    ```
-   - 구글 드라이브 동기화 폴더 안에 두지 말 것(동기화가 git 작업 중 파일을 건드려 꼬인다). 예전 폴더 `…\etf-flow-tracker`를 쓰고 있다면 그 폴더에서 `git pull`만 하면 된다.
+   - 구글 드라이브·원드라이브 같은 동기화 폴더 안에 두지 말 것(동기화가 git 작업 중 파일을 건드려 꼬인다). 예전 폴더 `…\etf-flow-tracker`를 쓰고 있다면 그 폴더에서 `git pull`만 하면 된다.
 2. 파이썬 패키지: `pip install pypdf numpy pandas yt-dlp` (pypdf = 일본 결산단신 PDF, numpy·pandas = 백테스트 복구, yt-dlp = 팟캐스트 유튜브 자막)
    - 팟캐스트용 추가(권장): `winget install DenoLand.Deno` · (선택) `pip install faster-whisper`
    - **텔레그램 봇 설정**: `data_sources/podcast_pipeline.md` A-2 (토큰은 `telegram_bot.json`, GitHub에 안 올라감)
