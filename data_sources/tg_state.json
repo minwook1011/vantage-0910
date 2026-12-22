@@ -37,6 +37,7 @@
   "bond:2026-12-16",
   "bond:2026-12-17",
   "bond:2026-12-18",
+  "bond:2026-12-21",
   "cds:2026-10-14",
   "cds:2026-10-15",
   "cds:2026-10-16",
@@ -914,6 +915,8 @@
   "pod:2026-12-20-riskrev-luke-gromen-the-one-move-that-fixes-the-us-debt",
   "pod:2026-12-20-sixsigma-usHcX0i3d0k",
   "pod:2026-12-21-ca-year-in-review-2026-ep-533",
+  "pod:2026-12-22-nopriors-a-conversation-with-jensen-huang-rebuilding-trus",
+  "pod:2026-12-22-sixsigma-lyccL57VYN4",
   "price:2026-10-06",
   "trk:007810:bcca56c701f9",
   "trk:009150:035d98272c4d",
@@ -3333,15 +3336,6 @@
   "weekly:2026-12-14"
  ],
  "msg": {
-  "trk:t-759fd052:e1b1d1b9ae7c": [
-   2446
-  ],
-  "pod:2026-12-11-riskrev-danny-moses-look-what-s-happening-around-the-wor": [
-   2447
-  ],
-  "trk:nbis:3481304b56a8": [
-   2448
-  ],
   "trk:googl:e591bd4f8b60": [
    2449
   ],
@@ -4882,6 +4876,16 @@
   ],
   "trk:jp-ldp-policy:6a3b5b666392": [
    2864
+  ],
+  "bond:2026-12-21": [
+   1042,
+   1043
+  ],
+  "pod:2026-12-22-sixsigma-lyccL57VYN4": [
+   2865
+  ],
+  "pod:2026-12-22-nopriors-a-conversation-with-jensen-huang-rebuilding-trus": [
+   2866
   ]
  },
  "topics": {},
