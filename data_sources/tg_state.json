@@ -1650,6 +1650,7 @@
   "trk:gartner:58a1b33cd911",
   "trk:gartner:8096a43c5395",
   "trk:gartner:e15fc3194e8b",
+  "trk:googl:01bc2f93d215",
   "trk:googl:04dde661a787",
   "trk:googl:0c8313b28274",
   "trk:googl:0e0211a4a7ed",
@@ -1670,6 +1671,7 @@
   "trk:googl:51752de833f4",
   "trk:googl:5189e3832640",
   "trk:googl:54e39e5ec76b",
+  "trk:googl:57bd6a60a419",
   "trk:googl:5858697a4b7f",
   "trk:googl:5fa76accf8e6",
   "trk:googl:642ecab5c11f",
@@ -1751,6 +1753,7 @@
   "trk:jp-ldp-policy:5e9ca28bfbfd",
   "trk:jp-ldp-policy:61367b7f40c6",
   "trk:jp-ldp-policy:67ff277fc0c3",
+  "trk:jp-ldp-policy:6a3b5b666392",
   "trk:jp-ldp-policy:6f698cfc5388",
   "trk:jp-ldp-policy:8316cda574be",
   "trk:jp-ldp-policy:8752f37ce874",
@@ -1813,6 +1816,7 @@
   "trk:jp-reduced-tax:fbb9cc3637b5",
   "trk:meta:00c18b7ec6a6",
   "trk:meta:0231f8cdde23",
+  "trk:meta:0690eb2c23d3",
   "trk:meta:06b5b0b5a7a1",
   "trk:meta:0b70d2d47b9d",
   "trk:meta:1db641463103",
@@ -2004,6 +2008,7 @@
   "trk:nvda:6702fa0c227e",
   "trk:nvda:685039c54a98",
   "trk:nvda:685205287522",
+  "trk:nvda:688dce6d3023",
   "trk:nvda:694da163d8c5",
   "trk:nvda:699281490462",
   "trk:nvda:69b4a57785de",
@@ -2049,6 +2054,7 @@
   "trk:nvda:b1b672acc8bb",
   "trk:nvda:b23cc0a8713e",
   "trk:nvda:b4aac05b3b40",
+  "trk:nvda:b5e45946071d",
   "trk:nvda:b627da8fa8c9",
   "trk:nvda:b9aafe599c33",
   "trk:nvda:be99c1764ac2",
@@ -2322,6 +2328,7 @@
   "trk:t-3f524a5b:b82e8df2fa88",
   "trk:t-3f524a5b:bf20868c4bf9",
   "trk:t-3f524a5b:ebd1b918ed4a",
+  "trk:t-3f524a5b:ecd3ae062a7a",
   "trk:t-4123f0f6:1467a91e2e3c",
   "trk:t-4123f0f6:83f981f16a5a",
   "trk:t-4123f0f6:854639557768",
@@ -2733,6 +2740,7 @@
   "trk:t-759fd052:e19606bc1f77",
   "trk:t-759fd052:e1b1d1b9ae7c",
   "trk:t-759fd052:e436c0e814df",
+  "trk:t-759fd052:e482a4e26c90",
   "trk:t-759fd052:e6d2f7aa4d2a",
   "trk:t-759fd052:e737dcf54972",
   "trk:t-759fd052:ec76740297b1",
@@ -2764,6 +2772,7 @@
   "trk:t-dbe684bf:63a173bf189c",
   "trk:t-dbe684bf:6a1049d820fb",
   "trk:t-dbe684bf:733b6769a952",
+  "trk:t-dbe684bf:77048fd100df",
   "trk:t-dbe684bf:859a29e26497",
   "trk:t-dbe684bf:c1be5e05fc6e",
   "trk:t-dbe684bf:df6d60e68cea",
@@ -3242,6 +3251,7 @@
   "trk:yt-wy-8burq:b9d0b8f8c437",
   "trk:yt-wy-8burq:c43ca94af965",
   "trk:yt-wy-8burq:d837091bc2f8",
+  "trk:yt-wy-8burq:ffd1002a0bc4",
   "usdkrw:2026-10-07",
   "usdkrw:2026-10-08",
   "usdkrw:2026-10-09",
@@ -3323,37 +3333,6 @@
   "weekly:2026-12-14"
  ],
  "msg": {
-  "pod:2026-12-11-understanding-0g_a_aufnyo": [
-   2438
-  ],
-  "pod:2026-12-11-camillo-i-urge-you-to-sell-now-before-it-s-too-late-chri": [
-   2439
-  ],
-  "bond:2026-12-10": [
-   899,
-   900
-  ],
-  "jpm:2026-12-11 21:26 KST": [
-   901
-  ],
-  "pod:2026-12-11-understanding-Z_YObdZPugg": [
-   2440
-  ],
-  "pod:2026-12-11-sixsigma-lQt0f3xolU8": [
-   2441
-  ],
-  "trk:blog-ranto28:426f292e407d": [
-   2442
-  ],
-  "trk:x-rihardjarc:9e934a207ad5": [
-   2443
-  ],
-  "trk:jp-ldp-policy:8752f37ce874": [
-   2444
-  ],
-  "trk:jp-reduced-tax:7077a02bb5e3": [
-   2445
-  ],
   "trk:t-759fd052:e1b1d1b9ae7c": [
    2446
   ],
@@ -4873,6 +4852,36 @@
   ],
   "trk:jp-ldp-policy:d914db276530": [
    2854
+  ],
+  "trk:meta:0690eb2c23d3": [
+   2855
+  ],
+  "trk:t-3f524a5b:ecd3ae062a7a": [
+   2856
+  ],
+  "trk:googl:57bd6a60a419": [
+   2857
+  ],
+  "trk:googl:01bc2f93d215": [
+   2858
+  ],
+  "trk:t-759fd052:e482a4e26c90": [
+   2859
+  ],
+  "trk:yt-wy-8burq:ffd1002a0bc4": [
+   2860
+  ],
+  "trk:nvda:688dce6d3023": [
+   2861
+  ],
+  "trk:nvda:b5e45946071d": [
+   2862
+  ],
+  "trk:t-dbe684bf:77048fd100df": [
+   2863
+  ],
+  "trk:jp-ldp-policy:6a3b5b666392": [
+   2864
   ]
  },
  "topics": {},
