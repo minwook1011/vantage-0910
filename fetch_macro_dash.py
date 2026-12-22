@@ -236,7 +236,18 @@ def fetch_effr():
 
 def fetch_claims():
     """DOL ar539: 주·주차별 행. c3 = 주정부 UI 신규청구(비계절조정). 주차별로 전 주를 합산한다."""
-    text = get("https://oui.doleta.gov/unemploy/csv/ar539.csv", timeout=120).decode("utf-8", "ignore")
+    try:
+        text = get("https://oui.doleta.gov/unemploy/csv/ar539.csv", timeout=120).decode("utf-8", "ignore")
+    except Exception as e:
+        # DOL이 자동 요청을 403으로 막을 때: 같은 계열(전국 비계절조정)을 FRED ICNSA에서 받는다
+        log(f"  [실업수당] DOL 실패({e}) — FRED ICNSA 사용")
+        text = get(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICNSA&cosd={TODAY.year - 10}-01-01",
+                   headers={"User-Agent": "data-fetcher/1.0"}).decode("utf-8", "ignore")  # FRED는 브라우저를 흉내 낸 UA를 끊는다
+        pts = [(r["observation_date"], float(r["ICNSA"])) for r in csv.DictReader(io.StringIO(text))
+               if r.get("ICNSA") not in (None, "", ".")]
+        if len(pts) < 100:
+            raise RuntimeError("FRED ICNSA 관측치 부족")
+        return [p[0] for p in pts], [p[1] for p in pts]
     tot = {}
     for r in csv.DictReader(io.StringIO(text)):
         wk = r.get("rptdate")
