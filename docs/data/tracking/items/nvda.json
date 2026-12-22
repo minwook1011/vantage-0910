@@ -3,6 +3,38 @@
  "slug": "nvda",
  "items": [
   {
+   "id": "1624079231d2",
+   "kind": "news",
+   "headline": "중국 당국, 핀테크 톈양과기에 벌금 200만위안 예고 — '엔비디아 GPU 2만장 구매' 위챗 홍보가 투자자 오도",
+   "bullets": [
+    "톈양과기(선전 300872)가 21일 중국 증권감독관리위원회 시짱 감독국에서 행정처벌 사전 통지를 받았다고 공시했다.",
+    "회사에 경고와 벌금 200만위안, 회장 겸 총경리와 이사회 비서에게 각각 경고와 100만위안을 부과할 예정이다.",
+    "10월 9일 위챗 공식 계정에 'RTX PRO 5500 블랙웰 2만장 구매 계약'을 올리면서 위험을 알리지 않은 것이 문제가 됐다."
+   ],
+   "summary": "당국은 구매 계약 자체는 사실로 인정했다. 다만 제품을 어디에 쓰는지, 회사 경영에 어떤 영향이 있는지 밝히지 않은 채 투자자 관심이 큰 엔비디아와 대형 모델을 앞세워 판단을 흐렸다고 봤다. 거래소 공시 기준에 못 미치는 정보라는 걸 알면서도 위챗으로 알린 점도 지적했다.\n\n회사는 나흘 뒤인 10월 13일에야 정식 공시로 구체적인 내용을 보충했고, 11월 20일 조사 개시 통지를 받았다. 회사와 두 임원은 위반 사실을 인정했다.\n\n최종 금액은 정식 처벌 결정서가 나와야 확정된다. 회사는 강제 상장폐지 사유에는 해당하지 않는다고 판단했고, 영업은 정상이라고 밝혔다.",
+   "title": "Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMHhybTZnWTZ2RFNMTlBHWVQtYTQtTXpSUU5HZnVvbktmLWpRWFdvRkZid3J4NTF1WjRYcUlIUHlUb0oxMkJERk9jZkJUUVcwa3dCa1dpZlliYzkyOFdReTdYVElsNXRUZFgwY2kyMHVmTjJKeVBpc0F0N0t1bzhzWUFIck1Jb3paZjVhTThqRV92V3M3SUNkWE5RYkFlbUFlQWFpYzNCdmJUWlcxU1Fwd1NFRUJMRGhmT2RKUlBwTzZnS21mNmJfOTNMYmMtdktzRk1pVnJjNHJ0RkZCa241YU8tY3g1dVU?oc=5",
+   "published": "2026-12-22 11:05 KST",
+   "written": "2026-12-22 12:41 KST"
+  },
+  {
+   "id": "b14c3f50676d",
+   "kind": "news",
+   "headline": "[후속] 마이클 버리, 엔비디아 콜옵션 닷새 만에 전량 처분 — 팔란티어 공매도 재개, 팔로알토·크라우드스트라이크 공매도 확대",
+   "bullets": [
+    "버리가 21일(현지시간) 유료 뉴스레터에서 16일 산 엔비디아 콜옵션을 모두 팔아 지금은 엔비디아 관련 포지션이 없다고 밝혔다.",
+    "엔비디아 주가는 16~21일 종가 기준 약 15% 올랐다. 매도 이유와 손익은 알려지지 않았다.",
+    "팔란티어 공매도를 다시 시작했고 팔로알토 네트웍스·크라우드스트라이크·모건스탠리 공매도는 늘렸다."
+   ],
+   "summary": "버리는 지난 15일 엔비디아 하락에 건 풋옵션을 모두 정리하고, 다음 날 만기가 길고 행사가가 주가보다 훨씬 높은 콜옵션을 샀다. 당시 설명은 인공지능 관련주가 급반등할 때를 대비한 헤지였다.\n\n새로 겨눈 쪽은 사이버보안주다. 안전한 투자처로 여겨지고 있지만 팔로알토 네트웍스와 크라우드스트라이크가 5월 말보다 2~3배 비싸졌다는 이유다.\n\n기업의 기초체력이 나빠지면서 약세장이 길어질 수 있다는 큰 전망은 그대로다.",
+   "title": "《大賣空》貝瑞五天變臉！清空輝達部位「這家」AI新創巨頭成下一個狙擊目標- 國際",
+   "source": "工商時報",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvcEtoVklFd0F4Q25WZVZJMFEtekxzUnN5UUEzR083S05ESG5lcjZKYk0yZHVEWmF3a0NVVFlZcnBSNFFMUW5oN3pPckx3STVWVnBfYjBpQ2MzYWxwMGhz?oc=5",
+   "published": "2026-12-22 11:01 KST",
+   "written": "2026-12-22 12:41 KST"
+  },
+  {
    "id": "ce6c3461cef7",
    "kind": "news",
    "headline": "미국 상원, 대중국 AI 칩·장비 수출통제 패키지 만장일치 통과 — 블랙웰급 칩 수출 제한·동맹국 장비 규제 '매치법' 포함, 하원 21일 심의",
@@ -2227,5 +2259,5 @@
    "written": "2026-10-13 11:47 KST"
   }
  ],
- "updated": "2026-12-21 07:54 KST"
+ "updated": "2026-12-22 12:41 KST"
 }

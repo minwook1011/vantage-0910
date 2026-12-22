@@ -3,6 +3,70 @@
  "slug": "open-ai",
  "items": [
   {
+   "id": "83e8ef0c84fc",
+   "kind": "news",
+   "headline": "오픈AI, 내부용 최상위 모델 'GPT-에이다' 일부 기업에 제공 — 직접 설계한 CPU 코어, 시뮬레이션서 기준 대비 5배 처리량",
+   "bullets": [
+    "오픈AI가 21일(현지시간) 미공개 모델을 선별된 기업·연구기관에 주는 '보이저' 프로그램을 시작했고, 첫 모델이 GPT-에이다다.",
+    "사양서만 받아 64비트 CPU 코어를 처음부터 설계한 시험에서 설계의 90%가 요건을 맞췄고, 평균 추정 처리량은 비교 기준의 5배였다(GPT-6.3 아스트라는 2.1배).",
+    "GPU 소프트웨어를 최적화해 같은 서비스에 드는 하드웨어 비용을 1억달러에서 최소 2,800만달러까지 줄일 수 있다고 추산했다."
+   ],
+   "summary": "AMD·쇼피파이·에픽게임즈가 먼저 써 봤다. 반도체 설계 평가(세미애널리시스 GDPx)에서는 37.1점으로 앤트로픽 클로드 페이블 5.2(15.6점)의 두 배를 넘었다. 다만 전체 점수는 33.6점으로 클로드 오퍼스 5.6(33.7점)과 비슷했고, 모델마다 시험 조건도 달랐다.\n\nCPU 결과는 실제 칩을 만든 것이 아니라 시뮬레이션이다. 소프트웨어 쪽에서는 엔지니어 한 명이 에이다 기반 에이전트 약 70개로 이틀 만에 자바스크립트 엔진을 만들었고, 코드가 37만5,000줄을 넘었다.\n\n가격은 공개되지 않았다. 액시오스는 오픈AI와 앤트로픽이 미공개 모델 접근권을 유료로 파는 방안을 추진하고 있다고 전했다. 돈을 내지 않는 기업이 뒤처질 수 있다는 우려가 나오자, 오픈AI는 폭넓은 접근을 보장한다는 약속은 그대로라고 밝혔다.",
+   "title": "오픈AI, ‘GPT-에이다’ 공개…일부 기업·연구기관에 제공",
+   "source": "IT조선",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OQmFwbnpBZVh3VmxlYVlTSmFxZm9FbVFaN0NBcmZuYmlVMk1veWJzQkdCeHlMaUIyRkpXS0F3cDIwaXpZR1FsbVRXcEFPeFFQZVNjc3d3QTJhQTRfQTBZbnJkUlpxZHJQLXRzYjk5bVjSAXRBVV95cUxPUC1ncGVHcDZNc2t4a3djMExGV1UtRko3WlRySW41ejljcVVFQkE4MXQ5QXlGRU1BZDZpYU84TW1jVnF2S1FpNmV0SWU5a2dVZEw2cTl2bVg5M2ZSY1NiLVIwc2ZYeDVvNmZ5SFItUy1QT09wMQ?oc=5",
+   "published": "2026-12-22 11:42 KST",
+   "written": "2026-12-22 12:41 KST"
+  },
+  {
+   "id": "dd15ee3c3f38",
+   "kind": "news",
+   "headline": "[후속] 오픈AI 상장 서류 공개, 3월 가능성 더 커(WSJ) — 4분기 매출은 목표 미달, 기존 1조2,500억달러보다 낮춘 투자 유치 가능성도",
+   "bullets": [
+    "월스트리트저널은 오픈AI가 내년 상반기 상장을 목표로 하고, 일부 투자은행 관계자는 2분기를 예상한다고 전했다.",
+    "지난 6월 비공개로 낸 상장 서류는 이르면 1월, 더 유력하게는 3월께 공개될 전망이다.",
+    "3분기 말부터 매출 확대에 어려움을 겪어 4분기 매출이 목표에 못 미치고 있다."
+   ],
+   "summary": "봄 상장 논의는 지난주에 이미 보도됐다. 이번에 더해진 것은 서류 공개 시점과 실적 부담이다. 3월이 유력하다고 보는 이유는 애널리스트 설명회와 2026년 연간 감사 재무제표 제출 일정 때문이다. 구체적인 상장 시기는 확정되지 않았다.\n\n목표는 1조달러가 넘는 기업가치와 수백억달러 조달이다. 오라클 계약을 포함해 2030년까지 약정한 투자액이 7,500억달러라 자금이 필요하다. 그런데 최근 추진한 300억달러 투자 유치는 수요가 모자라 규모를 줄였고, 일부 기존 투자자는 앤트로픽에 추가로 투자했다.\n\n시장 분위기도 부담이다. 지난달 810억달러를 조달한 앤트로픽은 상장 4거래일 만에 공모가를 밑돌았고, 엔스케일과 SB에너지는 가을 상장을 미뤘다.",
+   "title": "오픈AI, 내년 상반기 상장 추진…'몸값 1조달러' IPO 험로 예고",
+   "source": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkeFFEaHJFbnU3UlVtbVhWcHV2aEFleEJTQ0JBVFI3Wng5NjB5VFJBenFZWUVjUnF2NUJrczZuV2g4bTNvLTFDSlMwWWFtM0dCQTljbjhIRUJsWk5EZm53dNIBeEFVX3lxTE9WdmJ1YnVodnp2d0tHMDNBTHFfektlcmVwVXZCZ1lZOWZ2LWpGc0c2U1hTQTk0Zk5SQzNhc0xQQl8taWhnV2ZYb0sxdi1GU1pXNS1zenY2SVkxc014QnB3U290MlF1STczbmxvbmVwbWxOX255MEFqdw?oc=5",
+   "published": "2026-12-22 11:31 KST",
+   "written": "2026-12-22 12:41 KST"
+  },
+  {
+   "id": "815878ba3655",
+   "kind": "news",
+   "headline": "오픈AI, 보안 특화 'GPT-6.2 사이버' 공개 — 크롬 취약점 공격 시험 성공률 82.7%, 구글 티타늄 63.5%·클로드 미토스 36.5%",
+   "bullets": [
+    "오픈AI가 21일(현지시간) 취약점 발견부터 공격 가능성 검증, 수정까지 사람 개입을 최소화해 해내는 보안 모델을 내놨다.",
+    "알려진 크롬 취약점을 실제로 뚫는 시험에서 82.7%를 기록했고, 출력 토큰은 구글 제미나이 티타늄의 5분의 1도 쓰지 않았다.",
+    "보안 연구 지원 프로그램 '데이브레이크'의 레드 등급 고객 일부에 제공하며, 아마존웹서비스 베드록으로도 쓸 수 있다."
+   ],
+   "summary": "방어 기법이 적용된 환경에서도 성적이 크게 올랐다. 또 다른 시험에서 일반 환경 78.3%, 보안 강화 환경 75.4%를 기록했는데, 앞선 GPT-6 사이버는 각각 48.8%와 35.1%였다. 모두 오픈AI가 자체로 돌린 평가다.\n\n소스코드 없이 실행 파일과 기기 펌웨어를 바로 분석하는 능력도 좋아졌다. 공유기 펌웨어를 직접 고치고 실제 기기에서 공격이 막히는지 확인한 사례를 소개했다. 제조사 지원이 끝난 장비를 점검하는 데 쓸 수 있다는 설명이다.\n\n공격에도 쓰일 수 있는 모델이라 계정 보안과 이용 감시를 강화했고, 승인받은 이용자라도 위험도가 높은 작업은 막는다. 지난주 구글이 티타늄을 내놓은 데 이은 것으로, 보안 전용 모델 경쟁이 빨라지고 있다.",
+   "title": "오픈AI ‘GPT-6.2 사이버’ 공개…모의해킹 성공률 미토스 2배",
+   "source": "IT조선",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1UbUF0QjlsTl93Xzd2Z05lX0FvQkFOckJGWks5SEdrU2NnZUp3d0hsUmkxQTlJZF9oQzdmSHg4SURVaXNHVmpTNlVXWlc2aFhaR0lIS2tpb01OXzhrWjZYOHNiRWQ5R2lYcUFScGgxOWvSAXRBVV95cUxPVHVjcWpER1BEX1h5UEQ2cUo5YmZQdmlEakRnLVVCemRqVjVWT2dBQlRuY3VaZVVnLTFVOFhxdkdjbTBHZGxoS0VtSXdWQV9EUFBDRWdUbDB2QXNNNHdiMEFCR0NCYUNTYmNOV3V2VndOLXNGdQ?oc=5",
+   "published": "2026-12-22 10:56 KST",
+   "written": "2026-12-22 12:41 KST"
+  },
+  {
+   "id": "c78eb3a58be0",
+   "kind": "news",
+   "headline": "KB금융, 오픈AI 보안 모델 '데이브레이크' 도입 — 시스템 취약점 탐지·검증에 활용, 오픈AI 엔지니어 투입도 검토",
+   "bullets": [
+    "KB금융이 오픈AI의 사이버보안 특화 모델 '데이브레이크 블루·레드'를 들여와 취약점을 찾고 검증하는 데 쓴다.",
+    "핵심 업무의 인공지능 전환을 앞당기려고 오픈AI의 현장배치 엔지니어와 협업하는 방안도 검토한다.",
+    "이재근 회장과 제이슨 권 오픈AI 최고전략책임자가 18일 여의도에서 만나 협력 방향을 논의했다."
+   ],
+   "summary": "데이브레이크는 승인받은 기관만 쓰는 오픈AI의 보안 프로그램이다. 블루는 취약점 탐지와 코드 검토처럼 방어 쪽에 쓰이고, 레드는 공격 가능성을 검증하는 고급 보안 연구용이다.\n\n두 회사는 인공지능 개발환경을 계열사로 넓히는 방안과, 사람 대신 일을 처리하는 에이전트의 안전성을 확보하는 방안도 논의했다. 자리에는 정기현 오픈AI 코리아 대표도 참석했다.\n\n보안 모델 도입은 확정된 내용이지만 엔지니어 협업은 검토 단계다. 계약 금액과 적용 계열사 범위는 공개되지 않았다.",
+   "title": "KB금융, 오픈AI 손잡고 AX 가속…보안 특화 '데이브레이크' 도입",
+   "source": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wU0RMV3VmMDRsckdaTEMwM0pFQ3FPbFlNMkF5THJLaHJUNHFQR2pqNEpweGdnREktU1FjMDdjSTVzeUhvMzdmWnc4dS1oX3kzaTk1bUhuZG5PUGZUSWlwU9IBeEFVX3lxTE1RMnFTRTdfLTUxQUhsM05MT01MYldIOUVQYWRwYU1yVEdNZmFEWVZCUVFIbzdmZHhTd3RRVzcxNlFod21ZTEhkcEJUZ2ktMVUtLThkbkU0SG5vMWdxd19GNzFYeHpGbDF1aUJ0NTVXbkI5cHJQaG51Yw?oc=5",
+   "published": "2026-12-22 10:55 KST",
+   "written": "2026-12-22 12:41 KST"
+  },
+  {
    "id": "5630f2ad7646",
    "kind": "news",
    "headline": "오픈AI, AI 반도체 담보 대출도 막혀 — 대출기관들이 만기 5년→3년 단축 요구(파이낸셜타임스)",
@@ -2355,5 +2419,5 @@
    "written": "2026-10-10 14:48 KST"
   }
  ],
- "updated": "2026-12-21 02:25 KST"
+ "updated": "2026-12-22 12:41 KST"
 }
