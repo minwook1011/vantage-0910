@@ -1601,6 +1601,7 @@
   "trk:cathie-wood:3a60f3503102",
   "trk:cathie-wood:4e9784112f03",
   "trk:cathie-wood:703c561bb7af",
+  "trk:cathie-wood:7ceeb5244168",
   "trk:cathie-wood:7d042dea4512",
   "trk:cathie-wood:7e95829034bb",
   "trk:cathie-wood:803bffad254c",
@@ -1940,6 +1941,7 @@
   "trk:nvda:0dd0ced0b032",
   "trk:nvda:0e8acf54a4de",
   "trk:nvda:0e9665e6feb9",
+  "trk:nvda:15942476e971",
   "trk:nvda:1624079231d2",
   "trk:nvda:176af04d0ff9",
   "trk:nvda:185ec668e6ca",
@@ -1982,6 +1984,7 @@
   "trk:nvda:55df7744ba40",
   "trk:nvda:597d45f0793c",
   "trk:nvda:5bf19c005275",
+  "trk:nvda:5d81555d5d2d",
   "trk:nvda:5d8d74036761",
   "trk:nvda:5f47c22935c6",
   "trk:nvda:5f8c30e2f5ee",
@@ -2031,6 +2034,7 @@
   "trk:nvda:a456d903b106",
   "trk:nvda:a47eae9a49db",
   "trk:nvda:a4b04b283bcf",
+  "trk:nvda:a4c44194ec1f",
   "trk:nvda:a65f1cca1e9d",
   "trk:nvda:a8697eac921c",
   "trk:nvda:aa19da81fc59",
@@ -2117,6 +2121,7 @@
   "trk:open-ai:44b43cdaeec8",
   "trk:open-ai:48891f42538a",
   "trk:open-ai:4c603dbf689c",
+  "trk:open-ai:4dfc78d563db",
   "trk:open-ai:51d1203fc203",
   "trk:open-ai:52ebe84c5c4d",
   "trk:open-ai:543be7fd58cd",
@@ -2242,6 +2247,7 @@
   "trk:t-0a23e71f:3c5950ed62a4",
   "trk:t-0a23e71f:43f8fe4d335a",
   "trk:t-0a23e71f:4b91ef92e837",
+  "trk:t-0a23e71f:4bddc05c09be",
   "trk:t-0a23e71f:4cb885a109bc",
   "trk:t-0a23e71f:51934a9d8546",
   "trk:t-0a23e71f:5311031fdb15",
@@ -2277,6 +2283,7 @@
   "trk:t-0a23e71f:f5a73afe5896",
   "trk:t-31ce370d:3b3466bc5700",
   "trk:t-31ce370d:3cb3798ba07c",
+  "trk:t-31ce370d:52f970fa63dc",
   "trk:t-31ce370d:60ba6c762054",
   "trk:t-31ce370d:770912f93dbc",
   "trk:t-31ce370d:a0c017472e55",
@@ -2507,6 +2514,7 @@
   "trk:t-678e8450:abf31383da4a",
   "trk:t-678e8450:b054cbf3c3a2",
   "trk:t-678e8450:b18943f4c943",
+  "trk:t-678e8450:b4466fa6f5e5",
   "trk:t-678e8450:b50cfea5afb6",
   "trk:t-678e8450:b56e325a4ff9",
   "trk:t-678e8450:b57535c7dcea",
@@ -2739,6 +2747,7 @@
   "trk:t-dbe684bf:5345a3302da6",
   "trk:t-dbe684bf:5953cda2c5f9",
   "trk:t-dbe684bf:63a173bf189c",
+  "trk:t-dbe684bf:6a1049d820fb",
   "trk:t-dbe684bf:733b6769a952",
   "trk:t-dbe684bf:859a29e26497",
   "trk:t-dbe684bf:c1be5e05fc6e",
@@ -3298,33 +3307,6 @@
   "weekly:2026-12-14"
  ],
  "msg": {
-  "trk:michael-burry:8d7d46b0f2c1": [
-   2416
-  ],
-  "trk:t-678e8450:9a8c11193686": [
-   2417
-  ],
-  "trk:t-678e8450:332493dca85d": [
-   2418
-  ],
-  "trk:jp-reduced-tax:b18e8919a1aa": [
-   2419
-  ],
-  "gpu:2026-12-10": [
-   895
-  ],
-  "usdkrw:2026-12-11": [
-   896
-  ],
-  "trk:t-3f524a5b:91a3609658e1": [
-   2420
-  ],
-  "trk:open-ai:fa9f3618ca4e": [
-   2421
-  ],
-  "trk:t-759fd052:fc7ec41ca43a": [
-   2422
-  ],
   "trk:blog-pillion21:8bff0780300e": [
    2423
   ],
@@ -4848,6 +4830,33 @@
   ],
   "gpu:2026-12-21": [
    1038
+  ],
+  "trk:t-0a23e71f:4bddc05c09be": [
+   2831
+  ],
+  "trk:open-ai:4dfc78d563db": [
+   2832
+  ],
+  "trk:t-31ce370d:52f970fa63dc": [
+   2833
+  ],
+  "trk:nvda:5d81555d5d2d": [
+   2834
+  ],
+  "trk:nvda:a4c44194ec1f": [
+   2835
+  ],
+  "trk:nvda:15942476e971": [
+   2836
+  ],
+  "trk:cathie-wood:7ceeb5244168": [
+   2837
+  ],
+  "trk:t-dbe684bf:6a1049d820fb": [
+   2838
+  ],
+  "trk:t-678e8450:b4466fa6f5e5": [
+   2839
   ]
  },
  "topics": {},
