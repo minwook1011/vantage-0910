@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-22 19:51 KST",
+ "updated": "2026-12-22 20:40 KST",
  "episodes": [
+  {
+   "id": "2026-12-22-sixsigma-lyccL57VYN4",
+   "show": "sixsigma",
+   "show_name": "식스시그마 Six Sigma",
+   "title": "GPU 임대료 75%, AI 사용료 60% 올랐다 | 시타델 켄 그리핀의 AI 판단이 바뀐 근거",
+   "date": "2026-12-22",
+   "published": "2026-12-22 20:00 KST",
+   "link": "https://www.youtube.com/watch?v=lyccL57VYN4",
+   "youtube": "https://www.youtube.com/watch?v=lyccL57VYN4",
+   "audio": null,
+   "duration": "",
+   "desc": "켄 그리핀은 2026년 10월 시타델 증권 행사에서 지금 AI에 거품이 있는 건 거의 확실하다고 했습니다. 그가 걱정한 건 두 가지였습니다. GPU가 남아 임대료가 무너지는 것, 기업들이 비싼 AI 대신 싼 오픈소스 AI로 옮겨 가는 것입니다. 두 달 뒤인 12월 17일, 시타델 증권은 여름 이후 처음으로 AI를 좋게 본다는 보고서를 냈습니다. 엔비디아 B200 GPU를 1시간 빌리는 값은 7.5달러로 올해 들어 75% 올랐고, 기업들이 낸 토큰당 AI 사용료는 더 비싼 모델로 옮겨 가며 11월 바닥보다 60% 올랐습니다. AI 인프라 회사 주가는 앞으로 1년 이익의 18.3배로 과거 평균 21.2배보다 낮습니다. GPU 임대료가 꺾이기 전까지 시타델이 다시 거품을 말할 근거는 없습니다. [원본] 1. 시타델 증권 「A Conversation With Ken Griffin」 (Future of Global Markets 2026, 2026.10.19 행사, 진행 대니 버거) https://www.youtube.com/watch?v=wBre0w8lTd8 2. 시타델 증권 「Fireside Conversation with Eric Glyman, CEO of Ra…",
+   "status": "done",
+   "found": "2026-12-22 20:27 KST",
+   "image": "https://i1.ytimg.com/vi/lyccL57VYN4/hqdefault.jpg",
+   "show_image": null,
+   "lang": "ko",
+   "title_ko": "GPU 임대료 75%·AI 사용료 60% 상승 — Citadel Securities 가 AI 를 다시 좋게 본 근거",
+   "desc_ko": "Ken Griffin 은 10월 행사에서 GPU 과잉과 싼 오픈소스 모델로의 이동을 AI 거품의 근거로 들었다. 두 달 뒤 Citadel Securities 는 여름 이후 처음으로 AI 를 좋게 본다는 보고서를 냈다. 그사이 GPU 임대료와 토큰당 사용료가 오르고 AI 인프라 주가는 이익 대비 절반 아래로 내려왔다. 무엇이 바뀌었는지 숫자로 비교한다.",
+   "summary": {
+    "title_ko": "GPU 임대료 75%·AI 사용료 60% 상승 — Citadel Securities 가 AI 를 다시 좋게 본 근거",
+    "headline": "거품의 기준은 그대로, 숫자가 바뀌었다 — 다만 최근 임대료와 Ramp 원자료는 엇갈린다",
+    "image": "https://i.ytimg.com/vi/lyccL57VYN4/hqdefault.jpg",
+    "guest": "Ken Griffin · Eric Glyman — Citadel 창업자와 Ramp 공동 CEO — 10월 행사 발언과 12월 17일 보고서를 엮은 해설 영상(식스시그마)",
+    "company": "Citadel Securities · Ramp · NVIDIA (AI 인프라 · GPU 임대 · 기업 AI 지출)"
+   }
+  },
   {
    "id": "2026-12-22-understanding-s-_FOIkxA1w",
    "show": "understanding",
@@ -17,7 +44,9 @@
    "found": "2026-12-22 19:51 KST",
    "image": "https://i4.ytimg.com/vi/s-_FOIkxA1w/hqdefault.jpg",
    "show_image": null,
-   "lang": "ko"
+   "lang": "ko",
+   "title_ko": "토스의 P2P 대출 진출, 괜찮은 걸까? (안희철 법무법인 디엘지 대표변호사)",
+   "desc_ko": "토스가 개인 간(P2P) 대출 시장에 들어가는 문제를 안희철 변호사와 짚어 보는 편이다. 자막이 올라오면 내용을 정리할 예정이다."
   },
   {
    "id": "2026-12-22-understanding-iXBTmTh0kkM",
@@ -38,6 +67,31 @@
    "image": "https://i2.ytimg.com/vi/iXBTmTh0kkM/hqdefault.jpg",
    "show_image": null,
    "lang": "ko"
+  },
+  {
+   "id": "2026-12-22-nopriors-a-conversation-with-jensen-huang-rebuilding-trus",
+   "show": "nopriors",
+   "show_name": "No Priors",
+   "title": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
+   "date": "2026-12-22",
+   "published": "2026-12-22 11:00 KST",
+   "link": "",
+   "audio": "https://traffic.megaphone.fm/PDP9010028082.mp3",
+   "duration": "39:16",
+   "desc": "NVIDIA’s next chapter could reshape not just AI, but America’s economy, national security, and the future of the company itself. In this special episode of No Priors, Sarah Guo and Gavin Baker are joined by Jensen Huang, Founder, President and CEO of NVIDIA to speak about his return to leadership, NVIDIA’s next chapter, and what it will take for America to win the AI race. Jensen explains why AI is an industrial revolution, not just a technology shift, and why America needs to lead across the entire AI stack, from chips and data centers to models, energy, and manufacturing. He discusses NVIDIA…",
+   "status": "done",
+   "found": "2026-12-22 20:26 KST",
+   "image": "https://megaphone-images.spotifycdn.com/podcasts/48a0b2ba-fd90-11f1-bf7a-432fe7120438/image/92cab4ea0e5a1d1fc297091d1b4f224f.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "show_image": "https://megaphone-images.spotifycdn.com/podcasts/803e0244-9d0f-11ed-923a-4bb54bf77468/image/NO_PRIORS_ALBUM_and_PROFILE_PIC-01.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "title_ko": "Jensen Huang — 복귀 한 달, NVIDIA는 칩을 파는 대신 빌려주는 회사가 되나",
+   "desc_ko": "CEO 자리로 돌아온 Jensen Huang 을 Sarah Guo 와 Gavin Baker 가 함께 만난 특별편이다. AI 를 산업혁명으로 보는 이유와 미국이 칩·데이터센터·모델·에너지·제조까지 전 층에서 앞서야 한다는 주장을 듣는다. 칩 소유권을 넘기지 않는 새 사업 방식, 준법 조직 개편, 오픈 모델 전략, 후계 체계도 다룬다.",
+   "summary": {
+    "title_ko": "Jensen Huang — 복귀 한 달, NVIDIA는 칩을 파는 대신 빌려주는 회사가 되나",
+    "headline": "의심되는 곳엔 칩을 안 팔고 빌려준다 — 통제권은 커지지만 감가상각 위험도 NVIDIA 몫",
+    "image": "https://i.ytimg.com/vi/RW2ExRs1U3o/hqdefault.jpg",
+    "guest": "젠슨 황(Jensen Huang) — NVIDIA 창업자·사장·CEO — 11월 사임 뒤 11월 23일 복귀",
+    "company": "NVIDIA (AI 반도체 · 데이터센터 시스템 · 오픈 모델)"
+   }
   },
   {
    "id": "2026-12-21-understanding-XGXnk__eO4Y",
