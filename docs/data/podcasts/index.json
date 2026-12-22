@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 04:58 KST",
+ "updated": "2026-12-22 11:27 KST",
  "episodes": [
   {
    "id": "2026-12-21-understanding-XGXnk__eO4Y",
@@ -32,11 +32,13 @@
    "audio": null,
    "duration": "",
    "desc": "💡내용 요약 양자역학에서는 하나의 입자가 여러 상태에 동시에 존재하는 '중첩'이라는 개념이 등장합니다. 슈뢰딩거의 고양이와 이중 슬릿 실험이 대표적인 사례입니다. 일반적인 양자역학 해석에서는 관측하는 순간 중첩된 상태가 하나로 결정된다고 보지만, 물리학자 휴 에버렛은 관측되지 않은 나머지 가능성도 사라지지 않고 별개의 세계로 존재한다고 해석했습니다. 이것이 평행우주 이론의 대표적인 개념인 '다세계 해석'입니다. 다세계 해석에서 우주가 갈라지는 것은 인간의 선택에만 국한되지 않습니다. 입자와 입자 사이의 상호작용까지 포함하기 때문에 상상할 수 없을 정도로 많은 세계가 존재할 가능성이 열립니다. 다만 마블 영화에서 묘사하는 것과 달리, 이렇게 갈라진 세계를 자유롭게 오가거나 다른 우주의 자신을 만나는 것은 다세계 해석에서는 불가능하다고 설명합니다. 또 다른 다중우주 가설은 블랙홀이 새로운 우주를 탄생시킨다는 것입니다. 물리학자 리 스몰린은 여기에 다윈의 자연선택 개념을 적용했습니다. 자손 우주는 부모 우주의 물리적 특성을 조금씩 변형해 물려받고, 블랙홀을 많이 만드는 우주일수록 더 많은 자손 우주를 남긴다는 가설입니다. 이를 통해 우리 우주가 안정적인 물리 상수…",
-   "status": "new",
+   "status": "skip",
    "found": "2026-12-22 04:58 KST",
    "image": "https://i2.ytimg.com/vi/exBCRx82_VQ/hqdefault.jpg",
    "show_image": null,
-   "lang": "ko"
+   "lang": "ko",
+   "title_ko": "물리학자들이 계산해 낸 멀티버스와 평행세계의 실체 (지웅배 교수) [멀티버스 2부]",
+   "reason": "주제 무관 — 양자역학·다중우주를 다루는 과학 상식 강의"
   },
   {
    "id": "2026-12-21-ca-year-in-review-2026-ep-533",
@@ -49,10 +51,19 @@
    "audio": "https://traffic.libsyn.com/secure/tedseides/CA_-_2026_Year_in_review_-_AUDIO_V1.mp3?dest-id=482814",
    "duration": "32:42",
    "desc": "For this year's annual review, Hank and I cover investment trends and highlights from this year's Summits and the podcast. With the Year in Review, we also kick off our countdown of the most popular episodes of 2026. We'll drop two this week and the top three next week. Wishing you a relaxing, enjoyable, and very happy holiday! AlphaSense free trial for Capital Allocators listeners. Learn more about Juniper Square here . Learn More Follow Ted on Twitter at @tseides or LinkedIn Subscribe to the mailing list Access Transcript with Premium Membership Editing and post-production work for this epis…",
-   "status": "new",
+   "status": "done",
    "found": "2026-12-21 20:14 KST",
    "image": "https://static.libsyn.com/p/assets/0/8/5/4/08548dd671050e3e27a2322813b393ee/Episode_533_-_Year_In_Review_Apple_Cover_Art.jpg",
-   "show_image": "https://static.libsyn.com/p/assets/f/b/7/6/fb76e1c8bfb69e8dd959afa2a1bf1c87/CA_Square_logo_light_background_6.26.24.jpg"
+   "show_image": "https://static.libsyn.com/p/assets/f/b/7/6/fb76e1c8bfb69e8dd959afa2a1bf1c87/CA_Square_logo_light_background_6.26.24.jpg",
+   "title_ko": "2026년 결산 — 기관투자자들의 한 해 (533회)",
+   "desc_ko": "진행자 Ted Seides와 동료 Hank가 한 해를 돌아보는 연말 결산 편이다. 올해 열린 서밋과 팟캐스트 대화에서 드러난 투자 흐름과 주요 장면을 짚는다. 이 편을 시작으로 2026년 가장 인기 있었던 에피소드 5편을 거꾸로 세어 가며 다시 소개한다. 이번 주에 두 편, 다음 주에 상위 세 편이 나온다.",
+   "summary": {
+    "title_ko": "Ted Seides — 2026년 결산: 사모펀드·지수 쏠림·AI (533회)",
+    "headline": "사모펀드 분배금은 늘었지만 묶인 돈이 더 빨리 늘었다 — 2027년에는 AI 실적보다 투자심리가 흔들릴 수 있다",
+    "image": "https://i.ytimg.com/vi/m1SyD98Qhmw/hqdefault.jpg",
+    "guest": "테드 세이데스(Ted Seides) — Capital Allocators 창업자·진행자 — 전 Protégé Partners 공동 최고투자책임자",
+    "company": "사모펀드 업계 · S&P 500·신흥국 지수 · AI (기관투자 · 대체자산 · 자산배분)"
+   }
   },
   {
    "id": "2026-12-21-oddlots-adam-tooze-on-the-20th-anniversary-of-wages-of-d",
@@ -65,10 +76,12 @@
    "audio": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/15fec185-7b02-4d40-8df1-b524013b0c88/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
    "duration": "38:23",
    "desc": "We've been wanting to speak with Adam Tooze about The Wages of Destruction — which celebrated its 20th anniversary earlier this year — for a long time. Across the world, across disciplines, so many people have made this book a key part of their thinking, even their personalities. In this conversation — recorded at our NYC live show at City Winery — Tooze explains to us how he wrote his canonical book on the Nazi economy and how his thinking on it has changed in the two decades since its publication. We also talk about how different technologies — from search engines to social media to LLMs — h…",
-   "status": "new",
+   "status": "skip",
    "found": "2026-12-21 20:15 KST",
    "image": "https://omny.fm/shows/odd-lots/adam-tooze-on-the-20th-anniversary-of-wages-of-destruction/image.jpg?t=1681324767&size=wideShare",
-   "show_image": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/982f5071-765c-403d-969d-ae27003a8d83/image.jpg?t=1681322812&size=Large"
+   "show_image": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/982f5071-765c-403d-969d-ae27003a8d83/image.jpg?t=1681322812&size=Large",
+   "title_ko": "Adam Tooze — 'The Wages of Destruction' 출간 20주년",
+   "reason": "주제 무관 — 나치 독일 경제사 책과 집필 과정 이야기로 현재 기업·시장이 중심이 아님"
   },
   {
    "id": "2026-12-21-understanding-5GPrRZUtb40",
@@ -86,7 +99,10 @@
    "found": "2026-12-21 20:15 KST",
    "image": "https://i2.ytimg.com/vi/5GPrRZUtb40/hqdefault.jpg",
    "show_image": null,
-   "lang": "ko"
+   "lang": "ko",
+   "title_ko": "AI만 쓰는 1인 회사, 어디까지 가능할까 (어예진 해담경제연구소 소장)",
+   "desc_ko": "12월 21일(월) 방송. 해담경제연구소 어예진 소장이 AI만 쓰는 1인 회사가 어디까지 가능한지를 다룬다. 방송 소개글에는 협찬 안내만 있어 자세한 내용은 확인하지 못했다. 회원 전용 영상이라 아직 자막을 받지 못했다.",
+   "transcript_error": "멤버십 전용 영상(2026-12-22 1회째) — 자막 접근 불가"
   },
   {
    "id": "2026-12-21-ca-top-5-of-2026-4-kieran-goodwin",
@@ -99,10 +115,12 @@
    "audio": "https://traffic.libsyn.com/secure/tedseides/CA_-_2026_top_5_-_4_Kieran_Goodwin_-_REPLAY_V2.mp3?dest-id=482814",
    "duration": "46:08",
    "desc": "We're counting down the top 5 episodes of 2026. At #4, it's Kieran Goodwin from Saba Capital. Kieran warned of significant risks in the private credit market in the midst of interval fund redemptions. It's a fun listen, even if his prognostications have not yet played out. AlphaSense free trial for Capital Allocators listeners. Learn more about Juniper Square here . Learn More Follow Ted on Twitter at @tseides or LinkedIn Subscribe to the mailing list Access Transcript with Premium Membership Editing and post-production work for this episode was provided by The Podcast Consultant ( ⁠ https://t…",
-   "status": "new",
+   "status": "skip",
    "found": "2026-12-21 20:14 KST",
    "image": "http://assets.libsyn.com/show/94820?height=250&width=250&overlay=true",
-   "show_image": "https://static.libsyn.com/p/assets/f/b/7/6/fb76e1c8bfb69e8dd959afa2a1bf1c87/CA_Square_logo_light_background_6.26.24.jpg"
+   "show_image": "https://static.libsyn.com/p/assets/f/b/7/6/fb76e1c8bfb69e8dd959afa2a1bf1c87/CA_Square_logo_light_background_6.26.24.jpg",
+   "title_ko": "[재방송] 2026년 인기 에피소드 4위 — Kieran Goodwin (Saba Capital)",
+   "reason": "재방송 — 올해 인기 편 다시 틀기(REPLAY)"
   },
   {
    "id": "2026-12-21-ca-top-5-of-2026-5-scott-kleinman",
@@ -115,10 +133,12 @@
    "audio": "https://traffic.libsyn.com/secure/tedseides/CA_-_2026_top_5_-_5_Scott_Kleinman_-_REPLAY_V2.mp3?dest-id=482814",
    "duration": "01:07:25",
    "desc": "We're counting down the top 5 episodes of 2026. Coming in at #5 is Scott Kleinman from Apollo. Scott joined Apollo as its 13th employee and tracks the firm's growth over thirty years to the powerhouse it is today . AlphaSense free trial for Capital Allocators listeners. Learn more about Juniper Square here . Learn More Follow Ted on Twitter at @tseides or LinkedIn Subscribe to the mailing list Access Transcript with Premium Membership Editing and post-production work for this episode was provided by The Podcast Consultant ( ⁠ https://thepodcastconsultant.com ⁠ )",
-   "status": "new",
+   "status": "skip",
    "found": "2026-12-21 20:14 KST",
    "image": "http://assets.libsyn.com/show/94820?height=250&width=250&overlay=true",
-   "show_image": "https://static.libsyn.com/p/assets/f/b/7/6/fb76e1c8bfb69e8dd959afa2a1bf1c87/CA_Square_logo_light_background_6.26.24.jpg"
+   "show_image": "https://static.libsyn.com/p/assets/f/b/7/6/fb76e1c8bfb69e8dd959afa2a1bf1c87/CA_Square_logo_light_background_6.26.24.jpg",
+   "title_ko": "[재방송] 2026년 인기 에피소드 5위 — Scott Kleinman (Apollo)",
+   "reason": "재방송 — 올해 인기 편 다시 틀기(REPLAY)"
   },
   {
    "id": "2026-12-21-understanding-vZMXomJKevg",
@@ -132,11 +152,13 @@
    "audio": null,
    "duration": "",
    "desc": "💡내용 요약 러시아·우크라이나 전쟁이 장기화하는 이유는 군사적 교착 상태와 양측이 양보할 수 없는 정치적 조건에 있다. 러시아는 높은 급여를 지급하는 계약병 제도를 통해 국내 반발을 최소화하면서 병력을 충원해 왔다. 그러나 드론의 발전으로 대규모 병력과 화력을 동원한 돌파가 어려워졌고, 우크라이나 역시 러시아의 군사 기술에 빠르게 적응하면서 전선이 교착 상태에 빠졌다. 러시아는 돈바스 전체를 확보하고 종전하기를 원하지만, 우크라이나는 영토를 공식적으로 포기할 수 없기 때문에 휴전과 서방의 안보 보장을 요구하고 있다. 러시아 내부에서는 전쟁이 오히려 경제 구조를 바꾸는 계기가 됐다. 서방의 제재로 해외 자본 유출이 어려워지면서 모스크바에 집중됐던 부가 군인들의 급여와 보상금을 통해 지방으로 재분배됐고, 지방 경제와 소비가 활성화됐다. 그러나 2026년 들어 물가 상승과 자원 수출 제약, 우크라이나의 정유시설 공격 등으로 전시 경제의 긍정적 효과가 약해지고 있다. 러시아 내부에서도 전쟁으로 이익을 얻는 군산복합체와 정상적인 경제활동을 원하는 기업인들의 이해관계가 달라지고 있다. 전쟁의 향방을 결정할 또 다른 변수는 유럽이다. 우크라이나 지원과 자국 국방비 증액을…",
-   "status": "new",
+   "status": "skip",
    "found": "2026-12-21 20:15 KST",
    "image": "https://i3.ytimg.com/vi/vZMXomJKevg/hqdefault.jpg",
    "show_image": null,
-   "lang": "ko"
+   "lang": "ko",
+   "title_ko": "드론으로 버티는 우크라이나, 돈으로 버티는 러시아 — 양쪽이 물러설 수 없는 이유 (임명묵 작가)",
+   "reason": "주제 무관 — 국제 정치·전쟁 이야기"
   },
   {
    "id": "2026-12-20-understanding-nXxJht2G_I0",
