@@ -3,6 +3,22 @@
  "slug": "t-dbe684bf",
  "items": [
   {
+   "id": "77048fd100df",
+   "kind": "news",
+   "headline": "중국 문샷AI, 저가 모델 '키미 K3.2 플래시' 출시 — 입력 100만 토큰 2위안, 딥시크 저가형과 정면 경쟁",
+   "bullets": [
+    "문샷AI가 22일 속도와 비용을 앞세운 첫 경량 모델을 내놨다. 예정 가격은 100만 토큰당 입력 2위안(약 0.30달러), 출력 8위안(약 1.20달러)이다.",
+    "한 번에 100만 토큰까지 읽고 이미지와 영상도 바로 입력할 수 있다. 시장에서는 딥시크 V4.1 플래시와의 비교 시험 33개 중 29개에서 앞섰다는 얘기가 나온다.",
+    "화웨이 어센드 950DT와 알리바바 계열 티헤드의 전우 890 등 중국산 AI 칩에 맞춰 최적화했다."
+   ],
+   "summary": "토큰은 AI가 글을 처리하는 단위로, 기업은 쓴 토큰만큼 요금을 낸다. 문샷은 문서 처리와 분류, 코딩 보조처럼 많이 반복해서 쓰는 작업을 겨냥했다. 같은 내용을 다시 읽힐 때 요금은 100만 토큰당 0.04위안으로 일반 입력의 2%다.\n\n모델은 키미 앱과 웹사이트, 업무·코딩용 제품에 먼저 들어갔다. 기업이 자기 서비스에 붙여 쓰는 통로와 모델 파일 공개는 몇 주 안에 이뤄질 예정이라, 가격 경쟁의 실제 효과는 그때부터 나타난다.\n\n회사는 한계도 밝혔다. 어려운 작업은 상위 모델 K3.1 프로가 더 낫고 다른 최상위 모델과도 격차가 있다. 설명이 길어지거나 맡긴 범위를 넘어 움직이는 경우도 있어, 기업에는 접근 권한을 제한해 쓰라고 권했다. 문샷은 상위 모델이 계획과 검토를 맡고 플래시 여러 개가 동시에 실행하는 방식을 제안했다.",
+   "title": "Moonshot AI Launches Low-Cost Model in Challenge to DeepSeek",
+   "source": "The Information",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVmkxcHZ0VWtzYzF6RVFlYmxxMlpPcm1EMXdERDVkazREdk5MMXM5cUlxMXdpYmx1YzlHTXF0OGJXNnVjOWxnMmNLdnJyS09kS2J1bWFIOVdpZTBOalNyaE9DNXR5MUFpc3hGV0pVX2ZKelRVSG9KSGlzUGVNeU0yTDBaeUM5d3NEZXhia1ZfNUM4X0k4OU1BQnc1aw?oc=5",
+   "published": "2026-12-22 18:19 KST",
+   "written": "2026-12-22 20:26 KST"
+  },
+  {
    "id": "6a1049d820fb",
    "kind": "news",
    "headline": "딥시크, 일반 이용자에게 처음으로 돈 받는다 — 무료 한도 다 쓰면 쓴 만큼 내는 방식",
@@ -243,5 +259,5 @@
    "written": "2026-10-20 09:18 KST"
   }
  ],
- "updated": "2026-12-22 14:32 KST"
+ "updated": "2026-12-22 20:26 KST"
 }
