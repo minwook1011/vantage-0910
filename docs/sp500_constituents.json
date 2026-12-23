@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "count": 503,
  "map": {
   "MMM": {
@@ -53,10 +53,6 @@
   "ALB": {
    "name": "Albemarle Corporation",
    "sector": "Materials"
-  },
-  "ARE": {
-   "name": "Alexandria Real Estate Equities",
-   "sector": "Real Estate"
   },
   "ALGN": {
    "name": "Align Technology",
@@ -389,6 +385,10 @@
   "CHTR": {
    "name": "Charter Communications",
    "sector": "Communication Services"
+  },
+  "LNG": {
+   "name": "Cheniere Energy",
+   "sector": "Energy"
   },
   "CVX": {
    "name": "Chevron Corporation",
@@ -1282,10 +1282,6 @@
    "name": "Morgan Stanley",
    "sector": "Financials"
   },
-  "MOS": {
-   "name": "Mosaic Company (The)",
-   "sector": "Materials"
-  },
   "MSI": {
    "name": "Motorola Solutions",
    "sector": "Information Technology"
@@ -1577,6 +1573,10 @@
   "ROK": {
    "name": "Rockwell Automation",
    "sector": "Industrials"
+  },
+  "ROIV": {
+   "name": "Roivant Sciences",
+   "sector": "Health Care"
   },
   "ROL": {
    "name": "Rollins, Inc.",
