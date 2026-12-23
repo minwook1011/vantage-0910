@@ -3,6 +3,22 @@
  "slug": "t-678e8450",
  "items": [
   {
+   "id": "13f392665e0e",
+   "kind": "news",
+   "headline": "팔로알토네트웍스, 이스라엘 AI 모의해킹 업체 테라시큐리티 인수 — 금액 비공개, 현지 보도는 5억5,000만달러",
+   "bullets": [
+    "팔로알토네트웍스가 23일(현지시간) 테라시큐리티를 인수하겠다고 발표했다. 회사는 금액을 밝히지 않았고, 이스라엘 매체 칼칼리스트는 5억5,000만달러로 보도했다.",
+    "테라는 AI 에이전트 여러 개가 실제 해커처럼 기업 시스템을 쉬지 않고 공격해 보고, 정말 뚫리는 약점을 찾아 준다.",
+    "거래는 팔로알토의 2027 회계연도 3분기에 끝날 예정이다. 이후 보안관제 플랫폼 '코텍스'에 합쳐진다."
+   ],
+   "summary": "테라는 설립 2년 된 스타트업이다. 웹, 클라우드, 계정, 네트워크와 AI 시스템의 약점을 이어 붙여 실제 침입 경로를 찾는다. 확인된 공격은 임시 '가상 패치'로 막고, 고친 뒤 다시 시험해 구멍이 닫혔는지 확인한다. 위험한 단계는 사람이 감독할 수 있고 전체를 멈추는 장치도 있다.\n\n인수 배경은 공격 속도다. 자동화 공격 도구가 약점을 찾아 엮는 데 몇 분이면 되는데, 많은 기업은 아직 1년에 한 번 하는 모의해킹이나 단순 점검 도구에 기댄다. 팔로알토는 공격 시험과 방어를 한 플랫폼에 묶으려 한다. 테라 제품은 이미 팔로알토의 보안 자문 조직 '유닛 42'를 통해 제공되고 있으며, 인수 뒤에도 단독으로 살 수 있다.\n\n팔로알토는 최근 1년 큰 인수를 이어 왔다. 지난해 11월 크로노스피어를 33억5,000만달러에, 지난달에는 어플라이드컴퓨트를 44억5,000만달러에 사기로 했다. 테라 거래는 통상적인 종결 조건을 채워야 마무리된다.",
+   "title": "Palo Alto Networks to Buy Cybersecurity Startup Terra Security",
+   "source": "The Information",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbkhQM21uTUFvbDJ2dDRhZzVFRmljS1hOSEVfYlNoZDJYSnFLeHlfbno2Q3JNRTVmdXE2ZHc0QWVBSjV6dUgzbkVjV2pCSl95SU1zckF0c0tybDBFeHBXbDJWZ3V6UmNxaHZjOVJKZzE4MWljOXV1V253dFJranl3OVA3ZW5vMkFSTEVQOG5hTWsxMDJ4a0kwQmNZSnVMOVZVMnc?oc=5",
+   "published": "2026-12-24 08:15 KST",
+   "written": "2026-12-24 08:31 KST"
+  },
+  {
    "id": "073aca273956",
    "kind": "news",
    "headline": "한전 해킹, 비공개 군사자료 6건도 유출 — '공개 정보'라던 해명 한 달 만에 뒤집고 사과",
@@ -3859,5 +3875,5 @@
    "written": "2026-10-26 20:55 KST"
   }
  ],
- "updated": "2026-12-23 23:12 KST"
+ "updated": "2026-12-24 08:31 KST"
 }
