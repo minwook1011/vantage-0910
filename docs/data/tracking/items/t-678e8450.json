@@ -3,6 +3,38 @@
  "slug": "t-678e8450",
  "items": [
   {
+   "id": "073aca273956",
+   "kind": "news",
+   "headline": "한전 해킹, 비공개 군사자료 6건도 유출 — '공개 정보'라던 해명 한 달 만에 뒤집고 사과",
+   "bullets": [
+    "한국전력이 지난달 해킹으로 비공개 군사자료 6건이 유출됐다고 23일 인정했다. 전력 수전설비 배치도 5건과 전기설비 설계도면 1건이다.",
+    "파일명에 '공군'·'부대' 등이 들어간 유출 자료는 모두 466건이다. 한전은 나머지 460건은 공고문·구매규격서 같은 일반 입찰 자료라고 설명했다.",
+    "앞서 이 해킹으로 고객 등 약 152만명의 개인정보도 유출됐다."
+   ],
+   "summary": "유출된 비공개 자료는 공군과 한전이 함께 추진하는 전력 사업과 관련된 것이다. 한전은 입찰 업무에서 민감한 정보를 걸러내는 보안성 검토가 부족했다고 사과했다.\n\n한전은 지난달 20일 고객서비스 플랫폼 '한전ON'과 전자조달시스템이 공격받았다고 밝혔다. 이후 해커가 군 시설 정보를 갖고 있다고 주장하자 이미 공개된 정보라고 반박했지만, 한 달 만에 입장이 바뀌었다. 비공개 자료만 400여건이라는 언론 보도와 한전 집계가 엇갈려 실제 규모는 쟁점으로 남아 있다.\n\n한전은 전자조달시스템에 해외 인터넷주소 접속을 막고, AI로 이상행위를 실시간 탐지해 차단하는 체계를 넣었다. 유출 원인과 책임 소재를 가려 필요하면 엄정 조치하겠다고 밝혔다.",
+   "title": "한전 \"지난달 해킹으로 비공개 군사정보 6건 유출\"",
+   "source": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzZHdqN1l6UV9wbnk0NUdLeWdJVE1raldLYlhDQXRsYUlnUnZUS1FuMExVTGtRNEZTRDY4WDdDdmlVYk1yaUVmRzRqM1JlaDlDMWJ2cjVITk1taHfSAWBBVV95cUxNUjgwdFpYTGdvTE9yZmFBdGZtMUhfem5zVjRMeEg3eFFfLW1YOG5YMVVTanNFRGd0Zzk2Q0NHcFZ4ajlTQXdLUXFLbXNtVjdaSTlzbnF4S1Y3bmpEMUNaSko?oc=5",
+   "published": "2026-12-23 22:30 KST",
+   "written": "2026-12-23 23:12 KST"
+  },
+  {
+   "id": "253cba891955",
+   "kind": "news",
+   "headline": "홈플러스 해킹으로 재직 임직원 8,700명 개인정보 유출 — 고객 정보 유출 정황은 아직 없어",
+   "bullets": [
+    "홈플러스 사내 정보시스템이 20일 오후 4시30분쯤 외부 공격을 받아 임직원 개인정보가 유출됐다. 규모는 현재 재직자 전체인 약 8,700명으로 알려졌다.",
+    "유출 항목은 이름·생년월일·휴대전화번호, 변환 처리된 사용자 식별자, 암호화된 비밀번호 등이다.",
+    "현재까지 고객 정보가 유출된 정황은 확인되지 않았고, 추가 유출 여부는 조사 중이다."
+   ],
+   "summary": "홈플러스는 23일 임직원들에게 안내문을 보내 유출 사실을 알리고 사과했다. 사고를 안 뒤 관계기관에 신고했고 시스템 접근 통제 강화, 해외 인터넷주소 접속 차단, 비밀번호 변경 등 긴급 조치를 했다고 밝혔다.\n\n임직원에게는 사내 비밀번호뿐 아니라 같은 비밀번호를 쓰는 외부 서비스도 바꾸라고 당부했다. 회사나 관계기관을 사칭한 문자·전화·이메일도 조심하라고 했다. 이에 앞서 21일에는 고객용 앱과 모바일웹, PC 사이트에도 해외 접속 제한을 공지했다.\n\n홈플러스는 기업회생절차를 밟고 있다. 정확한 침입 경위와 피해 범위는 아직 나오지 않아, 조사 결과에 따라 유출 규모가 달라질 수 있다.",
+   "title": "홈플러스 해킹에 임직원 8700명 개인정보 유출…고객 피해 정황 없어",
+   "source": "이데일리",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ1BZUzRjUWNKUi01MElQczV6eHVPZmJrNU5zUHJlbUtvdmZRelNab3RhbDZEZFlSR2RpUW1Ya3dndmlzQ1QwS0dGVDE0N2hhNDk3ZjJZMUdWNUZpR3BiVFB2cFZnaEF3aEFRN3BVLVBpZ0F5UlVnUWRHci1UWVZ3dQ?oc=5",
+   "published": "2026-12-23 22:10 KST",
+   "written": "2026-12-23 23:12 KST"
+  },
+  {
    "id": "27431798fcb4",
    "kind": "news",
    "headline": "싱가포르, 국가 사이버 위협 경보 올렸다 — 싱가포르항공·창이공항 등 잇단 정보 유출에 1년 5개월 만의 상향",
@@ -3827,5 +3859,5 @@
    "written": "2026-10-26 20:55 KST"
   }
  ],
- "updated": "2026-12-23 20:20 KST"
+ "updated": "2026-12-23 23:12 KST"
 }
