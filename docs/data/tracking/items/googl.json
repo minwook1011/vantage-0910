@@ -3,6 +3,38 @@
  "slug": "googl",
  "items": [
   {
+   "id": "c2d3c07dd57f",
+   "kind": "news",
+   "headline": "브룩필드, 구글에 전기 파는 수력발전소 지분 90% 매각 — 전체 가치 34억달러, 10%만 남기고 운영은 계속",
+   "bullets": [
+    "브룩필드가 미국 펜실베이니아 수력발전 자산(총 714메가와트)의 지분 대부분을 팔았다. 매각분은 기업가치 기준 약 30억달러다.",
+    "아크라이트캐피털이 운용하는 투자기구가 노스캐롤라이나 투자청을 대신해 65%를, 이름을 밝히지 않은 기관투자가가 25%를 산다.",
+    "구글은 이 가운데 세이프하버·홀트우드 발전소와 20년 전력 구매 계약을 맺고 있다. 두 곳이 전체 설비용량의 94%다."
+   ],
+   "summary": "브룩필드는 10여 년 전 이 발전소들을 인수했다. 이번에 규모가 작은 월렌파우팩 발전소까지 묶어 넘기고, 남은 지분 10%를 들고 운영을 계속 맡는다.\n\n발전소 몸값이 뛴 배경은 데이터센터다. 새 데이터센터가 쓰는 전력을 공급이 따라가지 못하면서 최근 몇 년간 기존 발전소 가치가 급등했다. 구글 같은 대형 고객과 20년 계약이 붙어 있는 자산이라는 점도 눈에 띈다.\n\n이 발전소들은 미국 최대 전력망인 PJM에 전기를 보낸다. PJM이 같은 날 공개한 용량 경매에서는 공급 부족이 더 심해진 것으로 나타났다. 예상 수요를 채울 물량을 확보하지 못한 것은 2025년 말 이후 세 번째다.",
+   "title": "Brookfield sells stake in Google-linked hydropower plants valued at $3.4 billion",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUXNsamowMkI0dUhEMHAyRVRvNFhhblhmTmRBNXgydWticW8wbFJsZjY5VjJ2Y1dfVlc2R2tkRVRFUTZQTXNBVUN1aXZvVnc5QzNJS1oteVA5NnJlNVAzMzdqelE5U0JPZTllemZHZjIxMXdvUlA5VFM3NVFLY0hkQVQyWXYxWUcwUjE5Q0ZlZkpHVnhwSEdDNGg1VGQ0dExvaEMySzZoVTd2OFJ5THc3WmwtT090eDhuY19ac2VsOWc5cU0?oc=5",
+   "published": "2026-12-23 19:43 KST",
+   "written": "2026-12-23 20:20 KST"
+  },
+  {
+   "id": "a7655efe3831",
+   "kind": "news",
+   "headline": "캘리포니아, 구글 웨이모에 과징금 250만달러 추진 — 미성년자 관련 위반 의심 387건, 웨이모는 이의 제기",
+   "bullets": [
+    "캘리포니아 공공요금위원회가 알파벳 자율주행 택시 웨이모에 과징금 250만달러(약 34억원)를 물리는 안을 내놨다.",
+    "2년간 위반 의심 사례는 387건이다. 미성년자 계정 호출이 355건, 보호자 없는 단독 탑승이 32건이다.",
+    "웨이모는 이의를 제기하겠다고 밝혔다. 과징금은 아직 확정되지 않았다."
+   ],
+   "summary": "캘리포니아의 무인 택시 규정은 18세 미만이 보호자 없이 혼자 타는 것을 금지한다. 올해 3월에는 차량호출 기사 노조가 웨이모가 이 규정을 어기고 있다며 위원회에 민원을 냈다.\n\n위원회는 과징금과 별도로, 미성년자가 차를 부르거나 혼자 타는 일을 막는 정책을 만들어 시행하라고 요구할 방침이다. 명령안이 확정되면 웨이모는 120일 안에 관련 조치를 서면으로 보고해야 한다.\n\n금액 자체는 알파벳 규모에서 작다. 남은 쟁점은 웨이모의 이의 제기 결과와, 확정될 경우 이용자 나이를 어떻게 확인할지다.",
+   "title": "Waymo Faces Possible $2.5 Million California Fine Over Unaccompanied Minor Riders",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/articles/waymo-faces-possible-2-5-094801744.html?.tsrc=rss",
+   "published": "2026-12-23 18:48 KST",
+   "written": "2026-12-23 20:20 KST"
+  },
+  {
    "id": "57bd6a60a419",
    "kind": "news",
    "headline": "LG전자, 구글과 차량용 소프트웨어 협력 확대 — 제미나이까지 묶어 시험, 1월 CES에서 완성차 업체에 공개",
@@ -1121,5 +1153,5 @@
    "written": "2026-10-10 13:16 KST"
   }
  ],
- "updated": "2026-12-22 20:26 KST"
+ "updated": "2026-12-23 20:20 KST"
 }

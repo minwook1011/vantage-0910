@@ -3,6 +3,22 @@
  "slug": "t-759fd052",
  "items": [
   {
+   "id": "b15f2e2afd22",
+   "kind": "news",
+   "headline": "시놉시스 10.7%·케이던스 약 14% 급락 — 클로드 신모델·오픈AI 칩 설계 AI에 수출통제법까지 겹쳤다",
+   "bullets": [
+    "반도체 설계 소프트웨어 양대 기업 주가가 22일 크게 떨어졌다. 시놉시스 10.7%, 케이던스 약 14% 하락이다.",
+    "앤트로픽 클로드 오퍼스 5.6은 3차원 모델링과 시뮬레이션 능력이 좋아졌고 회로기판 설계도 시연했다. 오픈AI는 CPU 코어를 처음부터 설계한 GPT-에이다를 내놨다.",
+    "같은 시기 미국 의회의 반도체 수출통제법 통과도 매도 이유로 꼽혔다."
+   ],
+   "summary": "걱정의 핵심은 AI가 칩 설계를 상당 부분 자동화하면 설계 소프트웨어 수요와 가격 결정력이 약해질 수 있다는 점이다. 두 회사는 칩을 만들기 전에 설계하고 검증하는 소프트웨어 시장을 나눠 갖고 있다.\n\n반론도 나왔다. 증권사 스톤엑스는 앤트로픽 모델이 범용이고, 시놉시스·케이던스가 이를 가져다 전용 도구로 만드는 구조라고 짚었다. AI 에이전트를 얹으면 기존 설계 도구 사용량이 오히려 늘어난 경우가 많다는 설명이다.\n\n배런스도 하락이 과하다고 봤다. GPT-에이다가 설계한 CPU 성능은 시뮬레이션에서만 확인됐고 실제 생산된 칩으로 입증되지 않았다. 오픈AI는 시놉시스와 전용 모델을 함께 개발하는 협력 관계이기도 하다.",
+   "title": "Synopsys, Cadence Design Stocks Plunge: Anthropic’s New Claude Model’s 3D Modeling And Simulation Gains Add To Pressure",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYVZiQXRkdS1UR0F0WXVaUTRzOGpyTlJDWE10cGQxQWQ1bjlWcmduNlpVMm1oRGt3a2NadDlOWHBHV0pwX0k2RVFvLXFjV2FpMTBBMHprbUl1a2VIdGJ6REJxZTVrbHRUdEgwaXp2anpoT1ZRalo0TG9uZDVXalM4X19vZEVwTkNmeVljXzJtOHgzYzZsY2NvZHFkTVNDOXZTa0JF?oc=5",
+   "published": "2026-12-23 13:07 KST",
+   "written": "2026-12-23 20:20 KST"
+  },
+  {
    "id": "7b8c9f25bcce",
    "kind": "news",
    "headline": "'앤트로픽 비공개 채용' 위장한 피싱 포착 — 기업 구글 계정에 2단계 인증까지 실시간으로 빼낸다",
@@ -2433,5 +2449,5 @@
    "written": "2026-10-10 13:50 KST"
   }
  ],
- "updated": "2026-12-23 16:23 KST"
+ "updated": "2026-12-23 20:20 KST"
 }
