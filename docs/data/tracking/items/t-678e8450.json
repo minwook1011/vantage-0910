@@ -3,6 +3,38 @@
  "slug": "t-678e8450",
  "items": [
   {
+   "id": "6143a1f8cfe8",
+   "kind": "news",
+   "headline": "일본, 해킹 막으려 국내 통신까지 감시 확대 추진 — 내년 1월 정기국회서 법 개정 목표",
+   "bullets": [
+    "일본 정부가 22일 전문가 회의를 열고, 사이버 공격 징후를 잡기 위한 통신 감시 대상을 일본 국내 통신까지 넓히는 방안을 논의했다.",
+    "지금 법으로는 외국끼리의 통신과 외국·일본 사이 통신만 볼 수 있다. 해커가 일본 가정용 기기를 거쳐 공격하면 놓치게 된다.",
+    "헌법이 보장하는 통신의 비밀과 사생활을 침해할 수 있다는 우려가 나온다."
+   ],
+   "summary": "일본은 지난해 5월 공격이 터지기 전에 서버를 무력화할 수 있게 한 '능동적 사이버 방어' 법을 만들었다. 이 법이 전면 시행되기도 전에 다시 고치는 것은 이례적이다. AI로 보안 약점을 찾아내는 공격이 빠르게 늘었다는 판단이 깔려 있다.\n\n경찰청에 따르면 올해 일본 기업의 개인정보 유출 사건 중 최소 10여 곳이 가정용 기기를 거친 불법 접속 피해를 봤다.\n\n국내 통신을 어디까지, 어떤 절차로 들여다볼지가 법안 심의의 쟁점이 될 전망이다.",
+   "title": "일본, 해킹 대응 위해 국내 통신까지 감시 확대 검토…사생활 침해 우려",
+   "source": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QaDVhclVTSjlqWi1SSzZlNDZyRE9CZVlUdlBwbjY3eWZEWERpT0xlbVpTdnJSMnNUeEZITjZFbm5FMUl5Znh1UnBhRWdXTDl2akRRN1I4dmdha1J5ZTNzctIBeEFVX3lxTFBsZ2RMRVV1N1lhRS1zZVlQcXRRT09xU1BQX3p6ZC1fbmJpSVNZZ2VvT2lLdnBCVjlOajVlZy1QalpMZUxHSWlJdUFoZHpndlI2OUQyTXJrSGJtQTZhVF9wZjVwS2NpQnI3ZkNHNVFKQWZpUEU2TU5Gdg?oc=5",
+   "published": "2026-12-23 12:04 KST",
+   "written": "2026-12-23 12:30 KST"
+  },
+  {
+   "id": "a683be3743ee",
+   "kind": "news",
+   "headline": "한국은행 'AI 해킹, 금융시스템 전체 위험 될 수도' — 금융권 37곳서 47만건 유출·60억원 무단 이체",
+   "bullets": [
+    "한은은 23일 금융안정보고서에서 9월부터 11월 초까지 37개사에서 약 47만 건의 정보가 유출됐고, 12월 초까지 전자금융업자 등에서 약 60억원이 무단 이체됐다고 밝혔다.",
+    "일부 사고에는 AI 기반 공격 도구가 쓰인 것으로 파악됐다. AI로 여러 금융사의 약점을 짧은 시간에 찾아 동시에 공격할 수 있다는 게 가장 큰 걱정이다.",
+    "실제 피해가 없어도 보안 불안만으로 돈이 빠져나갈 수 있다고 경고했다. 핵심 금융서비스 중단과 겹치면 기업 결제와 자금 조달까지 막힐 수 있다."
+   ],
+   "summary": "한은이 꼽은 확산 경로는 네 가지다. 여러 금융사 동시 공격, 소수 AI 개발사에 대한 공통 의존, 방어 공백, 신뢰 저하다. 보안 투자와 전담 인력이 부족한 중소형 금융사가 약한 고리가 될 수 있다고 봤다.\n\n최신 AI가 일부 암호 체계의 약점을 찾아내면서, 양자컴퓨터가 나오기 전에도 금융거래의 암호가 뚫릴 수 있다는 우려도 커졌다. 정부는 중요 시스템을 양자컴퓨터에도 견디는 암호로 바꾸는 목표 시점을 2035년에서 2031년으로 앞당겼다.\n\n한은은 핵심 서비스 복구 순서와 대체 수단을 담은 비상계획, 금융권 공동 훈련이 필요하다고 밝혔다.",
+   "title": "47만건 유출·60억 무단이체⋯한은 \"AI 해킹, 금융시스템 리스크 번질 수도\" [금안보고서]",
+   "source": "이투데이",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02cWV0V3Bua0pQZWFCRE9VaWV1X0dfd3RzTmNDTms3eDVIb3ZjVi02bWs3S0U3aXZnMnBvME9UWnBZZUEzS1h3OXd2TTRwcWFKS3FwcA?oc=5",
+   "published": "2026-12-23 11:00 KST",
+   "written": "2026-12-23 12:30 KST"
+  },
+  {
    "id": "6127debc5af6",
    "kind": "news",
    "headline": "2,000억달러 굴리는 사모펀드 운용사 아디안 해킹 — 한국 관계자 정보도 유출됐을 가능성",
@@ -3667,5 +3699,5 @@
    "written": "2026-10-26 20:55 KST"
   }
  ],
- "updated": "2026-12-22 18:32 KST"
+ "updated": "2026-12-23 12:30 KST"
 }
