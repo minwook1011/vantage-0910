@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-23 19:58 KST",
+ "updated": "2026-12-23 20:45 KST",
  "episodes": [
+  {
+   "id": "2026-12-23-sixsigma-8p-KWLruQWs",
+   "show": "sixsigma",
+   "show_name": "식스시그마 Six Sigma",
+   "title": "로봇 400대가 24시간 설거지하는 이유 | 피규어 '더 루프'",
+   "date": "2026-12-23",
+   "published": "2026-12-23 20:00 KST",
+   "link": "https://www.youtube.com/watch?v=8p-KWLruQWs",
+   "youtube": "https://www.youtube.com/watch?v=8p-KWLruQWs",
+   "audio": null,
+   "duration": "",
+   "desc": "미국 로봇 회사 피규어의 창업자 브렛 애드콕과 헬릭스 총괄 코리 린치가 2026년 12월 22일 공개한 로봇 연구 시설 '더 루프'를 설명합니다. 이곳에서는 로봇 400대가 24시간 그릇을 씻고 식기세척기에 넣으며, 5분마다 모든 경험을 한곳에 올립니다. 피규어는 그 경험으로 가장 큰 AI 모델들을 미세 조정하고, 업데이트한 정책을 무선으로 로봇들에게 돌려보냅니다. [원본] 1. Figure 「Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale」 (2026.12.22) https://www.youtube.com/watch?v=LBAOxETOE70 2. Figure 공식 글 「Introducing The Loop」 https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale 본 영상은 투자 권유가 아니며, 투자 판단과 그 결과의 책임은 투자자 본인에게 있습니다. [목차] 0:00 로봇 400대가 설거지하는 연구 시설 0:28 피규어의 목표와 더 루프 소개 0:50 강화학습 뜻…",
+   "status": "done",
+   "found": "2026-12-23 20:24 KST",
+   "image": "https://i1.ytimg.com/vi/8p-KWLruQWs/hqdefault.jpg",
+   "show_image": null,
+   "lang": "ko",
+   "title_ko": "로봇 400대가 24시간 설거지하는 이유 — Figure 의 강화학습 시설 '더 루프'",
+   "desc_ko": "미국 로봇 회사 Figure 의 창업자 Brett Adcock 과 Helix 총괄 Corey Lynch 가 12월 22일 공개한 연구 시설 '더 루프'를 설명한다. 로봇 400대가 하루 종일 그릇을 씻어 식기세척기에 넣고, 5분마다 모든 경험을 한곳에 모은다. 회사는 그 경험으로 가장 큰 AI 모델을 고친 뒤 무선으로 로봇들에게 돌려보낸다.",
+   "summary": {
+    "title_ko": "로봇 400대가 24시간 설거지하는 이유 — Figure 의 강화학습 시설 '더 루프'",
+    "headline": "400대가 5분마다 경험을 합친다 — 방법은 앞섰지만 성능 숫자는 아직 없다",
+    "image": "https://i.ytimg.com/vi/8p-KWLruQWs/hqdefault.jpg",
+    "guest": "Brett Adcock · Corey Lynch — Figure 창업자·CEO 와 로봇 AI Helix 총괄 — 12월 22일 회사 소개 영상을 옮긴 편(식스시그마)",
+    "company": "Figure (휴머노이드 로봇 · 로봇 AI)"
+   }
+  },
   {
    "id": "2026-12-23-riskrev-10-crazy-padillas-not-predictions-for-2027-with",
    "show": "riskrev",
@@ -12,10 +39,19 @@
    "audio": "https://traffic.megaphone.fm/RRM6879343322.mp3",
    "duration": "52:52",
    "desc": "Guy Adami and Dan Nathan host a special Risk Reversal episode with Danny Moses, Vincent Daniel, and Porter Collins (“Contrarians at the Gate”) reflecting on a painful, confusing 2026 marked by the Iran war, tariffs, Fed tightening, and an AI trade that shifted from secular to cyclical as liquidity tightened amid massive debt issuance, deficits, and AI capex. They discuss rotation keeping the S&P near highs despite semiconductor declines, concerns about earnings estimates, private-market leverage, GPU collateral/depreciation mismatches, OpenAI funding pressures, China’s cost advantages, and ris…",
-   "status": "new",
+   "status": "done",
    "found": "2026-12-23 19:58 KST",
    "image": "https://megaphone-images.spotifycdn.com/podcasts/ca19feda-9d80-11eb-b14a-370397312000/image/d97c0647b679fdf2b4fe26069b6b2fc1.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-   "show_image": "https://megaphone-images.spotifycdn.com/podcasts/ca19feda-9d80-11eb-b14a-370397312000/image/d97c0647b679fdf2b4fe26069b6b2fc1.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
+   "show_image": "https://megaphone-images.spotifycdn.com/podcasts/ca19feda-9d80-11eb-b14a-370397312000/image/d97c0647b679fdf2b4fe26069b6b2fc1.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+   "title_ko": "Danny Moses·Vincent Daniel·Porter Collins — 2027년에 일어날지 모를 엉뚱한 일 10가지",
+   "desc_ko": "Guy Adami 와 Dan Nathan 이 '빅 숏' 출신 세 사람과 2026년을 돌아본다. 이란 전쟁과 관세, 연준의 긴축이 겹친 해에 AI 투자가 구조적 성장주에서 경기를 타는 주식으로 바뀐 과정을 짚는다. 반도체가 내려도 S&P 500 이 버틴 순환매, 이익 추정치에 대한 의심, 비상장 시장의 빚과 GPU 담보 문제도 다룬다. 이어 2027년에 벌어질 수 있는 뜻밖의 일들을 이야기한다.",
+   "summary": {
+    "title_ko": "Danny Moses·Vincent Daniel·Porter Collins — 2027년에 일어날지 모를 엉뚱한 일 10가지",
+    "headline": "금 4,500달러, 한국 증시 1위, 연준 인하 — '빅 숏' 팀이 던진 2027년의 뜻밖의 일들",
+    "image": "https://megaphone-images.spotifycdn.com/podcasts/ca19feda-9d80-11eb-b14a-370397312000/image/d97c0647b679fdf2b4fe26069b6b2fc1.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+    "guest": "Danny Moses · Vincent Daniel · Porter Collins — '빅 숏' 투자팀 출신 — On The Tape 진행자와 Seawolf Capital 운용자들",
+    "company": "Seawolf Capital (헤지펀드 · 거시 · 주식)"
+   }
   },
   {
    "id": "2026-12-23-understanding-JGz_-Uim8-E",
@@ -54,7 +90,9 @@
    "found": "2026-12-23 19:58 KST",
    "image": "https://i3.ytimg.com/vi/nAobEowduzg/hqdefault.jpg",
    "show_image": null,
-   "lang": "ko"
+   "lang": "ko",
+   "title_ko": "한국 제조업, 무엇이 문제인가 (권순우 삼프로TV 본부장, 12/23 라이브)",
+   "desc_ko": "권순우 삼프로TV 본부장이 한국 제조업의 문제를 이야기하는 라이브 편이다. 멤버십 전용 영상이고 방송 소개글에는 협찬 안내만 있어 자세한 내용은 확인하지 못했다."
   },
   {
    "id": "2026-12-23-dumbmoney-yFrVS4nZamw",
