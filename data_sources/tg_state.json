@@ -1717,6 +1717,7 @@
   "trk:googl:9a8f80d7046e",
   "trk:googl:9b271069ca77",
   "trk:googl:a22068314322",
+  "trk:googl:a7655efe3831",
   "trk:googl:a80ad3b93941",
   "trk:googl:a97d3bcc3b95",
   "trk:googl:aa8cf104769e",
@@ -1725,6 +1726,7 @@
   "trk:googl:b5d02440ad4e",
   "trk:googl:bb1448148388",
   "trk:googl:c1daec5c8a72",
+  "trk:googl:c2d3c07dd57f",
   "trk:googl:c9b66041cc84",
   "trk:googl:cb1aa23ede5b",
   "trk:googl:cc7cedb4bf4b",
@@ -1819,6 +1821,7 @@
   "trk:jp-reduced-tax:3597346ff887",
   "trk:jp-reduced-tax:3a3fc692dae2",
   "trk:jp-reduced-tax:3a9d1881aead",
+  "trk:jp-reduced-tax:4317804e072c",
   "trk:jp-reduced-tax:4679d49c1592",
   "trk:jp-reduced-tax:5d17d4c3b684",
   "trk:jp-reduced-tax:628349ecdbf8",
@@ -1840,6 +1843,7 @@
   "trk:jp-reduced-tax:c7c387b05680",
   "trk:jp-reduced-tax:c83881b6f5b5",
   "trk:jp-reduced-tax:d31ce1e8b9c2",
+  "trk:jp-reduced-tax:d705f0d16816",
   "trk:jp-reduced-tax:dbedfd8d5d74",
   "trk:jp-reduced-tax:e1ae2c7a3cb9",
   "trk:jp-reduced-tax:e63eaa931a2e",
@@ -2141,6 +2145,7 @@
   "trk:open-ai:1f713b361cf7",
   "trk:open-ai:1fa2f5fcaadd",
   "trk:open-ai:1fa5cc2ee7db",
+  "trk:open-ai:1ff25d89c7ab",
   "trk:open-ai:207cd9e8256a",
   "trk:open-ai:244dcb335cc7",
   "trk:open-ai:258ac49c822b",
@@ -2448,6 +2453,7 @@
   "trk:t-678e8450:24984a56b40f",
   "trk:t-678e8450:25bb5484389e",
   "trk:t-678e8450:26e3591eebde",
+  "trk:t-678e8450:27431798fcb4",
   "trk:t-678e8450:2777862e5b3d",
   "trk:t-678e8450:2a7fb34a31fa",
   "trk:t-678e8450:2b37a7b5cb9f",
@@ -2472,6 +2478,7 @@
   "trk:t-678e8450:38161a0d3ba5",
   "trk:t-678e8450:3bcdef5f8904",
   "trk:t-678e8450:3d2b368c5d04",
+  "trk:t-678e8450:3e17155033d9",
   "trk:t-678e8450:3ed448167a4a",
   "trk:t-678e8450:41b612a21a84",
   "trk:t-678e8450:434d6c93d984",
@@ -2535,6 +2542,7 @@
   "trk:t-678e8450:805d5a97b06f",
   "trk:t-678e8450:81f5c6f6d8d4",
   "trk:t-678e8450:84e84e23752d",
+  "trk:t-678e8450:8664e2232e2c",
   "trk:t-678e8450:871880fc57e5",
   "trk:t-678e8450:875e9b2802c6",
   "trk:t-678e8450:8794a23587d5",
@@ -2573,6 +2581,7 @@
   "trk:t-678e8450:a9c1785e0367",
   "trk:t-678e8450:abce50538b5f",
   "trk:t-678e8450:abf31383da4a",
+  "trk:t-678e8450:ae65724b2e3a",
   "trk:t-678e8450:b054cbf3c3a2",
   "trk:t-678e8450:b18943f4c943",
   "trk:t-678e8450:b4466fa6f5e5",
@@ -2763,6 +2772,7 @@
   "trk:t-759fd052:b0276fbb7bcc",
   "trk:t-759fd052:b087505d753f",
   "trk:t-759fd052:b0aaee8a5b22",
+  "trk:t-759fd052:b15f2e2afd22",
   "trk:t-759fd052:b35c49f68501",
   "trk:t-759fd052:b595980f8563",
   "trk:t-759fd052:b614d9a6c540",
@@ -3385,36 +3395,6 @@
   "weekly:2026-12-14"
  ],
  "msg": {
-  "trk:t-678e8450:30c5641ad3ba": [
-   2488
-  ],
-  "gpu:2026-12-12": [
-   918
-  ],
-  "trk:t-0a23e71f:4b91ef92e837": [
-   2489
-  ],
-  "trk:jp-ldp-policy:8ccdd7d37a64": [
-   2490
-  ],
-  "usdkrw:2026-12-13": [
-   920
-  ],
-  "trk:t-0a23e71f:c98d0bc81f9c": [
-   2491
-  ],
-  "trk:t-0a23e71f:176350fe3aa5": [
-   2492
-  ],
-  "trk:t-678e8450:02f5a82d5a47": [
-   2493
-  ],
-  "pod:2026-12-13-camillo-chris-camillo-on-turning-20k-into-80m-beating-wa": [
-   2494
-  ],
-  "pod:2026-12-13-sixsigma-MThWBwHFBlk": [
-   2495
-  ],
   "trk:jp-reduced-tax:8463015ab76c": [
    2496
   ],
@@ -4935,6 +4915,36 @@
   ],
   "trk:humanoid:83984ad068d8": [
    2907
+  ],
+  "trk:googl:c2d3c07dd57f": [
+   2908
+  ],
+  "trk:googl:a7655efe3831": [
+   2909
+  ],
+  "trk:open-ai:1ff25d89c7ab": [
+   2910
+  ],
+  "trk:t-759fd052:b15f2e2afd22": [
+   2911
+  ],
+  "trk:t-678e8450:27431798fcb4": [
+   2912
+  ],
+  "trk:t-678e8450:ae65724b2e3a": [
+   2913
+  ],
+  "trk:t-678e8450:8664e2232e2c": [
+   2914
+  ],
+  "trk:t-678e8450:3e17155033d9": [
+   2915
+  ],
+  "trk:jp-reduced-tax:d705f0d16816": [
+   2916
+  ],
+  "trk:jp-reduced-tax:4317804e072c": [
+   2917
   ]
  },
  "topics": {},
