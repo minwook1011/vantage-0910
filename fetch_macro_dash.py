@@ -285,11 +285,16 @@ def fetch_yahoo(tk, rng):
     res = json.loads(get(url))["chart"]["result"][0]
     q = res["indicators"]["quote"][0]
     d, c, v = [], [], []
-    for i, t in enumerate(res.get("timestamp") or []):
-        if q["close"][i] is None:
+    meta, stamps = res.get("meta") or {}, res.get("timestamp") or []
+    for i, t in enumerate(stamps):
+        px = q["close"][i]
+        # 야후가 마지막 일봉의 종가만 비워 두는 날이 있다 → 같은 거래일의 regularMarketPrice로 채운다
+        if px is None and i == len(stamps) - 1 and 0 <= (meta.get("regularMarketTime") or 0) - t < 43200:
+            px = meta.get("regularMarketPrice")
+        if px is None:
             continue
         d.append(datetime.fromtimestamp(t, tz=KST).strftime("%Y-%m-%d"))
-        c.append(round(float(q["close"][i]), 2))
+        c.append(round(float(px), 2))
         v.append(int(q["volume"][i] or 0))
     return {"d": d, "c": c, "v": v}
 

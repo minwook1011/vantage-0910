@@ -90,8 +90,12 @@ def fetch_chart(ticker, rng="5y"):
         ts = res.get("timestamp") or []
         q = res["indicators"]["quote"][0]
         out = {"dates": [], "o": [], "h": [], "l": [], "c": [], "v": []}
+        meta = res.get("meta") or {}
         for i, t in enumerate(ts):
             c = q["close"][i]
+            # 야후가 마지막 일봉의 종가만 비워 두는 날이 있다 → 같은 거래일의 regularMarketPrice로 채운다
+            if c is None and i == len(ts) - 1 and 0 <= (meta.get("regularMarketTime") or 0) - t < 43200:
+                c = meta.get("regularMarketPrice")
             if c is None:
                 continue
             out["dates"].append(datetime.fromtimestamp(t, tz=KST).strftime("%Y-%m-%d"))
