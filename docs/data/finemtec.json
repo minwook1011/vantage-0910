@@ -6,7 +6,7 @@
     "yahoo_ticker": "441270.KQ",
     "currency": "KRW"
   },
-  "checked_at": "2026-12-23T00:43:37+09:00",
+  "checked_at": "2026-12-23T10:13:00+09:00",
   "price": {
     "points": [
       {
@@ -4116,16 +4116,24 @@
       {
         "date": "2026-12-21",
         "value": 5970.0
+      },
+      {
+        "date": "2026-12-22",
+        "value": 5550.0
+      },
+      {
+        "date": "2026-12-23",
+        "value": 5570.0
       }
     ],
     "source": "Yahoo Finance",
     "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/441270.KQ?range=5y&interval=1d",
-    "fetched_at": "2026-12-23T00:43:37+09:00",
+    "fetched_at": "2026-12-23T10:13:00+09:00",
     "status": "ready",
     "unit": "원",
     "basis": "KRX 일봉 · 당일 장중 값은 변동 가능",
-    "is_intraday": false,
-    "as_of": "2026-12-21"
+    "is_intraday": true,
+    "as_of": "2026-12-23"
   },
   "financials": {
     "quarterly": [
@@ -4546,8 +4554,8 @@
       "annual": "ready"
     },
     "fetched_at": {
-      "quarterly": "2026-12-23T00:43:37+09:00",
-      "annual": "2026-12-23T00:43:37+09:00"
+      "quarterly": "2026-12-23T10:13:00+09:00",
+      "annual": "2026-12-23T10:13:00+09:00"
     },
     "annual": [
       {
