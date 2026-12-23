@@ -63,8 +63,28 @@ JP_FEEDS = [("NHK 정치", "https://news.web.nhk/n-data/conf/na/rss/cat4.xml"), 
             ("ITmedia 비즈니스", "https://rss.itmedia.co.jp/rss/2.0/business.xml"), ("ITmedia AI+", "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml"),
             ("도요게이자이", "https://toyokeizai.net/list/feed/rss"), ("다이아몬드", "https://diamond.jp/list/feed/rss/dol"),
             ("산케이 경제", "https://assets.wor.jp/rss/rdf/sankei/economy.rdf"), ("요미우리 주요", "https://assets.wor.jp/rss/rdf/yomiuri/latestnews.rdf"),
-            ("총리관저", "https://www.kantei.go.jp/index-jnews.rdf"), ("재무성", "https://www.mof.go.jp/news.rss")]
+            ("총리관저", "https://www.kantei.go.jp/index-jnews.rdf"), ("재무성", "https://www.mof.go.jp/news.rss"),
+            # 2026-12-23 사용자: 일본 휴머노이드 — 제조·전자 전문지 원문
+            ("MONOist", "https://rss.itmedia.co.jp/rss/2.0/monoist.xml"), ("EE Times 재팬", "https://rss.itmedia.co.jp/rss/2.0/eetimes.xml"),
+            ("ITmedia 뉴스", "https://rss.itmedia.co.jp/rss/2.0/news_bursts.xml")]
 _JP_CACHE = {}
+
+
+# 여러 종목을 한 줄로 묶은 시황 목록 — 그 회사 소식이 아니다
+KABU_LIST = re.compile(r"^(今週の|本日の|前日に動いた|前日の|明日の|来週の|＜動意株|話題株|\[?【?話題株|.{0,12}ランキング)")
+
+
+def kabutan(code):
+    """일본 종목별 뉴스·적시공시(가부탄 종목 페이지, 원문 링크) — 일반 뉴스 피드에 잘 안 나오는 회사용(2026-12-23 사용자: 닛토쿠)"""
+    page, out = http(f"https://kabutan.jp/stock/news?code={code}"), []
+    for tm, href, title in re.findall(r'<time datetime="([^"]*T[^"]*)".{0,400}?<a href="([^"]+)"[^>]*>(.*?)</a>', page, re.S):
+        title = html.unescape(re.sub(r"<[^>]+>|\s+", " ", title)).strip()
+        if not title or KABU_LIST.search(title):
+            continue
+        # 공시 제목엔 회사 이름이 없어서 요약 칸에 종목코드를 넣어 단어 거르기를 통과시킨다
+        out.append({"title": title, "url": urllib.parse.urljoin("https://kabutan.jp/", html.unescape(href)), "source": "가부탄",
+                    "published": datetime.fromisoformat(tm).astimezone(KST), "src_url": "", "snippet": f"종목코드 {code}"})
+    return out
 
 
 def jp_feeds(keys):
@@ -298,7 +318,10 @@ def parse_rss(xml, default_src=""):
             pub = parsedate_to_datetime(tag("pubDate")).astimezone(KST)
         except Exception:
             try:                                                           # RDF(닛케이·요미우리·아사히 등): dc:date ISO
-                pub = datetime.fromisoformat(tag("dc:date").replace("Z", "+00:00")).astimezone(KST)
+                # 로봇신문 등 pubDate 가 "2026-12-23 10:00:00"(한국 시각)인 곳도 받는다
+                iso = tag("dc:date") or tag("pubDate")
+                pub = datetime.fromisoformat(iso.replace("Z", "+00:00"))
+                pub = pub.astimezone(KST) if pub.tzinfo else pub.replace(tzinfo=KST)
             except Exception:
                 continue
         title = re.sub(r"\s+", " ", tag("title"))
@@ -400,7 +423,9 @@ def fetch_term(t):
 
     if t.get("jp_only") and t.get("ja"):                 # 일본 매체 원문만(자민당 정책·경감세율 등) — 한국·영문·대만 검색은 건너뜀
         add(jp_feeds, [a for a in t["ja"] if a])
-        return got, errs, aliases + list(t["ja"])
+        if t.get("kabutan"):
+            add(kabutan, t["kabutan"])
+        return got, errs, aliases + list(t["ja"]) + ([f"종목코드 {t['kabutan']}"] if t.get("kabutan") else [])
     if market in ("us", "theme") and en:
         add(gnews, q(en), EN_SITES, "en")
     if market in ("kr", "theme") or (market == "us" and not en):
@@ -413,6 +438,8 @@ def fetch_term(t):
     ja = [a for a in (t.get("ja") or []) if a]
     if ja:                                               # 일본 매체 직접 피드(원문 링크)
         add(jp_feeds, ja)
+    for name, u in t.get("feeds") or []:                 # 단어 전용 전문지 RSS(원문 링크) — 옵티머스: 일렉트렉·테슬라라티 등(2026-12-23)
+        add(lambda n=name, x=u: parse_rss(http(x), n))
     tk = (t.get("ticker") or "").upper()
     if market == "us" and tk:
         add(lambda: parse_rss(http(f"https://seekingalpha.com/api/sa/combined/{tk}.xml"), "Seeking Alpha"))

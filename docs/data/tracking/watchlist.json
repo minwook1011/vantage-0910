@@ -918,6 +918,114 @@
    "focus": "일본 식료품 경감세율(8%→1%, 2027년 4월~2년) 법안과 관련 정책만 — 국회 진행 상황(참의원 특별위원회 심의 시간·일정·참고인 질의·총리 출석·위원회/본회의 표결·찬반 수·회기 연장), 야당(국민민주·공명·입헌) 수정 요구와 협상, 취업자 부담경감 지원금·급부부 세액공제 설계, 재원, 레지 개수·사업자 대응, 여론조사. 요약 맨 앞에 '현재 단계'를 한 줄로 적는다(예: 참의원 특별위 심의 중, 누적 ○시간, 표결 예정 ○일). 소비세와 무관한 세금 기사는 drop.",
    "count": 30,
    "last": "2026-12-20 22:00 KST"
+  },
+  {
+   "market": "theme",
+   "ticker": "",
+   "dest": "news",
+   "resolved": true,
+   "added": "2026-12-23 10:42",
+   "by": "claude",
+   "term": "닛토쿠",
+   "slug": "jp-nittoku",
+   "name": "NITTOKU(6145, 일본 권선기·모터 생산설비)",
+   "aliases": [
+    "닛토쿠"
+   ],
+   "ja": [
+    "NITTOKU",
+    "ＮＩＴＴＯＫＵ",
+    "ＮＩＴＴＯＫ",
+    "ニットク",
+    "日特エンジニアリング"
+   ],
+   "jp_only": true,
+   "kabutan": "6145",
+   "focus": "일본 NITTOKU(닛토쿠, 6145 — 코일 권선기·모터 생산설비) 소식만 — 수주(휴머노이드·전기차·AI 서버용 설비, 금액·고객·납기), 실적·업적예상 수정, 증설·M&A·제휴·신제품, 대량보유보고 등 주주 변동, 그 회사가 주어인 주가 급등락의 이유. 여러 종목을 묶은 시황·랭킹, 정형 공시(의결권·자사주 취득 상황 월보·지배구조 보고서)는 drop. 수주는 금액·누계·용도를 요약 맨 앞에 적는다."
+  },
+  {
+   "market": "theme",
+   "ticker": "",
+   "dest": "news",
+   "resolved": true,
+   "added": "2026-12-23 10:42",
+   "by": "claude",
+   "term": "일본 휴머노이드",
+   "slug": "jp-humanoid",
+   "name": "일본 휴머노이드 로봇",
+   "aliases": [
+    "일본 휴머노이드"
+   ],
+   "ja": [
+    "ヒューマノイド",
+    "人型ロボ",
+    "ヒト型ロボ"
+   ],
+   "jp_only": true,
+   "focus": "일본 매체가 보도한 휴머노이드(인간형 로봇) 산업만 — 일본 기업(야스카와·화낙·가와사키중공업·소니·혼다·도요타·하모닉드라이브·NITTOKU·THK·나브테스코·르네사스 등)의 개발·양산·수주·투자·제휴, 부품·생산설비, 현장 도입, 일본 정부 정책·예산. 만화·게임·행사 볼거리, 해외 기업 소식의 단순 번역은 drop."
+  },
+  {
+   "market": "theme",
+   "ticker": "",
+   "dest": "news",
+   "resolved": true,
+   "added": "2026-12-23 10:42",
+   "by": "claude",
+   "term": "휴머노이드",
+   "slug": "humanoid",
+   "name": "휴머노이드 로봇",
+   "aliases": [
+    "humanoid robot",
+    "humanoid robots",
+    "humanoids",
+    "humanoid",
+    "휴머노이드",
+    "人形機器人"
+   ],
+   "focus": "전 세계 휴머노이드 로봇 산업만 — 기업(Figure·Agility·Boston Dynamics/현대차·1X·Apptronik·Unitree·UBTech·삼성/레인보우로보틱스 등)의 양산 계획·출하 대수·가격·수주·투자 유치·상장, 핵심 부품(감속기·액추에이터·모터·센서·칩) 공급 계약, 현장 도입 결과, 정부 정책. 같은 일을 다룬 기사는 가장 자세한 1건만. 테슬라 옵티머스가 주제인 기사는 「옵티머스」, 일본 기업이 주제인 기사는 「일본 휴머노이드」 몫이라 drop. 테마주·급등주 나열, 행사 볼거리, 칼럼은 drop.",
+   "feeds": [
+    [
+     "로봇신문",
+     "https://www.irobotnews.com/rss/allArticle.xml"
+    ],
+    [
+     "IEEE Spectrum",
+     "https://spectrum.ieee.org/feeds/topic/robotics.rss"
+    ]
+   ]
+  },
+  {
+   "market": "theme",
+   "ticker": "",
+   "dest": "news",
+   "resolved": true,
+   "added": "2026-12-23 10:42",
+   "by": "claude",
+   "term": "옵티머스",
+   "slug": "tesla-optimus",
+   "name": "테슬라 옵티머스(휴머노이드)",
+   "aliases": [
+    "Tesla Optimus",
+    "Optimus",
+    "테슬라 옵티머스",
+    "옵티머스",
+    "特斯拉機器人"
+   ],
+   "focus": "테슬라 휴머노이드 로봇 Optimus(옵티머스)만 — 양산 일정·생산 대수·가격, 세대별 설계 변경(손·액추에이터), 부품 공급사와 발주, 머스크·테슬라의 발언, 공장 투입 결과, 인력 이동. 테슬라 자동차·주가 일반 기사에서 한 줄 스치는 것, 옵티머스 펀드 사태(한국 사모펀드), 트랜스포머 옵티머스 프라임, 같은 이름의 다른 회사·제품은 drop.",
+   "feeds": [
+    [
+     "Electrek",
+     "https://electrek.co/guides/tesla/feed/"
+    ],
+    [
+     "Teslarati",
+     "https://www.teslarati.com/feed/"
+    ],
+    [
+     "Not a Tesla App",
+     "https://www.notateslaapp.com/rss"
+    ]
+   ]
   }
  ],
  "updated": "2026-12-22 20:26 KST"
