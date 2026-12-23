@@ -1039,6 +1039,7 @@
   "trk:ax:1fe4fae8f179",
   "trk:ax:37e04d53a1da",
   "trk:ax:382f477e8801",
+  "trk:ax:399bffc055a4",
   "trk:ax:3a0ff2cfa4ad",
   "trk:ax:4527b9807421",
   "trk:ax:4b179890d08a",
@@ -1223,6 +1224,7 @@
   "trk:blog-ranto28:dc5c77dbf608",
   "trk:blog-ranto28:e28ef17622e9",
   "trk:blog-ranto28:e44af80ee32f",
+  "trk:blog-ranto28:e8c1f7925b58",
   "trk:blog-ranto28:ea305bdf760c",
   "trk:blog-ranto28:eb9b4a58f0af",
   "trk:blog-ranto28:ebf2b33eb7b5",
@@ -1232,6 +1234,7 @@
   "trk:blog-ranto28:f4d12c88a385",
   "trk:blog-ranto28:f7e510f64d5c",
   "trk:blog-ranto28:f93a58540403",
+  "trk:blog-ranto28:fddbd0bef545",
   "trk:blog-ranto28:fe500feb8f2a",
   "trk:blog-ranto28:fe6ef5f4eff1",
   "trk:blog-semianalysis:0ed4a766722a",
@@ -1239,6 +1242,7 @@
   "trk:blog-semianalysis:3f4c52c5d229",
   "trk:blog-semianalysis:3fd25aa5f7e6",
   "trk:blog-semianalysis:4086f909b84d",
+  "trk:blog-semianalysis:50470726e75e",
   "trk:blog-semianalysis:565589e14993",
   "trk:blog-semianalysis:721a7766d834",
   "trk:blog-semianalysis:88f5d8a57f73",
@@ -1298,7 +1302,9 @@
   "trk:blog-ssh-fedinsight:b71447d9344b",
   "trk:blog-ssh-fedinsight:bc0f9450c017",
   "trk:blog-ssh-fedinsight:bcc2cc5a8ec7",
+  "trk:blog-ssh-fedinsight:c11d649772b6",
   "trk:blog-ssh-fedinsight:c9070c513743",
+  "trk:blog-ssh-fedinsight:caed115d712f",
   "trk:blog-ssh-fedinsight:d0542f124ceb",
   "trk:blog-ssh-fedinsight:d14ccba0dba1",
   "trk:blog-ssh-fedinsight:da9b6fc25fbe",
@@ -2068,6 +2074,7 @@
   "trk:nvda:7bd9aea44144",
   "trk:nvda:7da108fd0af6",
   "trk:nvda:7dc188b55144",
+  "trk:nvda:7e77ba46bc96",
   "trk:nvda:7e95781dcb26",
   "trk:nvda:80a69c3b80f9",
   "trk:nvda:826d3b357e7b",
@@ -2452,6 +2459,7 @@
   "trk:t-678e8450:0ef46d2893b5",
   "trk:t-678e8450:1096164419df",
   "trk:t-678e8450:13172f63321f",
+  "trk:t-678e8450:13f392665e0e",
   "trk:t-678e8450:18b8ff96738b",
   "trk:t-678e8450:19a321b1ce42",
   "trk:t-678e8450:1bcfe82b9b16",
@@ -2875,6 +2883,7 @@
   "trk:x-dylan522p:145aef86a946",
   "trk:x-dylan522p:4fec091b4449",
   "trk:x-dylan522p:bada4ecb524b",
+  "trk:x-dylan522p:c8b8b5af08cd",
   "trk:x-dylan522p:e933589d81ff",
   "trk:x-dylan522p:f2a8e65525dc",
   "trk:x-rihardjarc:028eb1e58ace",
@@ -2901,6 +2910,7 @@
   "trk:x-rihardjarc:c8ee8e77e6fc",
   "trk:x-rihardjarc:d3dbe5b4f45d",
   "trk:x-rihardjarc:d6607d21b348",
+  "trk:x-rihardjarc:dc1e242e255e",
   "trk:x-rihardjarc:dd6117548372",
   "trk:x-rihardjarc:f7b0b73f128e",
   "trk:ymtc:2f1a15426f78",
@@ -3410,36 +3420,6 @@
   "weekly:2026-12-14"
  ],
  "msg": {
-  "trk:t-3f524a5b:86b125ee474d": [
-   2508
-  ],
-  "trk:blog-ranto28:a286147531f8": [
-   2509
-  ],
-  "trk:t-678e8450:5adeb138d87e": [
-   2510
-  ],
-  "trk:t-678e8450:875e9b2802c6": [
-   2511
-  ],
-  "trk:jp-ldp-policy:229412da8622": [
-   2512
-  ],
-  "pod:2026-12-14-sixsigma-6HrQbKB6tr8": [
-   2513
-  ],
-  "trk:t-759fd052:a87df8e7bd09": [
-   2514
-  ],
-  "trk:t-678e8450:dc6c7a084c83": [
-   2515
-  ],
-  "trk:t-678e8450:ef2c4b399597": [
-   2516
-  ],
-  "trk:jp-reduced-tax:1e32a8c455d7": [
-   2517
-  ],
   "gpu:2026-12-13": [
    926
   ],
@@ -4963,6 +4943,36 @@
    1064,
    1065,
    1066
+  ],
+  "trk:blog-ranto28:fddbd0bef545": [
+   2929
+  ],
+  "trk:blog-ranto28:e8c1f7925b58": [
+   2930
+  ],
+  "trk:blog-ssh-fedinsight:caed115d712f": [
+   2931
+  ],
+  "trk:blog-ssh-fedinsight:c11d649772b6": [
+   2932
+  ],
+  "trk:nvda:7e77ba46bc96": [
+   2933
+  ],
+  "trk:blog-semianalysis:50470726e75e": [
+   2934
+  ],
+  "trk:t-678e8450:13f392665e0e": [
+   2935
+  ],
+  "trk:ax:399bffc055a4": [
+   2936
+  ],
+  "trk:x-dylan522p:c8b8b5af08cd": [
+   2937
+  ],
+  "trk:x-rihardjarc:dc1e242e255e": [
+   2938
   ]
  },
  "topics": {},
