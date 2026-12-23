@@ -3,6 +3,22 @@
  "slug": "nvda",
  "items": [
   {
+   "id": "826d3b357e7b",
+   "kind": "news",
+   "headline": "미군 기지 공격한 이란 드론서 엔비디아 칩 발견(NYT) — 동남아·중국 거쳐 올해 밀반입",
+   "bullets": [
+    "미국 정보당국이 8월 조사한 이란산 드론 잔해에서 엔비디아의 소형 AI 컴퓨터 '젯슨 오린'과 '젯슨 토르'가 나왔다고 뉴욕타임스가 22일 보도했다.",
+    "미 국방부 관계자들은 칩이 말레이시아 등 동남아와 중국의 중개망을 거쳐 올해 이란에 들어간 것으로 파악했다.",
+    "국방부 쪽에서는 이 부품을 민감한 군사 등급 통제 품목으로 다뤄야 한다는 요구가 나온다."
+   ],
+   "summary": "젯슨은 로봇이나 드론이 인터넷 연결 없이도 주변을 인식하고 판단하게 해 주는 부품이다. 오린은 2022년, 토르는 2025년에 나왔다. 이란은 러시아의 AI 유도 드론 '몰니야'를 본뜬 기체 등을 최근 6개월간 중동 내 미군 기지 공격에 썼다. 미국은 1995년부터 이란에 대한 반도체 판매를 금지해 왔다.\n\n엔비디아 대변인은 적대적 군대의 제품 사용에 반대하며 우회 유통을 막는 노력을 지지한다고 밝혔다. 러시아와 중국이 동남아 등을 통해 AMD 칩을 확보했다는 내용도 보도에 담겼고, AMD는 제재 지역으로의 무단 선적은 회사 정책 위반이라고 했다.\n\n이번 보도는 미국 상·하원이 대중국 반도체 수출통제 강화 법안을 통과시킨 직후 나왔다. 법안에는 첨단 칩의 위치를 추적하는 보안 장치 의무화도 들어 있다. 트럼프 대통령이 서명할지는 아직 정해지지 않았다.",
+   "title": "拿美國晶片打美軍！紐時揭伊朗無人機裝輝達晶片",
+   "source": "經濟日報",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SbGhxSF94SnVsOTNsMFRnSkhveUgwdkl3Qml5dDV5Q3V3cVB6VWlUeWI0UGJKQnpHQlo0NVBLNnc3di1LMTRpdXVCaDV1dzNjbGgzYVJyMl9lQdIBX0FVX3lxTE4tNU9MN2VjZ3hRLTBUN2N2QUxzcVJZRlhMWDhKTnVVWEJLS2V2RE1PRVFRWmlEZy10OVF0NnFCUGF6RHRPb2JCcGRjWEpRQkF2c2hfRms5LWxvd2hjaWNj?oc=5",
+   "published": "2026-12-23 10:53 KST",
+   "written": "2026-12-23 14:31 KST"
+  },
+  {
    "id": "688dce6d3023",
    "kind": "news",
    "headline": "트럼프, 9월 말 엔비디아 주식 최소 740만달러 보유 — 최대 8,760만달러 추정(야후파이낸스 분석)",
@@ -2371,5 +2387,5 @@
    "written": "2026-10-13 11:47 KST"
   }
  ],
- "updated": "2026-12-22 20:26 KST"
+ "updated": "2026-12-23 14:31 KST"
 }
