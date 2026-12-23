@@ -3,6 +3,38 @@
  "slug": "nvda",
  "items": [
   {
+   "id": "5d14d0dd9250",
+   "kind": "news",
+   "headline": "엔비디아, 올해 AI 기업 등에 최소 700억달러 투자(CNBC) — 투자 유치 참여 148건, 내년엔 줄어들 수도",
+   "bullets": [
+    "엔비디아가 2026년 들어 최소 700억달러를 투자했다. 대부분 AI 관련 기업이다.",
+    "1월 말부터 9개월간 사들인 지분증권만 580억달러다. 1년 전 같은 기간엔 50억달러에 조금 못 미쳤다.",
+    "참여한 투자 유치는 148건으로 지난해 97건보다 크게 늘었다(딜룸 집계)."
+   ],
+   "summary": "가장 큰 투자 유치는 AI 모델 회사 쪽이다. 3월 오픈AI의 1,220억달러, 2월 앤트로픽의 300억달러 유치에 참여했고, 11월 앤트로픽 상장 뒤 100억달러를 따로 넣었다. 코어위브·네비우스에 각각 20억달러, 루멘텀·코히런트·마벨에도 각각 20억달러를 투자했다.\n\n투자금 대부분이 엔비디아 제품 주문으로 돌아온다는 분석이 나온다. 빅테크 자체 칩과 AMD라는 대안이 생긴 상황에서 고객을 붙잡아 두는 효과도 있다. 그만큼 AI 기업들의 엔비디아 의존은 깊어졌다.\n\n퓨처럼그룹은 내년엔 엔비디아가 투자처를 더 까다롭게 고르고, 자산운용사와 사모대출 회사에 더 많은 자금을 대게 할 것으로 봤다. AI 자금 조달 환경이 하반기에 나빠졌고, 칩의 중국 유입 의혹으로 여러 당국의 조사도 받고 있다. 다만 칩 살 돈이 필요한 고객이 많아 완전히 손을 떼기는 어렵다는 관측이다.",
+   "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BR21aVHV4dExpV3ppaUo0TGZPWmpCclY5Z3ZHbXJzZ0pOb215MjlvN2I1ZVR4RE9fY2xTYlRWaDBDSDZ0WWtzRWZGYWdUeEp3clhucjY2TnlQU3NkNnFkUVZjT0FVbW1NY2FaeE9tU2hlUnfSAXhBVV95cUxOZXBtY2pTZzNxeHZOTy1nVjQxUUFiZFJqeG5uaElSaFZyZmoyNVBsbnQwREcyZnc3Q292TTg2NnNHd1FBVVdhWXNWWnVhR2ZJc2s5RE9lbzNDQ05OTjdPTUppLWdwUGMwZ1oyLUlJUlVRZnZQVFhxTkQ?oc=5",
+   "published": "2026-12-23 15:00 KST",
+   "written": "2026-12-23 16:23 KST"
+  },
+  {
+   "id": "5d44bb9c77e0",
+   "kind": "news",
+   "headline": "엔비디아 칩 막힌 중국 AI 기업들, 화웨이 등 자국 칩으로 전환 가속(블룸버그) — 딥시크는 학습에도 사용",
+   "bullets": [
+    "미국이 칩 밀수 추적과 해외 데이터센터 이용 제한까지 조이자 중국 AI 기업들이 모델 설계를 자국 칩에 맞춰 바꾸고 있다.",
+    "미니맥스는 화웨이·알리바바 계열 칩을 더 효율적으로 쓰는 방법을 찾아 새 모델 M4의 강화학습 규모를 키웠다.",
+    "딥시크와 문샷AI는 화웨이 어센드 칩을 모델 구동뿐 아니라 학습에도 점점 더 많이 쓴다."
+   ],
+   "summary": "블룸버그가 중국 스타트업 창업자·기술기업 직원·벤처투자자 20여 명을 취재한 내용이다. 9월에는 미국과 중국 최상위 모델의 성능 차이가 약 3%까지 좁혀졌지만, 규제 강화로 다시 벌어질 수 있다. 텐센트는 차세대 주력 모델 학습이 늦어질 것이라고 경고했고, 알리바바는 클라우드 성장 둔화를 예상했다.\n\n적은 연산으로 성능을 내려는 시도도 이어진다. 미니맥스는 비싼 고대역폭메모리 대신 저장장치에 정보를 두는 소프트웨어를 공개했다. 즈푸는 앞선 추론을 한 번 더 다듬는 설계로, 두 배 넘게 큰 경쟁 모델과 맞먹는 성능을 냈다고 주장한다.\n\n학습 데이터도 약점이다. 바이트댄스 쪽이 인용한 업계 추산으로는 미국 최상위 연구소의 사전학습 데이터가 200조 토큰에 가까워 중국의 몇 배다. 오픈AI 등 미국 업체의 저가 모델도 효율이 좋아져, 중국 업체가 앞서던 시장을 파고들고 있다.",
+   "title": "美國收緊輝達晶片管制 彭博：陸企加速轉用國產晶片",
+   "source": "經濟日報",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lOTkyWkdnQlF5WlZhNG01UmV4dkpMWWgwc081a3cwdmg5ekpaZ2Zmdk42dEVlOFRicjR4VWFZczREZUF0Z01DUGN0VndZUVRtTTRxUVcxS0x5d9IBX0FVX3lxTFBPTnRTWE5RbGFqNjNlUU5yRnNPTndSSGpiMndseE45R3RQYWswd3ZJcFk1cndKclVZT1JVbDNhdFJOaVI4X2RTWHZUWm52blZjcFp5cmNDLVdRODhRODI4?oc=5",
+   "published": "2026-12-23 14:19 KST",
+   "written": "2026-12-23 16:23 KST"
+  },
+  {
    "id": "826d3b357e7b",
    "kind": "news",
    "headline": "미군 기지 공격한 이란 드론서 엔비디아 칩 발견(NYT) — 동남아·중국 거쳐 올해 밀반입",
@@ -2387,5 +2419,5 @@
    "written": "2026-10-13 11:47 KST"
   }
  ],
- "updated": "2026-12-23 14:31 KST"
+ "updated": "2026-12-23 16:23 KST"
 }

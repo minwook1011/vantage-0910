@@ -3,6 +3,22 @@
  "slug": "t-759fd052",
  "items": [
   {
+   "id": "7b8c9f25bcce",
+   "kind": "news",
+   "headline": "'앤트로픽 비공개 채용' 위장한 피싱 포착 — 기업 구글 계정에 2단계 인증까지 실시간으로 빼낸다",
+   "bullets": [
+    "이스트시큐리티가 앤트로픽 채용 포털로 꾸민 가짜 사이트를 찾아냈다. 9일 등록돼 17일부터 가동됐다.",
+    "공격자가 텔레그램 봇으로 피해자 화면을 실시간 조종하며 일회용 비밀번호와 휴대전화 승인까지 유도한다.",
+    "지메일·야후 등 무료 메일 39개 도메인은 막고, 업무용 구글 계정만 골라 노린다."
+   ],
+   "summary": "피해자가 가짜 구글 로그인 창에 비밀번호를 넣으면 공격자의 텔레그램으로 곧바로 전송된다. 공격자가 진짜 구글에 로그인을 시도하는 동안 피해자 화면은 1초마다 명령을 확인해, 공격자가 고른 인증 화면으로 바뀐다. 로그인 창은 웹페이지 안에 주소창과 자물쇠까지 그려 넣어 진짜 팝업처럼 보인다.\n\n탈취가 끝나면 며칠 안에 면접 안내를 보내겠다는 화면을 띄워 피해를 늦게 알아차리게 한다. 업무용 계정은 메일·공유 문서·업무 서비스가 한꺼번에 연결돼 있어 표적이 됐다.\n\n이스트시큐리티는 사칭 대상만 바꿔 쓰는 '서비스형 피싱' 도구로 추정하며, 다른 기업 채용을 미끼로 재사용될 가능성도 크다고 봤다. 채용 과정에서 외부 사이트가 업무 계정 로그인이나 인증 코드를 요구하면 멈추고 공식 경로로 확인하라고 당부했다.",
+   "title": "\"앤트로픽 비공개 채용\" 미끼로 기업 계정에 2단계 인증도 탈취",
+   "source": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BRkYxNS1seUpXWkZ1cmUtYXliR3J2RzVnUV9jSG1JOF9MVjRiWjhZcTc0WUNlNnJwVjZ0NlhyUjg2Z01oT3JLOHZPV3NOVGw0YlBza05DdDQ3R03SAWBBVV95cUxOZDB2dmVROFROek5zd0d1TWIyS3ZNZlRxMzlmbkRVXzNFQ2VZb0RaTXVkY2JXdUR5Q2VxNV9MOFdvZDhUTWxsWkgyWGNwSDNpUldwcEgwX0RaMV9NVXBfLUk?oc=5",
+   "published": "2026-12-23 16:08 KST",
+   "written": "2026-12-23 16:23 KST"
+  },
+  {
    "id": "a453e9986b89",
    "kind": "news",
    "headline": "로앤컴퍼니 '슈퍼로이어', 클로드에서 바로 쓴다 — 한국 판례 552만건 연결",
@@ -2417,5 +2433,5 @@
    "written": "2026-10-10 13:50 KST"
   }
  ],
- "updated": "2026-12-23 14:31 KST"
+ "updated": "2026-12-23 16:23 KST"
 }
