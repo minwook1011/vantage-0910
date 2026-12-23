@@ -171,6 +171,7 @@
   "digest:2026-12-18:us",
   "digest:2026-12-20",
   "digest:2026-12-22:asia",
+  "digest:2026-12-23:asia",
   "gpu:2026-10-06",
   "gpu:2026-10-07",
   "gpu:2026-10-08",
@@ -3377,9 +3378,6 @@
   "weekly:2026-12-14"
  ],
  "msg": {
-  "trk:blog-ranto28:44605e154b5f": [
-   2480
-  ],
   "trk:blog-ssh-fedinsight:177da1a564c9": [
    2481
   ],
@@ -4926,6 +4924,10 @@
   ],
   "trk:jp-reduced-tax:c83881b6f5b5": [
    2901
+  ],
+  "digest:2026-12-23:asia": [
+   1054,
+   1055
   ]
  },
  "topics": {},
