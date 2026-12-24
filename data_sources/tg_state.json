@@ -1040,6 +1040,7 @@
   "trk:ax:18bd9137f3ad",
   "trk:ax:1ce2a43e2388",
   "trk:ax:1fe4fae8f179",
+  "trk:ax:36351b8620c7",
   "trk:ax:37e04d53a1da",
   "trk:ax:382f477e8801",
   "trk:ax:399bffc055a4",
@@ -1770,9 +1771,12 @@
   "trk:humanoid:9b5121fb3ff0",
   "trk:humanoid:a2a60f5683e7",
   "trk:humanoid:bf8069dee8bc",
+  "trk:humanoid:c79699629990",
   "trk:humanoid:e070bd843352",
+  "trk:jp-humanoid:eb5f7a4c543a",
   "trk:jp-ldp-policy:0425fa598458",
   "trk:jp-ldp-policy:0550e4d76a65",
+  "trk:jp-ldp-policy:08d2334d4fa8",
   "trk:jp-ldp-policy:0ea1dd3e7f84",
   "trk:jp-ldp-policy:110d7b54c07b",
   "trk:jp-ldp-policy:17d86b40bb6c",
@@ -1842,6 +1846,7 @@
   "trk:jp-reduced-tax:3597346ff887",
   "trk:jp-reduced-tax:3a3fc692dae2",
   "trk:jp-reduced-tax:3a9d1881aead",
+  "trk:jp-reduced-tax:3f08c672f046",
   "trk:jp-reduced-tax:4317804e072c",
   "trk:jp-reduced-tax:4679d49c1592",
   "trk:jp-reduced-tax:5d17d4c3b684",
@@ -2031,6 +2036,7 @@
   "trk:nvda:3ea82ed6a827",
   "trk:nvda:3f86d0f726a7",
   "trk:nvda:3f97ba261391",
+  "trk:nvda:413eb25273b1",
   "trk:nvda:42afee98e3a2",
   "trk:nvda:42e0183b803d",
   "trk:nvda:4313d0fb7780",
@@ -2220,6 +2226,7 @@
   "trk:open-ai:73cd10b08afd",
   "trk:open-ai:7521108539a7",
   "trk:open-ai:75de85fe9a47",
+  "trk:open-ai:7aeeeeeaa88d",
   "trk:open-ai:7cf8d0e1eebc",
   "trk:open-ai:7ef8e3819d8f",
   "trk:open-ai:815878ba3655",
@@ -2444,6 +2451,7 @@
   "trk:t-62bbe9b6:fa7c03914619",
   "trk:t-62bbe9b6:fa86fef8ce8c",
   "trk:t-678e8450:00194d800528",
+  "trk:t-678e8450:0203dca4ad33",
   "trk:t-678e8450:02d2c0c09334",
   "trk:t-678e8450:02f5a82d5a47",
   "trk:t-678e8450:0357676d5de8",
@@ -2590,6 +2598,7 @@
   "trk:t-678e8450:9592c57c3579",
   "trk:t-678e8450:96014dec50f8",
   "trk:t-678e8450:96cdee71182f",
+  "trk:t-678e8450:982422062021",
   "trk:t-678e8450:9a3b5d8d8435",
   "trk:t-678e8450:9a8c11193686",
   "trk:t-678e8450:9cbda8b8741f",
@@ -2620,6 +2629,7 @@
   "trk:t-678e8450:b9ceef067cbd",
   "trk:t-678e8450:ba11950f8773",
   "trk:t-678e8450:ba9e8a9cbb46",
+  "trk:t-678e8450:baa1333e9f57",
   "trk:t-678e8450:bb5cb098bbfa",
   "trk:t-678e8450:bc4651f59e56",
   "trk:t-678e8450:bd46dc309fe5",
@@ -2684,6 +2694,7 @@
   "trk:t-678e8450:fb3ed2724266",
   "trk:t-678e8450:fbbff9fb35db",
   "trk:t-678e8450:fcd755fd0212",
+  "trk:t-678e8450:fe9c05d9d96a",
   "trk:t-678e8450:fecebde2f76f",
   "trk:t-759fd052:00cbde9e1372",
   "trk:t-759fd052:015ffb348fa0",
@@ -2856,6 +2867,7 @@
   "trk:t-dbe684bf:5953cda2c5f9",
   "trk:t-dbe684bf:63a173bf189c",
   "trk:t-dbe684bf:6a1049d820fb",
+  "trk:t-dbe684bf:6f2b6b54dfcd",
   "trk:t-dbe684bf:733b6769a952",
   "trk:t-dbe684bf:77048fd100df",
   "trk:t-dbe684bf:859a29e26497",
@@ -3424,43 +3436,6 @@
   "weekly:2026-12-14"
  ],
  "msg": {
-  "trk:nvda:978579305d14": [
-   2520
-  ],
-  "trk:michael-burry:a0d81142b2c0": [
-   2521
-  ],
-  "trk:jp-ldp-policy:551e8da55c77": [
-   2522
-  ],
-  "trk:jp-reduced-tax:63c4f53be963": [
-   2523
-  ],
-  "digest:2026-12-14:asia": [
-   928,
-   929
-  ],
-  "trk:open-ai:3afb0113da93": [
-   2524
-  ],
-  "trk:blog-ranto28:549c6a96fe9d": [
-   2525
-  ],
-  "trk:t-678e8450:abf31383da4a": [
-   2526
-  ],
-  "trk:jp-ldp-policy:110d7b54c07b": [
-   2527
-  ],
-  "trk:jp-reduced-tax:fbb9cc3637b5": [
-   2528
-  ],
-  "trk:jp-reduced-tax:7e873e28ffa0": [
-   2529
-  ],
-  "pod:2026-12-14-ca-both-sides-of-the-lp-gp-relationship-dan-rasmuss": [
-   2530
-  ],
   "pod:2026-12-14-oddlots-lina-khan-on-the-right-way-to-regulate-ai": [
    2531
   ],
@@ -4977,6 +4952,42 @@
   ],
   "gpu:2026-12-23": [
    1070
+  ],
+  "trk:open-ai:7aeeeeeaa88d": [
+   2939
+  ],
+  "trk:nvda:413eb25273b1": [
+   2940
+  ],
+  "trk:t-dbe684bf:6f2b6b54dfcd": [
+   2941
+  ],
+  "trk:t-678e8450:fe9c05d9d96a": [
+   2942
+  ],
+  "trk:t-678e8450:982422062021": [
+   2943
+  ],
+  "trk:t-678e8450:baa1333e9f57": [
+   2944
+  ],
+  "trk:t-678e8450:0203dca4ad33": [
+   2945
+  ],
+  "trk:ax:36351b8620c7": [
+   2946
+  ],
+  "trk:jp-ldp-policy:08d2334d4fa8": [
+   2947
+  ],
+  "trk:jp-reduced-tax:3f08c672f046": [
+   2948
+  ],
+  "trk:jp-humanoid:eb5f7a4c543a": [
+   2949
+  ],
+  "trk:humanoid:c79699629990": [
+   2950
   ]
  },
  "topics": {},
