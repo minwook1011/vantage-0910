@@ -3,6 +3,70 @@
  "slug": "t-678e8450",
  "items": [
   {
+   "id": "fe9c05d9d96a",
+   "kind": "news",
+   "headline": "은행연합회도 해킹, 대출모집인 5만9,000명 정보 유출 — 주민등록번호까지 털렸다",
+   "bullets": [
+    "은행연합회 대출모집인 조회 시스템이 해킹돼 약 5만9,000명의 개인정보가 유출됐다.",
+    "이름, 주민등록번호, 휴대전화번호, 대출모집인 등록번호, 계약 금융회사명이 포함됐다.",
+    "22일 새벽 이상 징후를 발견해 공격 인터넷주소를 차단하고 당국에 신고했다. 지금까지 확인된 2차 피해는 없다."
+   ],
+   "summary": "개별 은행에 이어 금융권 공동 시스템까지 뚫린 사고다. 앞서 저축은행중앙회와 금융투자협회에서도 해킹으로 개인정보가 유출됐다. 뉴스1은 이번 공격이 AI를 활용한 것으로 추정되며 한국거래소 해킹과 대상·수법이 비슷한 것으로 전해졌다고 보도했다.\n\n유출된 정보로 대출모집인을 사칭해 선입금이나 대출금 상환을 요구하거나 악성 앱을 깔게 할 우려가 있다. 은행연합회가 보내는 유출 안내 문자에는 인터넷 링크가 없고, 비밀번호·인증번호·카드번호도 요구하지 않는다.\n\n박종복 은행연합회장은 사과하고 관계기관과 사고 경위를 확인하겠다고 밝혔다. 피해자에게는 유출된 항목을 개별 통지했으며 시스템 전반의 취약점도 점검한다.",
+   "title": "은행연합회도 해킹…대출모집인 5.9만명 개인정보 유출",
+   "source": "서울경제",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5pZ0U3Q3ZfZW9pOGZtZHpKM1hPSWpYZXo2Zm5EUjlTclFMN0dmMWlDcGt2bW9MR1UyeE5PRlNDLWhmOW1BQjlfT1dnVldkc0FHY0HSAVNBVV95cUxNRlJPdXVza0luQVYzeU1EQ3NNR0F4a3I5d2haZHZ5VWdhaDA2N3h3ZWJVcVpyT0RjUTAycW5oR3UyVENpd1RDVkN5b0hQS2x3UFZ6dw?oc=5",
+   "published": "2026-12-24 16:49 KST",
+   "written": "2026-12-24 18:36 KST"
+  },
+  {
+   "id": "982422062021",
+   "kind": "news",
+   "headline": "[후속] '본죽' 본그룹 '랜섬웨어 공격에도 개인정보 유출은 없었다' — 외부 업체 정밀조사 결과",
+   "bullets": [
+    "본그룹이 12일 발생한 랜섬웨어 공격을 정밀 조사한 결과 고객과 임직원의 개인정보 유출은 없었다고 24일 밝혔다.",
+    "회사는 15일 개인정보보호위원회에 유출 가능성을 신고했었다. 이번 조사는 외부 전문업체가 맡았다.",
+    "이성진 대표는 홈페이지에 사과문을 올리고 후속 보안 강화 조치를 했다고 설명했다."
+   ],
+   "summary": "공격은 12일 오후 11시께 시작됐다. 추가 피해를 막으려고 서버를 차단하면서 자체 주문 서비스 본오더가 멈췄고 일부 가맹점 영업에도 차질이 생겼다.\n\n본그룹은 13일 한국인터넷진흥원에 침해 사실을 신고했다. 당시에는 고객과 임직원의 이름·연락처·주소 등이 빠져나갔을 가능성이 제기됐다.\n\n유출이 없었다는 결론은 회사가 공지한 조사 결과다. 개인정보보호위원회의 별도 판단이 나왔는지는 보도에 나오지 않는다.",
+   "title": "'본죽' 본그룹 \"랜섬웨어 공격에 개인정보 유출 없어…심려끼쳐 죄송\"",
+   "source": "머니투데이",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXQWRYRFFVQVdZdzQ0M3V6SUhvN1NDcUVMSnZTSnMxeVMwQ3hQWmlvcm5CY21fd2lid2pGQVRibGhxd2t5aE5GTzlMRU9Ic3R2R3JhcURPMmFEMXRaR3ItSGF4NVJmZnZyQ2fSAW9BVV95cUxNNURna09MVGdjOUlFS0plQWpodHVTcHgtc1AzeHF0M0FsR3dnWVVON1dLQy1BUjdKUVVTRERSbWJaNU1iMGVwcnJIc21MX2xjakhJMkhiaGM2OUgwSnl6cFBRWGp4N004MmxMczh3WDg?oc=5",
+   "published": "2026-12-24 16:48 KST",
+   "written": "2026-12-24 18:36 KST"
+  },
+  {
+   "id": "baa1333e9f57",
+   "kind": "news",
+   "headline": "대만 중소 제조업체 중 보안 인증 받은 곳 0.5%뿐 — 서비스업도 1.6%(대만경제연구원)",
+   "bullets": [
+    "대만경제연구원이 24일 공개한 조사에서 정보보안 관련 국제표준(ISO) 인증을 받은 중소 제조업체는 0.5%에 그쳤다.",
+    "중소 서비스업체의 취득률도 1.6%에 머물렀다.",
+    "해외에서는 거래 기업에 보안 인증을 요구하는 경우가 많아, 대만 중소기업의 준비가 부족하다는 지적이 나왔다."
+   ],
+   "summary": "이번 결과는 중소기업의 환경·사회·지배구조(ESG) 대응을 살핀 2026년 조사에 담겼다. 연구원은 정보보안을 지배구조 항목의 하나로 평가했다.\n\nESG를 실제 행동으로 옮긴 중소 제조업체는 13.6%였고, 86.4%는 아직 이해하고 알아가는 단계였다. 제조업의 종합 점수는 5점 만점에 2.4점으로 2024년보다 0.2점 올랐다.\n\n규모와 매출이 크고 수출하는 회사일수록 점수가 높았다. 수출하지 않는 제조업체는 평균 2.1점, 수출업체는 2.6~2.7점이었다. 연구원은 규모가 작고 수출이 없는 기업부터 지원해야 한다고 제안했다.",
+   "title": "中小企業資安準備不足 台經院：製造業僅0.5%獲認證",
+   "source": "經濟日報",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdlBkR1FGbzdMcDRNa3NzU3JoNTNIMnlvVlpMU0FERjZ3ejJmcXNYZGQ3NGJfQlN0Y1hFVi1tVWFDMUE5dGZ4ai1mRG9keGtGNVJWVVZ0cnpYNmRWWUdueVJWT3Vwcm5XWnRoZ09mZkJUal93eVF5NWhTUk9SUnEzUtIBX0FVX3lxTE9jUVczSDlpdlBvcUdqeVhsaDM5NDZZelZMcXUxSFJPTTNpb2NPdnV2ZHhFWWtCSHNpWkYtZno5MTFnemRMZWFDUzJHR2E0S0lJd3RDelpVSlJwb3hTQkZZ?oc=5",
+   "published": "2026-12-24 16:37 KST",
+   "written": "2026-12-24 18:36 KST"
+  },
+  {
+   "id": "0203dca4ad33",
+   "kind": "news",
+   "headline": "국내 5대 은행 내년 정보보호 예산 5,150억원 이상 전망, 55% 넘게 증가 — 보안업체 실적 개선 기대",
+   "bullets": [
+    "독립리서치 밸류파인더는 국내 5대 은행의 내년 정보보호 예산이 5,150억원 이상으로 올해보다 55% 넘게 늘 것으로 전망했다.",
+    "정부는 공공기관 사이버보안 평가 대상을 올해 153곳에서 2028년 2,160곳으로 확대한다.",
+    "지니언스의 3분기 영업이익은 38억원으로 1년 전보다 253% 늘었고, SGA솔루션즈의 3분기 누적 보안·솔루션 매출은 384억원으로 52% 증가했다."
+   ],
+   "summary": "잇따른 해킹에 금융권과 공공기관의 보안 투자가 함께 늘어나는 흐름이다. 정부는 18일 내놓은 종합대책에서 2028년까지 기업과 공공기관의 보안 관리를 상시 예방 중심으로 바꾸겠다고 했다.\n\n삼성증권은 지니언스의 수익성 개선이 이어질 것으로 봤다. 네트워크 접근제어가 꾸준히 성장하고 단말기 위협 탐지 수요도 늘고 있어서다. 라온시큐어의 3분기 누적 모의해킹 컨설팅 매출은 63억원으로 30% 증가했다.\n\n기대는 주가에도 상당히 반영됐다. 6월 22일부터 12월 22일까지 안랩은 536.6%, 지니언스는 391.8% 올랐다.",
+   "title": "해킹 악재가 보안업계엔 호재…내년 실적 전망 '청신호'",
+   "source": "파이낸셜뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ycWRhc0VBNFFYcHdKeFgzYkZmNDZlWEwtQ1h1b2x2aHotZEVoRnBuWnhvT2xsVGc4aHZDT0RJRW44NTBiWGllTll4YzNLdnM0dzBQVFV5cVIxUQ?oc=5",
+   "published": "2026-12-24 15:42 KST",
+   "written": "2026-12-24 18:36 KST"
+  },
+  {
    "id": "13f392665e0e",
    "kind": "news",
    "headline": "팔로알토네트웍스, 이스라엘 AI 모의해킹 업체 테라시큐리티 인수 — 금액 비공개, 현지 보도는 5억5,000만달러",
@@ -3875,5 +3939,5 @@
    "written": "2026-10-26 20:55 KST"
   }
  ],
- "updated": "2026-12-24 08:31 KST"
+ "updated": "2026-12-24 18:36 KST"
 }
