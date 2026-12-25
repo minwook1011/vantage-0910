@@ -632,6 +632,11 @@ def main():
         slug = t.setdefault("slug", slugify(t["term"], t.get("ticker", "")))
         first = slug not in state.setdefault("started", {})
         since = NOW - timedelta(hours=24 if first else 36)       # 새 단어는 최근 24시간만(첫 수집 폭주 방지)
+        # 블로그·유튜브는 글 주소로만 구별한다(2026-12-26 사용자: 농구천재 글 9개 누락 — 「몇 개의 그래프들 - …」의 뒤쪽이 매체명으로 지워져
+        # 전부 같은 글로 버려졌음). PC 가 며칠 꺼져 있어도 빠지지 않게 9일치를 다시 본다(이미 본 기록은 10일 남음)
+        by_url = t.get("market") in ("blog", "youtube")
+        if by_url and not first:
+            since = NOW - timedelta(days=9)
         items, errs, keys = fetch_term(t)
         keys_l = [k.lower() for k in keys if k]
         kept = 0
@@ -647,6 +652,8 @@ def main():
             # 같은 글·영상인데 제목만 고친 경우(유튜브 제목 바꾸기·블로그 제목 수정)도 같은 것으로 본다 — 주소 기준 기록
             uk = url_key(it["url"])
             uid = "u" + hashlib.md5((slug + uk).encode("utf-8")).hexdigest()[:11]
+            if by_url:
+                sid, nt = uid, nt or uk
             if back and n_i < back and nt and sid not in done_ids and uk not in have_urls:
                 pass
             elif not nt or sid in seen or uid in seen or uk in have_urls or it["published"] < since:
@@ -661,7 +668,7 @@ def main():
             # loose: 구글 뉴스가 검색어로 이미 고른 기사는 제목에 단어가 없어도 후보로(예: '日, 방위산업전략…') — 거르기는 요약 단계 focus 가 함
             if not blog and not any(has_key(k, where) for k in keys_l) and not (t.get("loose") and "news.google.com" in it["url"]):
                 continue
-            if any(norm_title(c["title"]) == nt for c in cands):
+            if any(url_key(c["url"]) == uk if by_url else norm_title(c["title"]) == nt for c in cands):
                 continue
             cands.append({"id": sid, "term": t["term"], "slug": slug,
                           "kind": "video" if t.get("market") == "youtube" else "x" if t.get("market") == "x" else "blog" if blog else "news",
