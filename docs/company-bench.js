@@ -16,9 +16,9 @@
   var PALETTE = ["#55d6bc", "#c7a2ff", "#ffbd76", "#53c5ee", "#fa829d", "#e7d27c", "#9fd675", "#dda1c7"];
   var RANGES = ["FIN", "6M", "YTD", "1Y", "2Y", "ALL"];
   var KR_DEFAULT = ["fin:revenue", "fin:operating_income", "fin:revenue_yoy", "fin:opm"];
-  var DEFAULT_FAVS = ["441270", "000660", "005930", "NVDA", "TSM", "비상장", "7453"];
+  var DEFAULT_FAVS = ["441270", "000660", "005930", "NVDA", "TSM", "비상장", "7453", "4255"];
   // 전용 화면이 있는 기업: module → 화면 section id · vantage-company-change 로 보낼 이름
-  var MODULES = {finemtec: ["finemtec-workspace", "파인엠텍"], zeta: ["zeta-workspace", "스캐터랩"], ryohin: ["ryohin-workspace", "료힌케이카쿠"], baycurrent: ["baycurrent-workspace", "베이커런트"]};
+  var MODULES = {finemtec: ["finemtec-workspace", "파인엠텍"], zeta: ["zeta-workspace", "스캐터랩"], ryohin: ["ryohin-workspace", "료힌케이카쿠"], baycurrent: ["baycurrent-workspace", "베이커런트"], thecoo: ["thecoo-workspace", "더쿠"]};
   var FIN = {
     revenue: {label: "매출", pct: false}, operating_income: {label: "영업이익", pct: false}, opm: {label: "OPM · 영업이익률", pct: true},
     revenue_yoy: {label: "매출 성장률 · YoY", pct: true}, operating_income_yoy: {label: "영업이익 성장률 · YoY", pct: true}
@@ -31,7 +31,8 @@
     {ticker: "441270", name: "파인엠텍", market: "KR", module: "finemtec"},
     {ticker: "비상장", name: "스캐터랩 (제타)", market: "PRIVATE", module: "zeta"},
     {ticker: "7453", name: "료힌케이카쿠 (무지)", market: "JP", module: "ryohin"},
-    {ticker: "6532", name: "베이커런트", market: "JP", module: "baycurrent"}
+    {ticker: "6532", name: "베이커런트", market: "JP", module: "baycurrent"},
+    {ticker: "4255", name: "더쿠 (THECOO)", market: "JP", module: "thecoo"}
   ];
 
   var esc = function (v) { return String(v == null ? "" : v).replace(/[&<>"']/g, function (ch) { return {"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[ch]; }); };
@@ -47,6 +48,8 @@
   state.rk7453 = true;
   if (!saved.bc6532 && state.favs.indexOf("6532") < 0) state.favs.push("6532");
   state.bc6532 = true;
+  if (!saved.tc4255 && state.favs.indexOf("4255") < 0) state.favs.push("4255");
+  state.tc4255 = true;
   var customs = read(CUSTOM_KEY, {}); if (!customs || typeof customs !== "object" || Array.isArray(customs)) customs = {};
   var COMPANIES = FALLBACK, AI = null, FINS = {}, FM = null, KRX = null, KR = {}, krLoading = {}, loaded = false, loadError = "", catalog = {}, renderId = 0;
   var query = "", sector = "", mkt = "";

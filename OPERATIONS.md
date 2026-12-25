@@ -152,6 +152,7 @@ vantage-0910 저장소의 data_sources/podcast_pipeline.md 절차대로 팟캐�
 | `macro-dash.yml` | 평일 미국 지표 발표 직후 + 매일 07:00 | 매크로 대시보드(CPI·고용·금리·FOMC 등) |
 | `ai-indicators.yml` | 매일 여러 번 | AI 지표(토큰·GPU·메모리·CDS 등) |
 | `baycurrent.yml` | 평일 16:45 · 21:45 + 수동 자료·실적 리포트 push 때 | 베이커런트(6532) 워크벤치: 주가, 결산 보충자료에서 회사 공시 인원 자동 판독 (`fetch_baycurrent.py`) |
+| `thecoo.yml` | 매일 16:50 + 수동 자료 push 때 | 더쿠(4255) 워크벤치: 주가, +KIRARI·팬니콘 앱스토어 매출 순위, 구글 트렌드 (`fetch_thecoo.py`). 회원번호·분기 숫자·스크래치는 `data_sources/thecoo_manual.json` 에 손으로 |
 | `memory-prices.yml` / `memory-exports.yml` | 발표 시간대 | 메모리 가격·수출 |
 | `zeta.yml` | 매일 08:30 | 제타 트래픽 |
 | `finemtec.yml` | 10분마다 | 파인엠텍 |

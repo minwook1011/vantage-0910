@@ -1,0 +1,60 @@
+name: thecoo-daily
+
+# 더쿠(THECOO, 4255) 워크벤치 → docs/data/thecoo.json (cron 은 UTC, 괄호는 한국시간)
+#   07:50 UTC (16:50 KST) 매일  주가 · +KIRARI·팬니콘 앱스토어 매출 순위(매일 쌓음) · 구글 트렌드
+# 팬클럽 회원번호·분기 실적·스크래치는 data_sources/thecoo_manual.json 에 손으로 추가한다(push 하면 바로 반영).
+on:
+  schedule:
+    - cron: "50 7 * * *"
+  push:
+    branches: [main]
+    paths:
+      - "data_sources/thecoo_manual.json"
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "수집기만 골라 실행 (비우면 전체). 예: price,rank"
+        required: false
+        default: ""
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: thecoo-update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q trendspy
+      - name: 지표 수집
+        run: |
+          if [ -n "${{ github.event.inputs.only }}" ]; then
+            python fetch_thecoo.py --only "${{ github.event.inputs.only }}"
+          else
+            python fetch_thecoo.py
+          fi
+      - name: 변경분 커밋
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/data/thecoo.json
+          if ! git diff --cached --quiet; then
+            git commit -m "data: 더쿠 지표 갱신 $(TZ=Asia/Seoul date +'%Y-%m-%d %H:%M') KST"
+            for attempt in 1 2 3; do
+              git pull --rebase origin main || exit 1
+              if git push; then exit 0; fi
+            done
+            exit 1
+          fi
+      - name: Pages 배포 요청
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python publish_pages.py

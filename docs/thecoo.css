@@ -1,0 +1,8 @@
+/* 더쿠 워크벤치 — 표·차트·카드는 ryohin.css(rk-*)·baycurrent.css(bc-*)를 같이 쓰고, 여기엔 열 너비만 둔다 */
+.tc-track th:nth-child(1) { width:12%; } .tc-track th:nth-child(2) { width:18%; } .tc-track th:nth-child(3) { width:25%; } .tc-track th:nth-child(4) { width:16%; } .tc-track th:nth-child(5) { width:19%; }
+.tc-ev th:nth-child(1) { width:110px; }
+#thecoo-workspace .fm-segment button.on { color:#fff; background:#3a6fd8; }
+#thecoo-workspace .bc-kpi b { font-size:17px; }
+@media (max-width:720px) { .tc-track { min-width:900px; } }
+/* 한글이 섞인 값은 고정폭 글꼴 대신 본문 글꼴로 */
+#thecoo-workspace :is(.bc-kpi b, .fm-table td, .fm-table th small, .fm-quote strong, .fm-heading small, .rk-chart svg text) { font-family:inherit; font-variant-numeric:tabular-nums; }
