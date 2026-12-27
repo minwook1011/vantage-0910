@@ -1929,6 +1929,7 @@
   "trk:jp-reduced-tax:d705f0d16816",
   "trk:jp-reduced-tax:dbedfd8d5d74",
   "trk:jp-reduced-tax:e1ae2c7a3cb9",
+  "trk:jp-reduced-tax:e473b3637104",
   "trk:jp-reduced-tax:e63eaa931a2e",
   "trk:jp-reduced-tax:fbb9cc3637b5",
   "trk:meta:00c18b7ec6a6",
@@ -1993,6 +1994,7 @@
   "trk:meta:f7eb2aee6203",
   "trk:michael-burry:01eda5174274",
   "trk:michael-burry:50a8a7c4c49b",
+  "trk:michael-burry:6e267fc3399d",
   "trk:michael-burry:8d7d46b0f2c1",
   "trk:michael-burry:a0d81142b2c0",
   "trk:michael-burry:c08bf2cc7bbc",
@@ -2049,6 +2051,7 @@
   "trk:msft:f728a1519228",
   "trk:msft:fe68fd111cf1",
   "trk:msft:ffe78311896b",
+  "trk:nbis:0b656a5a299f",
   "trk:nbis:0de431349b40",
   "trk:nbis:17afadb7607a",
   "trk:nbis:3481304b56a8",
@@ -2534,6 +2537,7 @@
   "trk:t-678e8450:1096164419df",
   "trk:t-678e8450:13172f63321f",
   "trk:t-678e8450:13f392665e0e",
+  "trk:t-678e8450:15268fb56a04",
   "trk:t-678e8450:18b8ff96738b",
   "trk:t-678e8450:19a321b1ce42",
   "trk:t-678e8450:19eea422b6d8",
@@ -2876,6 +2880,7 @@
   "trk:t-759fd052:9b8e348531aa",
   "trk:t-759fd052:9c7585839aca",
   "trk:t-759fd052:a03a31ed7ad1",
+  "trk:t-759fd052:a0b7be2b67c2",
   "trk:t-759fd052:a453e9986b89",
   "trk:t-759fd052:a59d16002c48",
   "trk:t-759fd052:a763e8c2a059",
@@ -3518,21 +3523,6 @@
   "weekly:2026-12-14"
  ],
  "msg": {
-  "trk:nvda:61187b3aa10e": [
-   2603
-  ],
-  "trk:ax:3a0ff2cfa4ad": [
-   2604
-  ],
-  "trk:jp-reduced-tax:ad1648adbc73": [
-   2605
-  ],
-  "trk:jp-reduced-tax:c5335d3b7406": [
-   2606
-  ],
-  "pod:2026-12-15-sixsigma-1jqYRq3jDx0": [
-   2607
-  ],
   "bond:2026-12-14": [
    950,
    951
@@ -5069,8 +5059,23 @@
   ],
   "trk:blog-ranto28:u0cf3ebd6e2e": [
    3014
+  ],
+  "trk:nbis:0b656a5a299f": [
+   3015
+  ],
+  "trk:t-759fd052:a0b7be2b67c2": [
+   3016
+  ],
+  "trk:michael-burry:6e267fc3399d": [
+   3017
+  ],
+  "trk:t-678e8450:15268fb56a04": [
+   3018
+  ],
+  "trk:jp-reduced-tax:e473b3637104": [
+   3019
   ]
  },
  "topics": {},
- "topic_fail_at": 1798391299.94126
+ "topic_fail_at": 1798398709.431885
 }
