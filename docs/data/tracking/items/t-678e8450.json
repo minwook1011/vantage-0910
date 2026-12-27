@@ -3,6 +3,38 @@
  "slug": "t-678e8450",
  "items": [
   {
+   "id": "56068a8cce2e",
+   "kind": "news",
+   "headline": "프랑스 미스트랄AI, 11월 해킹 피해 뒤늦게 공개 — 격리된 테스트 환경 일부 뚫려",
+   "bullets": [
+    "미스트랄AI가 11월 3~4일 사이버 공격을 받아 '샌드박스'로 불리는 격리된 테스트 환경 일부가 침해됐다.",
+    "회사는 사고 발생 몇 시간 만에 공격을 막았고 플랫폼 보안을 강화했다고 AFP통신에 밝혔다.",
+    "피해는 제한된 수의 샌드박스에 그친 것으로 전해졌다."
+   ],
+   "summary": "샌드박스는 다른 시스템에 영향을 주지 않도록 떼어 놓고 코드를 실행·검증하는 공간이다. 공격 사실은 약 두 달이 지난 12월 27일(현지시간) AFP·블룸버그 보도로 널리 알려졌다.\n\n미스트랄AI는 구글·메타 출신 연구진이 2023년 세운 프랑스의 대표 AI 기업이다. 올해 9월 기업가치 210억유로로 30억유로를 투자받았고, 에어버스와 BMW가 주요 고객이다.\n\n프랑스에서는 공공기관 피해도 이어졌다. 내무부는 12월 24일 휴대전화 관리 시스템이 공격받았다고 밝혔고, 올해 세무당국 해킹으로 납세자 수십만 명의 과세소득 등이 노출됐다. 호주 은행과 연기금은 보안 직원의 연말 휴가를 취소했고, 홍콩 당국도 은행에 경계 수준을 높이라고 주문했다. 이번 기사에는 공격자가 누구인지, 고객 데이터가 빠져나갔는지는 나오지 않는다.",
+   "title": "프랑스 'AI 대표주자' 미스트랄도 해킹당했다…11월 일부 테스트 환경 침해",
+   "source": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1SN0diR0lxOFEtRFp6TFIwYVB1b0tvcmNvd25abmhBaGJ4MFhKLUdnYmZNWjhQUlpEREJBY0g4ZWdwdzB3R3oyWnJwa1Rsb0VmbEJ3?oc=5",
+   "published": "2026-12-28 06:45 KST",
+   "written": "2026-12-28 08:10 KST"
+  },
+  {
+   "id": "49c033e576e4",
+   "kind": "news",
+   "headline": "증권사 20여곳 중 4곳만 '해킹 통로 전수조사' 연내 완료 — 못 끝내면 이사회 승인 받아야",
+   "bullets": [
+    "IT조선이 증권사 20여곳을 조사한 결과 유안타·교보·신영·유진투자증권 4곳만 외부 접점 점검과 후속 조치를 올해 안에 끝낸 것으로 나타났다.",
+    "미래에셋·한국투자증권 등 나머지는 연내 마무리가 어려운 것으로 파악됐다. 한 증권사는 점검 목록만 1만개에 가깝다.",
+    "금융감독원은 연내에 못 끝낸 항목은 대체 보안조치를 마련하고 이사회 승인을 받도록 했다."
+   ],
+   "summary": "외부 접점은 인터넷 등으로 금융사 전산시스템에 들어올 수 있는 연결 지점이다. 금감원은 9월 말 이후 금융권 해킹이 번지자 11월 5일 보안 혁신방안을 발표하고 은행·증권·보험·전자금융·가상자산 업체 등 580여곳에 전수점검을 지시했다. 하드웨어, 소프트웨어, 오픈소스, 프로그램 연결 통로(API)가 모두 대상이다.\n\n11월 말까지 목록을, 12월 말까지 점검·보완 결과를 내야 한다. 보안부서 재점검까지 마쳐야 완료로 인정된다. 업계는 두 달 안에 끝내기 어려운 일을 시키고 책임을 회사에 떠넘긴다고 반발한다. 보안 인력이 적은 중소형사는 부담이 더 크다.\n\n금감원은 결과를 바탕으로 내년 1분기 보안 내부통제 가이드라인을 만든다. 점검이 부실하거나 중대한 취약점이 나온 회사는 현장점검을 받는다.",
+   "title": "‘해킹 외부접점 찾아내라’ 당국 지시에… 날벼락 맞은 증권사",
+   "source": "IT조선",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmMUhpblF6LW1iMURTRGxRazVweWdGcDNEaVlLZk83NUxIekFyMllJUmRRV3JnZjZzbWFxQ25IYl9iREhzWlBzanZpRTUwOVBOYjFCcDkyLU0ySGdZcmpha3JlUEFLRXYzN1ZCUG5DU1PSAXRBVV95cUxPbUUyR28wZlFrQ3pnN0hQRTRyeG5oYUJQUDRZRXY4SVlFMlRZTEFYRTQxc3VFSVlSdW5ENWo0c25uSk5Mby1ZRUdYNzhPcGdXNUVUdE96anZ3bURqZzZ0WUI5eFlOVVRIbHhhSE5ZVmhoVmdaTQ?oc=5",
+   "published": "2026-12-28 06:10 KST",
+   "written": "2026-12-28 08:10 KST"
+  },
+  {
    "id": "491f2d793ab5",
    "kind": "news",
    "headline": "해킹당한 금융사에 '매출 3% 과징금' 법안, 연내 처리 불투명 — KB금융 상한만 2조4,400억원",
@@ -4211,5 +4243,5 @@
    "written": "2026-10-26 20:55 KST"
   }
  ],
- "updated": "2026-12-28 06:11 KST"
+ "updated": "2026-12-28 08:10 KST"
 }
