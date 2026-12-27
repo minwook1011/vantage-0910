@@ -3,6 +3,22 @@
  "slug": "googl",
  "items": [
   {
+   "id": "b8663f98ec0c",
+   "kind": "news",
+   "headline": "구글, 제미나이로 암호 깨는 연구 막는다 — 최신 모델 카본·네온부터 적용, 앤트로픽·오픈AI에 이어 합류",
+   "bullets": [
+    "구글이 널리 쓰이는 암호를 깨거나 약하게 만드는 데 제미나이를 쓰지 못하도록 안전장치를 넣는다. 최신 모델인 카본과 네온부터 시작한다.",
+    "생성형 AI 이용 정책도 고쳐, 널리 쓰이는 암호의 보안을 떨어뜨리는 사용은 금지라고 더 분명히 적기로 했다.",
+    "코드를 양자내성암호(양자컴퓨터로도 풀기 어려운 암호)로 옮기거나 암호 라이브러리로 소프트웨어를 보호하는 작업은 계속 할 수 있다."
+   ],
+   "summary": "구글은 보안 담당자들과 폭넓게 논의하고 미국 정부와도 협의한 결과라고 27일(현지시간) 밝혔다. 막는 범위에는 암호가 기대고 있는 수학적 난제를 약하게 만드는 연구도 들어간다.\n\n배경에는 이달 커진 암호 불안이 있다. 앤트로픽과 오픈AI가 인터넷을 지키는 일부 암호에서 약점을 찾았다고 발표했고, 미국 국가안보국 등은 디지털 기반시설을 서둘러 개선해야 한다는 성명을 냈다. 두 회사는 당장 대중에게 위협이 되는 것은 아니라고 했지만 비트코인 등 가상자산은 크게 떨어졌다. 구글·아마존·애플·메타·마이크로소프트 등도 양자내성암호 전환을 앞당기겠다는 공동 성명을 냈다.\n\n남은 쟁점은 정상적인 연구까지 막히느냐다. 구글은 아주 구체적인 일부 요청만 영향을 받는다고 설명하면서도, 불필요한 거절이 생길 수 있어 계속 다듬겠다고 했다.",
+   "title": "Google Bars Gemini From Helping Break Encryption",
+   "source": "The Information",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOUpXU0E5NmhoOUpBVzFCdWhBM1hsbHQ5Y0ppMGxibE5aQ1hkV1VWdno4WGdRVDRkRkNYQW55WlZmWkl5b05UVWx1bkJLc3VYYmZkT1BDT3pYNV85NGtmT0FxTk12MmFlWnRrOFlwNGdaQktoemFyMkNhYlNMeGgyN2ZXRFFVcFozeUV4bA?oc=5",
+   "published": "2026-12-28 05:40 KST",
+   "written": "2026-12-28 06:11 KST"
+  },
+  {
    "id": "c2d3c07dd57f",
    "kind": "news",
    "headline": "브룩필드, 구글에 전기 파는 수력발전소 지분 90% 매각 — 전체 가치 34억달러, 10%만 남기고 운영은 계속",
@@ -1153,5 +1169,5 @@
    "written": "2026-10-10 13:16 KST"
   }
  ],
- "updated": "2026-12-23 20:20 KST"
+ "updated": "2026-12-28 06:11 KST"
 }
