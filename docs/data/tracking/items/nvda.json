@@ -3,6 +3,22 @@
  "slug": "nvda",
  "items": [
   {
+   "id": "ae18b0a3c0bb",
+   "kind": "news",
+   "headline": "엔비디아, 출하 전 AI 칩 시험하는 팀 개편 — 설계 복잡해지자 이달 승진한 쉐량에게 제품개발 조직 맡겨",
+   "bullets": [
+    "엔비디아가 이달 초 시스템 레벨 테스트(SLT) 부서 안의 엔지니어 조직을 다시 짰다고 비즈니스인사이더가 관계자를 인용해 보도했다.",
+    "이달 디렉터로 승진한 쉐량(Liang Xue·음역)이 부서 안 제품개발 엔지니어링 팀을 이끈다. 이번 개편으로 맡는 범위가 넓어졌다.",
+    "이 부서는 실제 사용 환경을 흉내 낸 조건에서 칩을 돌려 보고, 고객에게 보내기 전에 문제를 찾아낸다."
+   ],
+   "summary": "칩 설계는 처음에 컴퓨터 모의실험으로 검증한다. 하지만 생산이 끝난 뒤에는 실물 칩이 의도대로 움직이는지 따로 시험해야 한다. AI 칩 설계가 갈수록 복잡해지면서 이 마지막 시험을 맡는 조직을 손본 것이다.\n\n쉐량의 링크드인 소개에 따르면 그는 그래픽처리장치(GPU)를 비롯한 엔비디아 프로세서를 시험하고 성능을 평가하는 팀을 감독한다. 관계자들은 이번 개편이 시험 부서의 관리 방식을 개선하려는 목적이라고 전했다.\n\n엔비디아는 최근 보안·법규 준수 조치를 새로 내놓고, 직원을 붙잡기 위해 임금 인상과 보상 결정도 앞당겼다. 이번 보도에는 시험 인력 규모나 제품 출하 일정이 바뀐다는 내용은 없다.",
+   "title": "因應 AI 晶片設計愈來愈複雜 輝達重組晶片測試團隊",
+   "source": "經濟日報",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TTmhtbnotZUpRM1JMbVJzWUlzblFoLXNDN3U1SDFKSU1sTi03VzNFWnF4eEttMTZHb0J3WUdHRGREdHpEMnNHMTZmTW44RGs4bGtyb2M1ektqeUpv0gFiQVVfeXFMUDh3VVgzTk50dk5mZm1BYTZKQXJRS1gwTUFzeVBTNldxbTdTa2Y5YmJsbTNta3NIUENrNUJHckEyLTN1eGQzX0h4ek1oLUVpR3hIaVVmZnNseEhsVUkwclhsVkE?oc=5",
+   "published": "2026-12-29 03:43 KST",
+   "written": "2026-12-29 04:11 KST"
+  },
+  {
    "id": "a701ec850b9f",
    "kind": "news",
    "headline": "[후속] 트럼프, 대중국 칩 통제법 서명 없이 발효시키기로 — 엔비디아 4분기 매출 전망 약 1,300억달러엔 중국 데이터센터 칩이 이미 0",
@@ -2515,5 +2531,5 @@
    "written": "2026-10-13 11:47 KST"
   }
  ],
- "updated": "2026-12-29 00:20 KST"
+ "updated": "2026-12-29 04:11 KST"
 }
