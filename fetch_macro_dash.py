@@ -369,8 +369,23 @@ def calendar_fomc():
 
 
 def calendar_bea():
-    html = get("https://www.bea.gov/news/schedule").decode("utf-8", "ignore")
-    out, yr, prev_month = [], TODAY.year, 0
+    """올해 전체 일정 + 내년 일정. /news/schedule 은 '남은 올해 일정'만 있어 12월 발표가 끝나면 빈 표가 된다(2026-12-28)."""
+    out = []
+    for path, base_year in (("full", TODAY.year), ("next-year", TODAY.year + 1)):
+        try:
+            html = get("https://www.bea.gov/news/schedule/" + path).decode("utf-8", "ignore")
+        except Exception as ex:
+            log(f"  [BEA 일정 {path} 건너뜀] {ex}")
+            continue
+        out += parse_bea_schedule(html, base_year)
+    if not out:
+        raise ValueError("BEA 일정에서 GDP·PCE 발표를 찾지 못함")
+    return out
+
+
+def parse_bea_schedule(html, base_year):
+    head = re.search(r"Year (20\d\d)", re.sub(r"<[^>]+>", "", html))   # 표 머리글 'Year 2027'
+    out, yr, prev_month = [], int(head.group(1)) if head else base_year, 0
     months = {m: i for i, m in enumerate(["January", "February", "March", "April", "May", "June", "July", "August",
                                            "September", "October", "November", "December"], 1)}
     for row in re.findall(r"<tr[^>]*>(.*?)</tr>", html, re.S):
@@ -389,7 +404,7 @@ def calendar_bea():
         if re.search(r"GDP \((Advance|Second|Third)", t):
             kind = re.search(r"GDP \((\w+)", t).group(1)
             label = {"Advance": "속보", "Second": "잠정", "Third": "확정"}.get(kind, kind)
-            ref = re.search(r"(\d)(?:st|nd|rd|th) Quarter (\d{4})", t)
+            ref = re.search(r"(\d)(?:st|nd|rd|th) Quarter (?:and Year )?(\d{4})", t)
             out.append(ev(d, f"{hh:02d}:{mm:02d}", "gdp", f"GDP ({label})", f"{ref.group(2)}-Q{ref.group(1)}" if ref else "", 3 if kind == "Advance" else 2))
         elif t.find("Personal Income and Outlays") >= 0:
             ref = re.search(r"Outlays, ([A-Z][a-z]+) (\d{4})", t)
