@@ -3,6 +3,70 @@
  "slug": "t-678e8450",
  "items": [
   {
+   "id": "e20d46e9d147",
+   "kind": "news",
+   "headline": "중국 공상·농업·건설은행, 2027년 사이버보안 예산 10~15% 늘린다(로이터 단독) — AI 해킹과 양자컴퓨터 대비",
+   "bullets": [
+    "중국 3대 국유은행이 내년 보안 지출을 약 10~15% 늘릴 계획이다. 이 중 한 곳은 올해 증가율이 5%에 못 미쳤는데 내년엔 약 15%로 뛴다.",
+    "이름이 공개되지 않은 대형 주식제 은행은 AI 관련 보안 예산을 50% 넘게 늘린다. 다만 원래 금액이 작았다.",
+    "양자컴퓨터에도 안 뚫리는 암호로 바꾸는 데 대형 은행 한 곳이 연 5,000만위안 넘게 쓸 것으로 예상된다."
+   ],
+   "summary": "늘어난 돈은 상당 부분 외부 침입을 막는 데 들어간다. 신원 확인을 더 엄격하게 하고, 클라우드 보안에 쓰던 돈 일부는 외부 업체 소프트웨어와 은행 시스템이 연결되는 구간을 지키는 데로 옮긴다. 한 대형 국유은행은 이달 외부 소프트웨어를 통한 공격을 당해 수습에만 최소 1,000만위안을 쓸 가능성이 크다.\n\n중국 은행들은 자국산 운영체제와 사설망을 쓰기 때문에 해외 은행보다 AI 해킹에 덜 노출됐다고 여겨 왔다. 그런데 최근 결제업체 50여곳과 연계된 계좌가 AI를 쓴 해커에게 뚫렸다. 대형 국유은행 직원에게는 오픈AI·앤트로픽 같은 해외 AI를 쓰지 말라는 지침도 내려져 있다.\n\n암호 교체는 아직 초기 단계다. 민생은행·쑤저우은행 등 최소 4곳이 10월 이후 관련 장비·서비스 구매 공고를 냈고, 유니온페이는 지난주 시제품 결제 단말기 개발업체를 찾기 시작했다. 중국 자체 암호 표준은 아직 확정되지 않았다. 내년에는 대형 은행 몇 곳만 진도를 내고 나머지는 2028년부터 따라갈 것으로 보인다. 이 계획은 익명 관계자들의 말이며, 세 은행은 로이터 문의에 바로 답하지 않았다.",
+   "title": "EXCLUSIVE: Chinese banks to raise cybersecurity spending in 2027 as AI hacking fears mount, sources say",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdzlfaDFKRnBhSERhTWtoc3RQNXRoQThsWDU0R1ZTbnBPWnE4MjNTQy1pNFU0cEVDZUNVdUQwNkM4RzFtandfVVRJUlpUNUxJV3JXc0FhZW1DM2VfZ3U3aVlKNzdkYkdjZVJWa201cXBzQ29ocDU1Mmdwd3o5a1kwV0tPbFdtbldFNDlvVWpKdU9ESFNFY1BlbkYxdVNkd0RWZVJCeHR6OXpNWkpyakEtY0xDYXotUXpCaTI4eQ?oc=5",
+   "published": "2026-12-28 17:52 KST",
+   "written": "2026-12-28 18:11 KST"
+  },
+  {
+   "id": "ff2a7cfc8a10",
+   "kind": "news",
+   "headline": "동원F&B 고객 전화번호 5,168개 유출 — 콜센터 맡긴 외부 업체 매트릭스클라우드 서버가 뚫렸다",
+   "bullets": [
+    "12월 25일 오전 11시 36분께 공격자가 콜센터 대행업체 매트릭스클라우드 서버에 침입했다. 통화 음성을 글자로 바꾸는 처리 기록을 몰래 조회했다.",
+    "빠져나간 정보는 전화번호 5,168개와 통화 날짜, 통화 식별번호다.",
+    "고객 이름·주소, 상담 내용, 녹음 음성은 유출되지 않았다고 동원F&B는 설명했다."
+   ],
+   "summary": "동원F&B 자체 서버가 아니라 업무를 맡긴 외부 업체가 뚫린 사고다. 매트릭스클라우드는 클라우드 콜센터와 AI 음성 상담 서비스를 만드는 국내 소프트웨어 회사다. 공격을 알아챈 뒤 침입 경로를 막고 한국인터넷진흥원에 신고했다.\n\n동원F&B는 28일 유출 사실을 공개했고, 피해 고객에게 문자메시지 등으로 따로 알릴 예정이다. 유출된 번호를 노린 문자 사기와 사칭 전화도 조심해 달라고 당부했다.\n\n유출 규모는 크지 않지만, 최근 오리온 협력사 포털 해킹처럼 식품업계에서 외부 업체와 연결된 통로가 뚫리는 일이 이어지고 있다. 매트릭스클라우드를 쓰는 다른 회사도 피해를 봤는지는 이번 발표에 나오지 않았다.",
+   "title": "동원F&B 고객 번호 5168개 유출...콜센터 위탁업체 서버 해킹",
+   "source": "디일렉",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPc3RVSnd2NDczZVRjeGxCNzFCdU81S3lhV2N1eGpYZFhFMjloSnBSQTcwbnhEODAyOUJGY1FpU3E1TkNjUklFYUNhNXRTRlItbm1WS1lGTjVPTk5QX2NGUy12enl1dw?oc=5",
+   "published": "2026-12-28 17:23 KST",
+   "written": "2026-12-28 18:11 KST"
+  },
+  {
+   "id": "e28077c1c5fa",
+   "kind": "news",
+   "headline": "벨기에 프랑스어권 정부, 대형 사이버 사고로 전산 일부 마비 — 공무원·교사 급여 지급은 문제없다",
+   "bullets": [
+    "벨기에 왈로니-브뤼셀 연합 정부가 12월 27일 중대한 사이버 사고를 발견했다. 여러 전산 시설이 흔들려 일부 서비스가 끊기거나 접속이 어렵다.",
+    "정부는 위기대응반을 꾸렸고, 전산 담당 기관 에트니크(ETNIC)의 기술·보안 인력을 모두 투입했다.",
+    "공무원과 교사 급여 지급에는 지장이 없다고 밝혔다. 복구까지 얼마나 걸릴지는 아직 모른다."
+   ],
+   "summary": "왈로니-브뤼셀 연합은 벨기에 프랑스어권의 교육·문화 등을 맡는 정부다. 엘리자베트 드그리즈 총리가 27일 저녁 사고를 직접 알렸다. 전산을 에트니크 한 곳이 도맡고 있어서, 여기가 막히면 행정·학교·문화·청소년 지원 업무가 한꺼번에 영향을 받는다.\n\n공격 종류는 아직 밝혀지지 않았다. 랜섬웨어인지, 접속을 폭주시키는 공격인지, 특정 서버가 뚫린 것인지 정부가 확인하지 않았다. 공무원·학교·시민의 개인정보가 빠져나갔는지도 조사 대상이다.\n\n벨기에에서는 최근 몇 주 사이 은행, 행정기관, 정당까지 잇따라 공격을 받았다. 현지 보안 전문가 악셀 르게는 보안 투자가 부족했고 기관끼리 손발도 안 맞는다고 지적했다. 보험사들이 관련 보험료를 크게 올리고 있다고도 했다. 1월 개학 전까지 복구될지가 다음 관심사다.",
+   "title": "Belgium's French speaking region's government hit by major cybersecurity incident",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOXzM1ZFNWTzNWMEdHa2pqZTBiR1dDcWZtRkoyN2M5RHNvNFFGU2hOQ1l4VENORXJpTE9BMWItRVlZSEJibjhFbzFQMVNsNHVnVmY3UFYxYmZXbE1DT1hodWpUYkFCWHItZFVqX2p2UTlUdUdlOXRsX29tYVZlRFJZZ2hoUFdLcTdWaU4tVFdtQVNZWHJXamEtaFM0X2xXNS1JOE4wNGZGX0QtaS1YTWtxckxJZWliT1NOckNmMHY0bmRQUEVuNDA5MHVTUTg?oc=5",
+   "published": "2026-12-28 16:47 KST",
+   "written": "2026-12-28 18:11 KST"
+  },
+  {
+   "id": "53eb0264a12c",
+   "kind": "news",
+   "headline": "일본 이온 온라인 슈퍼 해킹, 26일부터 사흘째 중단 — 재개 시점 미정, 카드 정보는 보관 안 해",
+   "bullets": [
+    "이온리테일이 12월 26일 온라인 슈퍼 '오우치데 이온'에서 외부의 무단 접속을 확인하고 사이트를 멈췄다. 발표는 28일에 했다.",
+    "피해 범위는 아직 조사 중이고, 언제 다시 열지도 정해지지 않았다.",
+    "이 사이트는 신용카드 정보를 보관하지 않아 카드 정보는 이번 피해 대상이 아니라고 회사는 설명했다."
+   ],
+   "summary": "이온리테일은 일본 대형 유통그룹 이온의 종합슈퍼 운영사다. 멈춘 서비스는 인터넷으로 주문받아 식료품 등을 집으로 배달하는 온라인 슈퍼로, 연말 장보기 수요가 몰리는 때에 판매 통로 하나가 막혔다. 28일 현재 사이트를 열면 사과와 안내 문구만 나온다.\n\n회사는 시스템이 안전한지 확인하고 복구하기 위해 사이트를 세웠다고 밝혔다. 고객 이름·주소 같은 개인정보가 빠져나갔는지는 아직 공개되지 않았다. 공격 방식이나 배후도 알려지지 않았다.\n\n남은 쟁점은 개인정보 유출 여부와 재개 시점이다. 회사는 자세한 내용이 확인되면 다시 알리고, 안전과 복구가 확인되는 대로 같은 안내 페이지에서 재개를 공지하겠다고 했다.",
+   "title": "日 유통 대기업 이온도 해킹 피해…온라인몰 사흘째 마비",
+   "source": "마켓인",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1FTk82Uk1NUGs0MjZ6SzJYRXdfVWhYYjl5NGN6RGtycWNhV2M5YXc3UDhVV3hFTXpDbmw1d29ISkJ3OGNtYzJHQjUtMmdaSGhhd3VBUGxCVFpMN1lIU2hUUy0tdW0tOTE3ZlFabHJDWTBfMGM?oc=5",
+   "published": "2026-12-28 16:39 KST",
+   "written": "2026-12-28 18:11 KST"
+  },
+  {
    "id": "67e5e74c6b97",
    "kind": "news",
    "headline": "교보증권도 해킹 — 고객 857명·임직원 135명 정보 유출, 14시간 반 뒤에야 알았다",
@@ -4387,5 +4451,5 @@
    "written": "2026-10-26 20:55 KST"
   }
  ],
- "updated": "2026-12-28 16:12 KST"
+ "updated": "2026-12-28 18:11 KST"
 }
