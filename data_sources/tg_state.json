@@ -994,6 +994,7 @@
   "trk:abf:9e2a454579bf",
   "trk:amzn:03f32716a81b",
   "trk:amzn:11e2f839692b",
+  "trk:amzn:17f842be35d1",
   "trk:amzn:19e39e0079d4",
   "trk:amzn:1dd4d3b49ae5",
   "trk:amzn:1eb3be945139",
@@ -1288,6 +1289,7 @@
   "trk:blog-ranto28:u355a38d7789",
   "trk:blog-ranto28:u7c300c98c30",
   "trk:blog-ranto28:u7ca97a71c3e",
+  "trk:blog-ranto28:u7de9ecd6501",
   "trk:blog-ranto28:ud4b0ec46950",
   "trk:blog-ranto28:uee0d21e9e7f",
   "trk:blog-semianalysis:0ed4a766722a",
@@ -1735,6 +1737,7 @@
   "trk:cxmt:4bcf54de2403",
   "trk:cxmt:6e14f32073c5",
   "trk:cxmt:8fda7809e991",
+  "trk:cxmt:967282dce8e7",
   "trk:cxmt:973959d59830",
   "trk:cxmt:b77ae9c44ff7",
   "trk:cxmt:b81080a369e0",
@@ -2843,6 +2846,7 @@
   "trk:t-759fd052:0b58a51e6efb",
   "trk:t-759fd052:0bde20c42958",
   "trk:t-759fd052:0d8ff6bc5e58",
+  "trk:t-759fd052:1048a1ef1684",
   "trk:t-759fd052:118717a506a5",
   "trk:t-759fd052:12072da28862",
   "trk:t-759fd052:129cd297c248",
@@ -3064,6 +3068,7 @@
   "trk:x-rihardjarc:d6607d21b348",
   "trk:x-rihardjarc:dc1e242e255e",
   "trk:x-rihardjarc:dd6117548372",
+  "trk:x-rihardjarc:ecfbdcfcf94e",
   "trk:x-rihardjarc:f7b0b73f128e",
   "trk:ymtc:2f1a15426f78",
   "trk:ymtc:3b0057f63d8e",
@@ -3580,22 +3585,6 @@
   "weekly:2026-12-21"
  ],
  "msg": {
-  "trk:jp-ldp-policy:2062cf23ddd3": [
-   2654
-  ],
-  "trk:jp-reduced-tax:628349ecdbf8": [
-   2655
-  ],
-  "pod:2026-12-16-sixsigma-S8TPBGkEInw": [
-   2656
-  ],
-  "bond:2026-12-15": [
-   968,
-   969
-  ],
-  "pod:2026-12-16-ontape-jon-daplyn-building-the-technology-that-powers-w": [
-   2657
-  ],
   "pod:2026-12-16-riskrev-even-safe-stocks-are-breaking-down-anthropic-s-a": [
    2658
   ],
@@ -5128,6 +5117,21 @@
   ],
   "trk:t-678e8450:5a4ef31bdf68": [
    3068
+  ],
+  "trk:amzn:17f842be35d1": [
+   3069
+  ],
+  "trk:t-759fd052:1048a1ef1684": [
+   3070
+  ],
+  "trk:blog-ranto28:u7de9ecd6501": [
+   3071
+  ],
+  "trk:cxmt:967282dce8e7": [
+   3072
+  ],
+  "trk:x-rihardjarc:ecfbdcfcf94e": [
+   3073
   ]
  },
  "topics": {},
