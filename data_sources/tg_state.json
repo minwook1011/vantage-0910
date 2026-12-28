@@ -180,6 +180,7 @@
   "digest:2026-12-26:us",
   "digest:2026-12-27",
   "digest:2026-12-28:asia",
+  "digest:2026-12-29:us",
   "gpu:2026-10-06",
   "gpu:2026-10-07",
   "gpu:2026-10-08",
@@ -967,6 +968,8 @@
   "pod:2026-12-27-understanding-1PLL_-RgDyY",
   "pod:2026-12-28-sixsigma-XjDg8LzesTA",
   "pod:2026-12-28-understanding-S0BgSGnVlQ4",
+  "pod:2026-12-29-camillo-chris-camillo-the-market-has-no-idea-what-s-comi",
+  "pod:2026-12-29-riskrev-dan-niles-the-ai-reset-is-coming-in-early-2027",
   "price:2026-10-06",
   "trk:007810:bcca56c701f9",
   "trk:009150:035d98272c4d",
@@ -3589,15 +3592,6 @@
   "weekly:2026-12-21"
  ],
  "msg": {
-  "trk:blog-ranto28:ac22fd07c0db": [
-   2662
-  ],
-  "trk:blog-ssh-fedinsight:da9b6fc25fbe": [
-   2663
-  ],
-  "trk:nvda:5f8c30e2f5ee": [
-   2664
-  ],
   "trk:cathie-wood:a257086658a6": [
    2665
   ],
@@ -5136,6 +5130,16 @@
   ],
   "trk:humanoid:628bf9ab4f2e": [
    3077
+  ],
+  "pod:2026-12-29-riskrev-dan-niles-the-ai-reset-is-coming-in-early-2027": [
+   3078
+  ],
+  "pod:2026-12-29-camillo-chris-camillo-the-market-has-no-idea-what-s-comi": [
+   3079
+  ],
+  "digest:2026-12-29:us": [
+   1108,
+   1109
   ]
  },
  "topics": {},
