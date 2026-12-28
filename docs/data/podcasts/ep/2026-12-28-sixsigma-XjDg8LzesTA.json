@@ -1,0 +1,255 @@
+{
+ "id": "2026-12-28-sixsigma-XjDg8LzesTA",
+ "title_ko": "Starship 이 성공할수록 남의 위성이 탈 로켓은 줄어든다 — 발사비가 오르는 이유",
+ "guest": {
+  "name": "식스시그마(Six Sigma)",
+  "role": "투자·기술 해설 유튜브 채널 — 진행자 단독 해설"
+ },
+ "guest_profile": [
+  {
+   "name": "식스시그마(Six Sigma)",
+   "title": "유튜브 채널 진행자(해설)",
+   "what": "기업 공시와 투자자·기업인의 공개 발언을 원자료와 함께 풀어 주는 한국어 유튜브 채널이다. 이번 편은 초대 손님 없이 혼자 해설한다.",
+   "career": "진행자의 이름과 경력은 이번 조사에서 확인 못 함.",
+   "track": "공개된 투자 수익률 없음.",
+   "why": "영상 설명에 SEC 공시와 보도 등 원자료 14건을 밝혀 두어 주장을 하나씩 대조할 수 있다. 이번에 확인한 매출·가격·발사 전망 숫자는 원자료와 맞았다."
+  }
+ ],
+ "company": {
+  "name": "Rocket Lab · SpaceX",
+  "sector": "우주 발사 · 위성통신",
+  "what": "Rocket Lab 은 소형 로켓 Electron 과 위성을 만들고 중형 로켓 Neutron 을 개발한다. SpaceX 는 Falcon 9·Starship 과 Starlink 를 운영한다"
+ },
+ "topic": "Starship 이 성공하는데도 경쟁사 발사 가격이 오르는 구조",
+ "headline": "로켓 원가는 내려가는데 발사 가격은 오른다 — 남의 위성이 탈 자리가 줄기 때문이다",
+ "tldr": [
+  "Rocket Lab 은 아직 날지 않은 Neutron 의 발사 가격을 5,500만 달러에서 7,000만 달러로 27% 올렸다",
+  "Starship 은 옆문이 좁고 Starlink 를 먼저 싣는다. 내년 예상 발사 42번 중 36번이 Starlink 용이다",
+  "내년 미국에서 필요한 발사는 207번, 실제 예상은 160번으로 47번이 모자란다(Morgan Stanley)",
+  "Falcon 9 은 Starship 이 자주 날면 정리된다. 위성 회사 최소 일곱 곳이 2028~2029년까지 자리가 없다는 답을 들었다",
+  "원자료로 보면 부족은 2027년이 가장 심하고 2028년 19번으로 준다. 새 고객이 쓸 여유는 2030년 이후다",
+  "Rocket Lab 의 가장 큰 위험은 Neutron 지연이다. 첫 발사가 2024년에서 2027년으로 밀렸다"
+ ],
+ "summary_md": "### 1. 값이 내려가야 할 때 오른 이유\n- 영상은 앞뒤가 안 맞아 보이는 두 사건에서 출발한다. SpaceX 는 12월 22일 우주에 다녀온 Starship 을 처음으로 통째로 회수했다. 한 번 쏘는 원가가 더 내려갈 길이 열린 것이다.\n- 그런데 경쟁사 Rocket Lab 은 11월에 새 로켓 Neutron 의 발사 가격을 5,500만 달러에서 **7,000만 달러**로 올렸다. 아직 한 번도 날지 않은 로켓이고, 지금 주문하면 2030년대에나 탈 수 있다.\n- 진행자의 답은 Starship 이 성공할수록 다른 회사 위성이 탈 로켓은 오히려 줄어든다는 것이다. 이유를 문, 돈, Falcon 9 퇴역, 남은 로켓의 순서로 풀어 간다.\n\n### 2. 문이 좁다\n- 위성 회사들이 주로 타 온 Falcon 9 은 앞쪽 덮개가 양쪽으로 갈라진다. 그래서 상자처럼 두꺼운 위성도 그대로 내보낼 수 있다.\n- Starship 은 덮개가 갈라지지 않는다. 옆면의 **좁고 긴 문**으로 위성을 한 장씩 밀어낸다. 납작한 Starlink 위성은 통과하지만 두꺼운 위성은 걸린다.\n- 지금까지 Starship 이 궤도에 올린 위성 76기는 모두 Starlink 다. 큰 문을 단 기체를 언제 만들지 SpaceX 는 밝히지 않았다.\n- 그러면 위성을 납작하게 만들면 되지 않을까. Muon Space 가 실제로 그런 위성을 개발하고 있다. 하지만 이 회사도 2029년과 2030년에 쓸 Neutron 발사를 한 번씩 샀다. Starship 자리만 믿고 기다리지는 않는다는 뜻이다.\n\n### 3. 남의 위성보다 자기 위성이 돈이 된다\n- 문을 통과해도 순서가 밀린다. 3분기 SpaceX 의 발사 서비스 매출은 11억 3천만 달러였고, Starlink 가 들어 있는 통신 사업 매출은 **52억 5천만 달러**였다.\n\n[[chart:2]]\n\n- 남의 위성을 쏘면 요금을 한 번 받는다. Starlink 는 이용자 1,360만 명에게서 한 달 평균 69달러를 달마다 받는다. 같은 로켓 자리라면 자기 위성을 싣는 편이 이익이라는 계산이다.\n- SpaceX 는 상장 서류에서도 다른 고객보다 **자기 위성을 먼저** 실을 수 있다고 밝혔다.\n- Morgan Stanley 는 내년 Starship 발사를 42번으로 예상한다. 그중 36번이 Starlink 용이다. 자주 떠도 다른 회사의 자리는 거의 늘지 않는다.\n\n### 4. Falcon 9 도 사라진다\n- 하던 대로 Falcon 9 을 타는 길도 좁아진다. Elon Musk 는 Starship 이 일주일에 여러 번 안정적으로 날면 **Falcon 9 을 정리**하겠다고 했다. Starship 의 성공이 곧 Falcon 9 의 퇴장을 앞당기는 구조다.\n- Morgan Stanley 는 Falcon 9 이 다른 회사 위성을 싣고 뜨는 횟수를 내년 57번, 2028년 38번으로 본다. 운항은 2031년에 끝난다고 예상한다.\n- 남은 자리도 거의 팔렸다. 위성 회사 **최소 일곱 곳**이 2028년이나 2029년까지 자리가 없다는 답을 들었다.\n- 미국 우주군도 위성 발사 세 건을 맡기지 못했다고 영상은 전한다. SpaceX 는 거절했고 맡겠다는 다른 회사도 없었다. 정부 고객조차 자리를 구하지 못한다는 사례로 든 것이다.\n\n### 5. 대신 탈 로켓이 없다\n- Vulcan 은 11월 발사에 실패해 Amazon 위성 40기를 잃었다. Blue Origin 의 New Glenn 은 5월 발사대 폭발 뒤 아직 뜨지 못했다. Neutron 은 첫 발사가 내년으로 밀렸다.\n- Morgan Stanley 의 계산으로 내년 미국에서 필요한 발사는 207번인데 실제로 뜨는 것은 160번이다. **47번이 모자란다.** 진행자는 이런 상황이 적어도 2029년까지 이어진다고 전한다.\n\n### 6. 안 날아 본 로켓이 Falcon 9 값을 받는다\n- 700번 넘게 난 Falcon 9 의 정가는 7,400만 달러다. 첫 비행도 못 한 Neutron 이 **거의 같은 값**을 받는다.\n\n[[chart:3]]\n\n- 조금 깎아 주면 더 사겠다는 고객도 있었지만 Rocket Lab 은 거절했다. 최고재무책임자는 값이 계속 오를 텐데 지금 가격에 자리를 다 팔 이유가 없다고 설명했다.\n- 위성 회사가 비싸도 사는 이유는 단순하다. 땅에 있는 위성은 한 푼도 벌지 못한다. AST SpaceMobile 은 아예 **로켓을 직접 만들겠다**고 11월에 발표했다.\n\n### 7. 값이 다시 내려가려면\n- 영상이 꼽은 조건은 둘이다. 큰 문을 단 Starship 이 나오거나, Neutron 과 New Glenn 이 자주 떠야 한다.\n- 우주정거장 Starlab 은 2029년에 Starship 에 통째로 실릴 예정이지만, 그만큼 큰 문은 아직 없다. New Glenn 은 지금까지 세 번 떴다. 그래서 2029년 전에 값이 내려가기는 어렵다는 결론이다.\n- Rocket Lab 에 대한 경고도 붙였다. Neutron 이 실제로 떠야 7,000만 달러를 다 받는다. 첫 발사는 2024년에서 2027년으로 이미 3년 밀렸다. 이 회사에는 Starship 의 성공보다 **Neutron 의 지연**이 더 큰 위험이라고 봤다.\n",
+ "insights_md": "### 투자 관점\n- 핵심은 원가와 가격이 따로 움직인다는 점이다. Starship 이 낮추는 것은 SpaceX 의 원가다. 다른 위성 회사가 내는 값은 **남은 자리의 수**가 정한다.\n- 수혜 후보로 가장 먼저 거론되는 곳은 Rocket Lab(RKLB)이다. 3분기 말 수주 잔고는 36억 달러이고 발사 117회가 쌓여 있다. Firefly(FLY)는 소형 로켓과 엔진을 팔지만, Morgan Stanley 는 이 회사의 내년 Alpha 발사 전망을 12번에서 4번으로 낮췄다.\n- 부담을 지는 쪽은 자기 로켓이 없는 위성 회사다. AST SpaceMobile(ASTS)과 Starlink 에 맞서는 Amazon 이 대표적이다. 발사가 늦으면 **매출 시작**도 늦어진다.\n- 다만 발사 부족이 곧 주가 상승은 아니었다. 올해 들어 12월 24일까지 세 회사의 주가는 모두 내렸다.\n\n[[chart:5]]\n\n- SpaceX(SPCX)에는 양면이 있다. 외부 발사를 줄이면 발사 매출은 덜 늘지만, 같은 자리에 Starlink 를 실어 **매달 받는 요금**을 늘릴 수 있다. 투자자가 볼 숫자는 발사 횟수보다 통신 사업의 이용자와 1인당 요금이다. 3분기 1인당 월 요금은 69달러로 1년 전 83달러보다 낮아졌다.\n\n### 반론·리스크\n- 7,000만 달러는 받은 돈이 아니라 **계약 가격**이다. Rocket Lab 은 Neutron 두 번째 비행에 대해 손실을 미리 회계에 반영했다. 초기 비행은 이익이 남지 않을 수 있다는 뜻이다.\n- 자리가 귀할수록 새로 들어오는 회사도 는다. 지금의 높은 값이 2030년 이후 공급 과잉의 씨앗이 될 수 있다.\n- SpaceX 가 마음을 바꾸면 전제가 흔들린다. Falcon 9 을 더 오래 띄우거나 큰 문을 일찍 내놓는 경우다.\n\n### 체크포인트\n- Neutron 1단 탱크 시험 결과와 첫 발사 날짜.\n- 2027년 1월로 잡힌 New Glenn 의 재발사 여부.\n- 다음 분기 Neutron 신규 계약이 7,000만 달러 위에서 체결되는지.\n",
+ "deep_md": "### 1. 팩트 체크 — 맞는 것과 보태야 할 것\n- **가격 인상은 사실이다.** 회사 발표 자료에도 기본 가격이 7,000만 달러로 올랐다고 나온다. 다만 '여러 건'에 적용됐다고 했을 뿐 전부는 아니다. 3분기에 계약한 8번의 합계가 약 5억 1,500만 달러이므로 평균은 약 **6,400만 달러**다(직접 계산).\n- 매출 숫자도 맞다. 분기 보고서에 발사 서비스 11억 3천만 달러, 통신 사업 52억 4,800만 달러로 적혀 있다. 발사 서비스와 별개로 정부 개발 사업 등에서 6억 3,700만 달러가 더 있어 우주 부문 전체는 17억 6,700만 달러다.\n- 상장 서류의 문구도 확인된다. 그런데 서류가 직접 든 이유는 Starlink 가 아니라 **우주 데이터센터** 목표다. 정부 계약이나 외부 고객보다 자기 짐을 먼저 실을 수 있고, 그러면 우주 부문 성장이 제한될 수 있다고 스스로 적었다.\n- 일곱 곳이 자리를 거절당했다는 내용은 Reuters 의 8월 보도다. 같은 보도에서 Falcon 9 발사 가운데 Starlink 의 비중은 2020년 54%에서 2026년 79%로 높아졌다. SpaceX 는 논평 요청에 답하지 않았다.\n- 우주군의 세 건은 유료 기사 뒷부분이라 원문으로는 **확인 못 함**. 공개된 앞부분에는 많은 군 위성이 Starship 에 맞게 설계되지 않았고 우주군이 발사난을 겪는다는 내용이 있다.\n\n### 2. '2029년까지 부족'을 표로 보면\n- 영상이 인용한 Morgan Stanley 표를 보면 부족은 2027년 47번, 2028년 19번이다. 2029년에는 예상 발사가 수요보다 **29번 많다.**\n\n[[chart:1]]\n\n- 그렇다고 영상이 틀렸다고 하기는 어렵다. 보고서는 2029년에 밀린 물량을 대부분 소화하고, 새 고객이 쓸 만한 여유는 2030년 이후에나 생긴다고 봤다. 숫자상 부족이 가장 심한 해는 2027년이고, 이후에는 **완화되는 흐름**이라고 읽는 편이 정확하다.\n- 이 표에도 약점이 있다. 필요한 발사에는 어떤 로켓을 탈지 정하지 않은 계약까지 들어가고, 예상 발사에는 로켓이 정해진 것만 들어간다. 2029~2030년의 여유도 대부분 아직 예약되지 않은 발사다.\n- 다른 추정도 방향은 같다. Quilty Space 는 중국을 뺀 중대형 발사가 2030년까지 약 150번 모자란다고 본다. Analysys Mason 도 4월에 발사 능력이 수요를 따라가지 못한다고 경고했다.\n\n### 3. Falcon 9 은 얼마나 빨리 줄어드나\n- Morgan Stanley 는 Falcon 9 전체 발사가 2026년 134번에서 2027년 60번으로 **절반 넘게** 준다고 예상한다. 그런데 외부 고객용은 46번에서 57번으로 오히려 는다. Starlink 가 Starship 으로 옮겨 가면서 비는 자리를 일부 외부 고객이 쓰기 때문이다.\n\n[[chart:4]]\n\n- 따라서 고객이 자리를 잃는 고비는 2027년이 아니라 **2028년**부터다. 영상이 든 '57번에서 38번'은 맞지만, 그 직전에 한 번 늘어난다는 사실은 빠져 있다.\n- 값도 이미 오르고 있었다. Reuters 에 따르면 Falcon 9 정가는 2013년 약 5,400만 달러에서 7,400만 달러로 올랐다. 로켓을 다시 쓰는 동안에도 고객이 내는 값은 내려가지 않은 셈이다.\n\n### 4. 밸류체인 — 한국과 일본\n- 한국은 누리호가 대안으로 거론된다. 노컷뉴스는 일부 위성업체가 우주항공청에 탑재 가능성을 물었다고 전했다. 하지만 추가 발사는 2030년부터이고 공공·국방 위성이 중심이다. 1kg당 발사비도 Falcon 9 의 **9배가 넘는다.** 제작에 참여하는 한화에어로스페이스(012450)에 바로 큰 매출이 생긴다고 보기는 이르다.\n- 일본은 Mitsubishi Heavy Industries(7011)의 H3 가 있다. 2028년 말까지 연 8회 발사가 목표지만 지금까지 다섯 번 성공하고 두 번 실패했다. 위성 회사 Synspective(290A)는 Rocket Lab 의 Electron 20회를 한꺼번에 계약하고 Firefly 의 Alpha 도 최대 10회 잡아 뒀다. 자리를 **미리 확보하려는** 움직임이다.\n- Rocket Lab 은 12월 17일 Iridium 인수를 마쳤다. Neutron 자리의 절반은 자사 몫으로 남긴다는 방침이다. SpaceX 처럼 자기 위성을 먼저 싣는 회사가 하나 더 생길 수 있다는 점은 다른 위성 회사에 좋은 소식이 아니다.\n\n### 5. 반론과 리스크\n- Falcon 9 이 정말 사라지느냐는 논쟁거리다. Motley Fool 필자는 비는 발사를 약 300번, 222억 달러어치로 추산하며 Musk 가 이를 포기하지 않을 것으로 봤다. 일부 Starship 을 외부 고객용으로 바꾸는 가능성도 언급했다.\n- Neutron 이 공급난을 푸는 속도도 느리다. Morgan Stanley 의 전망은 2027년 2번, 2028년 3번, 2030년 10번이다. 이미 예약된 16번을 채우는 데만 **몇 년**이 걸린다.\n- AST SpaceMobile 의 자체 로켓 Blacklift 는 13억 달러를 들여 2028년 첫 비행을 노린다. 업계에서는 비슷한 로켓의 개발 이력에 비춰 지나치게 이르다는 지적이 나온다.\n- Vulcan 은 다섯 번 가운데 두 번 보조 로켓 이상을 겪었고 다섯 번째는 완전히 실패했다. 연방항공청 조사가 끝나야 다시 난다. 복귀가 늦으면 부족은 전망보다 커진다.\n\n### 6. 앞으로 볼 것\n- 2027년 상반기에 회수한 Starship 을 실제로 다시 쏘는지. 빨라질수록 Falcon 9 의 퇴장도 앞당겨진다.\n- SpaceX 가 큰 문을 단 기체의 일정이나 외부 고객용 가격을 공개하는지.\n- Neutron 이 Morgan Stanley 예상대로 2027년 2분기 무렵 첫 비행을 하는지.\n",
+ "sources": [
+  {
+   "label": "Rocket Lab 2026년 3분기 실적 발표(SEC 8-K) — Neutron 가격·계약·수주 잔고",
+   "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000073/rklb-11092026ex991.htm"
+  },
+  {
+   "label": "Rocket Lab 3분기 실적 통화 녹취 — 할인 거절, 2030년대 자리, 두 번째 비행 손실 반영",
+   "url": "https://stockanalysis.com/stocks/rklb/transcripts/729286-q3-2026"
+  },
+  {
+   "label": "SpaceX 3분기 보고서(SEC 10-Q) — 부문별 매출, Starlink 이용자와 월 요금",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm"
+  },
+  {
+   "label": "SpaceX 상장 서류(SEC) — 자사 위성을 먼저 실을 수 있다는 위험 요인",
+   "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+  },
+  {
+   "label": "차이롄서 — Morgan Stanley 2027년 우주 산업 전망(발사 수요·공급, Falcon 9·Neutron 횟수)",
+   "url": "https://www.cls.cn/detail/2566407"
+  },
+  {
+   "label": "Space.com — Neutron 가격 인상과 Falcon 9 가격 비교",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/theres-tremendous-demand-rocket-lab-raises-price-of-neutron-launch-from-usd55-million-to-usd70-million"
+  },
+  {
+   "label": "Reuters(Investing.com 게재) — 자리를 거절당한 위성 회사 일곱 곳, Starlink 비중, Falcon 9 가격 변화",
+   "url": "https://www.investing.com/news/stock-market-news/spacexs-satellite-ambitions-squeeze-out-rivals-reliant-on-its-rockets-4833437"
+  },
+  {
+   "label": "Starship Desk — Starship 이 궤도에 올린 Starlink 76기 기록",
+   "url": "https://starshipdesk.com/payloads/starlink-v3/"
+  },
+  {
+   "label": "Politico — 미국 우주군의 발사난(공개된 앞부분만 확인)",
+   "url": "https://www.politico.com/news/2026/10/22/space-force-spacex-rocket-musk-01131131"
+  },
+  {
+   "label": "SpacePolicyOnline — Vulcan 발사 실패와 이전 비행 기록",
+   "url": "https://spacepolicyonline.com/news/vulcans-return-to-flight-fails/"
+  },
+  {
+   "label": "Spaceflight Now — New Glenn 폭발 원인과 복귀 계획",
+   "url": "https://spaceflightnow.com/2026/08/06/blue-origin-identifies-engine-issue-behind-new-glenn-explosion/"
+  },
+  {
+   "label": "Motley Fool — Falcon 9 이 2028년에 사라지지 않을 것이라는 반론",
+   "url": "https://fool.com/investing/2026/11/07/prediction-spacex-will-not-cancel-the-falcon-9-in"
+  },
+  {
+   "label": "Analysys Mason — 위성 발사 병목 분석",
+   "url": "https://www.analysysmason.com/research/content/articles/satellite-launch-bottleneck/"
+  },
+  {
+   "label": "Light Reading — AST SpaceMobile 자체 로켓 Blacklift 에 대한 회의론",
+   "url": "https://lightreading.com/satellite/ast-spacemobile-s-blacklift-rocket-gambit-draws-skepticism"
+  },
+  {
+   "label": "노컷뉴스 — 누리호가 Falcon 9 대안으로 거론, 2030년부터 연 2회 이상",
+   "url": "https://www.nocutnews.co.kr/news/6624339"
+  },
+  {
+   "label": "Breaking Defense — Rocket Lab 의 Iridium 인수 완료",
+   "url": "https://breakingdefense.com/2026/12/rocket-lab-wraps-up-iridium-buy-solidifying-vertical-integration-push/"
+  },
+  {
+   "label": "Yahoo Finance — Rocket Lab·Firefly·AST SpaceMobile 주가(12월 24일 기준, 링크는 Rocket Lab)",
+   "url": "https://finance.yahoo.com/quote/RKLB/history"
+  }
+ ],
+ "charts": [
+  {
+   "at": "tldr",
+   "title": "미국 로켓 발사: 필요한 횟수와 예상 횟수",
+   "sub": "회, Morgan Stanley 추정(2026년 12월)",
+   "type": "bar",
+   "unit": "회",
+   "labels": [
+    "2026",
+    "2027",
+    "2028",
+    "2029",
+    "2030"
+   ],
+   "series": [
+    {
+     "name": "필요한 발사",
+     "values": [
+      172,
+      207,
+      235,
+      296,
+      436
+     ]
+    },
+    {
+     "name": "예상 발사",
+     "values": [
+      175,
+      160,
+      216,
+      325,
+      515
+     ]
+    }
+   ],
+   "note": "부족은 2027년 47번, 2028년 19번이다. 2029년 이후의 여유는 대부분 아직 예약되지 않은 발사다. 모두 추정치.",
+   "source": "Morgan Stanley(차이롄서 보도)"
+  },
+  {
+   "at": "summary",
+   "title": "SpaceX 3분기 매출: 발사와 통신",
+   "sub": "억 달러, 2026년 7~9월",
+   "type": "hbar",
+   "unit": "억 달러",
+   "labels": [
+    "통신 사업(Starlink 포함)",
+    "발사 서비스"
+   ],
+   "series": [
+    {
+     "name": "매출",
+     "values": [
+      52.48,
+      11.3
+     ]
+    }
+   ],
+   "note": "남의 위성을 쏴 주는 매출은 통신 사업의 4분의 1에 못 미친다.",
+   "source": "SpaceX 분기 보고서(SEC 10-Q)"
+  },
+  {
+   "at": "summary",
+   "title": "한 번 발사하는 값",
+   "sub": "만 달러, 정가·기본 가격",
+   "type": "hbar",
+   "unit": "만 달러",
+   "labels": [
+    "Falcon 9",
+    "Neutron(인상 뒤)",
+    "Neutron(인상 전)"
+   ],
+   "series": [
+    {
+     "name": "발사 가격",
+     "values": [
+      7400,
+      7000,
+      5500
+     ]
+    }
+   ],
+   "note": "첫 비행도 못 한 Neutron 이 Falcon 9 의 95% 수준까지 올랐다. 싣는 무게는 Falcon 9 이 더 크다.",
+   "source": "Space.com"
+  },
+  {
+   "at": "deep",
+   "title": "Falcon 9 연간 발사 전망",
+   "sub": "회, Morgan Stanley 추정",
+   "type": "bar",
+   "unit": "회",
+   "labels": [
+    "2026",
+    "2027",
+    "2028"
+   ],
+   "series": [
+    {
+     "name": "전체",
+     "values": [
+      134,
+      60,
+      38
+     ]
+    },
+    {
+     "name": "외부 고객용",
+     "values": [
+      46,
+      57,
+      38
+     ]
+    }
+   ],
+   "note": "전체는 급히 줄지만 외부 고객용은 2027년에 한 번 늘었다가 2028년에 준다. 모두 추정치.",
+   "source": "Morgan Stanley(차이롄서 보도)"
+  },
+  {
+   "at": "insights",
+   "title": "발사 부족과 주가는 따로 움직였다",
+   "sub": "%, 2026년 들어 12월 24일까지 등락률",
+   "type": "hbar",
+   "unit": "%",
+   "labels": [
+    "Firefly",
+    "Rocket Lab",
+    "AST SpaceMobile"
+   ],
+   "series": [
+    {
+     "name": "주가 등락률",
+     "values": [
+      -10.7,
+      -19.1,
+      -61.7
+     ]
+    }
+   ],
+   "note": "로켓을 파는 회사도 자리가 필요한 회사도 올해 주가는 내렸다.",
+   "source": "Yahoo Finance"
+  }
+ ],
+ "tg": "Starship 이 성공할수록 다른 회사 위성이 탈 로켓은 줄어 발사 가격이 오른다. Rocket Lab 은 아직 날지 않은 Neutron 값을 7,000만 달러로 27% 올렸다. 부족은 2027년에 가장 크고 새 고객의 여유는 2030년 이후에 생긴다는 전망이다.",
+ "tg_body": "로켓 원가는 내려가는데 발사 가격은 오르는 이유를 다룬 편이다. SpaceX 는 12월 22일 Starship 전체를 처음 회수했다. 하지만 Rocket Lab 은 아직 날지 않은 Neutron 의 가격을 5,500만 달러에서 7,000만 달러로 올렸다.\n\n첫 번째 이유는 Starship 에 남의 위성이 타기 어렵다는 것이다. 옆문이 좁아 두꺼운 위성은 걸리고, 매달 요금을 받는 Starlink 가 먼저 실린다. Morgan Stanley 는 내년 Starship 발사 42번 가운데 36번을 Starlink 용으로 본다.\n\n두 번째는 Falcon 9 의 퇴장이다. Elon Musk 는 Starship 이 자주 날면 Falcon 9 을 정리하겠다고 했다. 위성 회사 최소 일곱 곳은 2028~2029년까지 자리가 없다는 답을 들었다.\n\n대신 탈 로켓도 부족하다. Vulcan 은 11월 발사에 실패했고 New Glenn 은 5월 폭발 뒤 멈춰 있다. 내년 미국에서는 필요한 발사보다 47번이 모자랄 전망이다.\n\n원자료를 보면 부족은 2027년에 가장 크고 2028년 19번으로 줄어든다. 2029년에는 밀린 물량이 대부분 풀리지만 새 고객이 쓸 여유는 2030년 이후에나 생긴다. Rocket Lab 도 Neutron 이 실제로 떠야 오른 값을 받는다. 첫 발사는 이미 3년 밀렸다.",
+ "youtube": "https://www.youtube.com/watch?v=XjDg8LzesTA",
+ "image": "https://i.ytimg.com/vi/XjDg8LzesTA/hqdefault.jpg",
+ "transcript_source": "youtube",
+ "no_transcript": false,
+ "written": "2026-12-28 22:28 KST"
+}
