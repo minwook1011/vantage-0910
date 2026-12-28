@@ -3,6 +3,22 @@
  "slug": "open-ai",
  "items": [
   {
+   "id": "b9f2ce068d90",
+   "kind": "news",
+   "headline": "4분기 AI 모델 228개 쏟아졌다, 하루 약 3개꼴(세미애널리시스) — 오픈AI·앤트로픽·구글·xAI 몫은 31개뿐",
+   "bullets": [
+    "AI 모델 출시 수가 2분기 61개, 3분기 118개, 4분기 228개로 두 분기 연속 거의 두 배씩 늘었다.",
+    "4분기에 모델을 낸 회사는 88곳이다. 클라우드플레어·캔바처럼 자기 서비스에 붙일 작은 특화 모델을 만든 곳이 많았다.",
+    "따라잡는 비용은 싸졌지만 선두를 지키는 비용은 뛰었다. 앤트로픽의 컴퓨팅·인프라 지출은 1~9월 기준 작년 44억달러에서 올해 188억달러로 늘었다."
+   ],
+   "summary": "반도체·AI 조사업체 세미애널리시스가 28일 X에 올린 집계다. 4분기 한 분기에 나온 모델 수가 2025년 한 해 전체와 맞먹는 속도라고 했다.\n\n늘어난 모델은 대부분 작다. 이런 소형·특화 모델의 크기(매개변수) 중간값은 2025년 120억개에서 올해 4분기 20억개로 줄었다. 성능 대비 크기도 빠르게 작아졌다. 2025년 4월에는 매개변수 2,350억개짜리 모델이 대학원 수준 과학 시험에서 80점을 받았는데, 1년 뒤에는 90억개짜리가 같은 점수를 냈다.\n\n선두 업체들의 출시 주기도 짧아졌다. 오픈AI·앤트로픽·구글·xAI가 올해 낸 주력 모델은 26개다. 오픈AI는 GPT-6를 낸 지 99일 만인 12월 11일 GPT-6.3을 내놨다.",
+   "title": "Three New AI Models Were Reportedly Released Every Day In Q4 — But Anthropic, OpenAI, Google And xAI Weren’t The Biggest Developers",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeEQ4NTJXS0htWkd4QWpjek9Tdkh1SGluU2xZOVBrOGVudUN1VmVXNzhZTGd0MlNkUEt5SURBeDY3eXBmNmU0WGVNVExLRXVtYTYxbnNzdmUtVW83TnVIQ3JwcHZkUFpQRVA3V2ZzUUZaS3FoaGdYazVLOU9ZMnVqdWpDRlRPZVM0WjRUZ1JpYy1HUzJfVHhZRjdSOA?oc=5",
+   "published": "2026-12-28 16:05 KST",
+   "written": "2026-12-28 22:11 KST"
+  },
+  {
    "id": "0fc7551af43b",
    "kind": "news",
    "headline": "오픈AI, 4분기 매출 내부 목표 미달(FT) — 한 분기에 135억달러 소진, 이용자 수보다 매출 우선으로 전환",
@@ -2595,5 +2611,5 @@
    "written": "2026-10-10 14:48 KST"
   }
  ],
- "updated": "2026-12-28 20:20 KST"
+ "updated": "2026-12-28 22:11 KST"
 }
