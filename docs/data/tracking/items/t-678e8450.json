@@ -3,6 +3,70 @@
  "slug": "t-678e8450",
  "items": [
   {
+   "id": "1975c159f231",
+   "kind": "news",
+   "headline": "[후속] GC녹십자, 해킹으로 사내 문서 유출 공식 확인 — \"핵심 기술·개인정보 유출 정황은 아직 없다\"",
+   "bullets": [
+    "GC녹십자가 28일 외부 사이버 공격으로 내부 자료가 유출된 사실을 확인하고, 보안 전문기관과 피해 규모와 경위를 조사하고 있다고 밝혔다.",
+    "회사가 지금까지 파악한 유출 자료는 통상적인 사내 업무 문서다. 개인정보와 의약품 제조공정 핵심 기술이 빠져나간 정황은 발견되지 않았다고 했다.",
+    "해킹 조직은 약 2주의 협상 시한을 통보했고, 응하지 않으면 확보한 자료를 전부 공개하겠다고 위협했다."
+   ],
+   "summary": "회사가 \"사실관계 확인 중\"이라던 데서 유출 인정으로 바뀌었다. 다만 피해 범위를 두고는 양쪽 말이 크게 다르다. 인크랜섬은 파일 239만1,157개, 1.72테라바이트를 확보했고 의약품 허가 신청 문서와 제조·품질관리 문서, 임상시험 자료가 들어 있다고 주장한다.\n\n회사는 신약을 공동 개발하는 협력사의 기밀자료가 넘어간 사실도 확인되지 않았다고 설명했다. 조사가 끝나지 않아 유출 범위는 달라질 수 있다.\n\n인크랜섬은 2023년 처음 활동이 확인된 랜섬웨어 조직이다. 국내에서는 고려제강·파낙스그룹·욱성화학을 공격해 훔친 내부 자료를 공개한 전력이 있다.",
+   "title": "GC녹십자, 해킹으로 내부 문서 유출…“핵심 기술 유출 정황 없어”",
+   "source": "팜이데일리",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5BcTVrVEpHNGFXTW1aajA5M3lMUUprUDhQTDhjRnpiam0wQzdnTDFLZkJPZzU4a0VfN016VHVZT2Jya0p4ckoySmJybjRBSDVsYlFtdWcxOXJLUDNtLWZ2eGVnZ2xYTWJGUHR2WFJB?oc=5",
+   "published": "2026-12-28 19:01 KST",
+   "written": "2026-12-28 20:20 KST"
+  },
+  {
+   "id": "3e5361e947b0",
+   "kind": "news",
+   "headline": "카카오클라우드 해킹 — 관리자 계정 탈취에 비밀번호 일부 해독, 고객사 서버 접속용 인증키까지 유출 정황",
+   "bullets": [
+    "카카오엔터프라이즈가 24일 오후 8시 16분께 카카오클라우드에 대한 비정상 접근을 발견했고, 조사에서 외부인의 내부 시스템 침입을 확인했다.",
+    "이메일 주소(아이디)·사용자명·비밀번호가 유출됐다. 암호화해 둔 비밀번호 일부가 해독된 정황이 나와 해당 비밀번호는 모두 초기화했다.",
+    "고객사가 서버와 저장장치에 접근할 때 쓰는 인증키도 유출된 정황이 있어, 회사는 기존 키를 폐기하고 교체하라고 권고했다."
+   ],
+   "summary": "가장 민감한 부분은 인증키다. 키에 부여된 권한에 따라 외부인이 고객사의 클라우드 자원과 보관 데이터에 접근할 가능성이 있다. 회사는 공격에 쓰인 인터넷주소를 차단하고 사고에 이용된 계정의 비밀번호를 바꿨으며, 27일 홈페이지에 침해사고와 개인정보 유출 사실을 알렸다.\n\n탈취된 관리자 계정이 회사 운영자 것인지 고객사 것인지, 어떤 인증키가 얼마나 나갔는지, 피해 고객사가 몇 곳인지는 아직 공개되지 않았다.\n\nNHN클라우드와 네이버클라우드에 이어 국내 클라우드 업체의 해킹 피해가 잇따르고 있다. 앞서 18일에는 카카오클라우드를 기반으로 운영하는 전북특별자치도 산하 공공기관 9곳의 공통업무시스템도 공격을 받았다. 두 사건이 연결돼 있는지는 확인되지 않았다.",
+   "title": "카카오클라우드도 해킹 피해…관리자 계정 탈취·개인정보 유출",
+   "source": "지디넷코리아",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02ZlNfajRzYXNqb1V5bEZTandhSFJmaUNmdlhfSGJzVUJsQXlrcHVCX2sxeHZ4Mk5vZUJmd3ZGUVlZT0ZOVTFINnY3WXJnOHNuazZjZlh3?oc=5",
+   "published": "2026-12-28 18:18 KST",
+   "written": "2026-12-28 20:20 KST"
+  },
+  {
+   "id": "82622f60940d",
+   "kind": "news",
+   "headline": "쇼피 대만, 2024년 출금 기록·2025년 채팅 일부에 비정상 접근 확인 — 카드번호·비밀번호는 없어",
+   "bullets": [
+    "쇼피 대만이 28일 자체 탐지로 비정상 접근을 발견해 주무 부처인 디지털발전부에 신고했다고 밝혔다.",
+    "대상은 2024년 1~8월 대금 지급·출금 작업 기록과 2025년 7월 5~6일 이틀 치 채팅 일부로, 서로 별개인 옛 자료 두 건이다.",
+    "출금 기록에는 이름·전화번호·주소 같은 연락처 칸이 없지만, 채팅에는 이용자가 직접 적은 이름·전화번호·주소·이메일이 들어 있을 수 있다."
+   ],
+   "summary": "회사 1차 조사에서는 두 자료 모두 신용카드 번호와 인증번호, 계정 비밀번호가 발견되지 않았다. 자료가 공개되거나 팔리거나 악용됐다는 구체적 증거도 아직 접수되지 않았다고 한다. 영향받은 이용자 수는 밝히지 않았다.\n\n쇼피는 클라우드 저장 공간의 비정상 접근 탐지와 권한 관리를 강화하고 접속 기록을 보전했다. 영향받은 이용자에게는 개별로 알렸다.\n\n남은 위험은 사칭 사기다. 회사는 전화나 문자로 현금인출기·인터넷뱅킹 조작을 요구하거나 카드번호와 일회용 비밀번호를 묻는 일은 없다며 주의를 당부했다.",
+   "title": "蝦皮購物主動通報資安事件 涉兩份歷史舊資料、已強化資安防護措施",
+   "source": "經濟日報",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnVk5JQWU0SEFaSXlyaXQwdGlSeFozNllTNm1nWUdKOXJ1MWo3RXZTXzVOYTVvQWVCUVhOelh3eWN5OFRKbTdqMWIxRm5oc3NObDVKS0lZSkZLY2xEOEZv0gFfQVVfeXFMUGdWTklBZTRIQVpJeXJpdDB0aVJ4WjM2WVM2bWdZR0o5cnUxajdFdlNfNU5hNW9BZUJRWE56WHd5Y3k4VEptN2oxYjFGbmhzc05sNUpLSVlKRktjbEQ4Rm8?oc=5",
+   "published": "2026-12-28 18:17 KST",
+   "written": "2026-12-28 20:20 KST"
+  },
+  {
+   "id": "17ec598b2141",
+   "kind": "news",
+   "headline": "대만 ITE, 양자컴퓨터 대비 암호 넣은 PC 제어칩으로 세계 1위 PC 업체 뚫었다 — 내년 1분기 출시",
+   "bullets": [
+    "대만 반도체 설계사 ITE(聯陽, 3014)가 28일 PC용 내장 제어칩과 입출력 제어칩에 양자컴퓨터로도 풀기 어려운 암호 기술을 넣었다고 발표했다.",
+    "미국 국립표준기술연구소의 관련 알고리즘 검증을 통과했고, 세계 1위 PC 브랜드가 채택했다. 고객 이름은 밝히지 않았다.",
+    "제품은 내년 1분기 정식 출시된다. 두 칩은 회사의 양대 주력 제품이다."
+   ],
+   "summary": "인공지능의 암호 분석 능력이 좋아지고 양자컴퓨터 기술이 발전하면서 지금 쓰는 암호가 뚫릴 수 있다는 걱정이 커졌다. 미국이 새 암호 표준을 정식으로 내놓은 뒤 업계도 교체를 서두르고 있다.\n\nITE는 새 암호를 기존 칩 보안 기능과 묶어 PC가 안전하게 켜지는지, 내장 소프트웨어가 변조되지 않았는지, 업데이트가 안전한지를 확인하는 기능을 강화했다. PC 부품에서 30년 넘게 쌓은 경험을 바탕으로 했다는 설명이다.\n\n공급 물량과 금액, 매출 기여 규모는 공개하지 않았다.",
+   "title": "聯陽搶攻後量子資安商機 打入全球 PC 龍頭供應鏈",
+   "source": "經濟日報",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcU9heFJiTW9iTHhNVTR6bWdtVXBINzBITmU4dmc2MktTSjIzd2FzdktsT2pSeWVuS0wwSTFmeDJBS2hVd3F0LXk5N19kQWt0dmhFZnNhR0x0eHBFQUppX2d6ME43UHZla3BwdFR5VHd2U2FMRUQtWXNfbEdZaGZGcjNHNklWc0VBX1lfdXlTQk7SAV9BVV95cUxQZTdKUGZWVnlYUE9vNGVIS0o0RWpRbGRSeVBaaVVFTVNlUUFFWlVhT2taTGMzc0EtYWVOVmdNU0FucXdrX0Jrd3Y5Wkk0dXM0SmJySXNvWHR5ajlyeXFBcw?oc=5",
+   "published": "2026-12-28 16:48 KST",
+   "written": "2026-12-28 20:20 KST"
+  },
+  {
    "id": "e20d46e9d147",
    "kind": "news",
    "headline": "중국 공상·농업·건설은행, 2027년 사이버보안 예산 10~15% 늘린다(로이터 단독) — AI 해킹과 양자컴퓨터 대비",
@@ -4451,5 +4515,5 @@
    "written": "2026-10-26 20:55 KST"
   }
  ],
- "updated": "2026-12-28 18:11 KST"
+ "updated": "2026-12-28 20:20 KST"
 }
