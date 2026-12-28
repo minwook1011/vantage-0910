@@ -589,6 +589,7 @@
   "nebius:2026-12-25",
   "nebius:2026-12-26",
   "nebius:2026-12-27",
+  "nebius:2026-12-28",
   "or:2026-10-06",
   "or:2026-10-07",
   "or:2026-10-08",
@@ -1828,6 +1829,7 @@
   "trk:humanoid:abfa49991800",
   "trk:humanoid:bf8069dee8bc",
   "trk:humanoid:c79699629990",
+  "trk:humanoid:d26ae8e78b7f",
   "trk:humanoid:e070bd843352",
   "trk:jp-humanoid:eb5f7a4c543a",
   "trk:jp-ldp-policy:0425fa598458",
@@ -2154,6 +2156,7 @@
   "trk:nvda:8587023b4495",
   "trk:nvda:85c8922e0712",
   "trk:nvda:89a80ae16147",
+  "trk:nvda:8b247689a0ad",
   "trk:nvda:8ca37388610d",
   "trk:nvda:8f485a5c6b45",
   "trk:nvda:933fc9890948",
@@ -2402,6 +2405,7 @@
   "trk:t-0a23e71f:4bddc05c09be",
   "trk:t-0a23e71f:4cb885a109bc",
   "trk:t-0a23e71f:51934a9d8546",
+  "trk:t-0a23e71f:5290c52167de",
   "trk:t-0a23e71f:5311031fdb15",
   "trk:t-0a23e71f:59407442197b",
   "trk:t-0a23e71f:5d30f0c1b0ee",
@@ -3532,18 +3536,6 @@
   "weekly:2026-12-14"
  ],
  "msg": {
-  "trk:t-678e8450:c15f5763d10c": [
-   2615
-  ],
-  "trk:t-678e8450:cacb930d0d12": [
-   2616
-  ],
-  "trk:t-678e8450:2c4a2ff5b59a": [
-   2617
-  ],
-  "trk:ax:9916c0bf0082": [
-   2618
-  ],
   "trk:jp-ldp-policy:425c462082da": [
    2619
   ],
@@ -5082,8 +5074,20 @@
   ],
   "trk:humanoid:2ebe4e2d2395": [
    3028
+  ],
+  "nebius:2026-12-28": [
+   1096
+  ],
+  "trk:t-0a23e71f:5290c52167de": [
+   3029
+  ],
+  "trk:nvda:8b247689a0ad": [
+   3030
+  ],
+  "trk:humanoid:d26ae8e78b7f": [
+   3031
   ]
  },
  "topics": {},
- "topic_fail_at": 1798413607.834942
+ "topic_fail_at": 1798420358.189694
 }
