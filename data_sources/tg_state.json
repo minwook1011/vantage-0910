@@ -1825,6 +1825,7 @@
   "trk:howard-marks:1ee9b3a2267b",
   "trk:howard-marks:783c303fb6bc",
   "trk:humanoid:0321028a8f1a",
+  "trk:humanoid:2b2f1211f585",
   "trk:humanoid:2ebe4e2d2395",
   "trk:humanoid:6c02016a1e53",
   "trk:humanoid:83984ad068d8",
@@ -2390,6 +2391,7 @@
   "trk:open-ai:fea4ee1d4e06",
   "trk:open-ai:fedd0346a0f3",
   "trk:t-0a23e71f:044490d5aca4",
+  "trk:t-0a23e71f:061f94e9fa5f",
   "trk:t-0a23e71f:077908a0702a",
   "trk:t-0a23e71f:07b774817a81",
   "trk:t-0a23e71f:101ac6ba7982",
@@ -2423,6 +2425,7 @@
   "trk:t-0a23e71f:6fd88e17808f",
   "trk:t-0a23e71f:70937aa15a5c",
   "trk:t-0a23e71f:7e3f7ad4013a",
+  "trk:t-0a23e71f:850a5370b9f9",
   "trk:t-0a23e71f:8adf2ed61788",
   "trk:t-0a23e71f:8ced1de6ed4f",
   "trk:t-0a23e71f:927a3d1bf685",
@@ -2642,6 +2645,7 @@
   "trk:t-678e8450:6525fedbad8d",
   "trk:t-678e8450:661164b5053d",
   "trk:t-678e8450:675b69966756",
+  "trk:t-678e8450:67e5e74c6b97",
   "trk:t-678e8450:690b7e9402d9",
   "trk:t-678e8450:692149035b80",
   "trk:t-678e8450:6a31cf43afff",
@@ -2694,6 +2698,7 @@
   "trk:t-678e8450:94fdf147481f",
   "trk:t-678e8450:9592c57c3579",
   "trk:t-678e8450:96014dec50f8",
+  "trk:t-678e8450:96c6d9d30962",
   "trk:t-678e8450:96cdee71182f",
   "trk:t-678e8450:982422062021",
   "trk:t-678e8450:9956566a28ac",
@@ -2793,6 +2798,7 @@
   "trk:t-678e8450:f4abf42961de",
   "trk:t-678e8450:f6f29b071b3c",
   "trk:t-678e8450:f7b05899c293",
+  "trk:t-678e8450:f7be06364b3e",
   "trk:t-678e8450:f83204f795e7",
   "trk:t-678e8450:f98389c2f97f",
   "trk:t-678e8450:fa336398c4f0",
@@ -2808,6 +2814,7 @@
   "trk:t-759fd052:057ee3053233",
   "trk:t-759fd052:05bcc7f6a103",
   "trk:t-759fd052:05e50319e05b",
+  "trk:t-759fd052:067d6cd21c15",
   "trk:t-759fd052:0746eb3029fe",
   "trk:t-759fd052:077208f3c3a7",
   "trk:t-759fd052:093ef517a4de",
@@ -3551,27 +3558,6 @@
   "weekly:2026-12-21"
  ],
  "msg": {
-  "trk:t-3f524a5b:b82e8df2fa88": [
-   2629
-  ],
-  "trk:t-759fd052:d09d642b8d60": [
-   2630
-  ],
-  "trk:blog-ranto28:636cd82babf3": [
-   2631
-  ],
-  "trk:nvda:f068ee9c730d": [
-   2632
-  ],
-  "trk:t-678e8450:0ef46d2893b5": [
-   2633
-  ],
-  "trk:t-678e8450:53b18095f3c3": [
-   2634
-  ],
-  "trk:t-678e8450:c57b80686ce0": [
-   2635
-  ],
   "trk:t-678e8450:d5b5439d983a": [
    2636
   ],
@@ -5098,6 +5084,27 @@
   ],
   "gpu:2026-12-27": [
    1101
+  ],
+  "trk:t-0a23e71f:850a5370b9f9": [
+   3043
+  ],
+  "trk:t-0a23e71f:061f94e9fa5f": [
+   3044
+  ],
+  "trk:t-759fd052:067d6cd21c15": [
+   3045
+  ],
+  "trk:t-678e8450:67e5e74c6b97": [
+   3046
+  ],
+  "trk:t-678e8450:96c6d9d30962": [
+   3047
+  ],
+  "trk:t-678e8450:f7be06364b3e": [
+   3048
+  ],
+  "trk:humanoid:2b2f1211f585": [
+   3049
   ]
  },
  "topics": {},
