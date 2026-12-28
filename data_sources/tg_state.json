@@ -1143,6 +1143,7 @@
   "trk:blog-egzion:ebc8d90fc801",
   "trk:blog-egzion:ec424224f1c6",
   "trk:blog-egzion:ecfaad854cad",
+  "trk:blog-egzion:u12c47de2ac5",
   "trk:blog-pillion21:03c47efe284a",
   "trk:blog-pillion21:04f96c51290d",
   "trk:blog-pillion21:774a88fbca68",
@@ -1277,6 +1278,7 @@
   "trk:blog-ranto28:fe6ef5f4eff1",
   "trk:blog-ranto28:u0cf3ebd6e2e",
   "trk:blog-ranto28:u311be319891",
+  "trk:blog-ranto28:u355a38d7789",
   "trk:blog-ranto28:u7c300c98c30",
   "trk:blog-ranto28:u7ca97a71c3e",
   "trk:blog-ranto28:ud4b0ec46950",
@@ -1832,6 +1834,7 @@
   "trk:humanoid:c79699629990",
   "trk:humanoid:d26ae8e78b7f",
   "trk:humanoid:e070bd843352",
+  "trk:humanoid:f4f4baccd9fd",
   "trk:jp-humanoid:eb5f7a4c543a",
   "trk:jp-ldp-policy:0425fa598458",
   "trk:jp-ldp-policy:0550e4d76a65",
@@ -2453,6 +2456,7 @@
   "trk:t-31ce370d:d579be2ba652",
   "trk:t-31ce370d:d968293030c7",
   "trk:t-31ce370d:eba3798b2474",
+  "trk:t-3f524a5b:0698263cc53b",
   "trk:t-3f524a5b:06c81d67fb52",
   "trk:t-3f524a5b:1be0b5bd8e85",
   "trk:t-3f524a5b:1ca17d947542",
@@ -2552,10 +2556,12 @@
   "trk:t-678e8450:19eea422b6d8",
   "trk:t-678e8450:1b97c964810c",
   "trk:t-678e8450:1bcfe82b9b16",
+  "trk:t-678e8450:1cd6d2a7f167",
   "trk:t-678e8450:1d826e68d651",
   "trk:t-678e8450:1fd7feaa3ca3",
   "trk:t-678e8450:1ff07327ea36",
   "trk:t-678e8450:2178d2d65e64",
+  "trk:t-678e8450:21dff734e296",
   "trk:t-678e8450:221849a83cb0",
   "trk:t-678e8450:2297c78d1450",
   "trk:t-678e8450:22abe72aa548",
@@ -2580,6 +2586,7 @@
   "trk:t-678e8450:2fe9ad54a64c",
   "trk:t-678e8450:304c7a769ca5",
   "trk:t-678e8450:30c5641ad3ba",
+  "trk:t-678e8450:31339e59c0ef",
   "trk:t-678e8450:318c4ca3e30f",
   "trk:t-678e8450:31b26aff29a2",
   "trk:t-678e8450:332493dca85d",
@@ -2651,6 +2658,7 @@
   "trk:t-678e8450:75cfe7a01f7c",
   "trk:t-678e8450:7616fc73c6cc",
   "trk:t-678e8450:763eae4239fc",
+  "trk:t-678e8450:77d095de7625",
   "trk:t-678e8450:782af3346485",
   "trk:t-678e8450:791c5805e620",
   "trk:t-678e8450:798a990a6cce",
@@ -2701,6 +2709,7 @@
   "trk:t-678e8450:a477e7691b3a",
   "trk:t-678e8450:a5428e26fd43",
   "trk:t-678e8450:a683be3743ee",
+  "trk:t-678e8450:a79ffb781836",
   "trk:t-678e8450:a9c1785e0367",
   "trk:t-678e8450:abce50538b5f",
   "trk:t-678e8450:abf31383da4a",
@@ -3539,36 +3548,6 @@
   "weekly:2026-12-21"
  ],
  "msg": {
-  "trk:googl:9283564cf210": [
-   2621
-  ],
-  "trk:blog-ranto28:057cbd4ec3ac": [
-   2622
-  ],
-  "trk:x-rihardjarc:103383f8fa8d": [
-   2623
-  ],
-  "digest:2026-12-16:us": [
-   953,
-   954
-  ],
-  "macro:2026-12-15": [
-   955,
-   956,
-   957
-  ],
-  "trk:amzn:82a45e700461": [
-   2624
-  ],
-  "trk:msft:6b66d35eb601": [
-   2625
-  ],
-  "trk:open-ai:56a0d9201157": [
-   2626
-  ],
-  "trk:open-ai:a1440eade751": [
-   2627
-  ],
   "trk:x-rihardjarc:3abb2a9c176f": [
    2628
   ],
@@ -5091,6 +5070,33 @@
   ],
   "usdkrw:2026-12-28": [
    1100
+  ],
+  "trk:t-3f524a5b:0698263cc53b": [
+   3032
+  ],
+  "trk:blog-ranto28:u355a38d7789": [
+   3033
+  ],
+  "trk:blog-egzion:u12c47de2ac5": [
+   3034
+  ],
+  "trk:t-678e8450:31339e59c0ef": [
+   3035
+  ],
+  "trk:t-678e8450:21dff734e296": [
+   3036
+  ],
+  "trk:t-678e8450:77d095de7625": [
+   3037
+  ],
+  "trk:t-678e8450:a79ffb781836": [
+   3038
+  ],
+  "trk:t-678e8450:1cd6d2a7f167": [
+   3039
+  ],
+  "trk:humanoid:f4f4baccd9fd": [
+   3040
   ]
  },
  "topics": {},
