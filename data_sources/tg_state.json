@@ -672,6 +672,7 @@
   "or:2026-12-24",
   "or:2026-12-25",
   "or:2026-12-26",
+  "or:2026-12-27",
   "pod:2026-10-05-ca-building-the-total-portfolio-at-ontario-teachers",
   "pod:2026-10-06-ilb-andrew-huberman-the-frontier-of-neurotechnology",
   "pod:2026-10-08-ca-real-estate-credit-over-yield-at-invesco-charlie",
@@ -3533,12 +3534,10 @@
   "weekly:2026-11-23",
   "weekly:2026-11-30",
   "weekly:2026-12-07",
-  "weekly:2026-12-14"
+  "weekly:2026-12-14",
+  "weekly:2026-12-21"
  ],
  "msg": {
-  "trk:jp-ldp-policy:425c462082da": [
-   2619
-  ],
   "pod:2026-12-15-ilb-todd-combs-on-learning-from-buffett-backing-anth": [
    2620
   ],
@@ -5086,6 +5085,11 @@
   ],
   "trk:humanoid:d26ae8e78b7f": [
    3031
+  ],
+  "or:2026-12-27|weekly:2026-12-21": [
+   1097,
+   1098,
+   1099
   ]
  },
  "topics": {},
