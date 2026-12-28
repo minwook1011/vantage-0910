@@ -10,7 +10,7 @@
    "name": "Apple Inc.",
    "sector": "Information Technology",
    "currency": "USD",
-   "mcap": 4908390023168,
+   "mcap": 5023339642880,
    "mcap_rank": 1
   },
   {
@@ -22,20 +22,8 @@
    "name": "Alphabet Inc. (Class A)",
    "sector": "Communication Services",
    "currency": "USD",
-   "mcap": 3472931946496,
+   "mcap": 3601035427840,
    "mcap_rank": 2
-  },
-  {
-   "ticker": "NVDA",
-   "yahoo": "NVDA",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Nvidia",
-   "sector": "Information Technology",
-   "currency": "USD",
-   "mcap": 3389279961088,
-   "mcap_rank": 3
   },
   {
    "ticker": "MSFT",
@@ -46,7 +34,19 @@
    "name": "Microsoft",
    "sector": "Information Technology",
    "currency": "USD",
-   "mcap": 3357753737216,
+   "mcap": 3465285206016,
+   "mcap_rank": 3
+  },
+  {
+   "ticker": "NVDA",
+   "yahoo": "NVDA",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Nvidia",
+   "sector": "Information Technology",
+   "currency": "USD",
+   "mcap": 3403919917056,
    "mcap_rank": 4
   },
   {
@@ -58,7 +58,7 @@
    "name": "Amazon",
    "sector": "Consumer Discretionary",
    "currency": "USD",
-   "mcap": 2858777575424,
+   "mcap": 2965070413824,
    "mcap_rank": 5
   },
   {
@@ -70,7 +70,7 @@
    "name": "Broadcom",
    "sector": "Information Technology",
    "currency": "USD",
-   "mcap": 1870773878784,
+   "mcap": 1905840619520,
    "mcap_rank": 6
   },
   {
@@ -82,7 +82,7 @@
    "name": "Meta Platforms",
    "sector": "Communication Services",
    "currency": "USD",
-   "mcap": 1821219618816,
+   "mcap": 1883668611072,
    "mcap_rank": 7
   },
   {
@@ -94,7 +94,7 @@
    "name": "Tesla, Inc.",
    "sector": "Consumer Discretionary",
    "currency": "USD",
-   "mcap": 1554738315264,
+   "mcap": 1555489226752,
    "mcap_rank": 8
   },
   {
@@ -106,7 +106,7 @@
    "name": "Berkshire Hathaway",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 1224084291584,
+   "mcap": 1248877477888,
    "mcap_rank": 9
   },
   {
@@ -118,7 +118,7 @@
    "name": "Lilly (Eli)",
    "sector": "Health Care",
    "currency": "USD",
-   "mcap": 1171329646592,
+   "mcap": 1202336563200,
    "mcap_rank": 10
   },
   {
@@ -130,7 +130,7 @@
    "name": "Walmart",
    "sector": "Consumer Staples",
    "currency": "USD",
-   "mcap": 964311252992,
+   "mcap": 987512373248,
    "mcap_rank": 11
   },
   {
@@ -142,19 +142,19 @@
    "name": "Micron Technology",
    "sector": "Information Technology",
    "currency": "USD",
-   "mcap": 911726346240,
+   "mcap": 859512700928,
    "mcap_rank": 12
   },
   {
-   "ticker": "AMD",
-   "yahoo": "AMD",
+   "ticker": "V",
+   "yahoo": "V",
    "market": "S&P500",
    "added_at": "2026-09-27",
    "added_by": "S&P500 시총 상위 200",
-   "name": "Advanced Micro Devices",
-   "sector": "Information Technology",
+   "name": "Visa Inc.",
+   "sector": "Financials",
    "currency": "USD",
-   "mcap": 848783867904,
+   "mcap": 834106097664,
    "mcap_rank": 13
   },
   {
@@ -166,19 +166,19 @@
    "name": "JPMorgan Chase",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 807916142592,
+   "mcap": 827222392832,
    "mcap_rank": 14
   },
   {
-   "ticker": "V",
-   "yahoo": "V",
+   "ticker": "AMD",
+   "yahoo": "AMD",
    "market": "S&P500",
    "added_at": "2026-09-27",
    "added_by": "S&P500 시총 상위 200",
-   "name": "Visa Inc.",
-   "sector": "Financials",
+   "name": "Advanced Micro Devices",
+   "sector": "Information Technology",
    "currency": "USD",
-   "mcap": 798311514112,
+   "mcap": 796252045312,
    "mcap_rank": 15
   },
   {
@@ -190,7 +190,7 @@
    "name": "ExxonMobil",
    "sector": "Energy",
    "currency": "USD",
-   "mcap": 629464825856,
+   "mcap": 653328318464,
    "mcap_rank": 16
   },
   {
@@ -202,7 +202,7 @@
    "name": "Johnson & Johnson",
    "sector": "Health Care",
    "currency": "USD",
-   "mcap": 611721609216,
+   "mcap": 620508348416,
    "mcap_rank": 17
   },
   {
@@ -214,7 +214,7 @@
    "name": "Mastercard",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 570446118912,
+   "mcap": 597182513152,
    "mcap_rank": 18
   },
   {
@@ -226,7 +226,7 @@
    "name": "Cisco",
    "sector": "Information Technology",
    "currency": "USD",
-   "mcap": 516342448128,
+   "mcap": 525252362240,
    "mcap_rank": 19
   },
   {
@@ -238,7 +238,7 @@
    "name": "AbbVie",
    "sector": "Health Care",
    "currency": "USD",
-   "mcap": 504071159808,
+   "mcap": 517239865344,
    "mcap_rank": 20
   },
   {
@@ -250,7 +250,7 @@
    "name": "Palantir Technologies",
    "sector": "Information Technology",
    "currency": "USD",
-   "mcap": 492163956736,
+   "mcap": 501561032704,
    "mcap_rank": 21
   },
   {
@@ -262,32 +262,8 @@
    "name": "Costco",
    "sector": "Consumer Staples",
    "currency": "USD",
-   "mcap": 461976829952,
+   "mcap": 466765152256,
    "mcap_rank": 22
-  },
-  {
-   "ticker": "PG",
-   "yahoo": "PG",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Procter & Gamble",
-   "sector": "Consumer Staples",
-   "currency": "USD",
-   "mcap": 403943227392,
-   "mcap_rank": 23
-  },
-  {
-   "ticker": "KO",
-   "yahoo": "KO",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Coca-Cola Company (The)",
-   "sector": "Consumer Staples",
-   "currency": "USD",
-   "mcap": 401711628288,
-   "mcap_rank": 24
   },
   {
    "ticker": "PANW",
@@ -298,8 +274,8 @@
    "name": "Palo Alto Networks",
    "sector": "Information Technology",
    "currency": "USD",
-   "mcap": 400196468736,
-   "mcap_rank": 25
+   "mcap": 411279949824,
+   "mcap_rank": 23
   },
   {
    "ticker": "CVX",
@@ -310,7 +286,31 @@
    "name": "Chevron Corporation",
    "sector": "Energy",
    "currency": "USD",
-   "mcap": 391362969600,
+   "mcap": 409236406272,
+   "mcap_rank": 24
+  },
+  {
+   "ticker": "PG",
+   "yahoo": "PG",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Procter & Gamble",
+   "sector": "Consumer Staples",
+   "currency": "USD",
+   "mcap": 409065553920,
+   "mcap_rank": 25
+  },
+  {
+   "ticker": "KO",
+   "yahoo": "KO",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Coca-Cola Company (The)",
+   "sector": "Consumer Staples",
+   "currency": "USD",
+   "mcap": 404679950336,
    "mcap_rank": 26
   },
   {
@@ -322,7 +322,7 @@
    "name": "Oracle Corporation",
    "sector": "Information Technology",
    "currency": "USD",
-   "mcap": 378177781760,
+   "mcap": 376859230208,
    "mcap_rank": 27
   },
   {
@@ -334,7 +334,7 @@
    "name": "GE Aerospace",
    "sector": "Industrials",
    "currency": "USD",
-   "mcap": 350760992768,
+   "mcap": 372130709504,
    "mcap_rank": 28
   },
   {
@@ -346,7 +346,7 @@
    "name": "Merck & Co.",
    "sector": "Health Care",
    "currency": "USD",
-   "mcap": 335322742784,
+   "mcap": 342324019200,
    "mcap_rank": 29
   },
   {
@@ -358,7 +358,7 @@
    "name": "Home Depot (The)",
    "sector": "Consumer Discretionary",
    "currency": "USD",
-   "mcap": 331486527488,
+   "mcap": 331686084608,
    "mcap_rank": 30
   },
   {
@@ -370,20 +370,8 @@
    "name": "Bank of America",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 321273757696,
+   "mcap": 327414939648,
    "mcap_rank": 31
-  },
-  {
-   "ticker": "INTC",
-   "yahoo": "INTC",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Intel",
-   "sector": "Information Technology",
-   "currency": "USD",
-   "mcap": 312521981952,
-   "mcap_rank": 32
   },
   {
    "ticker": "UNH",
@@ -394,7 +382,19 @@
    "name": "UnitedHealth Group",
    "sector": "Health Care",
    "currency": "USD",
-   "mcap": 311170727936,
+   "mcap": 313921536000,
+   "mcap_rank": 32
+  },
+  {
+   "ticker": "INTC",
+   "yahoo": "INTC",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Intel",
+   "sector": "Information Technology",
+   "currency": "USD",
+   "mcap": 303327051776,
    "mcap_rank": 33
   },
   {
@@ -406,7 +406,7 @@
    "name": "Arista Networks",
    "sector": "Information Technology",
    "currency": "USD",
-   "mcap": 285781622784,
+   "mcap": 296318369792,
    "mcap_rank": 34
   },
   {
@@ -418,20 +418,8 @@
    "name": "Philip Morris International",
    "sector": "Consumer Staples",
    "currency": "USD",
-   "mcap": 282023165952,
+   "mcap": 287369330688,
    "mcap_rank": 35
-  },
-  {
-   "ticker": "TXN",
-   "yahoo": "TXN",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Texas Instruments",
-   "sector": "Information Technology",
-   "currency": "USD",
-   "mcap": 274039701504,
-   "mcap_rank": 36
   },
   {
    "ticker": "RTX",
@@ -442,8 +430,8 @@
    "name": "RTX Corporation",
    "sector": "Industrials",
    "currency": "USD",
-   "mcap": 272182149120,
-   "mcap_rank": 37
+   "mcap": 285244751872,
+   "mcap_rank": 36
   },
   {
    "ticker": "TMO",
@@ -454,44 +442,8 @@
    "name": "Thermo Fisher Scientific",
    "sector": "Health Care",
    "currency": "USD",
-   "mcap": 263951810560,
-   "mcap_rank": 38
-  },
-  {
-   "ticker": "CRWD",
-   "yahoo": "CRWD",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "CrowdStrike",
-   "sector": "Information Technology",
-   "currency": "USD",
-   "mcap": 262946406400,
-   "mcap_rank": 39
-  },
-  {
-   "ticker": "MS",
-   "yahoo": "MS",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Morgan Stanley",
-   "sector": "Financials",
-   "currency": "USD",
-   "mcap": 262919618560,
-   "mcap_rank": 40
-  },
-  {
-   "ticker": "IBM",
-   "yahoo": "IBM",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "IBM",
-   "sector": "Information Technology",
-   "currency": "USD",
-   "mcap": 261401509888,
-   "mcap_rank": 41
+   "mcap": 269835599872,
+   "mcap_rank": 37
   },
   {
    "ticker": "CAT",
@@ -502,19 +454,67 @@
    "name": "Caterpillar Inc.",
    "sector": "Industrials",
    "currency": "USD",
-   "mcap": 261336596480,
-   "mcap_rank": 42
+   "mcap": 269422313472,
+   "mcap_rank": 38
   },
   {
-   "ticker": "AMAT",
-   "yahoo": "AMAT",
+   "ticker": "NFLX",
+   "yahoo": "NFLX",
    "market": "S&P500",
    "added_at": "2026-09-27",
    "added_by": "S&P500 시총 상위 200",
-   "name": "Applied Materials",
+   "name": "Netflix",
+   "sector": "Communication Services",
+   "currency": "USD",
+   "mcap": 269333905408,
+   "mcap_rank": 39
+  },
+  {
+   "ticker": "IBM",
+   "yahoo": "IBM",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "IBM",
    "sector": "Information Technology",
    "currency": "USD",
-   "mcap": 258382495744,
+   "mcap": 268915228672,
+   "mcap_rank": 40
+  },
+  {
+   "ticker": "TXN",
+   "yahoo": "TXN",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Texas Instruments",
+   "sector": "Information Technology",
+   "currency": "USD",
+   "mcap": 268365201408,
+   "mcap_rank": 41
+  },
+  {
+   "ticker": "CRWD",
+   "yahoo": "CRWD",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "CrowdStrike",
+   "sector": "Information Technology",
+   "currency": "USD",
+   "mcap": 267584094208,
+   "mcap_rank": 42
+  },
+  {
+   "ticker": "MS",
+   "yahoo": "MS",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Morgan Stanley",
+   "sector": "Financials",
+   "currency": "USD",
+   "mcap": 263622983680,
    "mcap_rank": 43
   },
   {
@@ -526,44 +526,8 @@
    "name": "Amgen",
    "sector": "Health Care",
    "currency": "USD",
-   "mcap": 257225048064,
+   "mcap": 257711865856,
    "mcap_rank": 44
-  },
-  {
-   "ticker": "NFLX",
-   "yahoo": "NFLX",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Netflix",
-   "sector": "Communication Services",
-   "currency": "USD",
-   "mcap": 252662235136,
-   "mcap_rank": 45
-  },
-  {
-   "ticker": "LRCX",
-   "yahoo": "LRCX",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Lam Research",
-   "sector": "Information Technology",
-   "currency": "USD",
-   "mcap": 246311518208,
-   "mcap_rank": 46
-  },
-  {
-   "ticker": "GS",
-   "yahoo": "GS",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Goldman Sachs",
-   "sector": "Financials",
-   "currency": "USD",
-   "mcap": 237358596096,
-   "mcap_rank": 47
   },
   {
    "ticker": "WFC",
@@ -574,8 +538,32 @@
    "name": "Wells Fargo",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 235345068032,
-   "mcap_rank": 48
+   "mcap": 239667724288,
+   "mcap_rank": 45
+  },
+  {
+   "ticker": "GS",
+   "yahoo": "GS",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Goldman Sachs",
+   "sector": "Financials",
+   "currency": "USD",
+   "mcap": 236282740736,
+   "mcap_rank": 46
+  },
+  {
+   "ticker": "AMAT",
+   "yahoo": "AMAT",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Applied Materials",
+   "sector": "Information Technology",
+   "currency": "USD",
+   "mcap": 234186178560,
+   "mcap_rank": 47
   },
   {
    "ticker": "LIN",
@@ -586,7 +574,19 @@
    "name": "Linde plc",
    "sector": "Materials",
    "currency": "USD",
-   "mcap": 226856239104,
+   "mcap": 233329328128,
+   "mcap_rank": 48
+  },
+  {
+   "ticker": "DIS",
+   "yahoo": "DIS",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Walt Disney Company (The)",
+   "sector": "Communication Services",
+   "currency": "USD",
+   "mcap": 232753217536,
    "mcap_rank": 49
   },
   {
@@ -598,19 +598,19 @@
    "name": "Dell Technologies",
    "sector": "Information Technology",
    "currency": "USD",
-   "mcap": 220886269952,
+   "mcap": 230526074880,
    "mcap_rank": 50
   },
   {
-   "ticker": "DIS",
-   "yahoo": "DIS",
+   "ticker": "LRCX",
+   "yahoo": "LRCX",
    "market": "S&P500",
    "added_at": "2026-09-27",
    "added_by": "S&P500 시총 상위 200",
-   "name": "Walt Disney Company (The)",
-   "sector": "Communication Services",
+   "name": "Lam Research",
+   "sector": "Information Technology",
    "currency": "USD",
-   "mcap": 220540780544,
+   "mcap": 223664062464,
    "mcap_rank": 51
   },
   {
@@ -622,7 +622,7 @@
    "name": "GE Vernova",
    "sector": "Industrials",
    "currency": "USD",
-   "mcap": 216415846400,
+   "mcap": 215378313216,
    "mcap_rank": 52
   },
   {
@@ -634,7 +634,7 @@
    "name": "Verizon",
    "sector": "Communication Services",
    "currency": "USD",
-   "mcap": 207685828608,
+   "mcap": 212576452608,
    "mcap_rank": 53
   },
   {
@@ -646,32 +646,8 @@
    "name": "American Express",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 202654220288,
+   "mcap": 205631471616,
    "mcap_rank": 54
-  },
-  {
-   "ticker": "MCD",
-   "yahoo": "MCD",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "McDonald's",
-   "sector": "Consumer Discretionary",
-   "currency": "USD",
-   "mcap": 199454785536,
-   "mcap_rank": 55
-  },
-  {
-   "ticker": "KLAC",
-   "yahoo": "KLAC",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "KLA Corporation",
-   "sector": "Information Technology",
-   "currency": "USD",
-   "mcap": 199118733312,
-   "mcap_rank": 56
   },
   {
    "ticker": "GILD",
@@ -682,7 +658,31 @@
    "name": "Gilead Sciences",
    "sector": "Health Care",
    "currency": "USD",
-   "mcap": 194187395072,
+   "mcap": 202584506368,
+   "mcap_rank": 55
+  },
+  {
+   "ticker": "MCD",
+   "yahoo": "MCD",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "McDonald's",
+   "sector": "Consumer Discretionary",
+   "currency": "USD",
+   "mcap": 202581393408,
+   "mcap_rank": 56
+  },
+  {
+   "ticker": "WELL",
+   "yahoo": "WELL",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Welltower",
+   "sector": "Real Estate",
+   "currency": "USD",
+   "mcap": 195734437888,
    "mcap_rank": 57
   },
   {
@@ -694,7 +694,7 @@
    "name": "Amphenol",
    "sector": "Information Technology",
    "currency": "USD",
-   "mcap": 194133327872,
+   "mcap": 193762934784,
    "mcap_rank": 58
   },
   {
@@ -706,19 +706,19 @@
    "name": "PepsiCo",
    "sector": "Consumer Staples",
    "currency": "USD",
-   "mcap": 189925228544,
+   "mcap": 193413840896,
    "mcap_rank": 59
   },
   {
-   "ticker": "WELL",
-   "yahoo": "WELL",
+   "ticker": "ABT",
+   "yahoo": "ABT",
    "market": "S&P500",
    "added_at": "2026-09-27",
    "added_by": "S&P500 시총 상위 200",
-   "name": "Welltower",
-   "sector": "Real Estate",
+   "name": "Abbott Laboratories",
+   "sector": "Health Care",
    "currency": "USD",
-   "mcap": 185948094464,
+   "mcap": 187101659136,
    "mcap_rank": 60
   },
   {
@@ -730,44 +730,8 @@
    "name": "Citigroup",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 182800793600,
+   "mcap": 185747046400,
    "mcap_rank": 61
-  },
-  {
-   "ticker": "ABT",
-   "yahoo": "ABT",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Abbott Laboratories",
-   "sector": "Health Care",
-   "currency": "USD",
-   "mcap": 181732638720,
-   "mcap_rank": 62
-  },
-  {
-   "ticker": "QCOM",
-   "yahoo": "QCOM",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Qualcomm",
-   "sector": "Information Technology",
-   "currency": "USD",
-   "mcap": 180669513728,
-   "mcap_rank": 63
-  },
-  {
-   "ticker": "ADI",
-   "yahoo": "ADI",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Analog Devices",
-   "sector": "Information Technology",
-   "currency": "USD",
-   "mcap": 177214636032,
-   "mcap_rank": 64
   },
   {
    "ticker": "TMUS",
@@ -778,7 +742,43 @@
    "name": "T-Mobile US",
    "sector": "Communication Services",
    "currency": "USD",
-   "mcap": 174737604608,
+   "mcap": 183137632256,
+   "mcap_rank": 62
+  },
+  {
+   "ticker": "KLAC",
+   "yahoo": "KLAC",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "KLA Corporation",
+   "sector": "Information Technology",
+   "currency": "USD",
+   "mcap": 180590608384,
+   "mcap_rank": 63
+  },
+  {
+   "ticker": "QCOM",
+   "yahoo": "QCOM",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Qualcomm",
+   "sector": "Information Technology",
+   "currency": "USD",
+   "mcap": 176400203776,
+   "mcap_rank": 64
+  },
+  {
+   "ticker": "BLK",
+   "yahoo": "BLK",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "BlackRock",
+   "sector": "Financials",
+   "currency": "USD",
+   "mcap": 176356179968,
    "mcap_rank": 65
   },
   {
@@ -790,19 +790,19 @@
    "name": "NextEra Energy",
    "sector": "Utilities",
    "currency": "USD",
-   "mcap": 172482445312,
+   "mcap": 176068837376,
    "mcap_rank": 66
   },
   {
-   "ticker": "BLK",
-   "yahoo": "BLK",
+   "ticker": "ADI",
+   "yahoo": "ADI",
    "market": "S&P500",
    "added_at": "2026-09-27",
    "added_by": "S&P500 시총 상위 200",
-   "name": "BlackRock",
-   "sector": "Financials",
+   "name": "Analog Devices",
+   "sector": "Information Technology",
    "currency": "USD",
-   "mcap": 170840195072,
+   "mcap": 173435289600,
    "mcap_rank": 67
   },
   {
@@ -814,7 +814,7 @@
    "name": "Deere & Company",
    "sector": "Industrials",
    "currency": "USD",
-   "mcap": 167897595904,
+   "mcap": 172888178688,
    "mcap_rank": 68
   },
   {
@@ -826,7 +826,7 @@
    "name": "Union Pacific Corporation",
    "sector": "Industrials",
    "currency": "USD",
-   "mcap": 167531085824,
+   "mcap": 172392054784,
    "mcap_rank": 69
   },
   {
@@ -838,7 +838,7 @@
    "name": "Danaher Corporation",
    "sector": "Health Care",
    "currency": "USD",
-   "mcap": 164042276864,
+   "mcap": 168488599552,
    "mcap_rank": 70
   },
   {
@@ -850,7 +850,7 @@
    "name": "AppLovin",
    "sector": "Communication Services",
    "currency": "USD",
-   "mcap": 162914369536,
+   "mcap": 167533002752,
    "mcap_rank": 71
   },
   {
@@ -862,7 +862,7 @@
    "name": "Charles Schwab Corporation",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 160138985472,
+   "mcap": 164902780928,
    "mcap_rank": 72
   },
   {
@@ -874,20 +874,8 @@
    "name": "AT&T",
    "sector": "Communication Services",
    "currency": "USD",
-   "mcap": 159115509760,
+   "mcap": 164639424512,
    "mcap_rank": 73
-  },
-  {
-   "ticker": "MRVL",
-   "yahoo": "MRVL",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Marvell Technology",
-   "sector": "Information Technology",
-   "currency": "USD",
-   "mcap": 157555392512,
-   "mcap_rank": 74
   },
   {
    "ticker": "COP",
@@ -898,8 +886,8 @@
    "name": "ConocoPhillips",
    "sector": "Energy",
    "currency": "USD",
-   "mcap": 153478922240,
-   "mcap_rank": 75
+   "mcap": 161081344000,
+   "mcap_rank": 74
   },
   {
    "ticker": "TJX",
@@ -910,8 +898,8 @@
    "name": "TJX Companies",
    "sector": "Consumer Discretionary",
    "currency": "USD",
-   "mcap": 153190973440,
-   "mcap_rank": 76
+   "mcap": 152720490496,
+   "mcap_rank": 75
   },
   {
    "ticker": "PFE",
@@ -922,8 +910,8 @@
    "name": "Pfizer",
    "sector": "Health Care",
    "currency": "USD",
-   "mcap": 146999230464,
-   "mcap_rank": 77
+   "mcap": 152243093504,
+   "mcap_rank": 76
   },
   {
    "ticker": "ISRG",
@@ -934,32 +922,8 @@
    "name": "Intuitive Surgical",
    "sector": "Health Care",
    "currency": "USD",
-   "mcap": 144720281600,
-   "mcap_rank": 78
-  },
-  {
-   "ticker": "STX",
-   "yahoo": "STX",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Seagate Technology",
-   "sector": "Information Technology",
-   "currency": "USD",
-   "mcap": 140851806208,
-   "mcap_rank": 79
-  },
-  {
-   "ticker": "BX",
-   "yahoo": "BX",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Blackstone Inc.",
-   "sector": "Financials",
-   "currency": "USD",
-   "mcap": 140311232512,
-   "mcap_rank": 80
+   "mcap": 151927013376,
+   "mcap_rank": 77
   },
   {
    "ticker": "FTNT",
@@ -970,8 +934,20 @@
    "name": "Fortinet",
    "sector": "Information Technology",
    "currency": "USD",
-   "mcap": 139462606848,
-   "mcap_rank": 81
+   "mcap": 148514226176,
+   "mcap_rank": 78
+  },
+  {
+   "ticker": "MRVL",
+   "yahoo": "MRVL",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Marvell Technology",
+   "sector": "Information Technology",
+   "currency": "USD",
+   "mcap": 144434774016,
+   "mcap_rank": 79
   },
   {
    "ticker": "LMT",
@@ -982,8 +958,20 @@
    "name": "Lockheed Martin",
    "sector": "Industrials",
    "currency": "USD",
-   "mcap": 138870751232,
-   "mcap_rank": 82
+   "mcap": 144329392128,
+   "mcap_rank": 80
+  },
+  {
+   "ticker": "BX",
+   "yahoo": "BX",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Blackstone Inc.",
+   "sector": "Financials",
+   "currency": "USD",
+   "mcap": 142779973632,
+   "mcap_rank": 81
   },
   {
    "ticker": "IBKR",
@@ -994,20 +982,8 @@
    "name": "Interactive Brokers",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 138641555456,
-   "mcap_rank": 83
-  },
-  {
-   "ticker": "WDC",
-   "yahoo": "WDC",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Western Digital",
-   "sector": "Information Technology",
-   "currency": "USD",
-   "mcap": 136665423872,
-   "mcap_rank": 84
+   "mcap": 141197328384,
+   "mcap_rank": 82
   },
   {
    "ticker": "CB",
@@ -1018,8 +994,20 @@
    "name": "Chubb Limited",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 135470014464,
-   "mcap_rank": 85
+   "mcap": 138687119360,
+   "mcap_rank": 83
+  },
+  {
+   "ticker": "STX",
+   "yahoo": "STX",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Seagate Technology",
+   "sector": "Information Technology",
+   "currency": "USD",
+   "mcap": 137973121024,
+   "mcap_rank": 84
   },
   {
    "ticker": "SPGI",
@@ -1030,7 +1018,19 @@
    "name": "S&P Global",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 133739560960,
+   "mcap": 136296480768,
+   "mcap_rank": 85
+  },
+  {
+   "ticker": "WDC",
+   "yahoo": "WDC",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Western Digital",
+   "sector": "Information Technology",
+   "currency": "USD",
+   "mcap": 134670278656,
    "mcap_rank": 86
   },
   {
@@ -1042,7 +1042,7 @@
    "name": "Vertex Pharmaceuticals",
    "sector": "Health Care",
    "currency": "USD",
-   "mcap": 133097144320,
+   "mcap": 133211226112,
    "mcap_rank": 87
   },
   {
@@ -1054,7 +1054,7 @@
    "name": "Accenture",
    "sector": "Information Technology",
    "currency": "USD",
-   "mcap": 131021692928,
+   "mcap": 133150834688,
    "mcap_rank": 88
   },
   {
@@ -1066,7 +1066,7 @@
    "name": "Progressive Corporation",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 130515976192,
+   "mcap": 133044551680,
    "mcap_rank": 89
   },
   {
@@ -1078,32 +1078,8 @@
    "name": "Eaton Corporation",
    "sector": "Industrials",
    "currency": "USD",
-   "mcap": 130279587840,
+   "mcap": 130256281600,
    "mcap_rank": 90
-  },
-  {
-   "ticker": "MO",
-   "yahoo": "MO",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Altria",
-   "sector": "Consumer Staples",
-   "currency": "USD",
-   "mcap": 127069945856,
-   "mcap_rank": 91
-  },
-  {
-   "ticker": "CRM",
-   "yahoo": "CRM",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Salesforce",
-   "sector": "Information Technology",
-   "currency": "USD",
-   "mcap": 125497360384,
-   "mcap_rank": 92
   },
   {
    "ticker": "PLD",
@@ -1114,8 +1090,20 @@
    "name": "Prologis",
    "sector": "Real Estate",
    "currency": "USD",
-   "mcap": 125286842368,
-   "mcap_rank": 93
+   "mcap": 129350926336,
+   "mcap_rank": 91
+  },
+  {
+   "ticker": "MO",
+   "yahoo": "MO",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Altria",
+   "sector": "Consumer Staples",
+   "currency": "USD",
+   "mcap": 128783286272,
+   "mcap_rank": 92
   },
   {
    "ticker": "BA",
@@ -1126,32 +1114,8 @@
    "name": "Boeing",
    "sector": "Industrials",
    "currency": "USD",
-   "mcap": 123891613696,
-   "mcap_rank": 94
-  },
-  {
-   "ticker": "ADP",
-   "yahoo": "ADP",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Automatic Data Processing",
-   "sector": "Industrials",
-   "currency": "USD",
-   "mcap": 122778075136,
-   "mcap_rank": 95
-  },
-  {
-   "ticker": "LOW",
-   "yahoo": "LOW",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Lowe's",
-   "sector": "Consumer Discretionary",
-   "currency": "USD",
-   "mcap": 122420658176,
-   "mcap_rank": 96
+   "mcap": 128551223296,
+   "mcap_rank": 93
   },
   {
    "ticker": "MCK",
@@ -1162,8 +1126,8 @@
    "name": "McKesson",
    "sector": "Health Care",
    "currency": "USD",
-   "mcap": 122265141248,
-   "mcap_rank": 97
+   "mcap": 126177968128,
+   "mcap_rank": 94
   },
   {
    "ticker": "UBER",
@@ -1174,7 +1138,43 @@
    "name": "Uber",
    "sector": "Industrials",
    "currency": "USD",
-   "mcap": 122166771712,
+   "mcap": 125923852288,
+   "mcap_rank": 95
+  },
+  {
+   "ticker": "ADP",
+   "yahoo": "ADP",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Automatic Data Processing",
+   "sector": "Industrials",
+   "currency": "USD",
+   "mcap": 125371645952,
+   "mcap_rank": 96
+  },
+  {
+   "ticker": "CRM",
+   "yahoo": "CRM",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Salesforce",
+   "sector": "Information Technology",
+   "currency": "USD",
+   "mcap": 124709314560,
+   "mcap_rank": 97
+  },
+  {
+   "ticker": "LOW",
+   "yahoo": "LOW",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Lowe's",
+   "sector": "Consumer Discretionary",
+   "currency": "USD",
+   "mcap": 123093917696,
    "mcap_rank": 98
   },
   {
@@ -1186,7 +1186,7 @@
    "name": "Starbucks",
    "sector": "Consumer Discretionary",
    "currency": "USD",
-   "mcap": 119573684224,
+   "mcap": 121603063808,
    "mcap_rank": 99
   },
   {
@@ -1198,7 +1198,7 @@
    "name": "Parker Hannifin",
    "sector": "Industrials",
    "currency": "USD",
-   "mcap": 118491897856,
+   "mcap": 120510701568,
    "mcap_rank": 100
   },
   {
@@ -1210,20 +1210,8 @@
    "name": "Medtronic",
    "sector": "Health Care",
    "currency": "USD",
-   "mcap": 114312314880,
+   "mcap": 115600031744,
    "mcap_rank": 101
-  },
-  {
-   "ticker": "BKNG",
-   "yahoo": "BKNG",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Booking Holdings",
-   "sector": "Consumer Discretionary",
-   "currency": "USD",
-   "mcap": 113949908992,
-   "mcap_rank": 102
   },
   {
    "ticker": "BMY",
@@ -1234,8 +1222,8 @@
    "name": "Bristol Myers Squibb",
    "sector": "Health Care",
    "currency": "USD",
-   "mcap": 112383844352,
-   "mcap_rank": 103
+   "mcap": 115552174080,
+   "mcap_rank": 102
   },
   {
    "ticker": "CME",
@@ -1246,8 +1234,8 @@
    "name": "CME Group",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 111775596544,
-   "mcap_rank": 104
+   "mcap": 115240394752,
+   "mcap_rank": 103
   },
   {
    "ticker": "SYK",
@@ -1258,7 +1246,19 @@
    "name": "Stryker Corporation",
    "sector": "Health Care",
    "currency": "USD",
-   "mcap": 110533640192,
+   "mcap": 113819000832,
+   "mcap_rank": 104
+  },
+  {
+   "ticker": "BKNG",
+   "yahoo": "BKNG",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Booking Holdings",
+   "sector": "Consumer Discretionary",
+   "currency": "USD",
+   "mcap": 113786290176,
    "mcap_rank": 105
   },
   {
@@ -1270,7 +1270,7 @@
    "name": "Newmont",
    "sector": "Materials",
    "currency": "USD",
-   "mcap": 110279188480,
+   "mcap": 112949911552,
    "mcap_rank": 106
   },
   {
@@ -1282,7 +1282,7 @@
    "name": "Airbnb",
    "sector": "Consumer Discretionary",
    "currency": "USD",
-   "mcap": 110021361664,
+   "mcap": 110170546176,
    "mcap_rank": 107
   },
   {
@@ -1294,7 +1294,7 @@
    "name": "Southern Company",
    "sector": "Utilities",
    "currency": "USD",
-   "mcap": 106855874560,
+   "mcap": 109882949632,
    "mcap_rank": 108
   },
   {
@@ -1306,19 +1306,19 @@
    "name": "Regeneron Pharmaceuticals",
    "sector": "Health Care",
    "currency": "USD",
-   "mcap": 106540949504,
+   "mcap": 108569559040,
    "mcap_rank": 109
   },
   {
-   "ticker": "SNDK",
-   "yahoo": "SNDK",
+   "ticker": "HCA",
+   "yahoo": "HCA",
    "market": "S&P500",
    "added_at": "2026-09-27",
    "added_by": "S&P500 시총 상위 200",
-   "name": "Sandisk",
-   "sector": "Information Technology",
+   "name": "HCA Healthcare",
+   "sector": "Health Care",
    "currency": "USD",
-   "mcap": 105089228800,
+   "mcap": 107677810688,
    "mcap_rank": 110
   },
   {
@@ -1330,7 +1330,7 @@
    "name": "Equinix",
    "sector": "Real Estate",
    "currency": "USD",
-   "mcap": 104364384256,
+   "mcap": 106210500608,
    "mcap_rank": 111
   },
   {
@@ -1342,7 +1342,7 @@
    "name": "Marriott International",
    "sector": "Consumer Discretionary",
    "currency": "USD",
-   "mcap": 103766548480,
+   "mcap": 103890149376,
    "mcap_rank": 112
   },
   {
@@ -1354,19 +1354,19 @@
    "name": "Capital One",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 102832095232,
+   "mcap": 103391526912,
    "mcap_rank": 113
   },
   {
-   "ticker": "HCA",
-   "yahoo": "HCA",
+   "ticker": "GD",
+   "yahoo": "GD",
    "market": "S&P500",
    "added_at": "2026-09-27",
    "added_by": "S&P500 시총 상위 200",
-   "name": "HCA Healthcare",
-   "sector": "Health Care",
+   "name": "General Dynamics",
+   "sector": "Industrials",
    "currency": "USD",
-   "mcap": 102411640832,
+   "mcap": 103041703936,
    "mcap_rank": 114
   },
   {
@@ -1378,7 +1378,7 @@
    "name": "CVS Health",
    "sector": "Health Care",
    "currency": "USD",
-   "mcap": 101091254272,
+   "mcap": 102908108800,
    "mcap_rank": 115
   },
   {
@@ -1390,32 +1390,8 @@
    "name": "Valero Energy",
    "sector": "Energy",
    "currency": "USD",
-   "mcap": 99662127104,
+   "mcap": 101937831936,
    "mcap_rank": 116
-  },
-  {
-   "ticker": "GD",
-   "yahoo": "GD",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "General Dynamics",
-   "sector": "Industrials",
-   "currency": "USD",
-   "mcap": 99285598208,
-   "mcap_rank": 117
-  },
-  {
-   "ticker": "PWR",
-   "yahoo": "PWR",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Quanta Services",
-   "sector": "Industrials",
-   "currency": "USD",
-   "mcap": 99147071488,
-   "mcap_rank": 118
   },
   {
    "ticker": "MRSH",
@@ -1426,8 +1402,8 @@
    "name": "Marsh McLennan",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 98664472576,
-   "mcap_rank": 119
+   "mcap": 101897961472,
+   "mcap_rank": 117
   },
   {
    "ticker": "ICE",
@@ -1438,32 +1414,8 @@
    "name": "Intercontinental Exchange",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 98532327424,
-   "mcap_rank": 120
-  },
-  {
-   "ticker": "MPC",
-   "yahoo": "MPC",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Marathon Petroleum",
-   "sector": "Energy",
-   "currency": "USD",
-   "mcap": 97969881088,
-   "mcap_rank": 121
-  },
-  {
-   "ticker": "DUK",
-   "yahoo": "DUK",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Duke Energy",
-   "sector": "Utilities",
-   "currency": "USD",
-   "mcap": 97837801472,
-   "mcap_rank": 122
+   "mcap": 101645172736,
+   "mcap_rank": 118
   },
   {
    "ticker": "MRNA",
@@ -1474,8 +1426,68 @@
    "name": "Moderna",
    "sector": "Health Care",
    "currency": "USD",
-   "mcap": 97416536064,
+   "mcap": 101503213568,
+   "mcap_rank": 119
+  },
+  {
+   "ticker": "DUK",
+   "yahoo": "DUK",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Duke Energy",
+   "sector": "Utilities",
+   "currency": "USD",
+   "mcap": 100691525632,
+   "mcap_rank": 120
+  },
+  {
+   "ticker": "PWR",
+   "yahoo": "PWR",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Quanta Services",
+   "sector": "Industrials",
+   "currency": "USD",
+   "mcap": 100629733376,
+   "mcap_rank": 121
+  },
+  {
+   "ticker": "MPC",
+   "yahoo": "MPC",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Marathon Petroleum",
+   "sector": "Energy",
+   "currency": "USD",
+   "mcap": 99693436928,
+   "mcap_rank": 122
+  },
+  {
+   "ticker": "SNDK",
+   "yahoo": "SNDK",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Sandisk",
+   "sector": "Information Technology",
+   "currency": "USD",
+   "mcap": 99557015552,
    "mcap_rank": 123
+  },
+  {
+   "ticker": "HWM",
+   "yahoo": "HWM",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Howmet Aerospace",
+   "sector": "Industrials",
+   "currency": "USD",
+   "mcap": 99351494656,
+   "mcap_rank": 124
   },
   {
    "ticker": "CEG",
@@ -1486,19 +1498,7 @@
    "name": "Constellation Energy",
    "sector": "Utilities",
    "currency": "USD",
-   "mcap": 96224706560,
-   "mcap_rank": 124
-  },
-  {
-   "ticker": "GLW",
-   "yahoo": "GLW",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Corning Inc.",
-   "sector": "Information Technology",
-   "currency": "USD",
-   "mcap": 96149594112,
+   "mcap": 98680684544,
    "mcap_rank": 125
   },
   {
@@ -1510,68 +1510,8 @@
    "name": "Phillips 66",
    "sector": "Energy",
    "currency": "USD",
-   "mcap": 96141131776,
+   "mcap": 98614190080,
    "mcap_rank": 126
-  },
-  {
-   "ticker": "MMM",
-   "yahoo": "MMM",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "3M",
-   "sector": "Industrials",
-   "currency": "USD",
-   "mcap": 95817162752,
-   "mcap_rank": 127
-  },
-  {
-   "ticker": "HWM",
-   "yahoo": "HWM",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Howmet Aerospace",
-   "sector": "Industrials",
-   "currency": "USD",
-   "mcap": 95589629952,
-   "mcap_rank": 128
-  },
-  {
-   "ticker": "BNY",
-   "yahoo": "BNY",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "BNY Mellon",
-   "sector": "Financials",
-   "currency": "USD",
-   "mcap": 94616256512,
-   "mcap_rank": 129
-  },
-  {
-   "ticker": "CMCSA",
-   "yahoo": "CMCSA",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Comcast",
-   "sector": "Communication Services",
-   "currency": "USD",
-   "mcap": 94527791104,
-   "mcap_rank": 130
-  },
-  {
-   "ticker": "WM",
-   "yahoo": "WM",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Waste Management",
-   "sector": "Industrials",
-   "currency": "USD",
-   "mcap": 93988962304,
-   "mcap_rank": 131
   },
   {
    "ticker": "UPS",
@@ -1582,7 +1522,67 @@
    "name": "United Parcel Service",
    "sector": "Industrials",
    "currency": "USD",
-   "mcap": 93576486912,
+   "mcap": 98029666304,
+   "mcap_rank": 127
+  },
+  {
+   "ticker": "CMCSA",
+   "yahoo": "CMCSA",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Comcast",
+   "sector": "Communication Services",
+   "currency": "USD",
+   "mcap": 97155530752,
+   "mcap_rank": 128
+  },
+  {
+   "ticker": "MMM",
+   "yahoo": "MMM",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "3M",
+   "sector": "Industrials",
+   "currency": "USD",
+   "mcap": 96623263744,
+   "mcap_rank": 129
+  },
+  {
+   "ticker": "WM",
+   "yahoo": "WM",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Waste Management",
+   "sector": "Industrials",
+   "currency": "USD",
+   "mcap": 96036782080,
+   "mcap_rank": 130
+  },
+  {
+   "ticker": "BNY",
+   "yahoo": "BNY",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "BNY Mellon",
+   "sector": "Financials",
+   "currency": "USD",
+   "mcap": 95578497024,
+   "mcap_rank": 131
+  },
+  {
+   "ticker": "AMT",
+   "yahoo": "AMT",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "American Tower",
+   "sector": "Real Estate",
+   "currency": "USD",
+   "mcap": 94742249472,
    "mcap_rank": 132
   },
   {
@@ -1594,32 +1594,8 @@
    "name": "Motorola Solutions",
    "sector": "Information Technology",
    "currency": "USD",
-   "mcap": 92319162368,
+   "mcap": 94025408512,
    "mcap_rank": 133
-  },
-  {
-   "ticker": "AMT",
-   "yahoo": "AMT",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "American Tower",
-   "sector": "Real Estate",
-   "currency": "USD",
-   "mcap": 91945762816,
-   "mcap_rank": 134
-  },
-  {
-   "ticker": "SNPS",
-   "yahoo": "SNPS",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Synopsys",
-   "sector": "Information Technology",
-   "currency": "USD",
-   "mcap": 91506065408,
-   "mcap_rank": 135
   },
   {
    "ticker": "WMB",
@@ -1630,44 +1606,20 @@
    "name": "Williams Companies",
    "sector": "Energy",
    "currency": "USD",
-   "mcap": 90152099840,
-   "mcap_rank": 136
+   "mcap": 93527646208,
+   "mcap_rank": 134
   },
   {
-   "ticker": "EMR",
-   "yahoo": "EMR",
+   "ticker": "GLW",
+   "yahoo": "GLW",
    "market": "S&P500",
    "added_at": "2026-09-27",
    "added_by": "S&P500 시총 상위 200",
-   "name": "Emerson Electric",
-   "sector": "Industrials",
-   "currency": "USD",
-   "mcap": 89229484032,
-   "mcap_rank": 137
-  },
-  {
-   "ticker": "CTAS",
-   "yahoo": "CTAS",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Cintas",
-   "sector": "Industrials",
-   "currency": "USD",
-   "mcap": 89170575360,
-   "mcap_rank": 138
-  },
-  {
-   "ticker": "CDNS",
-   "yahoo": "CDNS",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Cadence Design Systems",
+   "name": "Corning Inc.",
    "sector": "Information Technology",
    "currency": "USD",
-   "mcap": 88989343744,
-   "mcap_rank": 139
+   "mcap": 92264669184,
+   "mcap_rank": 135
   },
   {
    "ticker": "CSX",
@@ -1678,8 +1630,32 @@
    "name": "CSX Corporation",
    "sector": "Industrials",
    "currency": "USD",
-   "mcap": 88722759680,
-   "mcap_rank": 140
+   "mcap": 91266646016,
+   "mcap_rank": 136
+  },
+  {
+   "ticker": "CTAS",
+   "yahoo": "CTAS",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Cintas",
+   "sector": "Industrials",
+   "currency": "USD",
+   "mcap": 90691903488,
+   "mcap_rank": 137
+  },
+  {
+   "ticker": "EMR",
+   "yahoo": "EMR",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Emerson Electric",
+   "sector": "Industrials",
+   "currency": "USD",
+   "mcap": 90256179200,
+   "mcap_rank": 138
   },
   {
    "ticker": "CVNA",
@@ -1690,32 +1666,8 @@
    "name": "Carvana",
    "sector": "Consumer Discretionary",
    "currency": "USD",
-   "mcap": 87885783040,
-   "mcap_rank": 141
-  },
-  {
-   "ticker": "RCL",
-   "yahoo": "RCL",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Royal Caribbean Group",
-   "sector": "Consumer Discretionary",
-   "currency": "USD",
-   "mcap": 86989570048,
-   "mcap_rank": 142
-  },
-  {
-   "ticker": "TT",
-   "yahoo": "TT",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Trane Technologies",
-   "sector": "Industrials",
-   "currency": "USD",
-   "mcap": 86748225536,
-   "mcap_rank": 143
+   "mcap": 88978006016,
+   "mcap_rank": 139
   },
   {
    "ticker": "MNST",
@@ -1726,32 +1678,20 @@
    "name": "Monster Beverage",
    "sector": "Consumer Staples",
    "currency": "USD",
-   "mcap": 86717775872,
-   "mcap_rank": 144
+   "mcap": 87148429312,
+   "mcap_rank": 140
   },
   {
-   "ticker": "JCI",
-   "yahoo": "JCI",
+   "ticker": "TT",
+   "yahoo": "TT",
    "market": "S&P500",
    "added_at": "2026-09-27",
    "added_by": "S&P500 시총 상위 200",
-   "name": "Johnson Controls",
+   "name": "Trane Technologies",
    "sector": "Industrials",
    "currency": "USD",
-   "mcap": 85462441984,
-   "mcap_rank": 145
-  },
-  {
-   "ticker": "ECL",
-   "yahoo": "ECL",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Ecolab",
-   "sector": "Materials",
-   "currency": "USD",
-   "mcap": 84706877440,
-   "mcap_rank": 146
+   "mcap": 86973685760,
+   "mcap_rank": 141
   },
   {
    "ticker": "KKR",
@@ -1762,8 +1702,32 @@
    "name": "KKR & Co.",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 84685029376,
-   "mcap_rank": 147
+   "mcap": 86466134016,
+   "mcap_rank": 142
+  },
+  {
+   "ticker": "ECL",
+   "yahoo": "ECL",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Ecolab",
+   "sector": "Materials",
+   "currency": "USD",
+   "mcap": 86053126144,
+   "mcap_rank": 143
+  },
+  {
+   "ticker": "JCI",
+   "yahoo": "JCI",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Johnson Controls",
+   "sector": "Industrials",
+   "currency": "USD",
+   "mcap": 85450432512,
+   "mcap_rank": 144
   },
   {
    "ticker": "SPG",
@@ -1774,20 +1738,8 @@
    "name": "Simon Property Group",
    "sector": "Real Estate",
    "currency": "USD",
-   "mcap": 83902095360,
-   "mcap_rank": 148
-  },
-  {
-   "ticker": "NOW",
-   "yahoo": "NOW",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "ServiceNow",
-   "sector": "Information Technology",
-   "currency": "USD",
-   "mcap": 82504015872,
-   "mcap_rank": 149
+   "mcap": 84647813120,
+   "mcap_rank": 145
   },
   {
    "ticker": "SHW",
@@ -1798,20 +1750,20 @@
    "name": "Sherwin-Williams",
    "sector": "Materials",
    "currency": "USD",
-   "mcap": 82325962752,
-   "mcap_rank": 150
+   "mcap": 83789987840,
+   "mcap_rank": 146
   },
   {
-   "ticker": "USB",
-   "yahoo": "USB",
+   "ticker": "ELV",
+   "yahoo": "ELV",
    "market": "S&P500",
    "added_at": "2026-09-27",
    "added_by": "S&P500 시총 상위 200",
-   "name": "U.S. Bancorp",
-   "sector": "Financials",
+   "name": "Elevance Health",
+   "sector": "Health Care",
    "currency": "USD",
-   "mcap": 81650139136,
-   "mcap_rank": 151
+   "mcap": 83728138240,
+   "mcap_rank": 147
   },
   {
    "ticker": "MCO",
@@ -1822,7 +1774,55 @@
    "name": "Moody's Corporation",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 81258291200,
+   "mcap": 83711893504,
+   "mcap_rank": 148
+  },
+  {
+   "ticker": "USB",
+   "yahoo": "USB",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "U.S. Bancorp",
+   "sector": "Financials",
+   "currency": "USD",
+   "mcap": 83457662976,
+   "mcap_rank": 149
+  },
+  {
+   "ticker": "NOW",
+   "yahoo": "NOW",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "ServiceNow",
+   "sector": "Information Technology",
+   "currency": "USD",
+   "mcap": 83303219200,
+   "mcap_rank": 150
+  },
+  {
+   "ticker": "RCL",
+   "yahoo": "RCL",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Royal Caribbean Group",
+   "sector": "Consumer Discretionary",
+   "currency": "USD",
+   "mcap": 82766200832,
+   "mcap_rank": 151
+  },
+  {
+   "ticker": "NOC",
+   "yahoo": "NOC",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Northrop Grumman",
+   "sector": "Industrials",
+   "currency": "USD",
+   "mcap": 82715631616,
    "mcap_rank": 152
   },
   {
@@ -1838,16 +1838,28 @@
    "mcap_rank": 152
   },
   {
-   "ticker": "ELV",
-   "yahoo": "ELV",
+   "ticker": "ADBE",
+   "yahoo": "ADBE",
    "market": "S&P500",
    "added_at": "2026-09-27",
    "added_by": "S&P500 시총 상위 200",
-   "name": "Elevance Health",
-   "sector": "Health Care",
+   "name": "Adobe Inc.",
+   "sector": "Information Technology",
    "currency": "USD",
-   "mcap": 80111362048,
+   "mcap": 81459560448,
    "mcap_rank": 153
+  },
+  {
+   "ticker": "SNPS",
+   "yahoo": "SNPS",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Synopsys",
+   "sector": "Information Technology",
+   "currency": "USD",
+   "mcap": 81011638272,
+   "mcap_rank": 154
   },
   {
    "ticker": "MDLZ",
@@ -1858,32 +1870,8 @@
    "name": "Mondelez International",
    "sector": "Consumer Staples",
    "currency": "USD",
-   "mcap": 79887056896,
-   "mcap_rank": 154
-  },
-  {
-   "ticker": "ADBE",
-   "yahoo": "ADBE",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Adobe Inc.",
-   "sector": "Information Technology",
-   "currency": "USD",
-   "mcap": 79821029376,
+   "mcap": 80874414080,
    "mcap_rank": 155
-  },
-  {
-   "ticker": "NOC",
-   "yahoo": "NOC",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Northrop Grumman",
-   "sector": "Industrials",
-   "currency": "USD",
-   "mcap": 79651299328,
-   "mcap_rank": 156
   },
   {
    "ticker": "PNC",
@@ -1894,7 +1882,19 @@
    "name": "PNC Financial Services",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 78994530304,
+   "mcap": 80545939456,
+   "mcap_rank": 156
+  },
+  {
+   "ticker": "ITW",
+   "yahoo": "ITW",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Illinois Tool Works",
+   "sector": "Industrials",
+   "currency": "USD",
+   "mcap": 79891456000,
    "mcap_rank": 157
   },
   {
@@ -1906,7 +1906,7 @@
    "name": "Hilton Worldwide",
    "sector": "Consumer Discretionary",
    "currency": "USD",
-   "mcap": 78007803904,
+   "mcap": 79496355840,
    "mcap_rank": 158
   },
   {
@@ -1918,176 +1918,8 @@
    "name": "Travelers Companies (The)",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 77934944256,
+   "mcap": 79105196032,
    "mcap_rank": 159
-  },
-  {
-   "ticker": "ITW",
-   "yahoo": "ITW",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Illinois Tool Works",
-   "sector": "Industrials",
-   "currency": "USD",
-   "mcap": 77777018880,
-   "mcap_rank": 160
-  },
-  {
-   "ticker": "CL",
-   "yahoo": "CL",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Colgate-Palmolive",
-   "sector": "Consumer Staples",
-   "currency": "USD",
-   "mcap": 75676426240,
-   "mcap_rank": 161
-  },
-  {
-   "ticker": "TGT",
-   "yahoo": "TGT",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Target Corporation",
-   "sector": "Consumer Staples",
-   "currency": "USD",
-   "mcap": 75530969088,
-   "mcap_rank": 162
-  },
-  {
-   "ticker": "MPWR",
-   "yahoo": "MPWR",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Monolithic Power Systems",
-   "sector": "Information Technology",
-   "currency": "USD",
-   "mcap": 74989092864,
-   "mcap_rank": 163
-  },
-  {
-   "ticker": "DASH",
-   "yahoo": "DASH",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "DoorDash",
-   "sector": "Consumer Discretionary",
-   "currency": "USD",
-   "mcap": 74844135424,
-   "mcap_rank": 164
-  },
-  {
-   "ticker": "RSG",
-   "yahoo": "RSG",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Republic Services",
-   "sector": "Industrials",
-   "currency": "USD",
-   "mcap": 73954320384,
-   "mcap_rank": 165
-  },
-  {
-   "ticker": "VRT",
-   "yahoo": "VRT",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Vertiv",
-   "sector": "Industrials",
-   "currency": "USD",
-   "mcap": 73858441216,
-   "mcap_rank": 166
-  },
-  {
-   "ticker": "DDOG",
-   "yahoo": "DDOG",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Datadog",
-   "sector": "Information Technology",
-   "currency": "USD",
-   "mcap": 73334964224,
-   "mcap_rank": 167
-  },
-  {
-   "ticker": "EOG",
-   "yahoo": "EOG",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "EOG Resources",
-   "sector": "Energy",
-   "currency": "USD",
-   "mcap": 73334407168,
-   "mcap_rank": 168
-  },
-  {
-   "ticker": "INTU",
-   "yahoo": "INTU",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Intuit",
-   "sector": "Information Technology",
-   "currency": "USD",
-   "mcap": 73181249536,
-   "mcap_rank": 169
-  },
-  {
-   "ticker": "FCX",
-   "yahoo": "FCX",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Freeport-McMoRan",
-   "sector": "Materials",
-   "currency": "USD",
-   "mcap": 73023897600,
-   "mcap_rank": 170
-  },
-  {
-   "ticker": "KMI",
-   "yahoo": "KMI",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Kinder Morgan",
-   "sector": "Energy",
-   "currency": "USD",
-   "mcap": 72467578880,
-   "mcap_rank": 171
-  },
-  {
-   "ticker": "HON",
-   "yahoo": "HON",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Honeywell Technologies",
-   "sector": "Industrials",
-   "currency": "USD",
-   "mcap": 72199061504,
-   "mcap_rank": 172
-  },
-  {
-   "ticker": "AJG",
-   "yahoo": "AJG",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Arthur J. Gallagher & Co.",
-   "sector": "Financials",
-   "currency": "USD",
-   "mcap": 71921844224,
-   "mcap_rank": 173
   },
   {
    "ticker": "GM",
@@ -2098,8 +1930,92 @@
    "name": "General Motors",
    "sector": "Consumer Discretionary",
    "currency": "USD",
-   "mcap": 71786053632,
-   "mcap_rank": 174
+   "mcap": 77328179200,
+   "mcap_rank": 160
+  },
+  {
+   "ticker": "DASH",
+   "yahoo": "DASH",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "DoorDash",
+   "sector": "Consumer Discretionary",
+   "currency": "USD",
+   "mcap": 77316120576,
+   "mcap_rank": 161
+  },
+  {
+   "ticker": "CDNS",
+   "yahoo": "CDNS",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Cadence Design Systems",
+   "sector": "Information Technology",
+   "currency": "USD",
+   "mcap": 76721856512,
+   "mcap_rank": 162
+  },
+  {
+   "ticker": "EOG",
+   "yahoo": "EOG",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "EOG Resources",
+   "sector": "Energy",
+   "currency": "USD",
+   "mcap": 76590489600,
+   "mcap_rank": 163
+  },
+  {
+   "ticker": "CL",
+   "yahoo": "CL",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Colgate-Palmolive",
+   "sector": "Consumer Staples",
+   "currency": "USD",
+   "mcap": 76558794752,
+   "mcap_rank": 164
+  },
+  {
+   "ticker": "KMI",
+   "yahoo": "KMI",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Kinder Morgan",
+   "sector": "Energy",
+   "currency": "USD",
+   "mcap": 75875983360,
+   "mcap_rank": 165
+  },
+  {
+   "ticker": "RSG",
+   "yahoo": "RSG",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Republic Services",
+   "sector": "Industrials",
+   "currency": "USD",
+   "mcap": 75684675584,
+   "mcap_rank": 166
+  },
+  {
+   "ticker": "INTU",
+   "yahoo": "INTU",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Intuit",
+   "sector": "Information Technology",
+   "currency": "USD",
+   "mcap": 74933321728,
+   "mcap_rank": 167
   },
   {
    "ticker": "NSC",
@@ -2110,8 +2026,44 @@
    "name": "Norfolk Southern",
    "sector": "Industrials",
    "currency": "USD",
-   "mcap": 71304568832,
-   "mcap_rank": 175
+   "mcap": 74673823744,
+   "mcap_rank": 168
+  },
+  {
+   "ticker": "HON",
+   "yahoo": "HON",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Honeywell Technologies",
+   "sector": "Industrials",
+   "currency": "USD",
+   "mcap": 74414227456,
+   "mcap_rank": 169
+  },
+  {
+   "ticker": "AJG",
+   "yahoo": "AJG",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Arthur J. Gallagher & Co.",
+   "sector": "Financials",
+   "currency": "USD",
+   "mcap": 73506496512,
+   "mcap_rank": 170
+  },
+  {
+   "ticker": "FCX",
+   "yahoo": "FCX",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Freeport-McMoRan",
+   "sector": "Materials",
+   "currency": "USD",
+   "mcap": 73440026624,
+   "mcap_rank": 171
   },
   {
    "ticker": "FDX",
@@ -2122,7 +2074,55 @@
    "name": "FedEx",
    "sector": "Industrials",
    "currency": "USD",
-   "mcap": 70531481600,
+   "mcap": 72953102336,
+   "mcap_rank": 172
+  },
+  {
+   "ticker": "ORLY",
+   "yahoo": "ORLY",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "O'Reilly Automotive",
+   "sector": "Consumer Discretionary",
+   "currency": "USD",
+   "mcap": 71919706112,
+   "mcap_rank": 173
+  },
+  {
+   "ticker": "TGT",
+   "yahoo": "TGT",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Target Corporation",
+   "sector": "Consumer Staples",
+   "currency": "USD",
+   "mcap": 71510622208,
+   "mcap_rank": 174
+  },
+  {
+   "ticker": "VRT",
+   "yahoo": "VRT",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Vertiv",
+   "sector": "Industrials",
+   "currency": "USD",
+   "mcap": 71447961600,
+   "mcap_rank": 175
+  },
+  {
+   "ticker": "DDOG",
+   "yahoo": "DDOG",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Datadog",
+   "sector": "Information Technology",
+   "currency": "USD",
+   "mcap": 71064010752,
    "mcap_rank": 176
   },
   {
@@ -2134,32 +2134,8 @@
    "name": "TransDigm Group",
    "sector": "Industrials",
    "currency": "USD",
-   "mcap": 69247205376,
+   "mcap": 70873440256,
    "mcap_rank": 177
-  },
-  {
-   "ticker": "ORLY",
-   "yahoo": "ORLY",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "O'Reilly Automotive",
-   "sector": "Consumer Discretionary",
-   "currency": "USD",
-   "mcap": 69160665088,
-   "mcap_rank": 178
-  },
-  {
-   "ticker": "NXPI",
-   "yahoo": "NXPI",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "NXP Semiconductors",
-   "sector": "Information Technology",
-   "currency": "USD",
-   "mcap": 68959174656,
-   "mcap_rank": 179
   },
   {
    "ticker": "URI",
@@ -2170,8 +2146,20 @@
    "name": "United Rentals",
    "sector": "Industrials",
    "currency": "USD",
-   "mcap": 68337336320,
-   "mcap_rank": 180
+   "mcap": 70542188544,
+   "mcap_rank": 178
+  },
+  {
+   "ticker": "MPWR",
+   "yahoo": "MPWR",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Monolithic Power Systems",
+   "sector": "Information Technology",
+   "currency": "USD",
+   "mcap": 69995249664,
+   "mcap_rank": 179
   },
   {
    "ticker": "AON",
@@ -2182,32 +2170,8 @@
    "name": "Aon plc",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 67892420608,
-   "mcap_rank": 181
-  },
-  {
-   "ticker": "AEP",
-   "yahoo": "AEP",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "American Electric Power",
-   "sector": "Utilities",
-   "currency": "USD",
-   "mcap": 67521265664,
-   "mcap_rank": 182
-  },
-  {
-   "ticker": "APO",
-   "yahoo": "APO",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Apollo Global Management",
-   "sector": "Financials",
-   "currency": "USD",
-   "mcap": 67380166656,
-   "mcap_rank": 183
+   "mcap": 69757280256,
+   "mcap_rank": 180
   },
   {
    "ticker": "CI",
@@ -2218,44 +2182,8 @@
    "name": "Cigna",
    "sector": "Health Care",
    "currency": "USD",
-   "mcap": 67119374336,
-   "mcap_rank": 184
-  },
-  {
-   "ticker": "COR",
-   "yahoo": "COR",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Cencora",
-   "sector": "Health Care",
-   "currency": "USD",
-   "mcap": 67000352768,
-   "mcap_rank": 185
-  },
-  {
-   "ticker": "GWW",
-   "yahoo": "GWW",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "W. W. Grainger",
-   "sector": "Industrials",
-   "currency": "USD",
-   "mcap": 66815025152,
-   "mcap_rank": 186
-  },
-  {
-   "ticker": "DLR",
-   "yahoo": "DLR",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Digital Realty",
-   "sector": "Real Estate",
-   "currency": "USD",
-   "mcap": 66545676288,
-   "mcap_rank": 187
+   "mcap": 69751758848,
+   "mcap_rank": 181
   },
   {
    "ticker": "SLB",
@@ -2266,8 +2194,20 @@
    "name": "Schlumberger",
    "sector": "Energy",
    "currency": "USD",
-   "mcap": 66155642880,
-   "mcap_rank": 188
+   "mcap": 69417672704,
+   "mcap_rank": 182
+  },
+  {
+   "ticker": "COR",
+   "yahoo": "COR",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Cencora",
+   "sector": "Health Care",
+   "currency": "USD",
+   "mcap": 69161164800,
+   "mcap_rank": 183
   },
   {
    "ticker": "HOOD",
@@ -2278,20 +2218,32 @@
    "name": "Robinhood Markets",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 65861931008,
-   "mcap_rank": 189
+   "mcap": 69013651456,
+   "mcap_rank": 184
   },
   {
-   "ticker": "TRGP",
-   "yahoo": "TRGP",
+   "ticker": "AEP",
+   "yahoo": "AEP",
    "market": "S&P500",
    "added_at": "2026-09-27",
    "added_by": "S&P500 시총 상위 200",
-   "name": "Targa Resources",
-   "sector": "Energy",
+   "name": "American Electric Power",
+   "sector": "Utilities",
    "currency": "USD",
-   "mcap": 65553195008,
-   "mcap_rank": 190
+   "mcap": 69007826944,
+   "mcap_rank": 185
+  },
+  {
+   "ticker": "APO",
+   "yahoo": "APO",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Apollo Global Management",
+   "sector": "Financials",
+   "currency": "USD",
+   "mcap": 68909383680,
+   "mcap_rank": 186
   },
   {
    "ticker": "BSX",
@@ -2302,20 +2254,56 @@
    "name": "Boston Scientific",
    "sector": "Health Care",
    "currency": "USD",
-   "mcap": 65240788992,
-   "mcap_rank": 191
+   "mcap": 68197715968,
+   "mcap_rank": 187
   },
   {
-   "ticker": "APD",
-   "yahoo": "APD",
+   "ticker": "TRGP",
+   "yahoo": "TRGP",
    "market": "S&P500",
    "added_at": "2026-09-27",
    "added_by": "S&P500 시총 상위 200",
-   "name": "Air Products",
-   "sector": "Materials",
+   "name": "Targa Resources",
+   "sector": "Energy",
    "currency": "USD",
-   "mcap": 64429883392,
-   "mcap_rank": 192
+   "mcap": 67882274816,
+   "mcap_rank": 188
+  },
+  {
+   "ticker": "NXPI",
+   "yahoo": "NXPI",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "NXP Semiconductors",
+   "sector": "Information Technology",
+   "currency": "USD",
+   "mcap": 67429212160,
+   "mcap_rank": 189
+  },
+  {
+   "ticker": "DLR",
+   "yahoo": "DLR",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Digital Realty",
+   "sector": "Real Estate",
+   "currency": "USD",
+   "mcap": 67238653952,
+   "mcap_rank": 190
+  },
+  {
+   "ticker": "GWW",
+   "yahoo": "GWW",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "W. W. Grainger",
+   "sector": "Industrials",
+   "currency": "USD",
+   "mcap": 67092164608,
+   "mcap_rank": 191
   },
   {
    "ticker": "HPE",
@@ -2326,7 +2314,19 @@
    "name": "Hewlett Packard Enterprise",
    "sector": "Information Technology",
    "currency": "USD",
-   "mcap": 63472033792,
+   "mcap": 66887331840,
+   "mcap_rank": 192
+  },
+  {
+   "ticker": "APD",
+   "yahoo": "APD",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Air Products",
+   "sector": "Materials",
+   "currency": "USD",
+   "mcap": 65953112064,
    "mcap_rank": 193
   },
   {
@@ -2338,68 +2338,8 @@
    "name": "Allstate",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 63406456832,
+   "mcap": 65393479680,
    "mcap_rank": 194
-  },
-  {
-   "ticker": "ROST",
-   "yahoo": "ROST",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Ross Stores",
-   "sector": "Consumer Discretionary",
-   "currency": "USD",
-   "mcap": 63382552576,
-   "mcap_rank": 195
-  },
-  {
-   "ticker": "KMB",
-   "yahoo": "KMB",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Kimberly-Clark",
-   "sector": "Consumer Staples",
-   "currency": "USD",
-   "mcap": 63104233472,
-   "mcap_rank": 196
-  },
-  {
-   "ticker": "BE",
-   "yahoo": "BE",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Bloom Energy",
-   "sector": "Industrials",
-   "currency": "USD",
-   "mcap": 62936440832,
-   "mcap_rank": 197
-  },
-  {
-   "ticker": "LITE",
-   "yahoo": "LITE",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Lumentum",
-   "sector": "Information Technology",
-   "currency": "USD",
-   "mcap": 62680506368,
-   "mcap_rank": 198
-  },
-  {
-   "ticker": "NDAQ",
-   "yahoo": "NDAQ",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Nasdaq, Inc.",
-   "sector": "Financials",
-   "currency": "USD",
-   "mcap": 62300119040,
-   "mcap_rank": 199
   },
   {
    "ticker": "CAH",
@@ -2410,8 +2350,44 @@
    "name": "Cardinal Health",
    "sector": "Health Care",
    "currency": "USD",
-   "mcap": 61990854656,
-   "mcap_rank": 200
+   "mcap": 64452456448,
+   "mcap_rank": 195
+  },
+  {
+   "ticker": "LNG",
+   "yahoo": "LNG",
+   "market": "S&P500",
+   "added_at": "2026-12-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Cheniere Energy",
+   "sector": "Energy",
+   "currency": "USD",
+   "mcap": 64242552832,
+   "mcap_rank": 196
+  },
+  {
+   "ticker": "NDAQ",
+   "yahoo": "NDAQ",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Nasdaq, Inc.",
+   "sector": "Financials",
+   "currency": "USD",
+   "mcap": 63881760768,
+   "mcap_rank": 197
+  },
+  {
+   "ticker": "KMB",
+   "yahoo": "KMB",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Kimberly-Clark",
+   "sector": "Consumer Staples",
+   "currency": "USD",
+   "mcap": 63423344640,
+   "mcap_rank": 198
   },
   {
    "ticker": "TEL",
@@ -2422,56 +2398,20 @@
    "name": "TE Connectivity",
    "sector": "Information Technology",
    "currency": "USD",
-   "mcap": 61467426816,
-   "mcap_rank": 201
+   "mcap": 63176134656,
+   "mcap_rank": 199
   },
   {
-   "ticker": "EW",
-   "yahoo": "EW",
+   "ticker": "BE",
+   "yahoo": "BE",
    "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Edwards Lifesciences",
-   "sector": "Health Care",
-   "currency": "USD",
-   "mcap": 60892499968,
-   "mcap_rank": 202
-  },
-  {
-   "ticker": "PSA",
-   "yahoo": "PSA",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Public Storage",
-   "sector": "Real Estate",
-   "currency": "USD",
-   "mcap": 60546621440,
-   "mcap_rank": 203
-  },
-  {
-   "ticker": "NUE",
-   "yahoo": "NUE",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Nucor",
-   "sector": "Materials",
-   "currency": "USD",
-   "mcap": 59983613952,
-   "mcap_rank": 204
-  },
-  {
-   "ticker": "FAST",
-   "yahoo": "FAST",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Fastenal",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Bloom Energy",
    "sector": "Industrials",
    "currency": "USD",
-   "mcap": 59843248128,
-   "mcap_rank": 205
+   "mcap": 62803394560,
+   "mcap_rank": 200
   },
   {
    "ticker": "CMI",
@@ -2482,19 +2422,79 @@
    "name": "Cummins",
    "sector": "Industrials",
    "currency": "USD",
-   "mcap": 59353878528,
-   "mcap_rank": 206
+   "mcap": 62543237120,
+   "mcap_rank": 201
   },
   {
-   "ticker": "COHR",
-   "yahoo": "COHR",
+   "ticker": "NUE",
+   "yahoo": "NUE",
    "market": "S&P500",
    "added_at": "2026-09-28",
    "added_by": "S&P500 시총 상위 400",
-   "name": "Coherent Corp.",
-   "sector": "Information Technology",
+   "name": "Nucor",
+   "sector": "Materials",
    "currency": "USD",
-   "mcap": 57775857664,
+   "mcap": 62030606336,
+   "mcap_rank": 202
+  },
+  {
+   "ticker": "ROST",
+   "yahoo": "ROST",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Ross Stores",
+   "sector": "Consumer Discretionary",
+   "currency": "USD",
+   "mcap": 61617426432,
+   "mcap_rank": 203
+  },
+  {
+   "ticker": "PSA",
+   "yahoo": "PSA",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Public Storage",
+   "sector": "Real Estate",
+   "currency": "USD",
+   "mcap": 61131440128,
+   "mcap_rank": 204
+  },
+  {
+   "ticker": "EW",
+   "yahoo": "EW",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Edwards Lifesciences",
+   "sector": "Health Care",
+   "currency": "USD",
+   "mcap": 61019000832,
+   "mcap_rank": 205
+  },
+  {
+   "ticker": "FAST",
+   "yahoo": "FAST",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Fastenal",
+   "sector": "Industrials",
+   "currency": "USD",
+   "mcap": 60153016320,
+   "mcap_rank": 206
+  },
+  {
+   "ticker": "OKE",
+   "yahoo": "OKE",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Oneok",
+   "sector": "Energy",
+   "currency": "USD",
+   "mcap": 59829747712,
    "mcap_rank": 207
   },
   {
@@ -2506,7 +2506,7 @@
    "name": "Dominion Energy",
    "sector": "Utilities",
    "currency": "USD",
-   "mcap": 57506029568,
+   "mcap": 58913337344,
    "mcap_rank": 208
   },
   {
@@ -2518,32 +2518,20 @@
    "name": "CRH plc",
    "sector": "Materials",
    "currency": "USD",
-   "mcap": 57096753152,
+   "mcap": 58872918016,
    "mcap_rank": 209
   },
   {
-   "ticker": "KEYS",
-   "yahoo": "KEYS",
+   "ticker": "MET",
+   "yahoo": "MET",
    "market": "S&P500",
    "added_at": "2026-09-27",
    "added_by": "S&P500 시총 상위 200",
-   "name": "Keysight Technologies",
-   "sector": "Information Technology",
+   "name": "MetLife",
+   "sector": "Financials",
    "currency": "USD",
-   "mcap": 56692539392,
+   "mcap": 57929793536,
    "mcap_rank": 210
-  },
-  {
-   "ticker": "OKE",
-   "yahoo": "OKE",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Oneok",
-   "sector": "Energy",
-   "currency": "USD",
-   "mcap": 56576618496,
-   "mcap_rank": 211
   },
   {
    "ticker": "BDX",
@@ -2554,7 +2542,19 @@
    "name": "Becton Dickinson",
    "sector": "Health Care",
    "currency": "USD",
-   "mcap": 56475111424,
+   "mcap": 57691910144,
+   "mcap_rank": 211
+  },
+  {
+   "ticker": "IDXX",
+   "yahoo": "IDXX",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Idexx Laboratories",
+   "sector": "Health Care",
+   "currency": "USD",
+   "mcap": 57682575360,
    "mcap_rank": 212
   },
   {
@@ -2566,32 +2566,20 @@
    "name": "Aflac",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 56202199040,
+   "mcap": 57522802688,
    "mcap_rank": 213
   },
   {
-   "ticker": "MET",
-   "yahoo": "MET",
+   "ticker": "LITE",
+   "yahoo": "LITE",
    "market": "S&P500",
    "added_at": "2026-09-27",
    "added_by": "S&P500 시총 상위 200",
-   "name": "MetLife",
-   "sector": "Financials",
+   "name": "Lumentum",
+   "sector": "Information Technology",
    "currency": "USD",
-   "mcap": 56132448256,
+   "mcap": 57342791680,
    "mcap_rank": 214
-  },
-  {
-   "ticker": "IDXX",
-   "yahoo": "IDXX",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Idexx Laboratories",
-   "sector": "Health Care",
-   "currency": "USD",
-   "mcap": 55995760640,
-   "mcap_rank": 215
   },
   {
    "ticker": "O",
@@ -2602,20 +2590,8 @@
    "name": "Realty Income",
    "sector": "Real Estate",
    "currency": "USD",
-   "mcap": 55446888448,
-   "mcap_rank": 216
-  },
-  {
-   "ticker": "AME",
-   "yahoo": "AME",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Ametek",
-   "sector": "Industrials",
-   "currency": "USD",
-   "mcap": 55036321792,
-   "mcap_rank": 217
+   "mcap": 57153974272,
+   "mcap_rank": 215
   },
   {
    "ticker": "PCAR",
@@ -2626,7 +2602,31 @@
    "name": "Paccar",
    "sector": "Industrials",
    "currency": "USD",
-   "mcap": 54551220224,
+   "mcap": 56615120896,
+   "mcap_rank": 216
+  },
+  {
+   "ticker": "DAL",
+   "yahoo": "DAL",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Delta Air Lines",
+   "sector": "Industrials",
+   "currency": "USD",
+   "mcap": 55429120000,
+   "mcap_rank": 217
+  },
+  {
+   "ticker": "AME",
+   "yahoo": "AME",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Ametek",
+   "sector": "Industrials",
+   "currency": "USD",
+   "mcap": 55368830976,
    "mcap_rank": 218
   },
   {
@@ -2638,20 +2638,8 @@
    "name": "Honeywell Aerospace",
    "sector": "Industrials",
    "currency": "USD",
-   "mcap": 54329745408,
+   "mcap": 55163539456,
    "mcap_rank": 219
-  },
-  {
-   "ticker": "DAL",
-   "yahoo": "DAL",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Delta Air Lines",
-   "sector": "Industrials",
-   "currency": "USD",
-   "mcap": 53718548480,
-   "mcap_rank": 220
   },
   {
    "ticker": "GRMN",
@@ -2662,44 +2650,8 @@
    "name": "Garmin",
    "sector": "Consumer Discretionary",
    "currency": "USD",
-   "mcap": 52902567936,
-   "mcap_rank": 221
-  },
-  {
-   "ticker": "A",
-   "yahoo": "A",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Agilent Technologies",
-   "sector": "Health Care",
-   "currency": "USD",
-   "mcap": 52023762944,
-   "mcap_rank": 222
-  },
-  {
-   "ticker": "HUM",
-   "yahoo": "HUM",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Humana",
-   "sector": "Health Care",
-   "currency": "USD",
-   "mcap": 51854577664,
-   "mcap_rank": 223
-  },
-  {
-   "ticker": "SRE",
-   "yahoo": "SRE",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Sempra",
-   "sector": "Utilities",
-   "currency": "USD",
-   "mcap": 51021328384,
-   "mcap_rank": 224
+   "mcap": 55054970880,
+   "mcap_rank": 220
   },
   {
    "ticker": "VMRK",
@@ -2710,20 +2662,8 @@
    "name": "Vivmark Residential",
    "sector": "Real Estate",
    "currency": "USD",
-   "mcap": 50919759872,
-   "mcap_rank": 225
-  },
-  {
-   "ticker": "TFC",
-   "yahoo": "TFC",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Truist Financial",
-   "sector": "Financials",
-   "currency": "USD",
-   "mcap": 50456363008,
-   "mcap_rank": 226
+   "mcap": 53244153856,
+   "mcap_rank": 221
   },
   {
    "ticker": "OXY",
@@ -2734,7 +2674,67 @@
    "name": "Occidental Petroleum",
    "sector": "Energy",
    "currency": "USD",
-   "mcap": 50134720512,
+   "mcap": 52534468608,
+   "mcap_rank": 222
+  },
+  {
+   "ticker": "KEYS",
+   "yahoo": "KEYS",
+   "market": "S&P500",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Keysight Technologies",
+   "sector": "Information Technology",
+   "currency": "USD",
+   "mcap": 52407975936,
+   "mcap_rank": 223
+  },
+  {
+   "ticker": "HUM",
+   "yahoo": "HUM",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Humana",
+   "sector": "Health Care",
+   "currency": "USD",
+   "mcap": 52258123776,
+   "mcap_rank": 224
+  },
+  {
+   "ticker": "A",
+   "yahoo": "A",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Agilent Technologies",
+   "sector": "Health Care",
+   "currency": "USD",
+   "mcap": 52240789504,
+   "mcap_rank": 225
+  },
+  {
+   "ticker": "SRE",
+   "yahoo": "SRE",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Sempra",
+   "sector": "Utilities",
+   "currency": "USD",
+   "mcap": 51897847808,
+   "mcap_rank": 226
+  },
+  {
+   "ticker": "FANG",
+   "yahoo": "FANG",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Diamondback Energy",
+   "sector": "Energy",
+   "currency": "USD",
+   "mcap": 51562635264,
    "mcap_rank": 227
   },
   {
@@ -2746,19 +2746,19 @@
    "name": "Xcel Energy",
    "sector": "Utilities",
    "currency": "USD",
-   "mcap": 50040528896,
+   "mcap": 51491168256,
    "mcap_rank": 228
   },
   {
-   "ticker": "ETR",
-   "yahoo": "ETR",
+   "ticker": "TFC",
+   "yahoo": "TFC",
    "market": "S&P500",
    "added_at": "2026-09-28",
    "added_by": "S&P500 시총 상위 400",
-   "name": "Entergy",
-   "sector": "Utilities",
+   "name": "Truist Financial",
+   "sector": "Financials",
    "currency": "USD",
-   "mcap": 49292648448,
+   "mcap": 51355230208,
    "mcap_rank": 229
   },
   {
@@ -2770,80 +2770,20 @@
    "name": "L3Harris",
    "sector": "Industrials",
    "currency": "USD",
-   "mcap": 49158856704,
+   "mcap": 51158650880,
    "mcap_rank": 230
   },
   {
-   "ticker": "KDP",
-   "yahoo": "KDP",
+   "ticker": "ETR",
+   "yahoo": "ETR",
    "market": "S&P500",
    "added_at": "2026-09-28",
    "added_by": "S&P500 시총 상위 400",
-   "name": "Keurig Dr Pepper",
-   "sector": "Consumer Staples",
-   "currency": "USD",
-   "mcap": 47568130048,
-   "mcap_rank": 231
-  },
-  {
-   "ticker": "WAT",
-   "yahoo": "WAT",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Waters Corporation",
-   "sector": "Health Care",
-   "currency": "USD",
-   "mcap": 47500464128,
-   "mcap_rank": 232
-  },
-  {
-   "ticker": "VST",
-   "yahoo": "VST",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Vistra Corp.",
+   "name": "Entergy",
    "sector": "Utilities",
    "currency": "USD",
-   "mcap": 47467741184,
-   "mcap_rank": 233
-  },
-  {
-   "ticker": "VTR",
-   "yahoo": "VTR",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Ventas",
-   "sector": "Real Estate",
-   "currency": "USD",
-   "mcap": 47440441344,
-   "mcap_rank": 234
-  },
-  {
-   "ticker": "WAB",
-   "yahoo": "WAB",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Wabtec",
-   "sector": "Industrials",
-   "currency": "USD",
-   "mcap": 47424307200,
-   "mcap_rank": 235
-  },
-  {
-   "ticker": "FANG",
-   "yahoo": "FANG",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Diamondback Energy",
-   "sector": "Energy",
-   "currency": "USD",
-   "mcap": 47416659968,
-   "mcap_rank": 236
+   "mcap": 50998493184,
+   "mcap_rank": 231
   },
   {
    "ticker": "F",
@@ -2854,44 +2794,32 @@
    "name": "Ford Motor Company",
    "sector": "Consumer Discretionary",
    "currency": "USD",
-   "mcap": 47359557632,
-   "mcap_rank": 237
+   "mcap": 50913521664,
+   "mcap_rank": 232
   },
   {
-   "ticker": "NKE",
-   "yahoo": "NKE",
+   "ticker": "COHR",
+   "yahoo": "COHR",
    "market": "S&P500",
    "added_at": "2026-09-28",
    "added_by": "S&P500 시총 상위 400",
-   "name": "Nike, Inc.",
-   "sector": "Consumer Discretionary",
+   "name": "Coherent Corp.",
+   "sector": "Information Technology",
    "currency": "USD",
-   "mcap": 47158554624,
-   "mcap_rank": 238
+   "mcap": 50697162752,
+   "mcap_rank": 233
   },
   {
-   "ticker": "BKR",
-   "yahoo": "BKR",
+   "ticker": "VST",
+   "yahoo": "VST",
    "market": "S&P500",
    "added_at": "2026-09-28",
    "added_by": "S&P500 시총 상위 400",
-   "name": "Baker Hughes",
-   "sector": "Energy",
+   "name": "Vistra Corp.",
+   "sector": "Utilities",
    "currency": "USD",
-   "mcap": 46873305088,
-   "mcap_rank": 239
-  },
-  {
-   "ticker": "AZO",
-   "yahoo": "AZO",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "AutoZone",
-   "sector": "Consumer Discretionary",
-   "currency": "USD",
-   "mcap": 46673870848,
-   "mcap_rank": 240
+   "mcap": 50481569792,
+   "mcap_rank": 234
   },
   {
    "ticker": "DVN",
@@ -2902,32 +2830,92 @@
    "name": "Devon Energy",
    "sector": "Energy",
    "currency": "USD",
-   "mcap": 46648508416,
+   "mcap": 49680146432,
+   "mcap_rank": 235
+  },
+  {
+   "ticker": "NKE",
+   "yahoo": "NKE",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Nike, Inc.",
+   "sector": "Consumer Discretionary",
+   "currency": "USD",
+   "mcap": 49445933056,
+   "mcap_rank": 236
+  },
+  {
+   "ticker": "VTR",
+   "yahoo": "VTR",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Ventas",
+   "sector": "Real Estate",
+   "currency": "USD",
+   "mcap": 49249005568,
+   "mcap_rank": 237
+  },
+  {
+   "ticker": "WAB",
+   "yahoo": "WAB",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Wabtec",
+   "sector": "Industrials",
+   "currency": "USD",
+   "mcap": 48801964032,
+   "mcap_rank": 238
+  },
+  {
+   "ticker": "AZO",
+   "yahoo": "AZO",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "AutoZone",
+   "sector": "Consumer Discretionary",
+   "currency": "USD",
+   "mcap": 48549580800,
+   "mcap_rank": 239
+  },
+  {
+   "ticker": "BKR",
+   "yahoo": "BKR",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Baker Hughes",
+   "sector": "Energy",
+   "currency": "USD",
+   "mcap": 48482091008,
+   "mcap_rank": 240
+  },
+  {
+   "ticker": "WAT",
+   "yahoo": "WAT",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Waters Corporation",
+   "sector": "Health Care",
+   "currency": "USD",
+   "mcap": 47778611200,
    "mcap_rank": 241
   },
   {
-   "ticker": "FERG",
-   "yahoo": "FERG",
+   "ticker": "KDP",
+   "yahoo": "KDP",
    "market": "S&P500",
    "added_at": "2026-09-28",
    "added_by": "S&P500 시총 상위 400",
-   "name": "Ferguson Enterprises",
-   "sector": "Industrials",
+   "name": "Keurig Dr Pepper",
+   "sector": "Consumer Staples",
    "currency": "USD",
-   "mcap": 46345920512,
+   "mcap": 47696617472,
    "mcap_rank": 242
-  },
-  {
-   "ticker": "ADSK",
-   "yahoo": "ADSK",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Autodesk",
-   "sector": "Information Technology",
-   "currency": "USD",
-   "mcap": 46334078976,
-   "mcap_rank": 243
   },
   {
    "ticker": "PYPL",
@@ -2938,68 +2926,8 @@
    "name": "PayPal",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 45993549824,
-   "mcap_rank": 244
-  },
-  {
-   "ticker": "MSCI",
-   "yahoo": "MSCI",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "MSCI",
-   "sector": "Financials",
-   "currency": "USD",
-   "mcap": 45458984960,
-   "mcap_rank": 245
-  },
-  {
-   "ticker": "CMG",
-   "yahoo": "CMG",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Chipotle Mexican Grill",
-   "sector": "Consumer Discretionary",
-   "currency": "USD",
-   "mcap": 45197553664,
-   "mcap_rank": 246
-  },
-  {
-   "ticker": "ROP",
-   "yahoo": "ROP",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Roper Technologies",
-   "sector": "Information Technology",
-   "currency": "USD",
-   "mcap": 45100204032,
-   "mcap_rank": 247
-  },
-  {
-   "ticker": "EXC",
-   "yahoo": "EXC",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Exelon",
-   "sector": "Utilities",
-   "currency": "USD",
-   "mcap": 44945563648,
-   "mcap_rank": 248
-  },
-  {
-   "ticker": "LYV",
-   "yahoo": "LYV",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Live Nation Entertainment",
-   "sector": "Communication Services",
-   "currency": "USD",
-   "mcap": 44916690944,
-   "mcap_rank": 249
+   "mcap": 47488733184,
+   "mcap_rank": 243
   },
   {
    "ticker": "P",
@@ -3010,19 +2938,91 @@
    "name": "Everpure",
    "sector": "Information Technology",
    "currency": "USD",
-   "mcap": 44724666368,
-   "mcap_rank": 250
+   "mcap": 47077007360,
+   "mcap_rank": 244
   },
   {
-   "ticker": "XYZ",
-   "yahoo": "XYZ",
+   "ticker": "CMG",
+   "yahoo": "CMG",
    "market": "S&P500",
    "added_at": "2026-09-28",
    "added_by": "S&P500 시총 상위 400",
-   "name": "Block, Inc.",
+   "name": "Chipotle Mexican Grill",
+   "sector": "Consumer Discretionary",
+   "currency": "USD",
+   "mcap": 47019118592,
+   "mcap_rank": 245
+  },
+  {
+   "ticker": "FERG",
+   "yahoo": "FERG",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Ferguson Enterprises",
+   "sector": "Industrials",
+   "currency": "USD",
+   "mcap": 46841663488,
+   "mcap_rank": 246
+  },
+  {
+   "ticker": "MSCI",
+   "yahoo": "MSCI",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "MSCI",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 44643946496,
+   "mcap": 46764572672,
+   "mcap_rank": 247
+  },
+  {
+   "ticker": "LYV",
+   "yahoo": "LYV",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Live Nation Entertainment",
+   "sector": "Communication Services",
+   "currency": "USD",
+   "mcap": 46550069248,
+   "mcap_rank": 248
+  },
+  {
+   "ticker": "IQV",
+   "yahoo": "IQV",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "IQVIA",
+   "sector": "Health Care",
+   "currency": "USD",
+   "mcap": 45595217920,
+   "mcap_rank": 249
+  },
+  {
+   "ticker": "EXC",
+   "yahoo": "EXC",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Exelon",
+   "sector": "Utilities",
+   "currency": "USD",
+   "mcap": 45587197952,
+   "mcap_rank": 250
+  },
+  {
+   "ticker": "ADSK",
+   "yahoo": "ADSK",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Autodesk",
+   "sector": "Information Technology",
+   "currency": "USD",
+   "mcap": 45483360256,
    "mcap_rank": 251
   },
   {
@@ -3034,7 +3034,7 @@
    "name": "Vylor",
    "sector": "Consumer Staples",
    "currency": "USD",
-   "mcap": 44629225472,
+   "mcap": 45163069440,
    "mcap_rank": 252
   },
   {
@@ -3046,31 +3046,31 @@
    "name": "Yum! Brands",
    "sector": "Consumer Discretionary",
    "currency": "USD",
-   "mcap": 44437045248,
+   "mcap": 45035266048,
    "mcap_rank": 253
   },
   {
-   "ticker": "EBAY",
-   "yahoo": "EBAY",
+   "ticker": "BIIB",
+   "yahoo": "BIIB",
    "market": "S&P500",
    "added_at": "2026-09-28",
    "added_by": "S&P500 시총 상위 400",
-   "name": "eBay Inc.",
-   "sector": "Consumer Discretionary",
+   "name": "Biogen",
+   "sector": "Health Care",
    "currency": "USD",
-   "mcap": 44374122496,
+   "mcap": 45000908800,
    "mcap_rank": 254
   },
   {
-   "ticker": "IQV",
-   "yahoo": "IQV",
+   "ticker": "XYZ",
+   "yahoo": "XYZ",
    "market": "S&P500",
    "added_at": "2026-09-28",
    "added_by": "S&P500 시총 상위 400",
-   "name": "IQVIA",
-   "sector": "Health Care",
+   "name": "Block, Inc.",
+   "sector": "Financials",
    "currency": "USD",
-   "mcap": 44316368896,
+   "mcap": 44946206720,
    "mcap_rank": 255
   },
   {
@@ -3082,8 +3082,20 @@
    "name": "Veeva Systems",
    "sector": "Health Care",
    "currency": "USD",
-   "mcap": 44304429056,
+   "mcap": 44934942720,
    "mcap_rank": 256
+  },
+  {
+   "ticker": "ROP",
+   "yahoo": "ROP",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Roper Technologies",
+   "sector": "Information Technology",
+   "currency": "USD",
+   "mcap": 44777340928,
+   "mcap_rank": 257
   },
   {
    "ticker": "RKT",
@@ -3094,19 +3106,7 @@
    "name": "Rocket Companies",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 44242804736,
-   "mcap_rank": 257
-  },
-  {
-   "ticker": "BIIB",
-   "yahoo": "BIIB",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Biogen",
-   "sector": "Health Care",
-   "currency": "USD",
-   "mcap": 44159811584,
+   "mcap": 44384702464,
    "mcap_rank": 258
   },
   {
@@ -3118,44 +3118,8 @@
    "name": "Rockwell Automation",
    "sector": "Industrials",
    "currency": "USD",
-   "mcap": 43700416512,
+   "mcap": 44378722304,
    "mcap_rank": 259
-  },
-  {
-   "ticker": "ED",
-   "yahoo": "ED",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Consolidated Edison",
-   "sector": "Utilities",
-   "currency": "USD",
-   "mcap": 42671312896,
-   "mcap_rank": 260
-  },
-  {
-   "ticker": "FIX",
-   "yahoo": "FIX",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Comfort Systems USA",
-   "sector": "Industrials",
-   "currency": "USD",
-   "mcap": 42591141888,
-   "mcap_rank": 261
-  },
-  {
-   "ticker": "ARES",
-   "yahoo": "ARES",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Ares Management",
-   "sector": "Financials",
-   "currency": "USD",
-   "mcap": 42586660864,
-   "mcap_rank": 262
   },
   {
    "ticker": "SKYD",
@@ -3166,7 +3130,43 @@
    "name": "Skydance",
    "sector": "Communication Services",
    "currency": "USD",
-   "mcap": 42119258112,
+   "mcap": 44237832192,
+   "mcap_rank": 260
+  },
+  {
+   "ticker": "ARES",
+   "yahoo": "ARES",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Ares Management",
+   "sector": "Financials",
+   "currency": "USD",
+   "mcap": 43921125376,
+   "mcap_rank": 261
+  },
+  {
+   "ticker": "ED",
+   "yahoo": "ED",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Consolidated Edison",
+   "sector": "Utilities",
+   "currency": "USD",
+   "mcap": 43833118720,
+   "mcap_rank": 262
+  },
+  {
+   "ticker": "EBAY",
+   "yahoo": "EBAY",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "eBay Inc.",
+   "sector": "Consumer Discretionary",
+   "currency": "USD",
+   "mcap": 43259060224,
    "mcap_rank": 263
   },
   {
@@ -3178,8 +3178,20 @@
    "name": "State Street Corporation",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 42085031936,
+   "mcap": 43211436032,
    "mcap_rank": 264
+  },
+  {
+   "ticker": "TKO",
+   "yahoo": "TKO",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "TKO Group Holdings",
+   "sector": "Communication Services",
+   "currency": "USD",
+   "mcap": 42821369856,
+   "mcap_rank": 265
   },
   {
    "ticker": "FITB",
@@ -3190,32 +3202,8 @@
    "name": "Fifth Third Bancorp",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 42046636032,
-   "mcap_rank": 265
-  },
-  {
-   "ticker": "CCL",
-   "yahoo": "CCL",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Carnival Corporation",
-   "sector": "Consumer Discretionary",
-   "currency": "USD",
-   "mcap": 41718751232,
+   "mcap": 42715336704,
    "mcap_rank": 266
-  },
-  {
-   "ticker": "CIEN",
-   "yahoo": "CIEN",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Ciena",
-   "sector": "Information Technology",
-   "currency": "USD",
-   "mcap": 41577021440,
-   "mcap_rank": 267
   },
   {
    "ticker": "AMP",
@@ -3226,7 +3214,19 @@
    "name": "Ameriprise Financial",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 40806203392,
+   "mcap": 42102312960,
+   "mcap_rank": 267
+  },
+  {
+   "ticker": "FOXA",
+   "yahoo": "FOXA",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Fox Corporation (Class A)",
+   "sector": "Communication Services",
+   "currency": "USD",
+   "mcap": 42098855936,
    "mcap_rank": 268
   },
   {
@@ -3238,44 +3238,32 @@
    "name": "Carrier Global",
    "sector": "Industrials",
    "currency": "USD",
-   "mcap": 40245297152,
+   "mcap": 41709805568,
    "mcap_rank": 269
   },
   {
-   "ticker": "TKO",
-   "yahoo": "TKO",
+   "ticker": "FIX",
+   "yahoo": "FIX",
    "market": "S&P500",
    "added_at": "2026-09-28",
    "added_by": "S&P500 시총 상위 400",
-   "name": "TKO Group Holdings",
-   "sector": "Communication Services",
+   "name": "Comfort Systems USA",
+   "sector": "Industrials",
    "currency": "USD",
-   "mcap": 40148922368,
+   "mcap": 41679757312,
    "mcap_rank": 270
   },
   {
-   "ticker": "KR",
-   "yahoo": "KR",
+   "ticker": "CCL",
+   "yahoo": "CCL",
    "market": "S&P500",
    "added_at": "2026-09-28",
    "added_by": "S&P500 시총 상위 400",
-   "name": "Kroger",
-   "sector": "Consumer Staples",
+   "name": "Carnival Corporation",
+   "sector": "Consumer Discretionary",
    "currency": "USD",
-   "mcap": 40079904768,
+   "mcap": 40730853376,
    "mcap_rank": 271
-  },
-  {
-   "ticker": "TTWO",
-   "yahoo": "TTWO",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Take-Two Interactive",
-   "sector": "Communication Services",
-   "currency": "USD",
-   "mcap": 39316705280,
-   "mcap_rank": 272
   },
   {
    "ticker": "OKTA",
@@ -3286,56 +3274,32 @@
    "name": "Okta, Inc.",
    "sector": "Information Technology",
    "currency": "USD",
-   "mcap": 39171104768,
+   "mcap": 40324124672,
+   "mcap_rank": 272
+  },
+  {
+   "ticker": "KR",
+   "yahoo": "KR",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Kroger",
+   "sector": "Consumer Staples",
+   "currency": "USD",
+   "mcap": 40318889984,
    "mcap_rank": 273
   },
   {
-   "ticker": "PAYX",
-   "yahoo": "PAYX",
+   "ticker": "NTAP",
+   "yahoo": "NTAP",
    "market": "S&P500",
    "added_at": "2026-09-28",
    "added_by": "S&P500 시총 상위 400",
-   "name": "Paychex",
-   "sector": "Industrials",
-   "currency": "USD",
-   "mcap": 39090216960,
-   "mcap_rank": 274
-  },
-  {
-   "ticker": "WDAY",
-   "yahoo": "WDAY",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Workday, Inc.",
+   "name": "NetApp",
    "sector": "Information Technology",
    "currency": "USD",
-   "mcap": 39034380288,
-   "mcap_rank": 275
-  },
-  {
-   "ticker": "EL",
-   "yahoo": "EL",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Estée Lauder Companies (The)",
-   "sector": "Consumer Staples",
-   "currency": "USD",
-   "mcap": 38997626880,
-   "mcap_rank": 276
-  },
-  {
-   "ticker": "FOXA",
-   "yahoo": "FOXA",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Fox Corporation (Class A)",
-   "sector": "Communication Services",
-   "currency": "USD",
-   "mcap": 38856114176,
-   "mcap_rank": 277
+   "mcap": 40297336832,
+   "mcap_rank": 274
   },
   {
    "ticker": "CBRE",
@@ -3346,8 +3310,8 @@
    "name": "CBRE Group",
    "sector": "Real Estate",
    "currency": "USD",
-   "mcap": 38811389952,
-   "mcap_rank": 278
+   "mcap": 40289837056,
+   "mcap_rank": 275
   },
   {
    "ticker": "MLM",
@@ -3358,7 +3322,43 @@
    "name": "Martin Marietta Materials",
    "sector": "Materials",
    "currency": "USD",
-   "mcap": 38776643584,
+   "mcap": 40255201280,
+   "mcap_rank": 276
+  },
+  {
+   "ticker": "PAYX",
+   "yahoo": "PAYX",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Paychex",
+   "sector": "Industrials",
+   "currency": "USD",
+   "mcap": 40197316608,
+   "mcap_rank": 277
+  },
+  {
+   "ticker": "AIG",
+   "yahoo": "AIG",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "American International Group",
+   "sector": "Financials",
+   "currency": "USD",
+   "mcap": 40142721024,
+   "mcap_rank": 278
+  },
+  {
+   "ticker": "WDAY",
+   "yahoo": "WDAY",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Workday, Inc.",
+   "sector": "Information Technology",
+   "currency": "USD",
+   "mcap": 39755517952,
    "mcap_rank": 279
   },
   {
@@ -3374,27 +3374,27 @@
    "mcap_rank": 279
   },
   {
-   "ticker": "SYY",
-   "yahoo": "SYY",
+   "ticker": "TTWO",
+   "yahoo": "TTWO",
    "market": "S&P500",
    "added_at": "2026-09-28",
    "added_by": "S&P500 시총 상위 400",
-   "name": "Sysco",
-   "sector": "Consumer Staples",
+   "name": "Take-Two Interactive",
+   "sector": "Communication Services",
    "currency": "USD",
-   "mcap": 38722019328,
+   "mcap": 39548850176,
    "mcap_rank": 280
   },
   {
-   "ticker": "NTAP",
-   "yahoo": "NTAP",
+   "ticker": "CCI",
+   "yahoo": "CCI",
    "market": "S&P500",
    "added_at": "2026-09-28",
    "added_by": "S&P500 시총 상위 400",
-   "name": "NetApp",
-   "sector": "Information Technology",
+   "name": "Crown Castle",
+   "sector": "Real Estate",
    "currency": "USD",
-   "mcap": 38712258560,
+   "mcap": 39097466880,
    "mcap_rank": 281
   },
   {
@@ -3406,44 +3406,8 @@
    "name": "Cboe Global Markets",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 38674173952,
+   "mcap": 38953779200,
    "mcap_rank": 282
-  },
-  {
-   "ticker": "AIG",
-   "yahoo": "AIG",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "American International Group",
-   "sector": "Financials",
-   "currency": "USD",
-   "mcap": 38613327872,
-   "mcap_rank": 283
-  },
-  {
-   "ticker": "TER",
-   "yahoo": "TER",
-   "market": "S&P500",
-   "added_at": "2026-09-27",
-   "added_by": "S&P500 시총 상위 200",
-   "name": "Teradyne",
-   "sector": "Information Technology",
-   "currency": "USD",
-   "mcap": 38325501952,
-   "mcap_rank": 284
-  },
-  {
-   "ticker": "CCI",
-   "yahoo": "CCI",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Crown Castle",
-   "sector": "Real Estate",
-   "currency": "USD",
-   "mcap": 38306070528,
-   "mcap_rank": 285
   },
   {
    "ticker": "WEC",
@@ -3454,8 +3418,20 @@
    "name": "WEC Energy Group",
    "sector": "Utilities",
    "currency": "USD",
-   "mcap": 37712388096,
-   "mcap_rank": 286
+   "mcap": 38775033856,
+   "mcap_rank": 283
+  },
+  {
+   "ticker": "SYY",
+   "yahoo": "SYY",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Sysco",
+   "sector": "Consumer Staples",
+   "currency": "USD",
+   "mcap": 38682636288,
+   "mcap_rank": 284
   },
   {
    "ticker": "PRU",
@@ -3466,7 +3442,31 @@
    "name": "Prudential Financial",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 36923949056,
+   "mcap": 38175899648,
+   "mcap_rank": 285
+  },
+  {
+   "ticker": "CIEN",
+   "yahoo": "CIEN",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Ciena",
+   "sector": "Information Technology",
+   "currency": "USD",
+   "mcap": 37897162752,
+   "mcap_rank": 286
+  },
+  {
+   "ticker": "EL",
+   "yahoo": "EL",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Estée Lauder Companies (The)",
+   "sector": "Consumer Staples",
+   "currency": "USD",
+   "mcap": 37707730944,
    "mcap_rank": 287
   },
   {
@@ -3478,32 +3478,8 @@
    "name": "Public Service Enterprise Group",
    "sector": "Utilities",
    "currency": "USD",
-   "mcap": 36625928192,
+   "mcap": 37677797376,
    "mcap_rank": 288
-  },
-  {
-   "ticker": "AXON",
-   "yahoo": "AXON",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Axon Enterprise",
-   "sector": "Industrials",
-   "currency": "USD",
-   "mcap": 35896352768,
-   "mcap_rank": 289
-  },
-  {
-   "ticker": "SN",
-   "yahoo": "SN",
-   "market": "S&P500",
-   "added_at": "2026-12-21",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "SharkNinja",
-   "sector": "Consumer Discretionary",
-   "currency": "USD",
-   "mcap": 35653431296,
-   "mcap_rank": 290
   },
   {
    "ticker": "VMC",
@@ -3514,32 +3490,8 @@
    "name": "Vulcan Materials Company",
    "sector": "Materials",
    "currency": "USD",
-   "mcap": 35479531520,
-   "mcap_rank": 291
-  },
-  {
-   "ticker": "ILMN",
-   "yahoo": "ILMN",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Illumina, Inc.",
-   "sector": "Health Care",
-   "currency": "USD",
-   "mcap": 35300663296,
-   "mcap_rank": 292
-  },
-  {
-   "ticker": "GEHC",
-   "yahoo": "GEHC",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "GE HealthCare",
-   "sector": "Health Care",
-   "currency": "USD",
-   "mcap": 35230576640,
-   "mcap_rank": 293
+   "mcap": 36737306624,
+   "mcap_rank": 289
   },
   {
    "ticker": "MCHP",
@@ -3550,20 +3502,32 @@
    "name": "Microchip Technology",
    "sector": "Information Technology",
    "currency": "USD",
-   "mcap": 35107868672,
-   "mcap_rank": 294
+   "mcap": 36626251776,
+   "mcap_rank": 290
   },
   {
-   "ticker": "DHI",
-   "yahoo": "DHI",
+   "ticker": "GEHC",
+   "yahoo": "GEHC",
    "market": "S&P500",
    "added_at": "2026-09-28",
    "added_by": "S&P500 시총 상위 400",
-   "name": "D. R. Horton",
-   "sector": "Consumer Discretionary",
+   "name": "GE HealthCare",
+   "sector": "Health Care",
    "currency": "USD",
-   "mcap": 34910253056,
-   "mcap_rank": 295
+   "mcap": 36003733504,
+   "mcap_rank": 291
+  },
+  {
+   "ticker": "AXON",
+   "yahoo": "AXON",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Axon Enterprise",
+   "sector": "Industrials",
+   "currency": "USD",
+   "mcap": 35873554432,
+   "mcap_rank": 292
   },
   {
    "ticker": "ODFL",
@@ -3574,8 +3538,20 @@
    "name": "Old Dominion",
    "sector": "Industrials",
    "currency": "USD",
-   "mcap": 34808377344,
-   "mcap_rank": 296
+   "mcap": 35480068096,
+   "mcap_rank": 293
+  },
+  {
+   "ticker": "ILMN",
+   "yahoo": "ILMN",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Illumina, Inc.",
+   "sector": "Health Care",
+   "currency": "USD",
+   "mcap": 35191799808,
+   "mcap_rank": 294
   },
   {
    "ticker": "UAL",
@@ -3586,7 +3562,31 @@
    "name": "United Airlines Holdings",
    "sector": "Industrials",
    "currency": "USD",
-   "mcap": 34705215488,
+   "mcap": 35182813184,
+   "mcap_rank": 295
+  },
+  {
+   "ticker": "DHI",
+   "yahoo": "DHI",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "D. R. Horton",
+   "sector": "Consumer Discretionary",
+   "currency": "USD",
+   "mcap": 35148156928,
+   "mcap_rank": 296
+  },
+  {
+   "ticker": "HSY",
+   "yahoo": "HSY",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Hershey Company (The)",
+   "sector": "Consumer Staples",
+   "currency": "USD",
+   "mcap": 35119312896,
    "mcap_rank": 297
   },
   {
@@ -3598,31 +3598,31 @@
    "name": "Extra Space Storage",
    "sector": "Real Estate",
    "currency": "USD",
-   "mcap": 34007842816,
+   "mcap": 34714656768,
    "mcap_rank": 298
   },
   {
-   "ticker": "HSY",
-   "yahoo": "HSY",
+   "ticker": "SN",
+   "yahoo": "SN",
    "market": "S&P500",
-   "added_at": "2026-09-28",
+   "added_at": "2026-12-21",
    "added_by": "S&P500 시총 상위 400",
-   "name": "Hershey Company (The)",
-   "sector": "Consumer Staples",
+   "name": "SharkNinja",
+   "sector": "Consumer Discretionary",
    "currency": "USD",
-   "mcap": 33917448192,
+   "mcap": 34654363648,
    "mcap_rank": 299
   },
   {
-   "ticker": "RMD",
-   "yahoo": "RMD",
+   "ticker": "HIG",
+   "yahoo": "HIG",
    "market": "S&P500",
    "added_at": "2026-09-28",
    "added_by": "S&P500 시총 상위 400",
-   "name": "ResMed",
-   "sector": "Health Care",
+   "name": "Hartford (The)",
+   "sector": "Financials",
    "currency": "USD",
-   "mcap": 33873037312,
+   "mcap": 34571202560,
    "mcap_rank": 300
   },
   {
@@ -3634,56 +3634,20 @@
    "name": "Iron Mountain",
    "sector": "Real Estate",
    "currency": "USD",
-   "mcap": 33375254528,
+   "mcap": 34417672192,
    "mcap_rank": 301
   },
   {
-   "ticker": "HIG",
-   "yahoo": "HIG",
+   "ticker": "TER",
+   "yahoo": "TER",
    "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Hartford (The)",
-   "sector": "Financials",
-   "currency": "USD",
-   "mcap": 33242159104,
-   "mcap_rank": 302
-  },
-  {
-   "ticker": "MTD",
-   "yahoo": "MTD",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Mettler Toledo",
-   "sector": "Health Care",
-   "currency": "USD",
-   "mcap": 33148354560,
-   "mcap_rank": 303
-  },
-  {
-   "ticker": "CHTR",
-   "yahoo": "CHTR",
-   "market": "S&P500",
-   "added_at": "2026-11-09",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Charter Communications",
-   "sector": "Communication Services",
-   "currency": "USD",
-   "mcap": 32929372160,
-   "mcap_rank": 304
-  },
-  {
-   "ticker": "FLEX",
-   "yahoo": "FLEX",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Flex Ltd.",
+   "added_at": "2026-09-27",
+   "added_by": "S&P500 시총 상위 200",
+   "name": "Teradyne",
    "sector": "Information Technology",
    "currency": "USD",
-   "mcap": 32811812864,
-   "mcap_rank": 305
+   "mcap": 34402091008,
+   "mcap_rank": 302
   },
   {
    "ticker": "ZTS",
@@ -3694,8 +3658,32 @@
    "name": "Zoetis",
    "sector": "Health Care",
    "currency": "USD",
-   "mcap": 32639377408,
-   "mcap_rank": 306
+   "mcap": 34272768000,
+   "mcap_rank": 303
+  },
+  {
+   "ticker": "RMD",
+   "yahoo": "RMD",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "ResMed",
+   "sector": "Health Care",
+   "currency": "USD",
+   "mcap": 34209208320,
+   "mcap_rank": 304
+  },
+  {
+   "ticker": "MTD",
+   "yahoo": "MTD",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Mettler Toledo",
+   "sector": "Health Care",
+   "currency": "USD",
+   "mcap": 33664907264,
+   "mcap_rank": 305
   },
   {
    "ticker": "ACGL",
@@ -3706,8 +3694,8 @@
    "name": "Arch Capital Group",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 32614385664,
-   "mcap_rank": 307
+   "mcap": 33633277952,
+   "mcap_rank": 306
   },
   {
    "ticker": "PCG",
@@ -3718,19 +3706,31 @@
    "name": "PG&E Corporation",
    "sector": "Utilities",
    "currency": "USD",
-   "mcap": 32419766272,
+   "mcap": 33058469888,
+   "mcap_rank": 307
+  },
+  {
+   "ticker": "CHTR",
+   "yahoo": "CHTR",
+   "market": "S&P500",
+   "added_at": "2026-11-09",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Charter Communications",
+   "sector": "Communication Services",
+   "currency": "USD",
+   "mcap": 33029640192,
    "mcap_rank": 308
   },
   {
-   "ticker": "JBL",
-   "yahoo": "JBL",
+   "ticker": "WTW",
+   "yahoo": "WTW",
    "market": "S&P500",
    "added_at": "2026-09-28",
    "added_by": "S&P500 시총 상위 400",
-   "name": "Jabil",
-   "sector": "Information Technology",
+   "name": "Willis Towers Watson",
+   "sector": "Financials",
    "currency": "USD",
-   "mcap": 32122761216,
+   "mcap": 32800391168,
    "mcap_rank": 309
   },
   {
@@ -3742,32 +3742,8 @@
    "name": "Ingersoll Rand",
    "sector": "Industrials",
    "currency": "USD",
-   "mcap": 32057972736,
+   "mcap": 32799129600,
    "mcap_rank": 310
-  },
-  {
-   "ticker": "WTW",
-   "yahoo": "WTW",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Willis Towers Watson",
-   "sector": "Financials",
-   "currency": "USD",
-   "mcap": 31825666048,
-   "mcap_rank": 311
-  },
-  {
-   "ticker": "LH",
-   "yahoo": "LH",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Labcorp",
-   "sector": "Health Care",
-   "currency": "USD",
-   "mcap": 30886043648,
-   "mcap_rank": 312
   },
   {
    "ticker": "CNC",
@@ -3778,44 +3754,8 @@
    "name": "Centene Corporation",
    "sector": "Health Care",
    "currency": "USD",
-   "mcap": 30867488768,
-   "mcap_rank": 313
-  },
-  {
-   "ticker": "DG",
-   "yahoo": "DG",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Dollar General",
-   "sector": "Consumer Staples",
-   "currency": "USD",
-   "mcap": 30838683648,
-   "mcap_rank": 314
-  },
-  {
-   "ticker": "TDY",
-   "yahoo": "TDY",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Teledyne Technologies",
-   "sector": "Information Technology",
-   "currency": "USD",
-   "mcap": 30659792896,
-   "mcap_rank": 315
-  },
-  {
-   "ticker": "AWK",
-   "yahoo": "AWK",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "American Water Works",
-   "sector": "Utilities",
-   "currency": "USD",
-   "mcap": 30634242048,
-   "mcap_rank": 316
+   "mcap": 31857625088,
+   "mcap_rank": 311
   },
   {
    "ticker": "STLD",
@@ -3826,56 +3766,68 @@
    "name": "Steel Dynamics",
    "sector": "Materials",
    "currency": "USD",
-   "mcap": 30435962880,
-   "mcap_rank": 317
+   "mcap": 31680366592,
+   "mcap_rank": 312
   },
   {
-   "ticker": "CPAY",
-   "yahoo": "CPAY",
+   "ticker": "ROIV",
+   "yahoo": "ROIV",
    "market": "S&P500",
-   "added_at": "2026-09-28",
+   "added_at": "2026-12-28",
    "added_by": "S&P500 시총 상위 400",
-   "name": "Corpay",
-   "sector": "Financials",
-   "currency": "USD",
-   "mcap": 30162075648,
-   "mcap_rank": 318
-  },
-  {
-   "ticker": "EME",
-   "yahoo": "EME",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Emcor",
-   "sector": "Industrials",
-   "currency": "USD",
-   "mcap": 30087868416,
-   "mcap_rank": 319
-  },
-  {
-   "ticker": "DGX",
-   "yahoo": "DGX",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Quest Diagnostics",
+   "name": "Roivant Sciences",
    "sector": "Health Care",
    "currency": "USD",
-   "mcap": 29904283648,
-   "mcap_rank": 320
+   "mcap": 31605370880,
+   "mcap_rank": 313
   },
   {
-   "ticker": "ECHO",
-   "yahoo": "ECHO",
+   "ticker": "FLEX",
+   "yahoo": "FLEX",
    "market": "S&P500",
    "added_at": "2026-09-28",
    "added_by": "S&P500 시총 상위 400",
-   "name": "EchoStar",
-   "sector": "Communication Services",
+   "name": "Flex Ltd.",
+   "sector": "Information Technology",
    "currency": "USD",
-   "mcap": 29691410432,
-   "mcap_rank": 321
+   "mcap": 31518699520,
+   "mcap_rank": 314
+  },
+  {
+   "ticker": "LH",
+   "yahoo": "LH",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Labcorp",
+   "sector": "Health Care",
+   "currency": "USD",
+   "mcap": 30959122432,
+   "mcap_rank": 315
+  },
+  {
+   "ticker": "JBL",
+   "yahoo": "JBL",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Jabil",
+   "sector": "Information Technology",
+   "currency": "USD",
+   "mcap": 30889009152,
+   "mcap_rank": 316
+  },
+  {
+   "ticker": "TDY",
+   "yahoo": "TDY",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Teledyne Technologies",
+   "sector": "Information Technology",
+   "currency": "USD",
+   "mcap": 30717798400,
+   "mcap_rank": 317
   },
   {
    "ticker": "VRSN",
@@ -3886,7 +3838,55 @@
    "name": "Verisign",
    "sector": "Information Technology",
    "currency": "USD",
-   "mcap": 29661100032,
+   "mcap": 30710589440,
+   "mcap_rank": 318
+  },
+  {
+   "ticker": "AWK",
+   "yahoo": "AWK",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "American Water Works",
+   "sector": "Utilities",
+   "currency": "USD",
+   "mcap": 30620303360,
+   "mcap_rank": 319
+  },
+  {
+   "ticker": "EQT",
+   "yahoo": "EQT",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "EQT Corporation",
+   "sector": "Energy",
+   "currency": "USD",
+   "mcap": 30495535104,
+   "mcap_rank": 320
+  },
+  {
+   "ticker": "DG",
+   "yahoo": "DG",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Dollar General",
+   "sector": "Consumer Staples",
+   "currency": "USD",
+   "mcap": 30467420160,
+   "mcap_rank": 321
+  },
+  {
+   "ticker": "DXCM",
+   "yahoo": "DXCM",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Dexcom",
+   "sector": "Health Care",
+   "currency": "USD",
+   "mcap": 30440253440,
    "mcap_rank": 322
   },
   {
@@ -3898,68 +3898,56 @@
    "name": "Ameren",
    "sector": "Utilities",
    "currency": "USD",
-   "mcap": 29554769920,
+   "mcap": 30388353024,
    "mcap_rank": 323
   },
   {
-   "ticker": "DXCM",
-   "yahoo": "DXCM",
+   "ticker": "EME",
+   "yahoo": "EME",
    "market": "S&P500",
    "added_at": "2026-09-28",
    "added_by": "S&P500 시총 상위 400",
-   "name": "Dexcom",
-   "sector": "Health Care",
+   "name": "Emcor",
+   "sector": "Industrials",
    "currency": "USD",
-   "mcap": 29519065088,
+   "mcap": 30213523456,
    "mcap_rank": 324
   },
   {
-   "ticker": "EQT",
-   "yahoo": "EQT",
+   "ticker": "CPAY",
+   "yahoo": "CPAY",
    "market": "S&P500",
    "added_at": "2026-09-28",
    "added_by": "S&P500 시총 상위 400",
-   "name": "EQT Corporation",
-   "sector": "Energy",
+   "name": "Corpay",
+   "sector": "Financials",
    "currency": "USD",
-   "mcap": 29357035520,
+   "mcap": 30121136128,
    "mcap_rank": 325
   },
   {
-   "ticker": "ADM",
-   "yahoo": "ADM",
+   "ticker": "ECHO",
+   "yahoo": "ECHO",
    "market": "S&P500",
    "added_at": "2026-09-28",
    "added_by": "S&P500 시총 상위 400",
-   "name": "Archer Daniels Midland",
-   "sector": "Consumer Staples",
+   "name": "EchoStar",
+   "sector": "Communication Services",
    "currency": "USD",
-   "mcap": 29273788416,
+   "mcap": 29938741248,
    "mcap_rank": 326
   },
   {
-   "ticker": "RJF",
-   "yahoo": "RJF",
+   "ticker": "DGX",
+   "yahoo": "DGX",
    "market": "S&P500",
    "added_at": "2026-09-28",
    "added_by": "S&P500 시총 상위 400",
-   "name": "Raymond James Financial",
-   "sector": "Financials",
+   "name": "Quest Diagnostics",
+   "sector": "Health Care",
    "currency": "USD",
-   "mcap": 28975032320,
+   "mcap": 29838272512,
    "mcap_rank": 327
-  },
-  {
-   "ticker": "CASY",
-   "yahoo": "CASY",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Casey's",
-   "sector": "Consumer Staples",
-   "currency": "USD",
-   "mcap": 28614834176,
-   "mcap_rank": 328
   },
   {
    "ticker": "CPRT",
@@ -3970,80 +3958,44 @@
    "name": "Copart",
    "sector": "Industrials",
    "currency": "USD",
-   "mcap": 28182802432,
+   "mcap": 29779040256,
+   "mcap_rank": 328
+  },
+  {
+   "ticker": "RJF",
+   "yahoo": "RJF",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Raymond James Financial",
+   "sector": "Financials",
+   "currency": "USD",
+   "mcap": 29601933312,
    "mcap_rank": 329
   },
   {
-   "ticker": "NTRS",
-   "yahoo": "NTRS",
+   "ticker": "ADM",
+   "yahoo": "ADM",
    "market": "S&P500",
    "added_at": "2026-09-28",
    "added_by": "S&P500 시총 상위 400",
-   "name": "Northern Trust",
-   "sector": "Financials",
+   "name": "Archer Daniels Midland",
+   "sector": "Consumer Staples",
    "currency": "USD",
-   "mcap": 28120350720,
+   "mcap": 29454639104,
    "mcap_rank": 330
   },
   {
-   "ticker": "DLTR",
-   "yahoo": "DLTR",
+   "ticker": "HPQ",
+   "yahoo": "HPQ",
    "market": "S&P500",
    "added_at": "2026-09-28",
    "added_by": "S&P500 시총 상위 400",
-   "name": "Dollar Tree",
-   "sector": "Consumer Staples",
-   "currency": "USD",
-   "mcap": 28099876864,
-   "mcap_rank": 331
-  },
-  {
-   "ticker": "VLTO",
-   "yahoo": "VLTO",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Veralto",
-   "sector": "Industrials",
-   "currency": "USD",
-   "mcap": 28070723584,
-   "mcap_rank": 332
-  },
-  {
-   "ticker": "DTE",
-   "yahoo": "DTE",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "DTE Energy",
-   "sector": "Utilities",
-   "currency": "USD",
-   "mcap": 28033323008,
-   "mcap_rank": 333
-  },
-  {
-   "ticker": "ON",
-   "yahoo": "ON",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "ON Semiconductor",
+   "name": "HP Inc.",
    "sector": "Information Technology",
    "currency": "USD",
-   "mcap": 27950626816,
-   "mcap_rank": 334
-  },
-  {
-   "ticker": "EXPE",
-   "yahoo": "EXPE",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Expedia Group",
-   "sector": "Consumer Discretionary",
-   "currency": "USD",
-   "mcap": 27859032064,
-   "mcap_rank": 335
+   "mcap": 29178697728,
+   "mcap_rank": 331
   },
   {
    "ticker": "KHC",
@@ -4054,20 +4006,44 @@
    "name": "Kraft Heinz",
    "sector": "Consumer Staples",
    "currency": "USD",
-   "mcap": 27808143360,
-   "mcap_rank": 336
+   "mcap": 29086676992,
+   "mcap_rank": 332
   },
   {
-   "ticker": "DRI",
-   "yahoo": "DRI",
+   "ticker": "CASY",
+   "yahoo": "CASY",
    "market": "S&P500",
    "added_at": "2026-09-28",
    "added_by": "S&P500 시총 상위 400",
-   "name": "Darden Restaurants",
-   "sector": "Consumer Discretionary",
+   "name": "Casey's",
+   "sector": "Consumer Staples",
    "currency": "USD",
-   "mcap": 27761952768,
-   "mcap_rank": 337
+   "mcap": 28911052800,
+   "mcap_rank": 333
+  },
+  {
+   "ticker": "DTE",
+   "yahoo": "DTE",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "DTE Energy",
+   "sector": "Utilities",
+   "currency": "USD",
+   "mcap": 28682790912,
+   "mcap_rank": 334
+  },
+  {
+   "ticker": "VLTO",
+   "yahoo": "VLTO",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Veralto",
+   "sector": "Industrials",
+   "currency": "USD",
+   "mcap": 28605636608,
+   "mcap_rank": 335
   },
   {
    "ticker": "ATO",
@@ -4078,32 +4054,32 @@
    "name": "Atmos Energy",
    "sector": "Utilities",
    "currency": "USD",
-   "mcap": 27742640128,
+   "mcap": 28416673792,
+   "mcap_rank": 336
+  },
+  {
+   "ticker": "NTRS",
+   "yahoo": "NTRS",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Northern Trust",
+   "sector": "Financials",
+   "currency": "USD",
+   "mcap": 28352180224,
+   "mcap_rank": 337
+  },
+  {
+   "ticker": "EXPE",
+   "yahoo": "EXPE",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Expedia Group",
+   "sector": "Consumer Discretionary",
+   "currency": "USD",
+   "mcap": 27969306624,
    "mcap_rank": 338
-  },
-  {
-   "ticker": "CINF",
-   "yahoo": "CINF",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Cincinnati Financial",
-   "sector": "Financials",
-   "currency": "USD",
-   "mcap": 27105318912,
-   "mcap_rank": 339
-  },
-  {
-   "ticker": "MTB",
-   "yahoo": "MTB",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "M&T Bank",
-   "sector": "Financials",
-   "currency": "USD",
-   "mcap": 27086157824,
-   "mcap_rank": 340
   },
   {
    "ticker": "WRB",
@@ -4114,31 +4090,55 @@
    "name": "W. R. Berkley Corporation",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 26905171968,
+   "mcap": 27811672064,
+   "mcap_rank": 339
+  },
+  {
+   "ticker": "CINF",
+   "yahoo": "CINF",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Cincinnati Financial",
+   "sector": "Financials",
+   "currency": "USD",
+   "mcap": 27716288512,
+   "mcap_rank": 340
+  },
+  {
+   "ticker": "DRI",
+   "yahoo": "DRI",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Darden Restaurants",
+   "sector": "Consumer Discretionary",
+   "currency": "USD",
+   "mcap": 27704250368,
    "mcap_rank": 341
   },
   {
-   "ticker": "CTSH",
-   "yahoo": "CTSH",
+   "ticker": "VRSK",
+   "yahoo": "VRSK",
    "market": "S&P500",
    "added_at": "2026-09-28",
    "added_by": "S&P500 시총 상위 400",
-   "name": "Cognizant",
-   "sector": "Information Technology",
+   "name": "Verisk Analytics",
+   "sector": "Industrials",
    "currency": "USD",
-   "mcap": 26692186112,
+   "mcap": 27639308288,
    "mcap_rank": 342
   },
   {
-   "ticker": "ULTA",
-   "yahoo": "ULTA",
+   "ticker": "MTB",
+   "yahoo": "MTB",
    "market": "S&P500",
    "added_at": "2026-09-28",
    "added_by": "S&P500 시총 상위 400",
-   "name": "Ulta Beauty",
-   "sector": "Consumer Discretionary",
+   "name": "M&T Bank",
+   "sector": "Financials",
    "currency": "USD",
-   "mcap": 26676746240,
+   "mcap": 27549452288,
    "mcap_rank": 343
   },
   {
@@ -4150,104 +4150,20 @@
    "name": "Huntington Bancshares",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 26663573504,
+   "mcap": 27389112320,
    "mcap_rank": 344
   },
   {
-   "ticker": "VRSK",
-   "yahoo": "VRSK",
+   "ticker": "DLTR",
+   "yahoo": "DLTR",
    "market": "S&P500",
    "added_at": "2026-09-28",
    "added_by": "S&P500 시총 상위 400",
-   "name": "Verisk Analytics",
-   "sector": "Industrials",
+   "name": "Dollar Tree",
+   "sector": "Consumer Staples",
    "currency": "USD",
-   "mcap": 26543742976,
+   "mcap": 27387803648,
    "mcap_rank": 345
-  },
-  {
-   "ticker": "HPQ",
-   "yahoo": "HPQ",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "HP Inc.",
-   "sector": "Information Technology",
-   "currency": "USD",
-   "mcap": 26441535488,
-   "mcap_rank": 346
-  },
-  {
-   "ticker": "CNP",
-   "yahoo": "CNP",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "CenterPoint Energy",
-   "sector": "Utilities",
-   "currency": "USD",
-   "mcap": 26362722304,
-   "mcap_rank": 347
-  },
-  {
-   "ticker": "DOV",
-   "yahoo": "DOV",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Dover Corporation",
-   "sector": "Industrials",
-   "currency": "USD",
-   "mcap": 26350153728,
-   "mcap_rank": 348
-  },
-  {
-   "ticker": "ES",
-   "yahoo": "ES",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Eversource Energy",
-   "sector": "Utilities",
-   "currency": "USD",
-   "mcap": 26295662592,
-   "mcap_rank": 349
-  },
-  {
-   "ticker": "WST",
-   "yahoo": "WST",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "West Pharmaceutical Services",
-   "sector": "Health Care",
-   "currency": "USD",
-   "mcap": 26250369024,
-   "mcap_rank": 350
-  },
-  {
-   "ticker": "OTIS",
-   "yahoo": "OTIS",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Otis Worldwide",
-   "sector": "Industrials",
-   "currency": "USD",
-   "mcap": 26151006208,
-   "mcap_rank": 351
-  },
-  {
-   "ticker": "FE",
-   "yahoo": "FE",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "FirstEnergy",
-   "sector": "Utilities",
-   "currency": "USD",
-   "mcap": 26147977216,
-   "mcap_rank": 352
   },
   {
    "ticker": "TWLO",
@@ -4258,20 +4174,44 @@
    "name": "Twilio",
    "sector": "Information Technology",
    "currency": "USD",
-   "mcap": 26136125440,
-   "mcap_rank": 353
+   "mcap": 27267231744,
+   "mcap_rank": 346
   },
   {
-   "ticker": "CHD",
-   "yahoo": "CHD",
+   "ticker": "OTIS",
+   "yahoo": "OTIS",
    "market": "S&P500",
    "added_at": "2026-09-28",
    "added_by": "S&P500 시총 상위 400",
-   "name": "Church & Dwight",
-   "sector": "Consumer Staples",
+   "name": "Otis Worldwide",
+   "sector": "Industrials",
    "currency": "USD",
-   "mcap": 26060300288,
-   "mcap_rank": 354
+   "mcap": 27159887872,
+   "mcap_rank": 347
+  },
+  {
+   "ticker": "CTSH",
+   "yahoo": "CTSH",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Cognizant",
+   "sector": "Information Technology",
+   "currency": "USD",
+   "mcap": 27107926016,
+   "mcap_rank": 348
+  },
+  {
+   "ticker": "CNP",
+   "yahoo": "CNP",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "CenterPoint Energy",
+   "sector": "Utilities",
+   "currency": "USD",
+   "mcap": 27072004096,
+   "mcap_rank": 349
   },
   {
    "ticker": "FISV",
@@ -4282,56 +4222,8 @@
    "name": "Fiserv",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 26054377472,
-   "mcap_rank": 355
-  },
-  {
-   "ticker": "VICI",
-   "yahoo": "VICI",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Vici Properties",
-   "sector": "Real Estate",
-   "currency": "USD",
-   "mcap": 25853489152,
-   "mcap_rank": 356
-  },
-  {
-   "ticker": "FFIV",
-   "yahoo": "FFIV",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "F5, Inc.",
-   "sector": "Information Technology",
-   "currency": "USD",
-   "mcap": 25843290112,
-   "mcap_rank": 357
-  },
-  {
-   "ticker": "EXPD",
-   "yahoo": "EXPD",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Expeditors International",
-   "sector": "Industrials",
-   "currency": "USD",
-   "mcap": 25751123968,
-   "mcap_rank": 358
-  },
-  {
-   "ticker": "PPG",
-   "yahoo": "PPG",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "PPG Industries",
-   "sector": "Materials",
-   "currency": "USD",
-   "mcap": 25606727680,
-   "mcap_rank": 359
+   "mcap": 26948216832,
+   "mcap_rank": 350
   },
   {
    "ticker": "COIN",
@@ -4342,32 +4234,128 @@
    "name": "Coinbase",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 24800389120,
+   "mcap": 26931736576,
+   "mcap_rank": 351
+  },
+  {
+   "ticker": "ON",
+   "yahoo": "ON",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "ON Semiconductor",
+   "sector": "Information Technology",
+   "currency": "USD",
+   "mcap": 26856734720,
+   "mcap_rank": 352
+  },
+  {
+   "ticker": "FE",
+   "yahoo": "FE",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "FirstEnergy",
+   "sector": "Utilities",
+   "currency": "USD",
+   "mcap": 26803431424,
+   "mcap_rank": 353
+  },
+  {
+   "ticker": "WST",
+   "yahoo": "WST",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "West Pharmaceutical Services",
+   "sector": "Health Care",
+   "currency": "USD",
+   "mcap": 26719188992,
+   "mcap_rank": 354
+  },
+  {
+   "ticker": "VICI",
+   "yahoo": "VICI",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Vici Properties",
+   "sector": "Real Estate",
+   "currency": "USD",
+   "mcap": 26525151232,
+   "mcap_rank": 355
+  },
+  {
+   "ticker": "ES",
+   "yahoo": "ES",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Eversource Energy",
+   "sector": "Utilities",
+   "currency": "USD",
+   "mcap": 26484000768,
+   "mcap_rank": 356
+  },
+  {
+   "ticker": "EXPD",
+   "yahoo": "EXPD",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Expeditors International",
+   "sector": "Industrials",
+   "currency": "USD",
+   "mcap": 26197846016,
+   "mcap_rank": 357
+  },
+  {
+   "ticker": "CHD",
+   "yahoo": "CHD",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Church & Dwight",
+   "sector": "Consumer Staples",
+   "currency": "USD",
+   "mcap": 26140549120,
+   "mcap_rank": 358
+  },
+  {
+   "ticker": "DOV",
+   "yahoo": "DOV",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Dover Corporation",
+   "sector": "Industrials",
+   "currency": "USD",
+   "mcap": 26094778368,
+   "mcap_rank": 359
+  },
+  {
+   "ticker": "PPG",
+   "yahoo": "PPG",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "PPG Industries",
+   "sector": "Materials",
+   "currency": "USD",
+   "mcap": 25840883712,
    "mcap_rank": 360
   },
   {
-   "ticker": "PPL",
-   "yahoo": "PPL",
+   "ticker": "ULTA",
+   "yahoo": "ULTA",
    "market": "S&P500",
    "added_at": "2026-09-28",
    "added_by": "S&P500 시총 상위 400",
-   "name": "PPL Corporation",
-   "sector": "Utilities",
+   "name": "Ulta Beauty",
+   "sector": "Consumer Discretionary",
    "currency": "USD",
-   "mcap": 24712712192,
+   "mcap": 25714843648,
    "mcap_rank": 361
-  },
-  {
-   "ticker": "EIX",
-   "yahoo": "EIX",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Edison International",
-   "sector": "Utilities",
-   "currency": "USD",
-   "mcap": 24510947328,
-   "mcap_rank": 362
   },
   {
    "ticker": "HAL",
@@ -4378,56 +4366,20 @@
    "name": "Halliburton",
    "sector": "Energy",
    "currency": "USD",
-   "mcap": 24317513728,
-   "mcap_rank": 363
+   "mcap": 25649188864,
+   "mcap_rank": 362
   },
   {
-   "ticker": "Q",
-   "yahoo": "Q",
+   "ticker": "FFIV",
+   "yahoo": "FFIV",
    "market": "S&P500",
    "added_at": "2026-09-28",
    "added_by": "S&P500 시총 상위 400",
-   "name": "Qnity Electronics",
+   "name": "F5, Inc.",
    "sector": "Information Technology",
    "currency": "USD",
-   "mcap": 24184227840,
-   "mcap_rank": 364
-  },
-  {
-   "ticker": "STE",
-   "yahoo": "STE",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Steris",
-   "sector": "Health Care",
-   "currency": "USD",
-   "mcap": 24154400768,
-   "mcap_rank": 365
-  },
-  {
-   "ticker": "BRO",
-   "yahoo": "BRO",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Brown & Brown",
-   "sector": "Financials",
-   "currency": "USD",
-   "mcap": 24107362304,
-   "mcap_rank": 366
-  },
-  {
-   "ticker": "INCY",
-   "yahoo": "INCY",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Incyte",
-   "sector": "Health Care",
-   "currency": "USD",
-   "mcap": 23919742976,
-   "mcap_rank": 367
+   "mcap": 25626933248,
+   "mcap_rank": 363
   },
   {
    "ticker": "TPR",
@@ -4438,8 +4390,32 @@
    "name": "Tapestry, Inc.",
    "sector": "Consumer Discretionary",
    "currency": "USD",
-   "mcap": 23804043264,
-   "mcap_rank": 368
+   "mcap": 25521596416,
+   "mcap_rank": 364
+  },
+  {
+   "ticker": "PPL",
+   "yahoo": "PPL",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "PPL Corporation",
+   "sector": "Utilities",
+   "currency": "USD",
+   "mcap": 25186942976,
+   "mcap_rank": 365
+  },
+  {
+   "ticker": "EIX",
+   "yahoo": "EIX",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Edison International",
+   "sector": "Utilities",
+   "currency": "USD",
+   "mcap": 24949602304,
+   "mcap_rank": 366
   },
   {
    "ticker": "OMC",
@@ -4450,7 +4426,31 @@
    "name": "Omnicom Group",
    "sector": "Communication Services",
    "currency": "USD",
-   "mcap": 23544006656,
+   "mcap": 24897331200,
+   "mcap_rank": 367
+  },
+  {
+   "ticker": "BRO",
+   "yahoo": "BRO",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Brown & Brown",
+   "sector": "Financials",
+   "currency": "USD",
+   "mcap": 24611532800,
+   "mcap_rank": 368
+  },
+  {
+   "ticker": "STE",
+   "yahoo": "STE",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Steris",
+   "sector": "Health Care",
+   "currency": "USD",
+   "mcap": 24509812736,
    "mcap_rank": 369
   },
   {
@@ -4462,44 +4462,8 @@
    "name": "Global Payments",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 23242962944,
+   "mcap": 23904552960,
    "mcap_rank": 370
-  },
-  {
-   "ticker": "CDW",
-   "yahoo": "CDW",
-   "market": "S&P500",
-   "added_at": "2026-10-26",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "CDW Corporation",
-   "sector": "Information Technology",
-   "currency": "USD",
-   "mcap": 23227015168,
-   "mcap_rank": 371
-  },
-  {
-   "ticker": "RL",
-   "yahoo": "RL",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Ralph Lauren Corporation",
-   "sector": "Consumer Discretionary",
-   "currency": "USD",
-   "mcap": 23129454592,
-   "mcap_rank": 372
-  },
-  {
-   "ticker": "STZ",
-   "yahoo": "STZ",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Constellation Brands",
-   "sector": "Consumer Staples",
-   "currency": "USD",
-   "mcap": 23107567616,
-   "mcap_rank": 373
   },
   {
    "ticker": "HUBB",
@@ -4510,8 +4474,20 @@
    "name": "Hubbell Incorporated",
    "sector": "Industrials",
    "currency": "USD",
-   "mcap": 23004375040,
-   "mcap_rank": 374
+   "mcap": 23502082048,
+   "mcap_rank": 371
+  },
+  {
+   "ticker": "CDW",
+   "yahoo": "CDW",
+   "market": "S&P500",
+   "added_at": "2026-10-26",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "CDW Corporation",
+   "sector": "Information Technology",
+   "currency": "USD",
+   "mcap": 23471640576,
+   "mcap_rank": 372
   },
   {
    "ticker": "CFG",
@@ -4522,20 +4498,20 @@
    "name": "Citizens Financial Group",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 22934159360,
-   "mcap_rank": 375
+   "mcap": 23441385472,
+   "mcap_rank": 373
   },
   {
-   "ticker": "VTRS",
-   "yahoo": "VTRS",
+   "ticker": "INCY",
+   "yahoo": "INCY",
    "market": "S&P500",
    "added_at": "2026-09-28",
    "added_by": "S&P500 시총 상위 400",
-   "name": "Viatris",
+   "name": "Incyte",
    "sector": "Health Care",
    "currency": "USD",
-   "mcap": 22631016448,
-   "mcap_rank": 376
+   "mcap": 23428507648,
+   "mcap_rank": 374
   },
   {
    "ticker": "NRG",
@@ -4546,8 +4522,20 @@
    "name": "NRG Energy",
    "sector": "Utilities",
    "currency": "USD",
-   "mcap": 22503780352,
-   "mcap_rank": 377
+   "mcap": 22986827776,
+   "mcap_rank": 375
+  },
+  {
+   "ticker": "STZ",
+   "yahoo": "STZ",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Constellation Brands",
+   "sector": "Consumer Staples",
+   "currency": "USD",
+   "mcap": 22657431552,
+   "mcap_rank": 376
   },
   {
    "ticker": "XYL",
@@ -4558,8 +4546,44 @@
    "name": "Xylem Inc.",
    "sector": "Industrials",
    "currency": "USD",
-   "mcap": 21690466304,
+   "mcap": 22591750144,
+   "mcap_rank": 377
+  },
+  {
+   "ticker": "Q",
+   "yahoo": "Q",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Qnity Electronics",
+   "sector": "Information Technology",
+   "currency": "USD",
+   "mcap": 22507698176,
    "mcap_rank": 378
+  },
+  {
+   "ticker": "RL",
+   "yahoo": "RL",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Ralph Lauren Corporation",
+   "sector": "Consumer Discretionary",
+   "currency": "USD",
+   "mcap": 22507112448,
+   "mcap_rank": 379
+  },
+  {
+   "ticker": "VTRS",
+   "yahoo": "VTRS",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Viatris",
+   "sector": "Health Care",
+   "currency": "USD",
+   "mcap": 22447585280,
+   "mcap_rank": 380
   },
   {
    "ticker": "BR",
@@ -4570,8 +4594,20 @@
    "name": "Broadridge Financial Solutions",
    "sector": "Industrials",
    "currency": "USD",
-   "mcap": 21660975104,
-   "mcap_rank": 379
+   "mcap": 22428966912,
+   "mcap_rank": 381
+  },
+  {
+   "ticker": "RDDT",
+   "yahoo": "RDDT",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Reddit",
+   "sector": "Communication Services",
+   "currency": "USD",
+   "mcap": 22257913856,
+   "mcap_rank": 382
   },
   {
    "ticker": "CMS",
@@ -4582,43 +4618,7 @@
    "name": "CMS Energy",
    "sector": "Utilities",
    "currency": "USD",
-   "mcap": 21615077376,
-   "mcap_rank": 380
-  },
-  {
-   "ticker": "TSN",
-   "yahoo": "TSN",
-   "market": "S&P500",
-   "added_at": "2026-11-09",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Tyson Foods",
-   "sector": "Consumer Staples",
-   "currency": "USD",
-   "mcap": 21572440064,
-   "mcap_rank": 381
-  },
-  {
-   "ticker": "PTC",
-   "yahoo": "PTC",
-   "market": "S&P500",
-   "added_at": "2026-10-12",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "PTC Inc.",
-   "sector": "Information Technology",
-   "currency": "USD",
-   "mcap": 21358131200,
-   "mcap_rank": 382
-  },
-  {
-   "ticker": "WSM",
-   "yahoo": "WSM",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Williams-Sonoma, Inc.",
-   "sector": "Consumer Discretionary",
-   "currency": "USD",
-   "mcap": 21324963840,
+   "mcap": 22251737088,
    "mcap_rank": 383
   },
   {
@@ -4630,19 +4630,19 @@
    "name": "Las Vegas Sands",
    "sector": "Consumer Discretionary",
    "currency": "USD",
-   "mcap": 21189820416,
+   "mcap": 21988642816,
    "mcap_rank": 384
   },
   {
-   "ticker": "PHM",
-   "yahoo": "PHM",
+   "ticker": "TSN",
+   "yahoo": "TSN",
    "market": "S&P500",
-   "added_at": "2026-09-28",
+   "added_at": "2026-11-09",
    "added_by": "S&P500 시총 상위 400",
-   "name": "PulteGroup",
-   "sector": "Consumer Discretionary",
+   "name": "Tyson Foods",
+   "sector": "Consumer Staples",
    "currency": "USD",
-   "mcap": 20978526208,
+   "mcap": 21986764800,
    "mcap_rank": 385
   },
   {
@@ -4654,19 +4654,19 @@
    "name": "Loews Corporation",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 20855488512,
+   "mcap": 21508675584,
    "mcap_rank": 386
   },
   {
-   "ticker": "RDDT",
-   "yahoo": "RDDT",
+   "ticker": "PTC",
+   "yahoo": "PTC",
    "market": "S&P500",
-   "added_at": "2026-09-28",
+   "added_at": "2026-10-12",
    "added_by": "S&P500 시총 상위 400",
-   "name": "Reddit",
-   "sector": "Communication Services",
+   "name": "PTC Inc.",
+   "sector": "Information Technology",
    "currency": "USD",
-   "mcap": 20823226368,
+   "mcap": 21471518720,
    "mcap_rank": 387
   },
   {
@@ -4678,31 +4678,31 @@
    "name": "Southwest Airlines",
    "sector": "Industrials",
    "currency": "USD",
-   "mcap": 20651427840,
+   "mcap": 21371144192,
    "mcap_rank": 388
   },
   {
-   "ticker": "JBHT",
-   "yahoo": "JBHT",
+   "ticker": "PFG",
+   "yahoo": "PFG",
    "market": "S&P500",
    "added_at": "2026-09-28",
    "added_by": "S&P500 시총 상위 400",
-   "name": "J.B. Hunt",
-   "sector": "Industrials",
+   "name": "Principal Financial Group",
+   "sector": "Financials",
    "currency": "USD",
-   "mcap": 20577099776,
+   "mcap": 21127211008,
    "mcap_rank": 389
   },
   {
-   "ticker": "RF",
-   "yahoo": "RF",
+   "ticker": "PHM",
+   "yahoo": "PHM",
    "market": "S&P500",
    "added_at": "2026-09-28",
    "added_by": "S&P500 시총 상위 400",
-   "name": "Regions Financial Corporation",
-   "sector": "Financials",
+   "name": "PulteGroup",
+   "sector": "Consumer Discretionary",
    "currency": "USD",
-   "mcap": 20482686976,
+   "mcap": 20973002752,
    "mcap_rank": 390
   },
   {
@@ -4714,20 +4714,32 @@
    "name": "NiSource",
    "sector": "Utilities",
    "currency": "USD",
-   "mcap": 20467460096,
+   "mcap": 20937537536,
    "mcap_rank": 391
   },
   {
-   "ticker": "DD",
-   "yahoo": "DD",
+   "ticker": "JBHT",
+   "yahoo": "JBHT",
    "market": "S&P500",
-   "added_at": "2026-11-23",
+   "added_at": "2026-09-28",
    "added_by": "S&P500 시총 상위 400",
-   "name": "DuPont",
+   "name": "J.B. Hunt",
    "sector": "Industrials",
    "currency": "USD",
-   "mcap": 20432510976,
+   "mcap": 20910823424,
    "mcap_rank": 392
+  },
+  {
+   "ticker": "RF",
+   "yahoo": "RF",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Regions Financial Corporation",
+   "sector": "Financials",
+   "currency": "USD",
+   "mcap": 20839202816,
+   "mcap_rank": 393
   },
   {
    "ticker": "PKG",
@@ -4738,44 +4750,20 @@
    "name": "Packaging Corporation of America",
    "sector": "Materials",
    "currency": "USD",
-   "mcap": 20367931392,
-   "mcap_rank": 393
-  },
-  {
-   "ticker": "PFG",
-   "yahoo": "PFG",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Principal Financial Group",
-   "sector": "Financials",
-   "currency": "USD",
-   "mcap": 20339294208,
+   "mcap": 20749256704,
    "mcap_rank": 394
   },
   {
-   "ticker": "TROW",
-   "yahoo": "TROW",
+   "ticker": "WSM",
+   "yahoo": "WSM",
    "market": "S&P500",
    "added_at": "2026-09-28",
    "added_by": "S&P500 시총 상위 400",
-   "name": "T. Rowe Price",
-   "sector": "Financials",
-   "currency": "USD",
-   "mcap": 20080369664,
-   "mcap_rank": 395
-  },
-  {
-   "ticker": "BBY",
-   "yahoo": "BBY",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Best Buy",
+   "name": "Williams-Sonoma, Inc.",
    "sector": "Consumer Discretionary",
    "currency": "USD",
-   "mcap": 20015849472,
-   "mcap_rank": 396
+   "mcap": 20730261504,
+   "mcap_rank": 395
   },
   {
    "ticker": "SW",
@@ -4786,32 +4774,32 @@
    "name": "Smurfit Westrock",
    "sector": "Materials",
    "currency": "USD",
-   "mcap": 20010704896,
-   "mcap_rank": 397
+   "mcap": 20545720320,
+   "mcap_rank": 396
   },
   {
-   "ticker": "IFF",
-   "yahoo": "IFF",
+   "ticker": "TROW",
+   "yahoo": "TROW",
    "market": "S&P500",
    "added_at": "2026-09-28",
    "added_by": "S&P500 시총 상위 400",
-   "name": "International Flavors & Fragrances",
-   "sector": "Materials",
+   "name": "T. Rowe Price",
+   "sector": "Financials",
    "currency": "USD",
-   "mcap": 19856029696,
-   "mcap_rank": 398
+   "mcap": 20291563520,
+   "mcap_rank": 397
   },
   {
-   "ticker": "SBAC",
-   "yahoo": "SBAC",
+   "ticker": "EFX",
+   "yahoo": "EFX",
    "market": "S&P500",
-   "added_at": "2026-10-12",
+   "added_at": "2026-10-26",
    "added_by": "S&P500 시총 상위 400",
-   "name": "SBA Communications",
-   "sector": "Real Estate",
+   "name": "Equifax",
+   "sector": "Industrials",
    "currency": "USD",
-   "mcap": 19652827136,
-   "mcap_rank": 399
+   "mcap": 20262694912,
+   "mcap_rank": 398
   },
   {
    "ticker": "ZBH",
@@ -4822,7 +4810,19 @@
    "name": "Zimmer Biomet",
    "sector": "Health Care",
    "currency": "USD",
-   "mcap": 19625627648,
+   "mcap": 20180142080,
+   "mcap_rank": 399
+  },
+  {
+   "ticker": "DD",
+   "yahoo": "DD",
+   "market": "S&P500",
+   "added_at": "2026-11-23",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "DuPont",
+   "sector": "Industrials",
+   "currency": "USD",
+   "mcap": 20127684608,
    "mcap_rank": 400
   },
   {
@@ -4835,19 +4835,19 @@
    "sector": "Information Technology",
    "desc": "반도체 장비 · ALD · 에피",
    "currency": "EUR",
-   "mcap": 31764520960,
+   "mcap": 30398724096,
    "mcap_rank": null
   },
   {
-   "ticker": "EFX",
-   "yahoo": "EFX",
+   "ticker": "SBAC",
+   "yahoo": "SBAC",
    "market": "S&P500",
-   "added_at": "2026-10-26",
+   "added_at": "2026-10-12",
    "added_by": "S&P500 시총 상위 400",
-   "name": "Equifax",
-   "sector": "Industrials",
+   "name": "SBA Communications",
+   "sector": "Real Estate",
    "currency": "USD",
-   "mcap": 19613249536,
+   "mcap": 20109699072,
    "mcap_rank": null
   },
   {
@@ -4859,7 +4859,7 @@
    "name": "Synchrony Financial",
    "sector": "Financials",
    "currency": "USD",
-   "mcap": 19475261440,
+   "mcap": 19964166144,
    "mcap_rank": null
   },
   {
@@ -4871,7 +4871,7 @@
    "name": "Expand Energy",
    "sector": "Energy",
    "currency": "USD",
-   "mcap": 19169460224,
+   "mcap": 19894665216,
    "mcap_rank": null
   },
   {
@@ -4883,31 +4883,31 @@
    "name": "Evergy",
    "sector": "Utilities",
    "currency": "USD",
-   "mcap": 19116167168,
+   "mcap": 19843106816,
    "mcap_rank": null
   },
   {
-   "ticker": "SWKS",
-   "yahoo": "SWKS",
-   "market": "S&P500",
-   "added_at": "2026-11-02",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Skyworks Solutions",
-   "sector": "Information Technology",
-   "currency": "USD",
-   "mcap": 19027920896,
-   "mcap_rank": null
-  },
-  {
-   "ticker": "KEY",
-   "yahoo": "KEY",
+   "ticker": "IFF",
+   "yahoo": "IFF",
    "market": "S&P500",
    "added_at": "2026-09-28",
    "added_by": "S&P500 시총 상위 400",
-   "name": "KeyCorp",
-   "sector": "Financials",
+   "name": "International Flavors & Fragrances",
+   "sector": "Materials",
    "currency": "USD",
-   "mcap": 18912598016,
+   "mcap": 19733338112,
+   "mcap_rank": null
+  },
+  {
+   "ticker": "BBY",
+   "yahoo": "BBY",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Best Buy",
+   "sector": "Consumer Discretionary",
+   "currency": "USD",
+   "mcap": 19333492736,
    "mcap_rank": null
   },
   {
@@ -4919,7 +4919,19 @@
    "name": "Texas Pacific Land Corporation",
    "sector": "Energy",
    "currency": "USD",
-   "mcap": 18828709888,
+   "mcap": 19255662592,
+   "mcap_rank": null
+  },
+  {
+   "ticker": "KEY",
+   "yahoo": "KEY",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "KeyCorp",
+   "sector": "Financials",
+   "currency": "USD",
+   "mcap": 19187152896,
    "mcap_rank": null
   },
   {
@@ -4931,19 +4943,7 @@
    "name": "Amcor",
    "sector": "Materials",
    "currency": "USD",
-   "mcap": 18727841792,
-   "mcap_rank": null
-  },
-  {
-   "ticker": "DOW",
-   "yahoo": "DOW",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Dow Inc.",
-   "sector": "Materials",
-   "currency": "USD",
-   "mcap": 18545854464,
+   "mcap": 19115792384,
    "mcap_rank": null
   },
   {
@@ -4955,31 +4955,31 @@
    "name": "Tractor Supply",
    "sector": "Consumer Discretionary",
    "currency": "USD",
-   "mcap": 18388623360,
+   "mcap": 18943496192,
    "mcap_rank": null
   },
   {
-   "ticker": "NDSN",
-   "yahoo": "NDSN",
-   "market": "S&P500",
-   "added_at": "2026-10-05",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Nordson Corporation",
-   "sector": "Industrials",
-   "currency": "USD",
-   "mcap": 17992572928,
-   "mcap_rank": null
-  },
-  {
-   "ticker": "SNA",
-   "yahoo": "SNA",
+   "ticker": "DOW",
+   "yahoo": "DOW",
    "market": "S&P500",
    "added_at": "2026-09-28",
    "added_by": "S&P500 시총 상위 400",
-   "name": "Snap-on",
-   "sector": "Industrials",
+   "name": "Dow Inc.",
+   "sector": "Materials",
    "currency": "USD",
-   "mcap": 17567535104,
+   "mcap": 18864361472,
+   "mcap_rank": null
+  },
+  {
+   "ticker": "SWKS",
+   "yahoo": "SWKS",
+   "market": "S&P500",
+   "added_at": "2026-11-02",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Skyworks Solutions",
+   "sector": "Information Technology",
+   "currency": "USD",
+   "mcap": 18421997568,
    "mcap_rank": null
   },
   {
@@ -4991,7 +4991,31 @@
    "name": "Supermicro",
    "sector": "Information Technology",
    "currency": "USD",
-   "mcap": 17179465728,
+   "mcap": 18247413760,
+   "mcap_rank": null
+  },
+  {
+   "ticker": "SNA",
+   "yahoo": "SNA",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Snap-on",
+   "sector": "Industrials",
+   "currency": "USD",
+   "mcap": 18172583936,
+   "mcap_rank": null
+  },
+  {
+   "ticker": "NDSN",
+   "yahoo": "NDSN",
+   "market": "S&P500",
+   "added_at": "2026-10-05",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Nordson Corporation",
+   "sector": "Industrials",
+   "currency": "USD",
+   "mcap": 18096791552,
    "mcap_rank": null
   },
   {
@@ -5003,7 +5027,7 @@
    "name": "Bunge Global",
    "sector": "Consumer Staples",
    "currency": "USD",
-   "mcap": 16722147328,
+   "mcap": 16872017920,
    "mcap_rank": null
   },
   {
@@ -5015,19 +5039,7 @@
    "name": "First Solar",
    "sector": "Information Technology",
    "currency": "USD",
-   "mcap": 16069506048,
-   "mcap_rank": null
-  },
-  {
-   "ticker": "LEN",
-   "yahoo": "LEN",
-   "market": "S&P500",
-   "added_at": "2026-09-28",
-   "added_by": "S&P500 시총 상위 400",
-   "name": "Lennar",
-   "sector": "Consumer Discretionary",
-   "currency": "USD",
-   "mcap": 15230372864,
+   "mcap": 16098527232,
    "mcap_rank": null
   },
   {
@@ -5039,7 +5051,19 @@
    "name": "LyondellBasell",
    "sector": "Materials",
    "currency": "USD",
-   "mcap": 15189165056,
+   "mcap": 15234418688,
+   "mcap_rank": null
+  },
+  {
+   "ticker": "LEN",
+   "yahoo": "LEN",
+   "market": "S&P500",
+   "added_at": "2026-09-28",
+   "added_by": "S&P500 시총 상위 400",
+   "name": "Lennar",
+   "sector": "Consumer Discretionary",
+   "currency": "USD",
+   "mcap": 15025778688,
    "mcap_rank": null
   },
   {
@@ -5055,6 +5079,6 @@
    "mcap_rank": null
   }
  ],
- "updated_at": "2026-12-21T10:02:05+09:00",
+ "updated_at": "2026-12-28T10:59:33+09:00",
  "criteria": "S&P500 시가총액 상위 400개(편입 후 유지) + 개별 추가(ASM 등)"
 }
