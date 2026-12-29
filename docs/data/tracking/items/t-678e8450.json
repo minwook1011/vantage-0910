@@ -3,6 +3,118 @@
  "slug": "t-678e8450",
  "items": [
   {
+   "id": "8240969ccb68",
+   "kind": "news",
+   "headline": "금융사 한 곳이 잡은 해킹 징후, 전 금융권이 실시간으로 본다 — 30일부터 대형사 52곳 시범 운영",
+   "bullets": [
+    "금융당국이 금융보안 통합관제시스템(FIRST)에 '위협정보 공유 플랫폼'을 더해 30일부터 시범 운영한다.",
+    "지금까지는 금융보안원 등 전문기관이 파악한 위협만 전파했다. 앞으로는 개별 금융사가 직접 탐지한 정보까지 실시간으로 공유한다.",
+    "총자산 10조원·직원 1,000명 이상 금융사 49곳과 대형 전자금융업자 3곳 등 52곳이 먼저 참여한다."
+   ],
+   "summary": "공유되는 정보는 공격 유형과 대상, 공격 시도 정보, 대응 방안 같은 고위험 위협 정보다. 내년 1분기까지 3개월간 시범 운영한 뒤 정보를 제공하는 회사를 단계적으로 늘린다.\n\nAI를 악용한 해킹과 정보 유출이 잇따르자 나온 조치로, 지난 11월 발표한 '전 금융권 보안 체계 혁신방안'의 후속이다. 금융감독원은 보안 인력과 예산이 부족한 중소형 금융사도 위협 정보를 빨리 받아 대응할 수 있게 된다고 설명했다.",
+   "title": "금융사 한곳서 탐지한 해킹정보, 전 금융권 실시간 공유",
+   "source": "www.yna.co.kr",
+   "url": "https://www.yna.co.kr/view/AKR20261229083500002",
+   "published": "2026-12-29 12:00 KST",
+   "written": "2026-12-29 12:14 KST"
+  },
+  {
+   "id": "0fb451dbb403",
+   "kind": "news",
+   "headline": "학술연구정보서비스(RISS)도 해킹 — 이름·비밀번호·주소·휴대전화 번호까지 회원 정보 유출",
+   "bullets": [
+    "한국교육학술정보원이 운영하는 논문 검색 서비스 RISS 홈페이지가 뚫려 회원 정보가 유출됐다.",
+    "공격자는 24일 0시 9분 홈페이지에 악성코드를 심었고, 그날 오후 9시 39분부터 다음 날 0시 18분까지 정보를 빼냈다.",
+    "유출 항목은 이름, 아이디, 비밀번호, 주소, 휴대전화 번호, 이메일, 생년월일과 소셜 로그인 정보다."
+   ],
+   "summary": "악성코드가 심어진 뒤 실제 유출이 시작되기까지 21시간 넘게 걸렸고, 유출은 약 2시간 40분 이어졌다.\n\n한국교육학술정보원은 사고를 인지한 뒤 공격자 인터넷주소를 차단하고, 악성코드를 지우고, 올라온 경로도 막았다고 밝혔다. 추가 피해를 막기 위해 24시간 감시도 하고 있다.\n\n유출된 회원이 몇 명인지는 확인한 보도에 나오지 않았다.",
+   "title": "학술연구정보서비스도 해킹 피해…회원 개인정보 유출",
+   "source": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yajh5YTI3MXh1ZkU3OTlPLVMtZUdweWVKaDJIUjAzdm1tR3NWYWtkanlMSTNTVjRveEx4VURFbTNLNlZvVmVxV3hGcmgxVV9mbEJzM0xwcHR1VGfSAWBBVV95cUxPZGt1bk15RFJfWFhsMHEyLUtRelVNWXJIMl9TdDZzT3prY19YakhYbHdycmtGWUZwM3AxaWdqYlJuMU5NUTdlUENPZi1XdHpBVjAydkoxMnpISlRJdkJVbDA?oc=5",
+   "published": "2026-12-29 11:59 KST",
+   "written": "2026-12-29 12:14 KST"
+  },
+  {
+   "id": "4083d5714501",
+   "kind": "news",
+   "headline": "국정원 \"북한, 올해 가상자산 9조3,000억원 훔쳤다\" 역대 최대 — 내년엔 스스로 해킹하는 AI가 가전까지 노린다",
+   "bullets": [
+    "국가정보원이 29일 '2026년 사이버위협 평가와 내년 5대 위협 전망'을 냈다. 북한의 올해 가상자산 탈취액은 9조3,000억원으로 역대 최대다.",
+    "바이낸스 등 해외 가상자산업체 여러 곳이 당했다. 국정원은 대북제재를 피해 외화를 버는 핵심 수단으로 해킹을 쓴다고 분석했다.",
+    "내년에는 자율해킹 AI가 생활가전 등 일상 기기로 번지고, 한 곳이 뚫리면 줄줄이 피해가 나는 사고가 늘 것으로 전망했다."
+   ],
+   "summary": "국정원은 해킹하는 AI가 본격화하면서 올해 사이버위협이 구조적 변곡점에 들어섰다고 평가했다. 해킹메일은 줄었지만 악성코드 감염과 무단 접근을 이용한 침투는 늘었고, 정부망과 국가 핵심시설에 오래 숨어 있던 사례도 적발됐다. 보안이 약한 용역업체를 거쳐 들어오는 수법도 쓰였다.\n\n내년 5대 위협은 국가 간 사이버 공방 격화, 자율해킹 AI 확산, AI를 통로로 한 연쇄 피해, 양자내성암호·로봇 같은 신기술 전환기의 빈틈 공격, 북한의 금전 탈취와 범죄조직의 랜섬웨어 사업화다.\n\n랜섬웨어 조직이 기업형 연합을 이루고, AI로 조직 수준의 공격력을 갖춘 '1인 해커'도 나올 것으로 내다봤다. 국정원은 AI 방어체계를 갖추고 국내외 기관과 공조하겠다고 밝혔다.",
+   "title": "北, 올해 가상자산 9.3조원 탈취…국정원 “내년 자율해킹 AI 확산”",
+   "source": "이데일리",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUkxwVUdubDFnc1hrMldkSVRKNXNlYU9mYUpmZVZrZmlPYWdxdU1TODdOcElScUEtQ2IwWV8yTDNDeFBkazRvdWJ3NFdIYWptd2FfQ2R1eDFtWGVBdEZ6SFRMdks5V0xJYVRnQ212MkRCaDdnaHBMQTRiQUFwa3RUOA?oc=5",
+   "published": "2026-12-29 11:41 KST",
+   "written": "2026-12-29 12:14 KST"
+  },
+  {
+   "id": "c0fbf2865ccf",
+   "kind": "news",
+   "headline": "랜섬웨어 조직 '더 젠틀맨', TSMC·AMD·ASE·앰코 등 8곳 해킹 주장 — 실제 침해 여부는 확인 안 돼",
+   "bullets": [
+    "더 젠틀맨이 29일 유출 사이트에 새 피해 기업 8곳을 올렸다. TSMC, AMD, ASE, 앰코, SPIL, AMS오스람, 비쉐이, IBM이다.",
+    "TSMC와 AMD 등에는 약 열흘의 시한을 걸고 자료 공개를 예고했다. 어떻게 뚫었는지, 무엇을 얼마나 가져갔는지는 밝히지 않았다.",
+    "앰코는 인천 송도·부평과 광주, ASE는 파주와 천안에 공장이 있다. 국내 사업장이 피해 범위에 들어가는지도 확인되지 않았다."
+   ],
+   "summary": "게시물에는 각 기업의 사업 현황과 재무정보가 주로 담겨 있어, 탈취를 입증할 자료는 아직 없다. 명단은 반도체 설계부터 위탁생산, 후공정, 전자부품까지 공급망 전반에 걸쳐 있다.\n\n이 조직은 앞서 엔비디아와 인텔도 해킹했다고 주장했다. 엔비디아는 당시 공개된 정보 대부분이 외부 협력사에서 나온 기술자료이고 고객·임직원 정보가 탈취된 징후는 없다고 밝혔다. 대만 냉각부품 업체 젠텍에서는 9테라바이트 넘게 빼냈다고 주장했는데, 젠텍은 이달 11일 공시로 일부 시스템이 공격받은 사실을 인정했다.\n\n더 젠틀맨은 공격 도구를 가맹 조직에 빌려주고 수익을 나누는 방식으로 움직인다. 보안업체 체크포인트의 올해 4월 보고서 기준으로 320곳 이상을 공격했다고 주장했다.",
+   "title": "[단독] TSMC·AMD·ASE·앰코까지…랜섬웨어 조직 ‘더 젠틀맨’, 무더기 해킹 주장",
+   "source": "IT조선",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBdW5SNzl6bGh4WEE1ZkQwQkFiTmRqX2NTLWJoRHJBTzkyVVFwRXo1a0pxQ0JwdjcxdW5WeFplSV85cVRhRGh0eFctVkRSa2ZiRURwejMxMGZtQzAtNUZRc3EtRV9mZnRUbDVfNUd3ZDXSAXRBVV95cUxPVXNqcndrazd3eV9IbGI3V3JDTWoxWXRqVWZxVkRndU40dzNuWVlxdEYtVEE0VHlBd3FXNU1BMVFpZC1sbDM3NFJDdnltOW9hM2NIMjZVR2UxVVh0aGFWbTc5dXBOTU9Sa0ppVmx6S1BSVEJ0Sw?oc=5",
+   "published": "2026-12-29 11:36 KST",
+   "written": "2026-12-29 12:14 KST"
+  },
+  {
+   "id": "0624790bad73",
+   "kind": "news",
+   "headline": "과기정통부 산하기관 해킹 시도 3만5,000건, 작년의 2배 — 내년 인터넷주소 전수 점검·전산망 구조 재검토",
+   "bullets": [
+    "올해 11월까지 과기정통부 소관기관을 노린 침해 시도가 3만5,000건으로 지난해 1만7,000건의 2배를 넘었다.",
+    "소속기관 5곳과 산하기관 60곳의 인터넷주소 전체를 자동 도구로 점검해, 관리 안 되는 외부 접속을 끊는다.",
+    "내년 30억원을 들여 산하기관 등 54곳에 보안정보 관리시스템을 넣고, 모의침투 훈련 대상 웹페이지는 500여개에서 1,000여개로 늘린다."
+   ],
+   "summary": "과기정통부가 29일 국회 현안보고에서 밝힌 내용이다. 7월 정보통신기획평가원과 11월 광주과학기술원은 방화벽 설정 오류로 뚫렸고, 우정사업본부와 한국과학영재학교 침해사고는 원인을 조사 중이다. 쓰지 않는 서비스처럼 관리가 안 되는 시스템이 침투 경로가 되고 있다는 진단이다.\n\n해커가 들어와도 핵심 시스템으로 번지지 않게 전산망 구조를 다시 살피고, 필요하면 망을 분리한다. 관리자 권한도 줄이고 중요 정보는 암호화한다.\n\n처벌도 세진다. 해킹 범죄의 법정형을 5년에서 10년으로, 통신·금융 등 주요 기반시설 대상 범죄는 10년에서 20년으로 올릴 방침이다. 해킹 도구를 만들어 파는 행위의 처벌 근거와 사이버범죄 특별사법경찰 도입을 위한 법 개정도 추진한다.",
+   "title": "과기정통부 산하기관 해킹 시도 2배 급증…전산망 구조 재검토",
+   "source": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0V3diemdWaHRFQW9DaUxLb21ENWg3eURSZXpudkZrZG1tTFlzQzFNQlh3Mm5xVWROZlgtT0NsaHJaWjQxNEQzQ0lZcEhHVm1rSUYzM2duVXN5RXNZc3YxNdIBeEFVX3lxTFBUajRyZUNzTEZVVWYxcjJZaDV3YU4xZFZwM3hiWWVFUTY4emNiVzZiMFRuMk1ZZGJtaEJ5blk5QjVncVUtTGRieTBZZlVmMXVLOEZkUXZ1dnRFTWE1cVIxYWRuSDFQdGNtR3lQeFNDR05Yai1xQVJUeg?oc=5",
+   "published": "2026-12-29 11:12 KST",
+   "written": "2026-12-29 12:14 KST"
+  },
+  {
+   "id": "363ada32483c",
+   "kind": "news",
+   "headline": "사이버보안 컨트롤타워, 국가안보실이 준비 중 '조만간 발표' — 보안 특화 AI는 내년 1월 중간 버전부터 투입",
+   "bullets": [
+    "류제명 과기정통부 2차관이 29일 국회에서 범정부 사이버보안 전담기구를 국가안보실 중심으로 준비 중이라고 밝혔다.",
+    "대통령 지시 이후 구체적인 준비 작업이 진행되고 있으며, 조만간 국가안보실이 발표할 것으로 봤다.",
+    "내년 7월 완성이 목표였던 보안 특화 AI 모델은 그래픽처리장치(GPU)를 더 넣어 1월쯤 중간 버전을 현장에 먼저 투입한다."
+   ],
+   "summary": "보안 특화 AI는 정부가 네이버클라우드를 포함한 33개 기관과 함께 만들고 있다. 주요 정보통신기반시설에 먼저 적용하고, 모델 가중치를 공개해 민간기업도 가져다 쓸 수 있게 할 계획이다.\n\n전담기구의 규모와 권한, 출범 시점은 아직 나오지 않았다. 국가안보실 발표에서 확인할 부분이다.",
+   "title": "과기정통부 \"사이버보안 전담기구, 국가안보실 중심으로 구성 추진 중\"",
+   "source": "아주경제",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlT21YZW1jS19EeXgwenBXQ0pkS0QxNDJxUVFMcmFrdEdiS0d3VGhfS0o1eXo0RUxEMEhvel9CZkx1R2NsY0xoLTVyMUVselJ4OUVXck1aQzkydw?oc=5",
+   "published": "2026-12-29 11:01 KST",
+   "written": "2026-12-29 12:14 KST"
+  },
+  {
+   "id": "cbd37cc86341",
+   "kind": "news",
+   "headline": "랜섬웨어 조직 하이플록 \"삼성 데이터 1테라바이트 탈취, 일부 공개\" 주장 — 실제 공개된 자료는 확인 안 돼",
+   "bullets": [
+    "하이플록이 29일 새벽 다크웹에 삼성이 협상에 응하지 않아 데이터 일부를 공개했다는 글을 올렸다. 실제 공개된 자료는 확인되지 않았다.",
+    "이 조직은 지난달 22일 삼성그룹을 피해 기업으로 올리고 30일을 협상 시한으로 걸었다.",
+    "삼성전자 내부망에 이틀간 머물며 서버 관리자 권한을 얻고 약 1테라바이트를 빼냈다는 주장인데, 진위는 확인되지 않았다."
+   ],
+   "summary": "하이플록은 서버 가상화 시스템의 관리자 권한을 얻고, 사내 계정을 관리하는 서버 3대에도 접근했다고 주장했다. 주말 동안 시스템을 암호화했고 삼성전자 보안팀이 한 달 넘게 알아채지 못했다고도 했다. 다만 지난달 글에는 탈취를 입증할 파일명이나 이미지가 없었다.\n\n하이플록은 올해 3월 처음 식별된 신생 조직이다. 락빗과 킬린 출신 운영진을 내세워 공격에 가담할 조직을 모으고, 랜섬웨어를 빌려주는 방식으로 운영한다.\n\n최근 삼성전자 임직원 등 개인정보 1,600여건이 유출된 가운데 나온 주장이다. 삼성전자는 지난달 14일에도 다른 조직의 피해 명단에 올랐는데, 당시 북미 광고 데이터를 다루던 외부 협력업체의 보안 사고라고 밝혔다.",
+   "title": "이번엔 랜섬웨어 공격?...하이플록 \"삼성 1TB 데이터 탈취\" 주장",
+   "source": "디일렉",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoX3A4WFViVVlTX0x2ZnZReHZUQXo4dU9YUDlGa3Y4WDJkV2dGc0NFc2NIYnpFQXJTUjVTRG1iZXpUUEw4MmthTmk3TEItODdKOUZoVTYyYlNONDV3UWpLeDBoWmNDQQ?oc=5",
+   "published": "2026-12-29 11:00 KST",
+   "written": "2026-12-29 12:14 KST"
+  },
+  {
    "id": "4b8bdd909339",
    "kind": "news",
    "headline": "미국 은행들, 다른 IT 사업 미루고 보안에 돈 몰아준다(로이터) — BoA는 IT 예산 140억달러 중 10억달러를 보안에",
@@ -4595,5 +4707,5 @@
    "written": "2026-10-26 20:55 KST"
   }
  ],
- "updated": "2026-12-29 10:12 KST"
+ "updated": "2026-12-29 12:14 KST"
 }

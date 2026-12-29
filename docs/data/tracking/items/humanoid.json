@@ -3,6 +3,38 @@
  "slug": "humanoid",
  "items": [
   {
+   "id": "aa754c015473",
+   "kind": "news",
+   "headline": "앤트그룹 로봇 회사 로비앤트, 60억위안 투자 유치 — 로봇 두뇌 AI 개발·상용화에 쓴다",
+   "bullets": [
+    "앤트그룹이 세운 로봇 AI 회사 로비앤트가 시리즈A로 60억위안을 모았다. 블룸버그 보도로는 8억9,800만달러다.",
+    "전략적 투자자와 재무적 투자자 20곳 이상이 참여했다. 돈은 로봇의 인식과 동작을 맡는 AI 모델 개발과 상용화에 쓴다.",
+    "로비앤트의 '링봇' 모델은 제조사 17곳의 로봇 20여종에 맞춰 쓸 수 있다. 로봇마다 따로 만들지 않고 공통 두뇌를 파는 전략이다."
+   ],
+   "summary": "로비앤트는 2024년 12월 설립됐다. 올해 1월 링봇 모델 4종을 무료로 공개했고, 7월에는 인식·예측·동작을 아우르는 2.0 모델 6종을 더했다. 공개 모델과 별도로 유료 모델과 완성형 로봇 솔루션도 판다.\n\n실제로 돌아가는 현장은 상하이의 약국이다. 궈다약국과 함께 만든 매장에서 로봇이 주문 접수부터 약 꺼내기, 전달까지 맡아 약사를 돕는다. 매장·물류 분류와 공장 작업은 7월 기준 시험 단계였다.\n\n직접 만든 실내용 로봇 'R2'는 한 팔로 6㎏을 들고 약 4시간 움직인다. 이번 투자금으로 시험 중인 사업을 반복해서 팔 수 있는 제품으로 바꿀 수 있느냐가 남은 과제다.",
+   "title": "Ant Unit Robbyant Raises $898 Million for Humanoid Expansion",
+   "source": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNUtTbTVXSHBRZHlrRmFJalFYRGFST2VzWGJpSzRVb1JxR0xMV3NxRXdQZUxybUxNRlVSNU9TVXpINVN6SFM4UTdPOVdhOU54Mk45RVcwcmlSTVNDRXJlM2p2QUFTQzhKOW8yaVBEQUloXzZpWVN4cEpEdkR0VExGQTVYVFQ3ZFBraXlaM3Y2RWlza1JhNUZweVpfSTRuX3A5ZjNocXk3bWZZUHJjUFVJ?oc=5",
+   "published": "2026-12-29 11:00 KST",
+   "written": "2026-12-29 12:14 KST"
+  },
+  {
+   "id": "2b0e10aceb0f",
+   "kind": "news",
+   "headline": "뉴로메카, CES 2027서 양팔 휴머노이드 '에이르' 시연 — 내년 검증 끝난 공정부터 양산라인 투입 목표",
+   "bullets": [
+    "뉴로메카가 1월 6~9일 미국 라스베이거스 CES 2027에서 산업용 양팔 휴머노이드 '에이르'와 자체 AI 기술 'PSF'를 선보인다.",
+    "부품 위치와 방향이 제각각이어도 로봇이 알아보고 팔 경로와 잡는 각도를 바꾼다. 실패하면 스스로 확인하고 다시 시도한다.",
+    "2027년에는 현장 검증을 마친 공정부터 실제 양산라인에 단계적으로 넣는 것이 목표다."
+   ],
+   "summary": "에이르는 양팔에 각각 7개 관절 축을 갖췄고, 같은 동작을 되풀이할 때 오차가 0.1㎜ 수준이다. CES 2026에서 처음 공개됐고, 지금은 제조 현장에서 반복 작업을 안정적으로 하는지 검증하고 있다.\n\n여러 품목을 조금씩 만드는 공장에서 부품을 줄 맞추고 설비를 조정하는 시간을 줄이는 것이 목적이다. 작업마다 프로그램을 짜거나 학습 데이터를 대량으로 쌓는 부담도 덜 수 있다고 회사는 설명한다.\n\n이번 전시에서는 북미 제조기업들과 주조 부품 분류 등 공정 도입을 논의할 계획이다.",
+   "title": "뉴로메카, CES 2027서 휴머노이드 부품 취급 기술 공개",
+   "source": "전자신문",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBWMngwbG5yamlkQnlkTTl6eDNoanVKaHJNRmRXajhZU1BCZnBGQVNxdDQtVk1ZNVRHWXM5OW1nTzB6NFF3R1hSckdZMWFaZw?oc=5",
+   "published": "2026-12-29 10:46 KST",
+   "written": "2026-12-29 12:14 KST"
+  },
+  {
    "id": "628bf9ab4f2e",
    "kind": "news",
    "headline": "정부, 휴머노이드 안전 가이드 첫 배포 — 안전조치 갖추면 펜스 없이 사람과 함께 작업 가능",
@@ -243,5 +275,5 @@
    "written": "2026-12-23 12:30 KST"
   }
  ],
- "updated": "2026-12-29 06:15 KST"
+ "updated": "2026-12-29 12:14 KST"
 }
