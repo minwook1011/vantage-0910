@@ -3,6 +3,54 @@
  "slug": "t-678e8450",
  "items": [
   {
+   "id": "20f529bebd8d",
+   "kind": "news",
+   "headline": "[후속] 법무부 출입국 홈페이지 3곳 해킹, 외국인 개인정보 약 39만8,000건 유출 — 여권번호·체류자격까지 포함",
+   "bullets": [
+    "법무부가 29일까지 접속 기록을 분석한 결과다. 비자포털 사증 신청정보가 약 35만2,000건으로 가장 많고, 하이코리아 체류정보 약 3만4,000건, 전자여행허가(K-ETA) 신청정보 약 1만2,000건이다.",
+    "유출이 추정되는 항목은 성명, 생년월일, 국적, 여권번호, 연락처와 체류자격·체류만료일 등이다. 사람마다 유출된 항목은 다르다.",
+    "K-ETA 홈페이지는 13일, 비자포털과 하이코리아는 14일 공격을 받았다. 하이코리아는 19일에도 한 번 더 공격받았다."
+   ],
+   "summary": "세 홈페이지는 외국인이 한국에 들어오거나 머물 때 쓰는 창구다. K-ETA는 무비자 입국자가 출국 전에 입국 허가를 신청하는 곳이고, 비자포털은 비자 신청, 하이코리아는 체류와 비자 신청에 쓰인다. 법무부는 앞서 알려진 해킹 수사 대상 기관 중 하나였고, 이번에 유출 규모와 항목이 처음 나왔다.\n\n법무부는 유출이 의심되는 사람에게 유출 항목과 피해 예방 방법을 개별 통지하고 홈페이지에도 공지했다. 개인정보보호위원회에 신고하고 경찰청에 수사를 의뢰했으며, 출입국·이민행정 정보시스템 전반의 보안 취약점을 점검해 개선책을 마련하겠다고 밝혔다.\n\n숫자는 29일까지 분석한 비정상 접근 기록을 바탕으로 한 것이다. 누가 공격했는지는 이번 발표 보도에 나오지 않았다.",
+   "title": "법무부 출입국 관련 홈페이지 해킹…외국인 개인정보 39만8천건 유출",
+   "source": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzcG5ubzF6eXdGRFl3VU9qVlNaVHU2eW92MEFNSnlMVVhqQ2k4UmV2Z0ZzallZejRRZVRha1NCSGFKc0tDYW40VktQaWJMWEY5VGhNejcwZ00tcDDSAWBBVV95cUxPSVJhV3pjcXJoZDdGSkdEclduWGJ1TWxxVzhLaHk0Z2dIS041M05xc0lhdV9oMXBvS3NwWEY5cVdmM0pHQl9qR1ZrTzRQbDRsdE1vY0pkUW5JRjVKSGVDSlo?oc=5",
+   "published": "2026-12-29 18:30 KST",
+   "written": "2026-12-29 20:15 KST"
+  },
+  {
+   "id": "bb1954da5ceb",
+   "kind": "news",
+   "headline": "아부다비국영타카풀 해킹 — 개인·기업 고객 신분증 서류 유출 가능성, 피해 규모는 미공개",
+   "bullets": [
+    "아랍에미리트(UAE) 보험사 아부다비국영타카풀이 28일 아부다비증권거래소 공시로 사이버 사고를 알렸다.",
+    "보관소에 있던 일부 오래된 기록이 새어 나갔을 수 있다. 여기에 개인과 기업 고객의 신분 확인 서류가 포함될 가능성이 있다.",
+    "사고가 언제 났는지, 고객 몇 명이 영향을 받았는지, 유출 범위가 어디까지인지는 밝히지 않았다."
+   ],
+   "summary": "회사는 사고를 발견한 직후 확산을 막고 시스템을 보호하는 조치를 했다고 설명했다. UAE 중앙은행과 관련 규제 당국에 알렸고, 당국과 외부 전문가와 함께 조사를 이어가고 있다. 칼리즈타임스는 이번 사고에 따른 재무 영향은 없다고 전했다.\n\n고객에게는 수상한 연락을 조심하고, 개인정보나 금융정보를 묻는 사람이 있으면 신원을 먼저 확인하라고 당부했다. 조사가 아직 진행 중이어서 유출 규모는 뒤에 나올 수 있다.",
+   "title": "Abu Dhabi National Takaful Discloses Potential Customer Data Breach After Cyberattack",
+   "source": "Yahoo Finance UK",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcGdwVlc3TjJ6REV2VkZXNV9ndUxQTU80M2ZETTBSVExiUGVZUUVQeWIzb2lZU1Z1OW1vTW80UVdLYU1vRWJHYk1UbUxOc3ZFc21hRHcwbi1FYTVOOXpYWXZFTUd1S2NwTm1BbUpkUHBrQ2NReEllNGhyU184NlV5aHhxb1Z5anlPSnRrSjV3?oc=5",
+   "published": "2026-12-29 18:06 KST",
+   "written": "2026-12-29 20:15 KST"
+  },
+  {
+   "id": "dd7ef29891cc",
+   "kind": "news",
+   "headline": "대만 자이셀그룹, 양자컴퓨터 대비 암호 넣은 보안장비 양산·출하 시작 — 다음은 가상사설망 장비",
+   "bullets": [
+    "대만 통신장비 업체 자이셀그룹(合勤控)의 자회사 친차오(勤晁)가 양자컴퓨터로도 풀기 어려운 암호(PQC)를 단방향 게이트웨이에 넣어 양산 출하를 마쳤다.",
+    "이 장비는 기존 암호와 새 암호를 함께 써서 웹 통신을 보호한다. 지금 가로챈 데이터를 나중에 양자컴퓨터로 푸는 위험을 줄이려는 것이다.",
+    "암호 키를 보관하는 하드웨어 보안 모듈도 개발 중이고, 앞으로 가상사설망(VPN) 장비 등으로 적용을 넓힐 계획이다."
+   ],
+   "summary": "미국 국립표준기술연구소(NIST)가 2024년 첫 양자내성암호 표준을 내놓은 뒤 각국 정부와 기업이 암호 교체를 검토하고 있다. 지금 널리 쓰이는 RSA와 타원곡선 암호가 양자컴퓨터 앞에서 약해질 수 있다는 우려 때문이다. 회사는 NIST 표준에 맞는 알고리즘을 제품에 넣었다고 밝혔다.\n\n노리는 고객은 정부 기관, 국방, 금융, 핵심 기반시설처럼 보안 요구가 높은 곳이다. 이 제품군은 2026년과 2027년 대만 정품상을 연속으로 받았다. 다만 수주 금액이나 출하 대수, 고객 이름은 공개하지 않아 매출에 얼마나 보탬이 될지는 아직 알 수 없다.",
+   "title": "合勤控搶攻後量子資安商機 已量產出貨",
+   "source": "經濟日報",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEMWtjeWttalVLSlVIV29NU1ppRTIxYlRwaUJtWVF2TUlpSGtQeWRVSUVyWHZsQnNPdVJicTFrd3RUMjdlSXJpbGpTNWhaaTB5d0R3RkdpZ0VvUdIBX0FVX3lxTE4xclNwZWxlOEFvVnZPR0FxYW5lUnlpalRVdGtRd0VzTk42MUtuTnVrcHM4TFhnc2Fad1p5aEpJdlMxZ21sczM4WnFpdy1PUzA4U1Y2aWZIeEhIQkcxVlYw?oc=5",
+   "published": "2026-12-29 17:43 KST",
+   "written": "2026-12-29 20:15 KST"
+  },
+  {
    "id": "9b072e819e04",
    "kind": "news",
    "headline": "[후속] 콜센터 업체 해킹, 동원 이어 오뚜기·팔도·매일유업·삼양사로 확산 — 고객사 10곳 전화번호 2만4,000여건 유출",
@@ -4755,5 +4803,5 @@
    "written": "2026-10-26 20:55 KST"
   }
  ],
- "updated": "2026-12-29 18:15 KST"
+ "updated": "2026-12-29 20:15 KST"
 }
