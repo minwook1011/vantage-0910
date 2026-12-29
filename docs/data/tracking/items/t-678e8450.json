@@ -3,6 +3,22 @@
  "slug": "t-678e8450",
  "items": [
   {
+   "id": "4f449740ec2f",
+   "kind": "news",
+   "headline": "대만 보안업체 푸훙(普鴻), 1~3분기 매출 13.6% 늘었지만 영업이익은 15.5% 감소 — 양자컴퓨터 대비 암호에 연구개발비 56% 늘려",
+   "bullets": [
+    "푸훙(6590)의 1~3분기 매출은 5억6,200만대만달러로 13.6% 늘었다. 영업이익은 9,866만대만달러로 15.5% 줄었다.",
+    "인건비가 오르고 연구개발비가 3,064만대만달러로 56.4% 늘어난 영향이다. 순이익은 9,596만대만달러로 2.1% 증가했다.",
+    "2027년에는 양자컴퓨터에도 안 뚫리는 암호로 바꾸는 사업, 대만산 보안 제품, 가상자산·스테이블코인 보안 세 가지에 집중한다."
+   ],
+   "summary": "푸훙이 29일 실적 설명회에서 공개했다. 금융권 전산 서비스를 해 온 회사로, 2024년부터 양자컴퓨터 대비 암호를 직접 개발했다. 관련 기술은 13개 알고리즘에 대해 미국 국립표준기술연구소(NIST)의 암호 알고리즘 검증을 받았다. 기업이 쓰는 암호를 찾아내고 인증서와 키를 관리하는 제품도 갖췄다.\n\n수요를 미는 것은 규제다. 대만 금융감독관리위원회는 11월 금융회사가 보안 자체 평가 14개 항목을 마치도록 하는 강화 조치를 내놨다. 푸훙은 자체 보안 운영체제와 장비로 외국산 제품을 대체하려 한다. 가상자산 쪽에서는 9월 스테이블코인·가상자산 보안 연합 설립에 참여해 암호키 관리와 금융 전산 연결을 맡았다.\n\n제품은 구독 방식으로 팔아 반복 매출을 늘릴 계획이다. 양자컴퓨터 대비 암호 사업의 매출 규모나 2027년 실적 목표 숫자는 이번 보도에 나오지 않았다. 회사는 기여가 실적에 차례로 반영될 것이라고만 설명했다.",
+   "title": "普鴻法說會／深化自主研發 聚焦 PQC、資安國造及虛擬資產",
+   "source": "經濟日報",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1aWFUTFJabVR5N3BETmdkLUF5QktqUlNsMnk1VjNHeXNaSTlxTHFTYmozSnpJSVZuSEYzTFlYWXp2ZnA0TDRhc2dXQWZfZmM5N0lKeV9GMnl6TFM3NVFN0gFfQVVfeXFMUHVpYVRMUlptVHk3cEROZ2QtQXlCS2pSU2wyeTVWM0d5c1pJOXFMcVNiajNKeklJVm5IRjNMWVhZenZmcDRMNGFzZ1dBZl9mYzk3SUp5X0YyeXpMUzc1UU0?oc=5",
+   "published": "2026-12-29 19:24 KST",
+   "written": "2026-12-29 22:11 KST"
+  },
+  {
    "id": "20f529bebd8d",
    "kind": "news",
    "headline": "[후속] 법무부 출입국 홈페이지 3곳 해킹, 외국인 개인정보 약 39만8,000건 유출 — 여권번호·체류자격까지 포함",
@@ -4785,23 +4801,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fdzdISERVeW1lV1dNbi1xcDhUd09LbmdjU3VMVjJtUnd1bWtfRENINFI4Q1dWcExfRFdMc1pOVXYwaElYTktEMUJVNmhrM2huZEtRMkVVLTRSNHhpM1FBN2U0UDlCZw?oc=5",
    "published": "2026-10-26 15:19 KST",
    "written": "2026-10-26 20:55 KST"
-  },
-  {
-   "id": "9db66e50501e",
-   "kind": "news",
-   "headline": "금감원 노린 사이버공격 올해 8월까지 6만4,825건 — 작년 한 해(3만211건)의 두 배 넘어, 금융위도 세 배 가까이",
-   "bullets": [
-    "금감원이 한민수 의원실에 낸 자료다. 공격 시도는 2023년 1만7,662건에서 매년 늘었고, 최근 5년간 실제 보안사고는 없었다.",
-    "유형별로는 '정보 유출 시도'가 4만5,260건(69.8%)으로 가장 많았고, 이미 작년(1만2,456건)의 세 배를 넘었다.",
-    "금융위원회 대상 침해 시도도 올해 7월까지 3,433건으로 작년(1,259건)의 세 배에 가깝다."
-   ],
-   "summary": "금감원은 홈페이지로 금융사 민원을 받아 금융사 관련 정보를 많이 갖고 있어 표적이 된다는 분석이다. IP 기준 공격 1위는 베트남(1만1,317건)으로, 2022년부터 1위였던 미국(3,269건)은 3위로 내려갔다. 금융위 차단 건수도 베트남(1,121건)이 가장 많았다.\n\n보안업계는 보안이 약한 베트남이 침투 경유지로 쓰였을 가능성을 들고, AI 때문에 일반인도 해킹을 시도할 만큼 문턱이 낮아졌다고 본다.\n\n같은 날 미래에셋생명에서 보험사 첫 해킹 유출이 확인됐다. 공격 대상이 공공기관·다른 업권으로 넓어질지가 관건이다. 정보 유출 시도 비중이 70%에 가까워 민원·금융사 자료 보호가 당장의 과제로 꼽힌다.",
-   "title": "금융당국도 해킹 표적…사이버공격 작년보다 두 배 늘어 [금융당국 백브리핑]",
-   "source": "한국경제",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92eGNITTdRTmJFMmkxdU16b0JzcjN3QmJULXVhYzJEamdHYU43UjlLYkdPVWRfLVRxQ3BTRXpUdGF2cWI0cWJIQUd4engxRzYwTW1HM0hDU2MtUQ?oc=5",
-   "published": "2026-10-26 14:14 KST",
-   "written": "2026-10-26 20:55 KST"
   }
  ],
- "updated": "2026-12-29 20:15 KST"
+ "updated": "2026-12-29 22:11 KST"
 }
