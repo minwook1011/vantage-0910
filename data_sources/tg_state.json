@@ -1071,6 +1071,7 @@
   "trk:aws:42cd05bc8595",
   "trk:aws:85862f603d6c",
   "trk:aws:a975ee63a03d",
+  "trk:aws:b44f42ce4110",
   "trk:aws:b81a04530010",
   "trk:aws:be35ae71db44",
   "trk:ax:000da82db615",
@@ -1378,6 +1379,7 @@
   "trk:blog-ssh-fedinsight:fa04e45b1922",
   "trk:blog-ssh-fedinsight:u04810743f17",
   "trk:blog-ssh-fedinsight:u141786447f6",
+  "trk:blog-ssh-fedinsight:u84d17afca20",
   "trk:blog-ssh-fedinsight:ufa8b5cf1243",
   "trk:blog-techcrunch:00c760d9a9f9",
   "trk:blog-techcrunch:00fe9b4be002",
@@ -1938,6 +1940,7 @@
   "trk:jp-reduced-tax:63c4f53be963",
   "trk:jp-reduced-tax:7077a02bb5e3",
   "trk:jp-reduced-tax:7e873e28ffa0",
+  "trk:jp-reduced-tax:7fc20ccb6745",
   "trk:jp-reduced-tax:8463015ab76c",
   "trk:jp-reduced-tax:87431c2fb72f",
   "trk:jp-reduced-tax:8d9109050760",
@@ -2296,6 +2299,7 @@
   "trk:open-ai:44740bbe7f83",
   "trk:open-ai:44b43cdaeec8",
   "trk:open-ai:48891f42538a",
+  "trk:open-ai:494b3d917432",
   "trk:open-ai:4c603dbf689c",
   "trk:open-ai:4dfc78d563db",
   "trk:open-ai:51d1203fc203",
@@ -2348,6 +2352,7 @@
   "trk:open-ai:9c9aaf133fe9",
   "trk:open-ai:9d3dffd4f307",
   "trk:open-ai:9ea2c09d2dc8",
+  "trk:open-ai:9ec86941723e",
   "trk:open-ai:a1440eade751",
   "trk:open-ai:a23ec47e45ed",
   "trk:open-ai:a27563f2909d",
@@ -2640,6 +2645,7 @@
   "trk:t-678e8450:491f2d793ab5",
   "trk:t-678e8450:49c033e576e4",
   "trk:t-678e8450:49dac311d988",
+  "trk:t-678e8450:4b8bdd909339",
   "trk:t-678e8450:4bcf886b41e2",
   "trk:t-678e8450:4ca562830cc2",
   "trk:t-678e8450:4e8e1bfcbf5c",
@@ -2741,6 +2747,7 @@
   "trk:t-678e8450:9e355d5e783d",
   "trk:t-678e8450:9e47c82e4a5b",
   "trk:t-678e8450:a1fc34e3915f",
+  "trk:t-678e8450:a219963396f4",
   "trk:t-678e8450:a319ea2c7df1",
   "trk:t-678e8450:a3a29fd261a2",
   "trk:t-678e8450:a444f0af9551",
@@ -3597,27 +3604,6 @@
   "weekly:2026-12-21"
  ],
  "msg": {
-  "trk:open-ai:b89e84064373": [
-   2670
-  ],
-  "trk:t-759fd052:8cb351a297c2": [
-   2671
-  ],
-  "trk:t-759fd052:1fb9e7e660d5": [
-   2672
-  ],
-  "trk:nvda:f0150507feb5": [
-   2673
-  ],
-  "trk:nvda:1a17a9c54230": [
-   2674
-  ],
-  "trk:x-rihardjarc:32edf73d40b1": [
-   2675
-  ],
-  "trk:meta:b2e95c1bd72d": [
-   2676
-  ],
   "trk:yt-wy-8burq:05bf6e29547e": [
    2677
   ],
@@ -5147,6 +5133,27 @@
   ],
   "nebius:2026-12-29": [
    1114
+  ],
+  "trk:aws:b44f42ce4110": [
+   3082
+  ],
+  "trk:open-ai:494b3d917432": [
+   3083
+  ],
+  "trk:open-ai:9ec86941723e": [
+   3084
+  ],
+  "trk:blog-ssh-fedinsight:u84d17afca20": [
+   3085
+  ],
+  "trk:t-678e8450:4b8bdd909339": [
+   3086
+  ],
+  "trk:t-678e8450:a219963396f4": [
+   3087
+  ],
+  "trk:jp-reduced-tax:7fc20ccb6745": [
+   3088
   ]
  },
  "topics": {},
