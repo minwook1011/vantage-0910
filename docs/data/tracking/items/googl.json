@@ -3,6 +3,22 @@
  "slug": "googl",
  "items": [
   {
+   "id": "7a745d37bf3d",
+   "kind": "news",
+   "headline": "구글, 제미나이 AI 모델 2종 코드 도난 공시 — 성탄절 연휴 24~25일 시험용 클라우드가 뚫렸다",
+   "bullets": [
+    "알파벳이 29일 미국 증권거래위원회에 '중대한 사이버보안 사고'로 공시했다. 공격자가 '제미나이 4 하이드로젠'과 '제미나이 4 카본'의 코드 사본을 가져갔다.",
+    "직원 인증정보와 관련된 취약점을 이용해, 제미나이 모델을 올려 둔 독립된 시험용 클라우드에 들어왔다. 구글은 접근을 차단했다고 밝혔다.",
+    "고객·이용자·학습 데이터에 무단 접근하거나 모델을 변조한 흔적은 없다고 했다. 아직 공개하지 않은 차세대 모델에 접근한 정황도 없다고 밝혔다."
+   ],
+   "summary": "도난당한 코드는 이미 널리 쓰이고 있는 두 모델의 여러 버전에서 나온 것이다. 구글은 내부자가 관여한 흔적이 없고, 제품과 사업은 정상 운영 중이라고 설명했다. 수사기관과 함께 사고를 조사하며 공격자를 찾고 있다.\n\n남은 쟁점은 무엇이 얼마나 나갔느냐다. 공시에는 '코드 사본'이라고만 적혀 있다. 모델의 핵심 자산인 가중치(학습으로 얻은 수치 값)가 포함됐는지는 언급이 없다. 빠져나간 코드의 분량, 인증정보 취약점의 구체적인 내용, 공격자의 정체도 나오지 않았다. 실적이나 재무에 미칠 영향도 공시에 적지 않았다.",
+   "title": "Google says attacker stole code of two Gemini AI models",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUnlFTGdCN0gtaXhuR2YtYUtVUkk0WEtid3pCdmU4VUgxOWFSTzkyWkJ1VFJLSm1qVkZGN29wMGxhUjFTUGsySmkxdHRNaHcyNGIwMDhyYld2bHlhZkVXR0dhRmpscm9uYVNMc2ZaQkVsNmZPMnRxaHMxbGFRQjV2OUlPcWJDUDNhRzh1SmVJenFST1BsenRyVlNidEFpU1k?oc=5",
+   "published": "2026-12-29 23:52 KST",
+   "written": "2026-12-30 00:16 KST"
+  },
+  {
    "id": "b8663f98ec0c",
    "kind": "news",
    "headline": "구글, 제미나이로 암호 깨는 연구 막는다 — 최신 모델 카본·네온부터 적용, 앤트로픽·오픈AI에 이어 합류",
@@ -1169,5 +1185,5 @@
    "written": "2026-10-10 13:16 KST"
   }
  ],
- "updated": "2026-12-28 06:11 KST"
+ "updated": "2026-12-30 00:16 KST"
 }
