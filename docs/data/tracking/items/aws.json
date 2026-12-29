@@ -3,6 +3,22 @@
  "slug": "aws",
  "items": [
   {
+   "id": "b44f42ce4110",
+   "kind": "news",
+   "headline": "AWS, 오픈AI 모델로 도는 AI 에이전트 운영을 대신 맡는다 — 관리형 서비스 'BMA' 프리뷰 공개",
+   "bullets": [
+    "AWS가 베드록에서 오픈AI 모델용 관리형 에이전트 서비스(BMA)를 프리뷰로 내놨다. 에이전트의 반복 실행과 모델 호출, 대화 기록 보관을 AWS가 맡는다.",
+    "오픈AI의 코딩 에이전트 코덱스를 움직이는 실행 틀을 그대로 쓴다. 오픈AI API 키 없이 AWS 계정 권한만으로 쓸 수 있다.",
+    "프리뷰 기간 서비스 요금은 없지만 모델 추론 비용은 따로 내는 것으로 보도됐다."
+   ],
+   "summary": "AWS와 오픈AI는 지난 4월 오픈AI 모델과 코덱스, 관리형 에이전트를 베드록에서 제한된 고객에게 먼저 선보였다. 현재 AWS 문서에는 이 서비스가 프리뷰로 올라 있고, 정식 출시 전이라 기능이 바뀔 수 있다고 적혀 있다.\n\n코드 조사, 문서 처리, 계약서 검토처럼 여러 단계를 거치는 긴 작업이 대상이다. 명령 실행과 파일 처리는 고객의 AWS 계정이나 고객이 관리하는 장비에서 이뤄지고, 추론과 대화 기록은 AWS 안에 남는다. 독립된 일은 하위 에이전트에 나눠 맡길 수도 있다.\n\n남은 쟁점은 보안이다. AWS는 악성이거나 잘못된 명령이 실행되면 파일이나 인증 정보가 밖으로 샐 수 있으니, 실행 환경이 접근할 수 있는 범위를 제한하라고 안내한다.",
+   "title": "AWS, 오픈AI 손잡고 AI비서 '관리서비스' 내놨다[글로벌AI브리핑]",
+   "source": "파이낸셜뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuRVBxcEZkc0NESHRlTXFORzJ4XzFKMjJTcldUSFpRU2NwUG43X1paZmFJQ1lMLXRTR0dHQ2JCNFV2bVdUNnM1aE1HWDNnNFZib2d5azFObFlzQQ?oc=5",
+   "published": "2026-12-29 08:31 KST",
+   "written": "2026-12-29 10:12 KST"
+  },
+  {
    "id": "25bdc0087c6d",
    "kind": "news",
    "headline": "AWS, 싱가포르 경제개발청과 현지 데이터센터 전력 100메가와트 추가 양해각서 — 2024~2028년 120억싱가포르달러 투자 계획",
@@ -179,5 +195,5 @@
    "written": "2026-10-21 04:48 KST"
   }
  ],
- "updated": "2026-12-15 18:22 KST"
+ "updated": "2026-12-29 10:12 KST"
 }
