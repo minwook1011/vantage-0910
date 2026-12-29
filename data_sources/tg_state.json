@@ -2509,6 +2509,7 @@
   "trk:t-3f524a5b:4d1388df44d9",
   "trk:t-3f524a5b:57f88511ea4d",
   "trk:t-3f524a5b:6fc28628f2f8",
+  "trk:t-3f524a5b:7449aa6c4824",
   "trk:t-3f524a5b:7b27e7e63245",
   "trk:t-3f524a5b:7c949b57af14",
   "trk:t-3f524a5b:86b125ee474d",
@@ -2686,6 +2687,8 @@
   "trk:t-678e8450:5c68b8ad7081",
   "trk:t-678e8450:5d9cd213588c",
   "trk:t-678e8450:5dbfb44c1a18",
+  "trk:t-678e8450:5eb5c17b65d4",
+  "trk:t-678e8450:5f4a24bb26ba",
   "trk:t-678e8450:5fee5b664975",
   "trk:t-678e8450:6127debc5af6",
   "trk:t-678e8450:6143a1f8cfe8",
@@ -2755,6 +2758,7 @@
   "trk:t-678e8450:9a3b5d8d8435",
   "trk:t-678e8450:9a400872d1ff",
   "trk:t-678e8450:9a8c11193686",
+  "trk:t-678e8450:9b072e819e04",
   "trk:t-678e8450:9cbda8b8741f",
   "trk:t-678e8450:9d34904952c7",
   "trk:t-678e8450:9db66e50501e",
@@ -3012,6 +3016,7 @@
   "trk:t-759fd052:ec76740297b1",
   "trk:t-759fd052:ec9b2ce4dc8b",
   "trk:t-759fd052:ed56ed5eaff5",
+  "trk:t-759fd052:eec8b37b9efd",
   "trk:t-759fd052:f19b7f6450a0",
   "trk:t-759fd052:f6b9ffca71d2",
   "trk:t-759fd052:f74359c280a1",
@@ -3499,6 +3504,7 @@
   "trk:yt-kyrxne0q:e4c6629b2da1",
   "trk:yt-kyrxne0q:e8ffbacacd1b",
   "trk:yt-kyrxne0q:f0fa266785ab",
+  "trk:yt-kyrxne0q:u5de7c1cac06",
   "trk:yt-kyrxne0q:uf19561f2e4d",
   "trk:yt-wy-8burq:05bf6e29547e",
   "trk:yt-wy-8burq:077ae918c850",
@@ -3620,24 +3626,6 @@
   "weekly:2026-12-21"
  ],
  "msg": {
-  "usdkrw:2026-12-17": [
-   979
-  ],
-  "trk:amzn:41b41b5ecec0": [
-   2689
-  ],
-  "trk:meta:1db641463103": [
-   2690
-  ],
-  "trk:t-759fd052:e737dcf54972": [
-   2691
-  ],
-  "trk:blog-ssh-fedinsight:3845b308ad7a": [
-   2692
-  ],
-  "trk:t-678e8450:e78f604c0692": [
-   2693
-  ],
   "trk:t-678e8450:d96216ba14e2": [
    2694
   ],
@@ -5168,6 +5156,24 @@
   "digest:2026-12-29:asia": [
    1120,
    1121
+  ],
+  "trk:t-3f524a5b:7449aa6c4824": [
+   3101
+  ],
+  "trk:t-759fd052:eec8b37b9efd": [
+   3102
+  ],
+  "trk:yt-kyrxne0q:u5de7c1cac06": [
+   3103
+  ],
+  "trk:t-678e8450:9b072e819e04": [
+   3104
+  ],
+  "trk:t-678e8450:5f4a24bb26ba": [
+   3105
+  ],
+  "trk:t-678e8450:5eb5c17b65d4": [
+   3106
   ]
  },
  "topics": {},
