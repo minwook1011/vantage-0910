@@ -3,6 +3,86 @@
  "slug": "t-678e8450",
  "items": [
   {
+   "id": "9aa12a78d9c7",
+   "kind": "news",
+   "headline": "프랑스 하원·총선 정보 사이트 해킹으로 접속 중단 — 데이터 절도는 아직 확인 안 돼",
+   "bullets": [
+    "프랑스 하원 공식 사이트가 29일 밤에서 30일 새벽 사이 변조돼 30일 오전까지 접속되지 않았다.",
+    "하원 사이트와 연결된 총선 정보 사이트도 같은 방식으로 당했다. 상원 사이트는 정상 접속됐다.",
+    "해커는 전날 프랑스 토지대장 기록 8,100만건을 훔쳤다고 주장한 인물과 같은 가명 '0xRuby'를 썼다."
+   ],
+   "summary": "의회 전문 매체 프로제 아르카디는 해킹이 29일 오후 10시 15분에서 30일 오전 1시 30분 사이에 일어난 것으로 봤다. 첫 화면이 검게 바뀌고 해킹했다는 메시지가 떴다. 오전 8시께 이 화면은 사라졌지만 '점검 중' 안내만 나와 법안과 수정안, 의사일정을 볼 수 없었다.\n\n사이버 공격 경보 사이트 프렌치브리치스에 따르면 하원 사이트에서 데이터가 빠져나간 정황은 확인되지 않았다. 토지대장 8,100만건 탈취도 해커 쪽 주장이다.\n\n프랑스에서는 최근 유통업체 르클레르와 전자제품 유통업체 프낙 다르티, 기자증 발급 기관이 공격받았다. 29일에는 유통업체 모노프리도 해킹당했다.",
+   "title": "해킹 잇따르는 프랑스…하원·총선정보 사이트도 피해",
+   "source": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZYnFtTmp0OUtVcmU4X09JNEZvRXNyV0o1ZmdpNEtVSVFwaUE0R0dUWU5yWFVaWnJnQUI3cFlERV9ZSVEzRXhhLS15UlotQmNvQVNYMDdOOVR3VlnSAWBBVV95cUxQN05vQ0NGMVpZdXpOZUlWNUZ1Y3lYV0dqWVpvTUZON1VSeDZKT0gxZWxyNWZEY3hDTXh5Rzg1aFB5WllkNkZhWHoydzh1cjlqSVRMS1FCV0xhdFhKVjZUR20?oc=5",
+   "published": "2026-12-30 18:25 KST",
+   "written": "2026-12-30 20:14 KST"
+  },
+  {
+   "id": "d7d6c29d986f",
+   "kind": "news",
+   "headline": "하나은행 인도네시아 법인서 14억100만원 비정상 이체 — 외부 해킹 가능성 조사 중",
+   "bullets": [
+    "하나은행이 인도네시아 현지법인 뱅킹시스템에서 14억100만원의 비정상 자금이체가 발생했다고 30일 공시했다.",
+    "사고 기간은 12월 13일부터 18일까지다. 외부에서 비대면 뱅킹 시스템에 비정상 접근한 것으로 추정된다.",
+    "은행은 거래 정지와 접근 차단으로 지금까지 확인된 금전 피해는 없다고 설명했다."
+   ],
+   "summary": "하나은행은 인도네시아 중앙은행 지급결제시스템에서 이상거래가 발생한 것을 계기로 사고를 파악했다. 해킹 가능성을 염두에 두고 정확한 원인을 조사하고 있으며, 사고 금액은 조사 결과에 따라 달라질 수 있다.\n\n사고 뒤 해외 지역 접속을 차단하고 이체 거래의 인증 검증을 강화했다. 전체 운영 서버의 보안도 점검했다.\n\n최근 국내 금융권 사고는 고객·임직원 정보 유출이 많았는데, 이번에는 해외법인의 자금이체 과정에서 이상거래가 나왔다. 거래 인증 절차와 이상거래 탐지 시스템이 제대로 작동했는지가 남은 쟁점이다.",
+   "title": "하나은행 인니지점서 14억 비정상이체…해킹 가능성",
+   "source": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41Z2pSbjRBYWZ4VlJJdF9PTWVhRFg5ZHpkdXRoVzRLRGVxLXhTcVd0SjlGZXRVTFhuSFNwWnA3RUhOTlpLTVFFUi1GaEw5dmRHOUp2Z2NRUy1QYnM?oc=5",
+   "published": "2026-12-30 18:08 KST",
+   "written": "2026-12-30 20:14 KST"
+  },
+  {
+   "id": "67cb51b20fa3",
+   "kind": "news",
+   "headline": "[후속] 한국신용카드결제 해킹 피해, 케이뱅크로 번져 — 고객 카드번호 유출, 재발급 권고",
+   "bullets": [
+    "결제업체 한국신용카드결제의 해킹으로 케이뱅크 고객 일부의 카드번호가 유출됐다.",
+    "케이뱅크는 해당 고객에게 유출 사실을 알리고 카드 사용 정지와 무료 재발급을 권하고 있다.",
+    "케이뱅크 자체 시스템이 뚫린 것은 아니다. 유출 고객 수는 기사에 나오지 않았다."
+   ],
+   "summary": "사고의 출발점은 한국신용카드결제가 일부 가맹점에 제공하는 결제·정산 관리 시스템 '스마트RPA'다. 지난 12일 이 시스템의 관리자 계정이 탈취돼 개인정보가 빠져나갔다.\n\n케이뱅크에서 확인된 유출 항목은 카드번호다. 은행은 해당 카드에 24시간 이상거래 탐지 시스템을 가동하고, 이상거래가 생기면 즉시 차단하고 있다고 밝혔다.\n\n금융권 피해는 잇따라 확인되고 있다. 앞서 신한카드도 카드번호가 유출된 고객에게 재발급을 권고했다. 결제업체 한 곳의 사고가 여러 금융사로 번진 만큼 추가 피해 금융사가 나오는지가 남은 쟁점이다.",
+   "title": "케이뱅크, VAN사 해킹으로 고객 카드번호 유출...\"선제적 보호 조치\"",
+   "source": "파이낸셜뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rakpDMkx4YnBpYmZNM004NV9LcXNocjZEd3lNUTF6SGo5VlM5N2IwZHJZR3ZpQVpRNkFzU09DTEkyelZWQk1nR1JHU3NuS0xmTVVKVGluZmRnUQ?oc=5",
+   "published": "2026-12-30 17:14 KST",
+   "written": "2026-12-30 20:14 KST"
+  },
+  {
+   "id": "af8a34c685f4",
+   "kind": "news",
+   "headline": "자동차 해킹 대응 미흡하면 매출 최대 3% 과징금 — 제작사 보안 인증 뒤 매년 심사하는 법안 발의",
+   "bullets": [
+    "자동차 제작사가 사이버보안 관리체계 인증을 받은 뒤에도 1년마다 사후 심사를 받게 하는 자동차관리법 개정안이 발의됐다.",
+    "사고 신고·대응 의무나 시정명령을 어기면 매출의 최대 3%까지 과징금을 물릴 수 있다.",
+    "예외 사유 없이 차량 소프트웨어를 조작하거나 해킹하면 차주라도 10년 이하 징역 또는 1억원 이하 벌금 대상이 된다."
+   ],
+   "summary": "지금은 인증을 한 번 받으면 3년 동안 유효하다. 이 인증은 차량 개발부터 폐차까지 보안을 관리할 조직과 절차를 갖췄는지 보는 제도다.\n\n제작사의 의무도 넓어진다. 지금은 사고를 국토교통부에 즉시 신고하면 되지만, 개정안은 원인 분석과 확산 방지, 복구, 재발 방지까지 요구한다. 국토부는 사고 정보를 모아 분석하고 긴급조치와 경보 발령, 시정명령을 할 수 있게 된다.\n\n특정 차량이나 부품, 소프트웨어에 몰래 심은 접속 통로가 의심되면 정부가 미리 점검하고 시정을 명령할 근거도 담겼다. 제작사 업데이트와 정비·교육·연구 목적의 소프트웨어 변경은 처벌에서 빠진다. 아직 발의 단계라 국회 심의가 남아 있다.",
+   "title": "자동차 사이버보안 관리체계 인증 뒤에도 1년마다 사후심사 도입",
+   "source": "매일경제 마켓",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jTzZpS0l2WEhkZTZoeDNIWmZOV1djUDQ4UnJmcEp3N1FVTFdkTnBNV2xZOGJUUmhnSXBXbDVheUtqNFR4Z1FBcU5SV0JzMFpWSkE?oc=5",
+   "published": "2026-12-30 15:12 KST",
+   "written": "2026-12-30 20:14 KST"
+  },
+  {
+   "id": "2aaacfd45370",
+   "kind": "news",
+   "headline": "AI 해킹 도구 '아르텍스' 개발사 대표, 공개 배포 옹호 — 제한판은 지금도 기업에 제공",
+   "bullets": [
+    "아르텍스 개발자가 속한 중국 보안업체 스렛북의 쉐펑 최고경영자가 도구를 누구나 쓰게 공개한 일을 옹호했다(비즈니스인사이더 인터뷰).",
+    "그는 증거가 없는 사건까지 아르텍스 탓으로 돌리는 경우가 있다고 주장했다.",
+    "원본은 비공개로 바뀌었지만 복제본은 인터넷 곳곳에 퍼져 있다. 스렛북은 기업 보안 점검용 제한판을 계속 제공한다."
+   ],
+   "summary": "아르텍스는 원래 기업의 보안 취약점을 점검하려고 만든 AI 도구다. 취약점을 찾는 속도가 매우 빨라 한국 주요 은행을 비롯한 세계 각지의 해킹에 악용됐다. 개발자 리푸화 연구원은 합법적인 목적으로만 쓰라며 깃허브 공개를 중단했고, 이번 인터뷰와 관련한 논평은 거부했다.\n\n보안업계는 속도를 위협으로 꼽는다. 크라우드스트라이크의 애덤 마이어스 총괄은 도시 전체를 순식간에 훑어 문 열린 차를 찾는 차량 절도범에 빗댔다. 위즈의 아미 루트웍 공동창업자는 경보가 울릴 때면 공격자가 이미 떠난 뒤라고 설명했다.\n\n전문가들은 아르텍스에도 한계가 있지만 더 정교한 도구가 뒤를 이을 것으로 내다봤다.",
+   "title": "전세계 덮친 AI 해킹도구 아르텍스 개발사 \"혁신 금지돼선 안돼\"",
+   "source": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KTnhnV1F4UHZ2UWhtcVo1VlZSMkhLa1VzOTV3WkRwcWdtVGR6a0NmUFFOcnhjNlhVQm1IZVBjZXJFdXRfWEFaRkNtVTRQaWxHbVd6c21YRk1LRjTSAWBBVV95cUxQeGxVU05FSVNTSXprVUhONXk4ZVZYUFktNUgtd3pzLUF1bm1pbmh5UUhoLUtIRXk4N3d5S2tNU0dHR1U0ZmJBS2VsYk1zRENYaklxOFRnQ2xfSnIzdzAyWXM?oc=5",
+   "published": "2026-12-30 14:09 KST",
+   "written": "2026-12-30 20:14 KST"
+  },
+  {
    "id": "2868d8f66801",
    "kind": "news",
    "headline": "머스크·올트먼·저커버그 등 AI 기업 수장 5명, 내년 2월 9일 미 하원 청문회 선다 — 민주당 AI 규제 시동",
@@ -4721,87 +4801,7 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GT2FDRnUtWlNMNmJ3YnM2V0VjSWxrMm5zNGZlNjR4RG5PN19Eckc2Z0JDRGJscmtwd1RvZ2hFa290ckIxeDBrYVgtSTRhV1MzY0wydnVEYzhMbkpIcjkwaWJIcGdxZy1pX1dmeDl0OFhIWnpKTHfSAXtBVV95cUxQdkZwSmtMcFBkSmd0ZlRjTUtGNEQ4UlBxLXJfa2hOS0l0MGthMDlWRnNXWEdIQWRpdFhrd3dINU1OanJUUUM5MHh5Mi14eS11U3ZiTzZEbDhWcWpTaDJVXy1GWm9IcVNRNmZKejE3c3B2VnZKNzVBVXFxUXc?oc=5",
    "published": "2026-10-28 09:02 KST",
    "written": "2026-10-28 09:20 KST"
-  },
-  {
-   "id": "e7394e1794bd",
-   "kind": "news",
-   "headline": "대신증권, 27일 해킹 사고 — 은행·보험 이어 증권사까지 번져, 금감원장 \"주요 금투사 전반에 해킹 사고\"",
-   "bullets": [
-    "대신증권이 27일 해킹 사고를 겪었다. 침입 경로·피해 규모·고객 개인정보 유출 여부는 아직 확인되지 않았다.",
-    "이찬진 금융감독원장은 28일 은행지주 이사회 의장 간담회에서 전날 주요 금융투자회사 쪽에서 전반적인 해킹 사고가 났다고 공개 언급했다.",
-    "26일 미래에셋생명 정보 유출에 이어 증권업계까지 뚫리면서 해킹이 금융권 전체로 번지는 모습이다."
-   ],
-   "summary": "그동안 금융투자업권에서는 일부 증권사에서 외부 공격자의 접근 흔적만 발견됐을 뿐, 실제 시스템 침해나 개인정보 유출 피해는 확인되지 않았다. 최근 해킹은 은행·저축은행·상호금융·여신전문금융회사에 몰렸고, 금융투자·보험에서는 침해 사고 신고가 없었다.\n\n그러나 26일 미래에셋생명에서 보험사 첫 고객 신용정보 유출이 확인된 데 이어 대신증권에서도 사고가 나면서 금융권 전반의 보안 관리 우려가 커지고 있다. 이 원장은 인공지능이 해킹 수단으로 쓰이면서 보안 취약점이 쉽게 탐지되고 동시다발 공격이 일상화될 것이라며, 금융회사 이사회가 IT 자산 관리와 자율 방어체계 구축에 앞장서 달라고 주문했다.\n\n남은 쟁점은 대신증권의 실제 피해 범위와 고객 정보 유출 여부, 그리고 다른 증권사로 피해가 더 있는지다.",
-   "title": "전날 대신증권서 해킹 사고 발생",
-   "source": "연합인포맥스",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JenhiX1hsOHk4X1RUME44eC03Q0c2U1pqR0k0aXJxU1ZDUDN2ZnA2TWw4NGVOMlp0VS1zNWJxdWxIdlhYV3JMQTV0SDZtclRWQlh3MVpLSjdjR24yN19CVThqakl2SlFuR1cyRUVGNXfSAXRBVV95cUxQdFBEbEN3VFdHTWVsZ0sxbWswcnR0WGVPUVRhVzBJdV9TTmpPMF9jN3Y0bk5UYmVlVXc3TTVZemRBWXVmUlpNMlpXaktMd1dndGFuc0NNbkFISVB1dkpMa2U2N3FrNFlFOUwyaUU4YjM3ZnFhaw?oc=5",
-   "published": "2026-10-28 08:36 KST",
-   "written": "2026-10-28 08:49 KST"
-  },
-  {
-   "id": "a319ea2c7df1",
-   "kind": "news",
-   "headline": "[후속] 금감원, KB국민은행 해킹 유출 대거 누락 '고의성' 추가 검사 — 알고도 숨겼으면 보고 지연·검사 방해 제재 검토",
-   "bullets": [
-    "금융감독원이 국민은행 해킹 유출 인원이 119명에서 2,210명으로 불어난 경위와 누락의 고의성을 추가로 검사한다.",
-    "유출을 알고도 보고하지 않았거나 검사 중 숨긴 것으로 확인되면 사고 보고 지연·검사 방해로 제재를 검토한다.",
-    "KB금융·국민은행 종합검사는 원래 23일 끝날 예정이었으나 2주가량 연장됐다."
-   ],
-   "summary": "추가 유출은 금감원이 KB금융과 국민은행을 대상으로 진행 중인 정기검사에서 드러났다. 국민은행은 26일 기존 해킹 사고와 관련해 최초 확인한 119명 외에 고객 1,631명·임직원 460명 등 2,091명의 정보 유출을 추가로 확인했다고 발표했다. 추가 인원은 최초 파악분의 약 17.6배다.\n\n유출 정보 항목도 17개에서 39개로 늘었고, 계좌번호·예금잔액·대출 거래내역·신용등급 같은 금융정보가 포함됐다. 새로운 해킹이 아니라 기존 사고를 다시 검증하는 과정에서 범위가 커진 것이다.\n\n초기 조사에서 유출 여부를 확인할 데이터 범위를 제대로 잡지 못했을 가능성이 제기된다. 금융당국 고위 관계자는 알고도 그랬는지 실제로 몰랐는지를 추가 검사에서 확인하겠다고 했다. 고의성 판단 결과에 따라 제재 수위가 갈린다.",
-   "title": "금감원, 해킹 정보유출 대거 누락 KB국민은행 추가 검사",
-   "source": "연합인포맥스",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sc2x6dmxqMVpxWllTZEhaV25pZUF1OVltNEh4NGlFRzlmVVNwS0o2dXlZQUs1c2lMTGV5SDVEd3N5OUJTb3pmU1RyaDk1TjRlQWhwNFRrSUxJclczcjhpMU1rZ3p1aE9NTmFwaGg4VE4?oc=5",
-   "published": "2026-10-28 08:36 KST",
-   "written": "2026-10-28 08:49 KST"
-  },
-  {
-   "id": "d77f201b9ebe",
-   "kind": "news",
-   "headline": "정부, 잇단 해킹에 통신 3사·데이터센터 등 민간 핵심시설 172곳 긴급 보안점검 — 외부 인터넷에 노출된 서버·웹페이지 집중",
-   "bullets": [
-    "과학기술정보통신부가 민간 주요정보통신기반시설을 관리하는 111개 기관, 약 172개 시설의 보안 취약점 점검에 들어갔다.",
-    "SK텔레콤·KT·LG유플러스 유무선 통신 서비스와 인터넷데이터센터(IDC) 시스템 등이 포함된다.",
-    "최근 금융·공공기관 유출 사고 뒤 대통령이 국가 핵심 시스템 보안 점검을 주문한 데 따른 조치다."
-   ],
-   "summary": "이번 점검은 외부 인터넷에 노출된 서버·웹페이지 같은 '인터넷 접점 자산'의 관리 실태와 공격받을 수 있는 지점(공격표면)을 집중적으로 본다. 최근 금융권 유출 사고에서 금융회사가 제대로 파악·관리하지 못한 인터넷 접점 자산이 침해 경로로 쓰였을 가능성이 제기됐기 때문이다.\n\n주요정보통신기반시설은 뚫리면 국가안보·경제·사회에 큰 영향을 주는 핵심 시스템으로, 정보통신기반보호법에 따라 지정된다. 관리기관은 원래 매년 자체 점검을 하고 보호대책을 소관 부처에 내 왔다. 이번엔 정기 점검에 더해 금융권 사고 원인을 반영한 체크리스트를 배포하고 공격표면 점검을 따로 한다.\n\n과기정통부는 이달 말까지 각 기관의 점검 동의서·대상 현황·자체 체크리스트를 모은 뒤 본격 점검에 들어간다.",
-   "title": "잇단 해킹에 정부, 통신·IDC 등 핵심시설 170여곳 보안점검(종합)",
-   "source": "www.yna.co.kr",
-   "url": "https://www.yna.co.kr/view/AKR20261028025251017",
-   "published": "2026-10-28 08:30 KST",
-   "written": "2026-10-28 08:49 KST"
-  },
-  {
-   "id": "eb81e5538ed6",
-   "kind": "news",
-   "headline": "김앤장, 팔로알토 네트웍스와 해킹 사고 대응 업무협약 — 사고 나면 기술 분석부터 법률 자문까지 한 번에",
-   "bullets": [
-    "김앤장 법률사무소가 미국 사이버보안 회사 팔로알토 네트웍스와 사이버 침해사고 공동 대응 업무협약(MOU)을 26일 맺었다고 27일 밝혔다.",
-    "기업에 랜섬웨어·개인정보 유출 같은 사고가 나면 팔로알토가 기술 원인 분석을, 김앤장이 법률 자문을 이어서 맡는 구조다.",
-    "세미나·교육도 함께 열어 기업의 보안 사고 대응 역량을 높이기로 했다."
-   ],
-   "summary": "최근 국내에서 국민은행·미래에셋생명·더존비즈온 등 대형 해킹이 잇따르고, 정부도 침해사고 조사심의위원회를 꾸려 기업이 신고하지 않아도 직권조사를 검토하는 등 사고 뒤 법적 책임이 커지고 있다. 협약은 이런 흐름에서 사고 직후 '골든타임' 안에 기술 대응과 법률 판단을 동시에 하자는 취지다.\n\n협약식에는 정경택 김앤장 대표변호사와 박상규 팔로알토 네트웍스코리아 대표가 참석했다. 팔로알토 입장에선 국내 최대 로펌을 통해 사고 대응(인시던트 리스폰스) 고객을 넓힐 통로가 생긴 셈이다. 금액 등 구체 조건은 공개되지 않았다.",
-   "title": "김앤장, '팔로알토 네트웍스'와 MOU…사이버 보안사고 대응력 키운다 [로앤비즈 브리핑]",
-   "source": "한국경제",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kOGU5VmlybkxWSDk0MlZjWE9iNjc3UERnaF95UjlmQVl5OHl4bzNoMVpRTzljeXlnZS1rV2pmSEVneExSVkVaYTVNamQwcDZmRXJla0RPMmV1UQ?oc=5",
-   "published": "2026-10-27 09:36 KST",
-   "written": "2026-10-27 21:20 KST"
-  },
-  {
-   "id": "89d27cd3ea00",
-   "kind": "news",
-   "headline": "케이앤어스, 무선 백도어 해킹 탐지기 '스파이아웃-2' 대형 발전사 전력본부에 납품 — 고객사 약 60곳",
-   "bullets": [
-    "휴대형 무선보안 장비 '스파이아웃-2'를 대형 발전사 전력본부에 공급했다. 조달청 혁신제품으로 지정된 제품이다.",
-    "6GHz 대역(와이파이 6E 포함)까지 실시간 감시해 무선 백도어 해킹과 이상 전파를 찾고, 여러 장비 신호로 해킹 기기 위치도 추정한다.",
-    "기관·기업·금융권·지자체 도입 문의가 늘고 있고, 최근 2차 프리A 투자 유치를 마쳤다."
-   ],
-   "summary": "비상장 무선보안 스타트업 케이앤어스가 27일 납품 사실을 밝혔다. 장비는 인가·비인가 기기를 구분하고 블랙리스트 기기를 집중 감시하며, 배터리와 화면을 내장해 상시 설치와 휴대 사용이 모두 된다. 국내 제조로 전파 적합성(KC) 확인과 직접생산증명을 갖췄다.\n\n회사는 고객사 레퍼런스 약 60곳을 확보했고, IBK기업은행 창업 육성 플랫폼 'IBK창공' 마포 11기 졸업기업이다. 납품 금액과 발전사 이름은 공개하지 않았다.",
-   "title": "케이앤어스, 무선백도어 해킹 탐지시스템 납품 확대 - 머니투데이",
-   "source": "머니투데이",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54YVVBamZucVNWTnZVUkk3MklHSFpSY2p5dF9neVB1V0lkbjlnaWdzWWVfYXVtX2w5S0QtUExlVXNfdWVYblNCd2VBUnVYYXR3MnR1M0ZMVEVqUU5HM0RYUmp2T1RTTTNnZFBpcdIBckFVX3lxTFAwVzBmUEswVWZPUW9nSFUzS3JSY2pfQWpVZ1Uxby1Uc0Q3Rnp6cVRsN2xTV0ozaWJNNlMyaThfT1l1OGY4QU9RWnZjTzRLbHo4MXpmVDNHZWMxQjJjUXhHZnhDalNVZ3BRa0NnbnpIMW5idw?oc=5",
-   "published": "2026-10-27 17:19 KST",
-   "written": "2026-10-27 19:48 KST"
   }
  ],
- "updated": "2026-12-30 18:18 KST"
+ "updated": "2026-12-30 20:14 KST"
 }
