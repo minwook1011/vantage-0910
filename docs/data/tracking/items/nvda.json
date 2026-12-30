@@ -3,6 +3,22 @@
  "slug": "nvda",
  "items": [
   {
+   "id": "f0c46936c747",
+   "kind": "news",
+   "headline": "인도네시아 \"엔비디아 칩 다른 나라로 안 넘긴다\" — 미국의 우회 수출 의심에 공식 부인",
+   "bullets": [
+    "아이를랑가 하르타르토 경제조정장관이 30일 엔비디아 칩은 자국 데이터센터 수요를 채우는 데 쓰이며 재수출되지 않는다고 밝혔다(로이터).",
+    "미국은 칩이 인도네시아를 거쳐 다른 나라로 넘어갈 가능성을 걱정하고 있다. 이달 초에는 싱가포르 클라우드 업체 메가스피드의 인도네시아 법인을 거래 제한 명단에 올렸다.",
+    "인도네시아는 데이터센터의 고성능 연산 장비 사용을 관리하는 규정도 준비하고 있다."
+   ],
+   "summary": "이번 발언은 미국이 첨단 칩의 중국 밀반입 단속을 강화하는 가운데 나왔다. 메가스피드 인도네시아 법인은 이달 초 트럼프 행정부가 거래 제한 명단에 넣은 수십 개 회사 가운데 하나다.\n\n인도네시아는 AI 투자 붐을 타고 외국 데이터센터 투자를 끌어들이려 한다. 장관이 밝힌 현재 데이터센터 용량은 800메가와트이고, 1.3기가와트가 추가로 추진되고 있다. 미국이 주도하는 '팍스 실리카' 구상도 세계 기술 공급망에 더 깊이 들어갈 기회로 보고 있다.\n\n부인 발표에 대한 미국 쪽 반응은 기사에 없다. 준비 중인 규정의 내용과 시행 시기도 공개되지 않았다.",
+   "title": "Indonesia says it does not re-export Nvidia chips",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSVVnZnJ5UGNnUWEyX0MwdDYyR2JHdDl3OE9ObUVJZzhRa1ItajFBV05WcENhVEMzcDZyWTU3aEpxVmZQVlpaTE44Sk1oM1dlMlNtMEZpRXcteHF2a3BleV9DMnN1TGRzMmJlTlFOUU9LbUI0OTg3WVpsTkp6YlNMcVBfelZYaWNudTZVZFducEJzanV1MFAxZUZ0SjJyTmNGbkExS2FLZw?oc=5",
+   "published": "2026-12-30 17:34 KST",
+   "written": "2026-12-30 18:18 KST"
+  },
+  {
    "id": "237572c947d6",
    "kind": "news",
    "headline": "[후속] 머스크, 엔비디아 칩 할인설 부인 — \"내가 아는 한 스페이스X도 다른 고객과 같은 값 낸다\"",
@@ -2547,5 +2563,5 @@
    "written": "2026-10-13 11:47 KST"
   }
  ],
- "updated": "2026-12-29 20:15 KST"
+ "updated": "2026-12-30 18:18 KST"
 }

@@ -3,6 +3,22 @@
  "slug": "t-dbe684bf",
  "items": [
   {
+   "id": "3693c304c914",
+   "kind": "news",
+   "headline": "딥시크, 이달에만 장애 10번 — 이용자는 느는데 연산 능력이 못 따라간다(닛케이)",
+   "bullets": [
+    "딥시크의 생성형 AI에서 12월 들어 장애가 10차례 발생했다. 29일에도 대화 서비스와 개발자용 접속 서비스 성능이 잇따라 떨어졌다.",
+    "회사는 원인을 파악해 복구 중이라고만 했고 구체적인 이유는 밝히지 않았다. 닛케이는 이용자가 급증하는 가운데 AI 인프라 확충이 걸림돌이 될 수 있다고 분석했다.",
+    "내년 초 발효될 전망인 미국의 대중국 칩 통제 강화법이 연산 부족을 더 키울 수 있다."
+   ],
+   "summary": "딥시크는 값이 싸서 빠르게 퍼졌다. 아티피셜 애널리시스 추산으로 일정한 작업을 처리하는 평균 비용은 0.03달러로, 앤트로픽(3.15달러)의 약 105분의 1이다. 값이 내려가자 수요가 더 늘어 연산 자원을 오히려 많이 쓰게 되는 역설이 나타날 수 있다는 분석이다.\n\n5월에도 큰 장애가 이어졌다. 당시 중국 매체 콰이커지는 하루 이용자가 1억2,000만명에서 2억명으로 약 67% 느는 동안 연산 자원은 8.3% 느는 데 그쳤다고 분석했다.\n\n딥시크가 14일 공개한 새 모델은 엔비디아와 화웨이 칩을 함께 써서 학습했다. 새 법은 엔비디아 칩뿐 아니라 화웨이 칩을 만드는 것으로 알려진 중신궈지(SMIC)의 7나노 장비 조달까지 제약할 전망이다. 길게 보면 규제가 중국 반도체 자립을 앞당긴다는 반론도 있다.",
+   "title": "'저비용 AI의 역설' 中딥시크, 장애 빈발…美칩통제법도 \"제약될 것\"",
+   "source": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBEVnloSkphQ1ZNRk9lSjgtUlJiUWVXc0RjaG0wbTluQTBBLWZfLTRsOUVvRnU0dmtwSER3a0VNTnBUUm9maXJvd2ZsT0Z3Qmh5ZFJwRjZydjU4cFF6ZnFVV9IBeEFVX3lxTE1wRF9YMUtyaFFHMzctOHA4WWRuSVNfOGpJdnNMSnRoSDRGcTAwMDZXU1FXdDd1RFRYS1Q2aFpnbDdiRXQ5LVlGUFNHbXB4WmR2YWpFaTQ3Zk0tSHBYRE1Jd2JzcC1mV08tQTJBcVV3LXpsdUFkZHZhNw?oc=5",
+   "published": "2026-12-30 17:27 KST",
+   "written": "2026-12-30 18:18 KST"
+  },
+  {
    "id": "8ed57b19bcaa",
    "kind": "news",
    "headline": "딥시크, 1,000달러 보안 점검 시험서 오픈AI·앤트로픽 최상위 모델보다 취약점 3배 찾았다(램프)",
@@ -307,5 +323,5 @@
    "written": "2026-10-20 09:18 KST"
   }
  ],
- "updated": "2026-12-29 08:13 KST"
+ "updated": "2026-12-30 18:18 KST"
 }
