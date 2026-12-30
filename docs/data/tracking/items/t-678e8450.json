@@ -3,6 +3,70 @@
  "slug": "t-678e8450",
  "items": [
   {
+   "id": "40fbb9f351fa",
+   "kind": "news",
+   "headline": "안랩, 로봇 전용 보안 제품 출시 — 주행 경로와 AI 모델을 몰래 바꾸는 공격 막는다",
+   "bullets": [
+    "안랩이 로봇 전용 보안 제품 '안랩 EPS 포 ROS'를 30일 내놨다.",
+    "로봇이 쓰는 지도·경로 정보, 설정 파일, AI 모델을 허가 없이 바꾸면 찾아내 막는다.",
+    "로봇과 산업용 제어 시스템, 작업용 컴퓨터를 한 화면에서 함께 관리한다."
+   ],
+   "summary": "제조·물류·서비스 현장에 로봇이 늘면서 해킹이 오작동이나 작업 중단, 물리적 사고로 이어질 위험도 커졌다. 안랩은 이에 맞춰 보안 사업을 로봇으로 넓혔다. 제품은 널리 쓰이는 공개형 로봇 소프트웨어 환경에 맞췄고, 로봇 작동에 영향을 덜 주도록 가볍게 만들었다.\n\n공격을 받아 제어 기능이 멈추는 일을 막고, 장애가 나면 로봇을 안전하게 세우는 기술도 연구 중이다. 특허 출원과 제품 적용은 앞으로 검토한다.\n\n아직 공개된 고객사나 매출 목표는 없다. 안랩은 로봇 제조·운영 기업과 현장 검증 및 기술 협력을 추진할 계획이다.",
+   "title": "피지컬AI 해킹 사고 막는다…안랩, 로봇 보안 솔루션 출시",
+   "source": "파이낸셜뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsR0psWHMzQnB0OTBxeTZ4TE9HYUpWd3pPUC1ibkgwUXNvc2t2ckQ1S3hzQ0xmalVvMmJxLUJ2V1h6U1dLN0ttNG9xTTNmMGhGSHJvQ2JnZmlHQQ?oc=5",
+   "published": "2026-12-30 11:18 KST",
+   "written": "2026-12-30 12:16 KST"
+  },
+  {
+   "id": "d91ee2b47571",
+   "kind": "news",
+   "headline": "[후속] 중국 공안, AI 쓴 은행-기업 직결망 해킹 피해 공식 확인 — 일부 기업 계좌 자금 도난",
+   "bullets": [
+    "중국 공안부가 29일 해커들이 AI로 은행과 기업을 바로 잇는 전산망에 침입해 일부 기업의 계좌 자금을 훔쳤다고 밝혔다.",
+    "해커들은 AI로 기업 사무·자원관리 시스템을 대량으로 훑어 약점을 찾고, 지급 명령을 위조했다.",
+    "주말·공휴일·야간을 노린 경우가 많았다. 늦게 발견하면 돈을 되찾기가 매우 어렵다고 했다."
+   ],
+   "summary": "앞서 중국 매체 차이신은 결제업체 50여곳과 연결된 정산용 계좌가 공격받았고 한 회사에서만 수백만위안의 피해가 났다고 보도했다. 이번에는 공안부가 비슷한 수법의 피해가 잇따른다고 직접 밝히며 기업에 예방 조치를 요구했다.\n\n공안부는 기업의 기술적 방어가 부족하고 자금 관리 제도가 허술해 틈이 생겼다고 설명했다. 은행 직결 시스템으로 자동 이체를 쓰는 기업은 규모와 관계없이 피해를 볼 수 있다고 경고했다.\n\n의심스러운 송금을 발견하면 즉시 네트워크를 끊고 은행에 거래 정지를 요청한 뒤, 전원은 끄지 않은 채 신고하라고 안내했다. 전체 피해 기업 수와 금액은 공개하지 않았다.",
+   "title": "中공안 \"은행-기업 직결망 해킹 피해 다수…예방조치 취해야\"",
+   "source": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uVW03YjczVG05bkdraTRrMWRnZUtYMFY3VzBWaHpwRkRUaVFWS1RRbldaS3RScW9Yb1RNVWJIMk9HRGdKc1Z6amlUOFltVFBSRmF3MDEwTWNtSE3SAWBBVV95cUxNRXRZaGFheG1NUGdwWmJFNnFNNEh0eWRabk1PZ1VLOUlGWW1GVS10N21BWWd4T2ZFN2pNcV9WNEtlWDRzczB2VHVuNlFjd2lMbUtrNks5M2wxZk0yN052RXk?oc=5",
+   "published": "2026-12-30 10:58 KST",
+   "written": "2026-12-30 12:16 KST"
+  },
+  {
+   "id": "86ad2d872259",
+   "kind": "news",
+   "headline": "네오위즈 '피망' 해킹, 회원 5만6,926명 정보 유출 — 접근키 차단 18일 뒤에야 회원에게 알렸다",
+   "bullets": [
+    "네오위즈 게임 포털 피망에서 회원 5만6,926명의 정보가 유출됐다. 회사가 29일 홈페이지에 공지했다.",
+    "유출된 것은 회원번호와 연계정보, 중복가입 확인정보다. 이름·전화번호·비밀번호·결제정보·주민등록번호는 빠져나가지 않았다고 밝혔다.",
+    "공격자는 10일쯤 클라우드 접근키를 이용해 저장소 파일 일부를 밖으로 옮겼다."
+   ],
+   "summary": "네오위즈는 사고를 안 뒤 11일 클라우드 접근키를 모두 차단하고 개인정보보호위원회와 한국인터넷진흥원에 신고했다. 회원 공지는 그로부터 18일이 지난 29일에 나왔다.\n\n회사는 영향 범위와 사실관계를 확인하고 내부 검토를 하느라 늦어졌으며, 경위는 관계기관에 설명했다고 밝혔다.\n\n연계정보와 중복가입 확인정보는 온라인에서 같은 사람인지 가려내는 값이다. 남은 쟁점은 공지가 늦은 데 대한 당국의 판단과 접근키가 어떻게 새 나갔는지다.",
+   "title": "네오위즈 게임 포털 '피망' 해킹…5만7000명 개인정보 유출",
+   "source": "전자신문",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBWMlBTR2hyN3oyMnpKTzAzTjd5TldMa2tfZ0NnTGJlbWI3dXk1SFhkZHVuQ09HTFdkREhfdHY4RHIzZnd1NkVKZW1xRlg1UQ?oc=5",
+   "published": "2026-12-30 10:18 KST",
+   "written": "2026-12-30 12:16 KST"
+  },
+  {
+   "id": "66df68af7a16",
+   "kind": "news",
+   "headline": "'명탐정 코난' 출판사 쇼가쿠칸 해킹 — 이용자 228만명 정보 유출 가능성",
+   "bullets": [
+    "일본 대형 출판사 쇼가쿠칸이 해킹으로 이용자 228만명의 개인정보가 유출됐을 가능성이 있다고 29일 밝혔다.",
+    "공격자는 훔친 관리자 인증 정보로 서버에 들어가 통합 회원 서비스 '쇼가쿠칸 ID' 등 여러 시스템에 접근했다.",
+    "이름과 이메일, 일부 서비스의 구매·배송 정보가 대상이다. 신용카드 정보는 유출되지 않았다고 설명했다."
+   ],
+   "summary": "쇼가쿠칸은 25일 비정상 접속을 감지하고 조사해 외부 침입을 확인했다. 당일 쇼가쿠칸 ID와 일부 관련 서비스를 멈췄고, 피해 서버를 다시 만들고 관리자 인증 정보를 바꾼 뒤 쇼가쿠칸 ID를 재개했다.\n\n지금까지 2차 피해는 확인되지 않았다. 228만명은 확정된 유출 규모가 아니라 가능성이 있는 범위다. 회사는 실제 유출 여부와 규모를 조사하면서 해당 이용자에게 이메일 등으로 따로 알릴 예정이다.\n\n쇼가쿠칸은 1922년 설립된 출판사로 '명탐정 코난'과 '도라에몽' 등을 낸다.",
+   "title": "‘명탐정 코난’ 출판사 日 쇼가쿠칸 해킹… 228만명 유출",
+   "source": "IT조선",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YQWF0eDljYk5kRkFubW42MVEwMzN4RTVYT3RySllBQlM2UkloeTFpeXg5eDNDek10S25vM0hyRGVPYjU4bV8xY3JYaEJQWmhtaFFhcDlRTk9mUjJuYWVPalVkbmNCSXVMQmNYVnhVOWbSAXRBVV95cUxQUERGWDZOT2JOZF9feVBTTGVfQS1uWktDV3dSTlYtZGE2ZzRlRWNnV0V4YW1LbVplbU9vSU1rYTlvS0lZaHVTVU56Zmh1QjFWUGt6QkxtTVR3TW5ra09qaThGaFBUWGg0cFZIYzcxcXJwN1pCVw?oc=5",
+   "published": "2026-12-30 09:28 KST",
+   "written": "2026-12-30 12:16 KST"
+  },
+  {
    "id": "4f449740ec2f",
    "kind": "news",
    "headline": "대만 보안업체 푸훙(普鴻), 1~3분기 매출 13.6% 늘었지만 영업이익은 15.5% 감소 — 양자컴퓨터 대비 암호에 연구개발비 56% 늘려",
@@ -4737,71 +4801,7 @@
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT2loRkstMS1ZR3ROTXFSa1h3ZTRGQk1RTzlGT0daSGZNMVJJVHJrTzRPWkdiR085XzVCQ2pnNlZiRmI0R19aTnJyeS1NZWlKX1BYSWN2RTE1bl9oejhjYWdaLUxkbk5YWGRxWGV1LXhRNzFpSlFfSHhqYjlmV0c1WGF0SQ?oc=5",
    "published": "2026-10-27 12:32 KST",
    "written": "2026-10-27 12:53 KST"
-  },
-  {
-   "id": "4f82b6f2d483",
-   "kind": "news",
-   "headline": "KB국민은행 해킹 유출 119명→2,210명으로 늘어 — 재검증서 2,091명 추가, 예금잔액·대출내역·신용등급까지 새어 나가",
-   "bullets": [
-    "감독당국·관계기관 정밀 분석에서 고객 1,631명, 임직원 460명이 추가로 확인됐다. 지난 2일 첫 발표(119명) 뒤 24일 만이다.",
-    "은행은 새 해킹이 아니라 기존 침해 시스템 데이터를 다시 검증한 결과라고 설명했다. 유출 항목은 17개에서 39개로 늘었다.",
-    "고객 정보엔 이름·주소·암호화된 주민번호 외에 연소득·예금잔액·계좌번호·대출 거래내역·신용등급·카드 연체정보가 들어갔다."
-   ],
-   "summary": "지난달 직원용 모바일 업무지원시스템에 비정상적인 외부 접근이 생겨 119명 정보가 빠져나간 사건의 후속이다. 당시엔 이름·전화번호·주소·암호화 주민번호 정도였는데, 이번엔 금융거래 정보까지 확인됐다. 고객별 유출 항목은 대부분 4개 수준으로 사람마다 다르다고 은행은 밝혔다.\n\n전·현직 임직원은 이름·직원번호·휴대전화·이메일·소속 부점·발령/퇴직일이 유출됐다. 은행은 손해가 생기면 전액 보상하고, 추가 피해자에게 개별 안내하며 전담 상담센터를 운영한다. 뉴스1 보도로는 내년 보안 예산을 1,000억원 이상으로 늘릴 계획이다.\n\n같은 날 미래에셋생명에서도 해킹 유출이 확인되며 금융권 피해가 보험업으로 번졌다. 초기 피해 파악이 24일 만에 18배로 뒤집힌 만큼 금융당국 검사 결과와 제재 수위가 남은 쟁점이다.",
-   "title": "KB국민은행 해킹 피해 119명→2210명…유출 항목 17개→39개(종합)",
-   "source": "뉴스1",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5BWFhIUUNCYk44ZWNHWU9xNlkwS1JTM0ZmMWZaaXc0NzROYVpBYWFRdUkzMVNMV1BNR3FXVjJ1RjJRZHJCRkNQeWEyS2FVTFEzZnZxY0czQnFWeGk3V0dUNjhR?oc=5",
-   "published": "2026-10-26 19:46 KST",
-   "written": "2026-10-26 20:55 KST"
-  },
-  {
-   "id": "37c427c4dcfa",
-   "kind": "news",
-   "headline": "미래에셋생명 해킹으로 고객 신용정보 유출 — 보험사 첫 사례, 금감원 긴급 현장점검",
-   "bullets": [
-    "25일 일부 시스템 이상을 발견했고, 26일 새벽 외부 전문기관과 분석해 고객 개인신용정보 유출을 확인했다.",
-    "청약시스템과 홈페이지 일부가 뚫렸고 해커가 약 41개 파일을 조회한 것으로 알려졌다. 정확한 유출 대상·항목은 파악 중이다.",
-    "금감원은 피해 규모·경위·소비자 피해를 확인하는 현장점검에 들어갔다. 보험업권 해킹 유출이 당국에 신고된 건 처음이다."
-   ],
-   "summary": "회사는 금감원·한국인터넷진흥원·개인정보보호위원회에 사고를 보고했고, 비상대응체계를 가동해 공격 IP를 차단했다. 추가 피해를 막으려고 홈페이지는 닫아 둔 상태다.\n\n이달 초 주요 은행 해킹 뒤 금융당국은 업권별 체크리스트로 보안 취약점을 점검했는데, 그 뒤에도 보험사에서 사고가 났다. 같은 날 KB국민은행은 유출 인원이 119명에서 2,210명으로 늘었다고 밝혔다.\n\n남은 쟁점은 41개 파일 가운데 고객 정보가 담긴 파일 규모와 실제 유출 범위, 그리고 최근 금융권 공격과 같은 수법인지다. 청약시스템이 뚫린 만큼 보험 가입 과정에서 입력된 정보가 포함됐는지가 핵심 확인 대상이다.",
-   "title": "미래에셋생명서 보험사 첫 해킹 유출…금감원, 긴급 현장점검(종합)",
-   "source": "연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsdjJPb2ZrLUhkWTZOR2QzRjJQNzFDY21sbV9McFZQbVhuQ3F1N0h3ZUh3SDBSMUREektUY0xiS3o4R1RORU9NU0V0M0J5eWtBckp4d1licDJjRGfSAWBBVV95cUxORmtmVE1fdi05T3E5aWRKQzcxTjNoWVVoSDVlZjl3RXpiWmdTZ3ZPMF9WTF9FZlptMHpJT05lT3RFbU5Pcl9kaC1zQ0N0Z082eE94dmpVM1hCbk9td05hQng?oc=5",
-   "published": "2026-10-26 17:32 KST",
-   "written": "2026-10-26 20:55 KST"
-  },
-  {
-   "id": "ef6652efed03",
-   "kind": "news",
-   "headline": "IT 비전공자가 생성형 AI로 90여곳 해킹해 개인정보 820만건 탈취 — 38개 업체에 3억6천만원 요구, 국내 첫 AI 해킹 검거",
-   "bullets": [
-    "서울경찰청 사이버수사과가 총책 A씨(32)를 구속하는 등 7명을 검거했다. 2025년 9월부터 이달까지 학원·병원·골프장·대기업 계열사 등을 털었다.",
-    "올해 8월부터 생성형 AI와 'AI 자율 침투' 도구를 쓰며 공격 범위를 넓혔다. 90여곳 가운데 약 60곳이 AI를 쓴 공격이다.",
-    "돈을 안 주면 유출하겠다며 38개 업체에 3억6천만원을 요구했지만 실제로 받은 돈은 30만원이었다."
-   ],
-   "summary": "A씨는 블로그로 해킹을 독학했고 2019~2022년 보안업체에서 모의해킹 업무를 했다. 초기엔 웹 취약점 자동화 도구를 쓰다가 AI를 붙이면서 하루 1곳 이상을 공격할 만큼 속도가 빨라졌다. 과징금·소송·이미지 타격을 협박 수단으로 삼았다.\n\n6월 한 업체 신고로 수사가 시작됐고 8월 사건을 병합했다. 7~9월 협박 공범 5명, 이달 초 텔레그램으로 지시한 공범을 잡았고, A씨는 15일 체포돼 23일 우선 15개 업체·약 90만건 혐의로 구속 송치됐다.\n\n나머지 75개 안팎 업체는 추가 수사 대상이다. 협박을 받고도 신고하지 않았거나 돈을 낸 업체가 더 있을 수 있다는 게 경찰 판단이다.",
-   "title": "비전공자가 AI로 90여개 기업 해킹…개인정보 820만건 탈취",
-   "source": "전자신문",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sRmhPUkFQVTRwbTItdEFLYlVaVnRtM3EwUXpGSkJqLWdNOXBGZUVlNW5EOVg3QTg1VnRsbGl3WHVxUy0wRUZjSmQ3ekt6dw?oc=5",
-   "published": "2026-10-26 15:26 KST",
-   "written": "2026-10-26 20:55 KST"
-  },
-  {
-   "id": "c67629b37a78",
-   "kind": "news",
-   "headline": "더존비즈온, 닷새 만에 또 해킹 — 이번엔 백업서버 데이터 반출, 정부 '중대 사고'로 민관합동조사단 꾸려",
-   "bullets": [
-    "16일 회계·세무 프로그램 '스마트A10' 개발 서버, 21일 백업 서비스 'APO백업'에서 두 차례 침해사고를 신고했다.",
-    "과기정통부는 25일 심의위원회에서 중대 침해사고로 판단하고 KISA·민간 전문가로 민관합동조사단을 꾸렸다.",
-    "고객사가 15만곳 이상(2024년 누적)이라 고객사 임직원 정보로 2차 피해가 번질 수 있다는 우려가 크다."
-   ],
-   "summary": "첫 사고는 신원불상자가 15일 해킹한 직원 VPN 계정으로 내부망에 들어와 데이터를 조회한 건이다. 유출 가능성이 높은 정보는 일부 고객사의 이름·주민번호·계좌번호·주소·휴대전화·이메일이고, 주민번호 뒷자리 6개와 계좌번호는 암호화돼 있었다고 회사는 밝혔다.\n\n두 번째 사고는 백업 솔루션 제공사 아세이(Ahsay)의 취약점을 통해 백업 서버의 암호화 데이터 일부가 외부로 빠져나간 정황이다. 암호화 키 유출 정황은 없다고 했다. 아세이는 최근 관련 취약점 2건의 패치를 냈지만, 더존은 실제 악용 여부와 피해 규모는 답하지 않았다.\n\n공동대표 명의 사과문을 냈고 사실관계는 조사단 결과로 밝히겠다는 입장이다. 피해 고객사 특정과 통보 여부가 다음 확인 지점이다.",
-   "title": "'고객사 15만' 더존비즈온 5일만에 또 해킹...정부, 민관조사단 발족",
-   "source": "디일렉",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fdzdISERVeW1lV1dNbi1xcDhUd09LbmdjU3VMVjJtUnd1bWtfRENINFI4Q1dWcExfRFdMc1pOVXYwaElYTktEMUJVNmhrM2huZEtRMkVVLTRSNHhpM1FBN2U0UDlCZw?oc=5",
-   "published": "2026-10-26 15:19 KST",
-   "written": "2026-10-26 20:55 KST"
   }
  ],
- "updated": "2026-12-29 22:11 KST"
+ "updated": "2026-12-30 12:16 KST"
 }

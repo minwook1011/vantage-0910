@@ -3,6 +3,22 @@
  "slug": "aws",
  "items": [
   {
+   "id": "6b0183fda3e5",
+   "kind": "news",
+   "headline": "AWS, 엔비디아 B200 예약 임대료 10% 인상 — 1월 7일부터 시간당 15.63달러, 다섯 번째 인상",
+   "bullets": [
+    "AWS가 엔비디아 B200 칩의 예약 임대료를 칩 1개당 시간당 14.21달러에서 15.63달러로 올린다. 적용일은 내년 1월 7일이다.",
+    "2025년 5월 처음 값을 매겼을 때는 8.14달러였다. 이후 다섯 번 올라 거의 두 배가 됐다.",
+    "기간을 정해 미리 예약하는 상품만 오른다. 쓴 만큼 내는 요금과 장기 약정 요금은 그대로다."
+   ],
+   "summary": "AI 개발용 연산 수요가 공급을 계속 압박하는 가운데 나온 인상이다. B200 8개가 든 서버 한 대를 빌리면 시간당 약 114달러에서 약 125달러로 오른다. AWS는 이 상품의 가격을 수요와 공급에 맞춰 매달 다시 정한다.\n\n인도 뭄바이와 하이데라바드는 인상에서 빠졌고, 미국 정부용 클라우드는 약 6% 오른다. 다른 칩의 예약 요금은 바뀌지 않았다.\n\nAWS 매출은 지난 분기 460억달러로 1년 전보다 39% 넘게 늘었다. 5월부터 11월 사이에는 B200의 단기 임대료와 12개월·24개월 계약 가격도 함께 올랐다.",
+   "title": "AWS Raises Nvidia B200 Rental Rates By 10% — What's Driving The Hikes",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcXJtRlhpc3MtVEpfOVVURnlRRXFXRWNPWXVlTzZfTmIzUjhnRk1oSjBON0VYdE9GaXVFZVNVMXBiTm0zV25mYnNoa0VqcWdiZ3Q5Q2xkeGRQTS03Sy13MkRoQkpfMHlMckpSUm5hQlQ4WGFZTE1yM0hESkZZVXdud0pYWk04dGhDVllVMm1QOHEzZm44eElsRQ?oc=5",
+   "published": "2026-12-30 11:05 KST",
+   "written": "2026-12-30 12:16 KST"
+  },
+  {
    "id": "b44f42ce4110",
    "kind": "news",
    "headline": "AWS, 오픈AI 모델로 도는 AI 에이전트 운영을 대신 맡는다 — 관리형 서비스 'BMA' 프리뷰 공개",
@@ -195,5 +211,5 @@
    "written": "2026-10-21 04:48 KST"
   }
  ],
- "updated": "2026-12-29 10:12 KST"
+ "updated": "2026-12-30 12:16 KST"
 }

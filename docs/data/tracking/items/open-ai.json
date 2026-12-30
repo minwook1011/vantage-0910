@@ -3,6 +3,22 @@
  "slug": "open-ai",
  "items": [
   {
+   "id": "9d512e5deef1",
+   "kind": "news",
+   "headline": "오라클, 오픈AI 칩 '할라페뇨' 사려고 최대 157억달러 빌린다 — 돈 대는 곳은 칩을 함께 만든 브로드컴(디인포메이션)",
+   "bullets": [
+    "오라클이 AI 장비를 사려고 공급업체에서 최대 157억달러를 빌리는 계약을 맺었다. 분기 보고서에는 빌려주는 곳이 '공급업체'로만 적혀 있다.",
+    "디인포메이션은 빌려주는 곳이 브로드컴이고, 돈은 오픈AI가 브로드컴과 설계한 칩 '할라페뇨'를 사는 데 쓰인다고 보도했다.",
+    "금리는 연 5.5% 고정이고 2029년 3월까지 나눠 빌린다. 11월 말까지 실제로 빌린 돈은 없다."
+   ],
+   "summary": "보도대로라면 브로드컴이 오라클에 돈을 빌려주고, 오라클은 그 돈으로 브로드컴 장비를 산다. 파는 쪽이 사는 쪽의 자금을 대는 구조라 AI 업계의 '돈 돌려막기' 논란이 다시 나온다. 다만 투자가 아니라 갚아야 하는 대출이다. 빌릴 때마다 5년에 걸쳐 갚고, 산 장비가 담보로 잡힌다.\n\n브로드컴도 AI 장비를 사는 고객에게 같은 규모로 대출한다고 따로 공시했다. 그러나 두 회사 모두 상대 이름과 칩 종류는 밝히지 않았다. 이달 초 세마포르는 빌려주는 곳이 엔비디아라고 보도했고, 모건스탠리는 할라페뇨용이 거의 확실하다고 봤다.\n\n오라클의 차입금은 11월 말 약 1,350억달러다. 남은 쟁점은 대출을 언제부터 쓰는지, 빌려주는 회사가 공식 확인되는지, 오픈AI 매출이 약속한 지출을 감당할 만큼 느는지다.",
+   "title": "Oracle Borrowing Up To $16 Billion to Buy OpenAI’s Jalapeño Chips",
+   "source": "The Information",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeUdsWUdFS294cnRnYno1UkFrc0xqQTJpbzhNWlRWaUs2bmdiSjhEVDc4QVVNcXFwMGtRVFRPOGEyVFZIRW5mTUVqR0FMWHM0T0c1MFJVcVVzWS1RM1lHaUZpRDRkRzJRa1VfNVBVX2tHMG8yT0lNbmdMeVJPbHJISnFfdmFNVlZoeWQ2WDV6M013b3BhV28wZmVR?oc=5",
+   "published": "2026-12-30 11:39 KST",
+   "written": "2026-12-30 12:16 KST"
+  },
+  {
    "id": "494b3d917432",
    "kind": "news",
    "headline": "한·미 AI 개발사 직원들이 가장 좋아한 모델은 클로드 — 미국서 호감 언급 2,324건, 챗GPT(550건)의 4배 넘어",
@@ -2659,5 +2675,5 @@
    "written": "2026-10-10 14:48 KST"
   }
  ],
- "updated": "2026-12-29 10:12 KST"
+ "updated": "2026-12-30 12:16 KST"
 }
