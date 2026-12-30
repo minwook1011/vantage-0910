@@ -3,6 +3,22 @@
  "slug": "meta",
  "items": [
   {
+   "id": "dc1aaace94bb",
+   "kind": "news",
+   "headline": "미 법원, 구글·메타·틱톡의 '캘리포니아 청소년 소셜미디어법' 중단 요청 기각 — 1월 1일 시행",
+   "bullets": [
+    "미국 연방법원이 캘리포니아의 청소년 소셜미디어 중독 방지법 집행을 막아 달라는 구글·메타·틱톡의 요청을 30일 기각했다.",
+    "에드워드 다빌라 판사는 이 법이 표현의 자유와 통신품위법 230조를 침해한다는 회사들의 주장이 받아들여질 가능성이 낮다고 봤다.",
+    "법은 16세 미만에게 무한 스크롤, 자동 재생, 맞춤 추천 화면을 금지한다. 알고도 어기면 아동 1명당 최대 5만달러를 물 수 있다."
+   ],
+   "summary": "대상은 9월 10일 주지사가 서명한 '하원 법안 1709호'다. 플랫폼은 이용자 나이를 확인하고 16세 미만에게는 해당 기능을 꺼야 한다. 기능을 계속 제공하려면 그 아동의 계정과 개인정보를 지워야 한다. 과실로 어긴 경우의 벌금은 최대 2만5,000달러다.\n\n구글·메타·틱톡은 11월 4일 각각 소송을 냈다. 콘텐츠를 어떻게 골라 보여 줄지 정하는 것은 표현의 자유이고, 230조가 이용자 게시물에 대한 플랫폼의 책임을 넓게 막아 준다는 논리다. 구글은 맞춤 추천을 없애면 아이에게 맞는 영상을 찾아 주는 기능이 약해진다고 주장했다.\n\n같은 판사는 8월에도 부모 동의 없는 맞춤 추천을 제한한 기존 캘리포니아 법을 막아 달라는 요청을 받아들이지 않았다. 새 법은 부모가 동의해도 금지해 더 강하다. 이번 결정은 시행을 미리 막지 않겠다는 것이다.",
+   "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNDZ4SUZuNVJpdktKR3BHbEFOc3Y4dWFMeGJ4cFFKWVp3dWpVbGdGdlEyenpKSkZleTFMcDBCdWY3REtqNXByMjg4MF9CalAxejYxZUVaV1d2cXQzaVFSeDBFYzJZMy1rc2hhZmNtWDR3bFRkVDduMm11Tmx5TUR1UUpxTGw0SVFfbGJOMnoxb1o1X0FCUGUyZV9KMU8wTWVUbzY3Nm9yRkFveFo1NG5VOEV1LVRvd0VKR2c?oc=5",
+   "published": "2026-12-31 07:56 KST",
+   "written": "2026-12-31 08:14 KST"
+  },
+  {
    "id": "17816d865711",
    "kind": "news",
    "headline": "메타 AI 총괄 알렉산더 왕, \"자본주의는 잘못된 목표\" 발언 유출에 사과 — \"멍청하고 잘못된 표현이었다\"",
@@ -993,5 +1009,5 @@
    "written": "2026-10-10 13:48 KST"
   }
  ],
- "updated": "2026-12-30 14:16 KST"
+ "updated": "2026-12-31 08:14 KST"
 }
