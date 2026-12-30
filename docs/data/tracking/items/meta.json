@@ -3,6 +3,38 @@
  "slug": "meta",
  "items": [
   {
+   "id": "17816d865711",
+   "kind": "news",
+   "headline": "메타 AI 총괄 알렉산더 왕, \"자본주의는 잘못된 목표\" 발언 유출에 사과 — \"멍청하고 잘못된 표현이었다\"",
+   "bullets": [
+    "메타 최고AI책임자 알렉산더 왕이 지난여름 비공개 행사에서 한 발언을 29일 X에서 사과했다.",
+    "뉴욕타임스가 투자사 그린오크스의 창업자 모임에서 나온 45분 대화를 보도하면서 논란이 됐다. 왕은 AI가 사업을 키우는 능력에서도 사람을 넘어설 것이라고 말했다.",
+    "왕은 도발적인 미래 시나리오를 이야기해 달라는 요청을 받았고, 보도가 앞뒤 맥락을 잘라냈다고 해명했다."
+   ],
+   "summary": "보도에 따르면 왕은 자본주의가 잘못된 목표라는 점을 언젠가 모두 알게 될 것이라고 했다. 정부가 AI로 생긴 부를 나눠 주는 미래도 그리면서 노르웨이 복지 제도에 빗댔다. 사람들은 이웃을 위해 노래하는 식으로 사회에 기여할 수 있다고도 했다.\n\n왕은 사과문에서 AI의 위험을 진지하게 받아들이지만 줄일 수 있다고 봤다. AI가 개인의 힘을 키워 준다는 생각은 그대로라며 메타의 AI 비서 '뮤즈'를 예로 들었다.\n\n그린오크스 측도 외부에 공개하지 않기로 한 자리였고, 창업자들이 불편한 가능성까지 생각해 보게 하려는 대화였다고 옹호했다.",
+   "title": "‘Totally Dumb and Wrong’: Meta AI Chief Alexandr Wang Apologizes Over Leaked Remarks on AI Replacing Humans, Future of Capitalism",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/ai/articles/totally-dumb-wrong-meta-ai-032037442.html?.tsrc=rss",
+   "published": "2026-12-30 12:20 KST",
+   "written": "2026-12-30 14:16 KST"
+  },
+  {
+   "id": "e7a48f178d0c",
+   "kind": "news",
+   "headline": "구글 AI 칩 생산량, 내년 엔비디아와 비슷해진다(로이터) — 메타는 구글 합작사 칩 2027년 물량 대부분 빌리기로",
+   "bullets": [
+    "구글이 TSMC 등에 맡겨 만드는 자체 AI 칩의 내년 생산량이 엔비디아와 비슷할 것이라고 소식통이 로이터에 밝혔다. 구글은 이 칩을 자사 데이터센터 밖으로도 판다.",
+    "메타는 크럭스 AI가 확보한 구글 칩(TPU)의 2027년 연산 능력 대부분을 빌리기로 최근 합의했다. 크럭스 AI는 구글과 블랙스톤이 함께 투자한 회사다.",
+    "엔비디아 고객들이 다른 회사 칩도 검토하겠다는 뜻을 드러내기 시작했다. 젠슨 황 최고경영자의 1월 CES 등장을 앞두고 나온 보도다."
+   ],
+   "summary": "그동안 고객들은 엔비디아 경쟁사와 거래하면 엔비디아 칩을 제때 받지 못할까 걱정했다. 경쟁이 거세지고 젠슨 황이 개인 논란과 정부 조사에 휘말리면서 이런 힘이 시험대에 올랐다. 엔비디아 제품 수요는 여전히 강하지만, 고객이 가격과 조건을 협상할 여지는 커졌다.\n\n메타와 크럭스 AI의 임대 계약은 앞서 '임박' 단계로 보도됐고, 이번에는 합의했다는 내용이 나왔다. 계약 금액은 이번 보도에 없다.\n\n생산량과 임대 합의 모두 익명 소식통의 말이다. 구글과 크럭스 AI는 언급을 거부했고, 엔비디아와 메타는 보도 시점까지 답하지 않았다.",
+   "title": "黃仁勳回鍋難題多！大客戶Google擴產直逼輝達另一家大客戶Meta倒戈找備案- 國際",
+   "source": "工商時報",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tWlZUUVBOMzZxYmN5cnJZcHFKLW9GNi1pNzFHOEJQLVNsVVZUN1BNOFJGeWR4RlU2d04tOERfWXl3ZUZTaS1PejlRMGhDNzZFblVDWHNZRElzR1ZOTFBN?oc=5",
+   "published": "2026-12-30 12:19 KST",
+   "written": "2026-12-30 14:16 KST"
+  },
+  {
    "id": "0690eb2c23d3",
    "kind": "news",
    "headline": "인도 경쟁당국, 메타의 왓츠앱 경쟁 AI 비서 차단 들여다본다(로이터) — 이용자 5억명 넘는 최대 시장",
@@ -961,5 +993,5 @@
    "written": "2026-10-10 13:48 KST"
   }
  ],
- "updated": "2026-12-22 20:26 KST"
+ "updated": "2026-12-30 14:16 KST"
 }
