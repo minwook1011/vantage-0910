@@ -3,6 +3,22 @@
  "slug": "t-678e8450",
  "items": [
   {
+   "id": "b474d83091cd",
+   "kind": "news",
+   "headline": "[후속] 대만 정부, '마이데이터' 해킹 피해 45만여 가구에 우편으로 개별 통지한다 — 수백 개 정부 시스템도 차례로 점검",
+   "bullets": [
+    "줘룽타이 대만 행정원장이 12월 31일 디지털발전부에 가장 안전한 방식으로 피해자에게 알리라고 지시했다. 디지털발전부는 종이 우편으로 통지하겠다고 밝혔다.",
+    "해커는 호적 시스템 자체가 아니라 마이데이터의 본인 인증을 우회했다. 유출 가능성이 있는 호적 자료는 45만 가구가 넘는다.",
+    "디지털발전부는 정부 정보보안 시스템 수백 개를 순서대로 점검한다. 해커가 악용할 수 있어 점검 순서는 공개하지 않는다."
+   ],
+   "summary": "그동안은 인터넷 조회 사이트만 열어 두고 개별 통지는 하지 않았다. 린이징 디지털발전부 장관은 유출된 호적등본에 휴대전화 번호나 이메일이 없어 조회 사이트부터 만들었다고 설명했다. 통지문은 대만 우체국을 통해 보내며 시간이 다소 걸린다고 했다.\n\n정부가 쓰는 AI 점검 도구의 한계도 드러났다. 사건 전에 미국계 AI 모델 한 종으로 검사했을 때는 취약점이 나오지 않았지만, 사건 뒤 다른 모델로 검사하자 발견됐다. 앞으로는 여러 모델을 함께 써서 점검할 계획이다. 행정원장은 정부가 모으는 개인정보를 최소로 줄이고 보안 장비와 시스템을 서둘러 교체하라고도 주문했다.\n\n배상은 아직 정해지지 않았다. 여야는 정부 배상, 책임 있는 외주업체에 대한 청구, 개인정보 유출 통지 기한 명문화를 요구하고 있다. 린 장관은 정부가 개인정보법을 어긴 것으로 확인되면 법에 따라 배상하고, 위법이 아니면 다른 방식으로 대응하겠다고 했다.",
+   "title": "MyData資安事件卓揆：以最安全方式通知當事人- 日報",
+   "source": "工商時報",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zMHg1VkRONmVWQTIzbFdlcXhqYWw4YmM4SHJNNzNuSkpyMzRpOTRkZHdLTDNJV3ZBVjhrbGdydlRtRVRkcFBBU2xZdVFkaG5FYXJFaUN3ZUFvUW43bnhB?oc=5",
+   "published": "2027-01-01 04:00 KST",
+   "written": "2027-01-01 04:11 KST"
+  },
+  {
    "id": "b5e382a2f970",
    "kind": "news",
    "headline": "해킹 공포에 현금 찾는다 — 캐나다 유통 지폐, 일주일 새 33억캐나다달러(약 3조1,000억원) 늘어 역대 최대",
@@ -4785,23 +4801,7 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tSWNvM2NyOWFzeUNUd3lycnpFWDFnbFR6ZTVEU3hOZjdLQ0N4UlJjaERWMmZwS3ZNNlhNNUEzX1EwNHpUY0psTHRoRVVBMXZ3dnQzdnF0WThfeExmaG9wUzlWd2I1bmtPeGlGOEZ2aFU?oc=5",
    "published": "2026-10-29 09:30 KST",
    "written": "2026-10-29 09:48 KST"
-  },
-  {
-   "id": "e6cf0710c151",
-   "kind": "news",
-   "headline": "대부업체·제약사·병원 연쇄 해킹범 '하이즈해커', 빼낸 데이터 다크웹서 판매 — 한국어 쓰고 밤 10시 활동 몰려 국내 거점 가능성(S2W)",
-   "bullets": [
-    "보안업체 에스투더블유(S2W) 보고서: '하이즈해커'가 국내 기업·기관 서버에 직접 침투해 빼낸 기밀 데이터를 다크웹 포럼과 자체 유출 사이트 '유루즈'·텔레그램에서 팔아 왔다.",
-    "올해 3월 대부업체 두 곳, 4월 제약회사 내부 데이터가 털렸고, 지난해 7월부터 병원·교육기관·항공기 부품 업체·법무법인도 표적이 됐다.",
-    "한국어·영어를 섞어 쓰고 한국 시간 오후 6시~자정(정점 오후 10시)에 활동해 국내에 거점을 둔 공격자일 가능성이 제기됐다."
-   ],
-   "summary": "공격자는 피해 기업의 데이터베이스와 제품 데이터 관리(PDM) 서버에 직접 접근해 자료를 빼냈다. 샘플 데이터를 먼저 올려 사는 사람을 모으는 전형적인 '데이터 갈취형' 방식이다. 과거 유출 샘플과 게시 시점이 비슷해 랜섬웨어 그룹 '건라(Gunra)'와 손잡았을 가능성도 거론된다.\n\n보안 전문가는 자체 유출 사이트까지 돌리는 만큼 서비스형 랜섬웨어나 조직적 공격으로 커질 위험이 있다고 봤다. 서버 접근 권한을 최소화하고 비인가 접근을 실시간으로 감시하라는 권고다. 최근 은행·증권·보험·가상자산까지 번진 금융권 연쇄 해킹과 같은 범인인지는 보고서에 나오지 않는다.",
-   "title": "대부업체·제약사·병원 줄줄이 해킹…해커 국내 활동 가능성",
-   "source": "연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80cFdvT1Z1dUZfZHYxdUVQQVI5ajJxSkVXUTV5YzBOdTJ6eGVkbVhyRjQ2QWs0ckctM3AwTVJFbmxhdVM3SHVyZlVkX2V5ZFpweHpIbE5veTRrSWfSAWBBVV95cUxNSFQ4dG5jb3QtNTZKTXkwZ0tUaU83QzRfQW91ZkNLUnVKdnhHOGdfZmRwZ3JPbGtfRFlmcVZMRkp3QjZKOHlpTUJleUFtSzJiUHVFLXU2cURJc1AxWE5MZW4?oc=5",
-   "published": "2026-10-29 06:13 KST",
-   "written": "2026-10-29 06:49 KST"
   }
  ],
- "updated": "2026-12-31 22:10 KST"
+ "updated": "2027-01-01 04:11 KST"
 }
