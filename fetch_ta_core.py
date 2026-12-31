@@ -84,8 +84,16 @@ def fetch_adj(tk, rng="2y"):
         q = res["indicators"]["quote"][0]
         out = {"dates": [], "o": [], "h": [], "l": [], "c": [], "v": []}
         tsk = []
+        meta = res.get("meta") or {}
         for i, t in enumerate(ts):
             c = q["close"][i]
+            # 야후가 마지막 일봉의 종가만 비워 두는 시간대가 있다 → 같은 거래일의 정규장 값으로 채운다(fetch_megacap.fetch_chart와 같은 보정)
+            if c is None and i == len(ts) - 1 and 0 <= (meta.get("regularMarketTime") or 0) - t < 43200:
+                c = meta.get("regularMarketPrice")
+                if c is not None:
+                    for src, mk in (("high", "regularMarketDayHigh"), ("low", "regularMarketDayLow"), ("volume", "regularMarketVolume")):
+                        if q[src][i] is None:
+                            q[src][i] = meta.get(mk)
             if c is None:
                 continue
             tsk.append(t)
@@ -297,6 +305,15 @@ def run(market):
         return m
     with ThreadPoolExecutor(max_workers=8) as ex:
         res = [r for r in ex.map(one, uni) if r]
+    # 이미 저장된 자료보다 기준일이 오래되면 덮어쓰지 않는다(늦게 돈 실행이 최신 종가를 하루 전으로 되돌린 일이 있었음)
+    new_as_of = max((r["date"] for r in res), default="")
+    try:
+        old_as_of = json.load(open(os.path.join(OUT_DIR, market + ".json"), encoding="utf-8")).get("as_of") or ""
+    except Exception:
+        old_as_of = ""
+    if new_as_of < old_as_of:
+        print(f"[{market}] 새 수집 기준일 {new_as_of or '없음'} < 기존 {old_as_of} → 기존 자료 유지")
+        return
     # 상대강도 점수 = 시장 안 백분위(1~99)
     ranked = sorted([r for r in res if r["rs_raw"] is not None], key=lambda r: r["rs_raw"])
     for i, r in enumerate(ranked):
