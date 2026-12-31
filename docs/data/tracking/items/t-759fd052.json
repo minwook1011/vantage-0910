@@ -3,6 +3,22 @@
  "slug": "t-759fd052",
  "items": [
   {
+   "id": "1b2f62ec39b3",
+   "kind": "news",
+   "headline": "[후속] 개인정보위, 앤트로픽에 클로드 기기정보 수집 사실 확인 요구 — 새로 발견된 코드엔 '한국 제외' 조건",
+   "bullets": [
+    "개인정보보호위원회가 앤트로픽에 이번 주까지 사실관계를 확인해 달라고 요청했다. 위법 소지가 나오면 추가 조사할 수 있다는 입장이다.",
+    "앤트로픽이 사과하고 지운 '엄버 핀치' 말고도 기기정보 수집 기능 2종이 더 있다는 분석이 해외에서 나왔다.",
+    "그중 '글리스닝 서밋'은 중앙처리장치·메모리·운영체제 등 23개 항목을 모을 수 있고, 한국 접속은 빼는 조건이 들어 있다."
+   ],
+   "summary": "한국만 빠진 이유와 시점은 확인되지 않았다. 앤트로픽은 10월 31일 국내 기업용 계정 100여개의 정보가 유출됐다고 신고했고, 개인정보위는 11월 10일 정식 조사에 들어갔다. 이 때문에 조사를 의식해 한국을 뺀 것 아니냐는 의혹이 X에서 나왔지만 근거가 확인된 것은 아니다. 예외 조건이 적용되기 전에는 국내 이용자 정보도 모았을 가능성이 남아 있다.\n\n다른 하나인 '시프트'는 미국의 부정 이용 탐지 업체다. 앤트로픽은 홈페이지에 이 회사를 외부 데이터 처리업체로 밝혀 두었고, 정부용을 뺀 모든 클로드 제품에 적용한다. 핀란드의 한 이용자는 쿠키 수집에 동의하기 전부터 계정 식별번호와 그래픽처리장치 정보가 전송됐다고 주장했다.\n\n남은 쟁점은 이용자에게 충분히 알렸는지, 국내 이용자가 실제로 영향을 받았는지다.",
+   "title": "[단독] 앤트로픽 클로드, 한국만 기기정보 수집 제외? 개보위 확인 나섰다",
+   "source": "머니투데이",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VaVNSal9EZGNnSVgtQklJTWhRZ0o1YzZPdkZvTjUzZzAwbUtDT2dLY2t2M0Y1YmduNHRnNzdqc0FzQ3Z2TVFnZzI2UzRWZjAxbWgyWDRjQkNYZ21keVlFbkNGdDNRcWvSAWxBVV95cUxOTjZKUnEzV0dKWkhTUldTV2lFVGtYRFNpcVZsNXlHanltSlp5ZkFFWFZfaUJnUGtJd09RT0Y3OXpISzI3VGxPUmpOUzJkVWJBTTNrZEZUZlctVGhOUlZXOUdGVWRRY1NSVGlUSzM?oc=5",
+   "published": "2026-12-31 14:51 KST",
+   "written": "2026-12-31 18:13 KST"
+  },
+  {
    "id": "90f5746c08e3",
    "kind": "news",
    "headline": "[후속] 머스크 \"테슬라, 지난주 앤트로픽과 장기 AI 사용 계약\" — 클로드 끊은 건 앤트로픽이 아니라 자신이라고 반박",
@@ -2593,5 +2609,5 @@
    "written": "2026-10-10 13:50 KST"
   }
  ],
- "updated": "2026-12-31 10:22 KST"
+ "updated": "2026-12-31 18:13 KST"
 }
