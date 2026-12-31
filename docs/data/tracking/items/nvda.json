@@ -3,6 +3,22 @@
  "slug": "nvda",
  "items": [
   {
+   "id": "bca4b5b778bd",
+   "kind": "news",
+   "headline": "엔비디아가 투자한 스타클라우드, 우주 데이터센터 위성 8만8,000기 승인받았다 — 스페이스X에 이어 두 번째",
+   "bullets": [
+    "미국 연방통신위원회가 31일 스타클라우드에 위성을 최대 8만8,000기 띄워 우주 데이터센터를 운영할 수 있게 허가했다.",
+    "11월 25일 스페이스X의 100만기 계획을 승인한 데 이어 두 번째 허가다.",
+    "첫 위성은 2033년 12월 30일까지, 전체는 2040년 12월 30일까지 띄워 운영해야 한다."
+   ],
+   "summary": "위성은 고도 600~850km의 다섯 개 궤도층에 배치된다. 데이터는 위성끼리 빛으로 주고받고, 전파는 예비·비상 통신에만 쓸 수 있다. 중간 목표도 있다. 2035년 말까지 10%, 2038년 말까지 절반을 띄워야 한다.\n\n위원회는 환경단체들이 낸 환경영향 평가 요구와 궤도 안전을 종합 검토하자는 요청을 받아들이지 않았다. 대신 위성이 궤도를 유지하지 못하는 문제가 생기면 바로 보고하라는 조건을 붙였다. 시험 위성 '스타클라우드 1호'에서 이상이 있었기 때문이다.\n\n스타클라우드는 2025년 11월 엔비디아 H100 칩을 실은 이 시험 위성을 띄웠고, 2027년과 2028년에 추가 발사를 계획하고 있다. 2026년 8월에는 기업가치 23억달러로 2억5,000만달러를 더 조달했다. 8만8,000기는 허가 상한일 뿐이고 지금 운영 중인 규모가 아니다.",
+   "title": "Nvidia-Backed Startup Wins FCC Approval for Orbital Data Centers",
+   "source": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMTl5cndna3BrdzNyaTN5S29LUGNRQ3V1dE55TS13YmhfckNDbWl3MGdoUHV5aExUZXVHX1hRU2hNX3V5VU5TWWFjQUlGR2NGS2kwOWJjRDZoeVhCRVhHTEpZUnFELWVtVzFNMHU4WVpUeVhCQmxjOWkxV093Smg5QU1EVU50Q2R3WmdhNWNMLVAzdHFhd1NQVDRHY1lxT2k3NGI1cVB2MTFXYms3bkJ1ckszMW13UQ?oc=5",
+   "published": "2027-01-01 04:17 KST",
+   "written": "2027-01-01 06:13 KST"
+  },
+  {
    "id": "223f0819d804",
    "kind": "news",
    "headline": "그록(Groq), 엔비디아 200억달러 기술 사용 계약 소송 기각 요청(FT) — 전 직원들은 \"주주 몫 수십억달러를 빼앗겼다\" 주장",
@@ -2627,5 +2643,5 @@
    "written": "2026-10-13 11:47 KST"
   }
  ],
- "updated": "2027-01-01 04:11 KST"
+ "updated": "2027-01-01 06:13 KST"
 }
