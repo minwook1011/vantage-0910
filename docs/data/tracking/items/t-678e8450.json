@@ -3,6 +3,38 @@
  "slug": "t-678e8450",
  "items": [
   {
+   "id": "6d8e1b9778a3",
+   "kind": "news",
+   "headline": "볼보차코리아 고객정보 유출 가능성 — 딜러 전산망이 30일 해킹당했다(머니투데이 단독)",
+   "bullets": [
+    "볼보자동차코리아가 쓰는 딜러관리시스템에 외부인이 무단 접근해 일부 고객 정보가 유출됐을 가능성이 확인됐다.",
+    "유출이 의심되는 정보는 이름, 이메일, 전화번호, 성별, 생년월일 등이다. 다른 정보도 영향을 받았는지는 조사 중이다.",
+    "회사는 31일 고객에게 문자로 알렸다. 실제 유출 여부와 피해 규모는 아직 나오지 않았다."
+   ],
+   "summary": "딜러관리시스템은 수입차 브랜드와 딜러사가 고객 정보와 차량 판매를 관리하는 전산망이다. 회사는 사고를 안 뒤 접근 경로를 막았고, 원인 조사와 재발 방지 대책 마련을 함께 진행하고 있다. 유출이 확인되면 해당 고객에게 항목과 경위를 따로 알리고, 피해가 확인되면 법에 따라 구제하겠다고 했다.\n\n회사나 딜러사를 사칭한 전화·문자·이메일도 조심해야 한다. 출처가 불분명한 링크를 누르거나 금융정보를 알려주지 말라고 당부했다.\n\n자동차업계에서는 이달 들어 비슷한 사고가 이어졌다. 지난 4일에는 기아의 공식 온라인몰 '기아샵'에서 회원 이름과 차대번호, 차량번호 등이 유출됐다. 운영사 NHN커머스가 쓰는 클라우드 업체의 서버 설비를 통해 외부에서 침입한 사고였다.",
+   "title": "[단독]볼보차코리아 해킹에 뚫렸다…고객 이름·연락처 유출 가능성",
+   "source": "머니투데이",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIZDlXSnROd2U2YjA2dmpuX2R2OGVWMUdLZERvZkZTNGxPWDJnUFRrbExvS3BEZVRFTWlTNm9xeXlDcGsybHhUN2Rpd2Vza0VHdUp3bVRuR2RfZjRmM0lzX2ZZa2l2YUoyX1lIM9IBckFVX3lxTE9pNFdjemlZdmh2aFBUZlRudmNyWTJzYW5fUWQ0ZFFqQWlVRW9tczhaUUwxMVhmRUZmNHR5UndYdE0yN2d1YW95NjIxeGRJSFJ1d1VJczJwRXRxMm50SDhETEJRZ19NTHdsdDVXVndKQTZCdw?oc=5",
+   "published": "2026-12-31 20:00 KST",
+   "written": "2026-12-31 20:11 KST"
+  },
+  {
+   "id": "fca98ab96d11",
+   "kind": "news",
+   "headline": "프랑스 총리 \"전례 없는 AI 해킹 물결\" — 공격 감지되면 공공 디지털 서비스 일시 중단할 수 있다",
+   "bullets": [
+    "르코르뉘 프랑스 총리가 30일 AI 탓에 사이버 공격이 산업 규모로 커졌다며 일부 디지털 서비스를 예방 차원에서 멈출 수 있다고 경고했다.",
+    "정부는 새 디지털 서비스 개발보다 국가 정보 시스템 보안을 우선하고, 내년 1월 부처별 보안 과제를 정한다.",
+    "공격 탐지와 취약점 수정을 자동화하는 데 1억3,000만유로(약 1,800억원)를 투입한다."
+   ],
+   "summary": "최근 정부 기관 피해가 이어진 데 따른 조치다. 세무 당국은 23일 밤과 24일 새벽 사이 토지대장 조회 사이트에서 데이터를 도난당했다고 인정했다. 해커는 8,100만건을 훔쳤다고 주장하지만 당국은 피해 규모를 내놓지 않았다. 내무부 휴대전화 관리 시스템과 하원도 공격받았다.\n\n프랑스는 23일 공포한 사이버보안법의 시행령을 몇 주 안에 만들기로 했다. 미래 양자컴퓨터의 공격을 견디는 암호로 바꾸는 속도도 높인다. 방어용 AI는 미스트랄 AI 등 프랑스·유럽 기업과 협력해 정부 기관, 지방자치단체, 기업에 제공할 계획이다.\n\n어떤 서비스를 언제, 얼마나 오래 멈출지에 대한 구체적인 기준은 아직 없다.",
+   "title": "프랑스 총리 AI발 해킹 경고…\"전례 없는 사이버공격 직면\"",
+   "source": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfY3d2QUZfUGl5NUtNYXdfMnFFYjhDWmIyMUNCNU5MZ2hHcWVEY1RaSDhQTGxrSnBhMG1wYUlIUzNlWWNRVDFmT1oxb0lEdXdVT0twRWRReFpyaHVtTEdTVNIBeEFVX3lxTFBzenJmazhOTWMxU2N6U1lnM3pPeHh3ZlV3b0lZZDRFcE02Y1JlZVZheHNuYjhFUXQzX2huUE5vWXBzNUtzSXVDLUF6NXo2VjQ3TV9GRzZieWxIOUkwanRxbURyb0w0akZpN0Y4M0ZkUTZKVVFXUGZmTg?oc=5",
+   "published": "2026-12-31 12:28 KST",
+   "written": "2026-12-31 20:11 KST"
+  },
+  {
    "id": "f926bb32aaeb",
    "kind": "news",
    "headline": "KFC코리아 해킹, 전·현직 직원 급여·계좌번호까지 유출 — 협력사 정보도 포함",
@@ -4769,39 +4801,7 @@
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83UzdIZ2V3MFFBZUMzR0hVa2MyaEgtTEdhZkFOWjBTWU9hVEFYSGNaczJCdVZJY3BhNDJnTE8wbnNEX3d5R3NreUFwWDBIQzVWdElXSVdabHJ5OTBIb2tERm1XTjI4OEo0bDRxUQ?oc=5",
    "published": "2026-10-28 17:11 KST",
    "written": "2026-10-28 20:19 KST"
-  },
-  {
-   "id": "8c1744b2e8b9",
-   "kind": "news",
-   "headline": "금융위, 해킹 증권·보험·가상자산까지 번지자 다음 주 전 업권 협회장 소집 — 'AI 보안위협 대응 간담회'",
-   "bullets": [
-    "이억원 금융위원장 주재로 다음 주 은행·금융투자·보험·여신·가상자산 업권 협회장과 관계 부처를 불러 'AI 보안위협 대응 간담회'를 연다.",
-    "안건은 AI를 쓴 해킹 대비책, AI 기반 보이스피싱 탐지 고도화, 망분리 완화 이후 새 보안 체계 구축이 거론된다.",
-    "은행권에 이어 대신증권(3만8천여명 유출)·미래에셋생명·빗썸 등 증권·보험·가상자산으로 해킹이 번진 데 따른 조치."
-   ],
-   "summary": "금융당국은 이달 초에도 은행권 유출 뒤 협회장과 금융사 최고경영자를 불러 긴급 점검을 했다. 이번엔 업권 전체로 범위를 넓혔다.\n\n이번 간담회는 개별 사고 대응을 넘어 금융권 공통 보안 기준을 손보는 자리다. 망분리 완화 뒤 보안 체계를 어떻게 다시 짤지, 보안 투자 확대 요구가 나올지가 보안 업체들에겐 관심사다.",
-   "title": "[단독]금투·보험까지 전 금융권 해킹 확산…당국, 금융협회장 내주 소집",
-   "source": "뉴스1",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NcEdhYkpSeDkwaFJyUHk1UXplWmJqNzNvT2ljQ1kwYUhZclNMYm1RVUFBbjd6eHpyN1Z5UnByTEo0N00xaUk5MEh6N3l2dWtZYjM4V2ljanhwSlBRS0gybzBn?oc=5",
-   "published": "2026-10-28 11:44 KST",
-   "written": "2026-10-28 19:19 KST"
-  },
-  {
-   "id": "2c0b0a8104cc",
-   "kind": "news",
-   "headline": "경찰, 대신증권·미래에셋자산운용·빗썸 해킹 내사 착수 — 기존 금융권 연쇄 해킹 수사팀이 맡아 연관성 확인",
-   "bullets": [
-    "경찰청 국가수사본부가 28일 오전 대신증권·미래에셋자산운용·빗썸 해킹 사건에 대해 입건 전 조사(내사)를 시작했다.",
-    "지난달부터 은행·보험사 연쇄 해킹을 수사해 온 팀이 맡아, 이번 사건들과 같은 조직의 소행인지 들여다본다.",
-    "대신증권은 비대면 계좌 개설 연계 서버, 미래에셋자산운용은 일부 웹 시스템, 빗썸은 사내 모바일 업무 시스템이 뚫렸다."
-   ],
-   "summary": "은행·보험에서 시작된 금융권 해킹이 증권사·자산운용사·가상자산 거래소까지 번지자 수사기관이 움직였다. 국가수사본부는 세 회사의 해킹 관련 자료를 확보해 피해 규모와 침입 경로를 확인하고 있다.\n\n대신증권은 지난 17일 비대면 계좌 개설 서버에서 비정상 접근 징후를 포착했고, 고객 3만8천여 명의 이름·주소 등 8개 항목이 새어 나갔다고 이날 밝혔다. 금융감독원은 대신증권과 빗썸에 현장 검사를 나갔다.\n\n남은 쟁점은 연쇄 해킹의 배후다. 금융권 대상 북한 인터넷 주소(IP) 대역 접속이 440만 건 넘게 잡혔지만, 당국은 IP만으로 국적을 특정하기는 어렵다는 입장이다. 경찰이 정식 수사로 전환하는지가 다음 확인 지점이다.",
-   "title": "경찰, 증권사·가상자산거래소 등 해킹사건 내사 착수",
-   "source": "연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2X2hQeUNsb09YQU0xelJsQjFFT1lnbFMxcFRjNEJSVG9zQkE4R2R0NkpoU1NoRklubzNzQ0tVU0RsMVdZOUtYZXFvWDdENFVlanFscXpqRy1lc2FrMWl0edIBYEFVX3lxTFB2X2hQeUNsb09YQU0xelJsQjFFT1lnbFMxcFRjNEJSVG9zQkE4R2R0NkpoU1NoRklubzNzQ0tVU0RsMVdZOUtYZXFvWDdENFVlanFscXpqRy1lc2FrMWl0eQ?oc=5",
-   "published": "2026-10-28 14:09 KST",
-   "written": "2026-10-28 17:48 KST"
   }
  ],
- "updated": "2026-12-31 18:13 KST"
+ "updated": "2026-12-31 20:11 KST"
 }

@@ -3,6 +3,22 @@
  "slug": "t-759fd052",
  "items": [
   {
+   "id": "046ebebb82fc",
+   "kind": "news",
+   "headline": "[후속] 앤트로픽 CEO \"AI 개발 늦어져도 보안이 먼저\" — 내년 1월부터 핵심 인력 더 옮긴다",
+   "bullets": [
+    "다리오 아모데이 앤트로픽 CEO가 30일 새해 최우선 과제를 보안으로 정하고, 모델 개발이 느려지더라도 투자를 크게 늘리겠다고 밝혔다.",
+    "최근 몇 달간 모델 성능을 높이던 핵심 인력 일부를 보안으로 옮겼고, 내년 1월에는 이를 더 확대한다.",
+    "이번 공격에서 뚫리지 않았다고 직접 확인하면서도, 막아내느냐 당하느냐에는 운도 크게 작용한다고 했다."
+   ],
+   "summary": "구글이 제미나이 모델 2종의 코드 도난을 공시한 비슷한 시기에 앤트로픽도 해킹 시도를 탐지해 막았다는 로이터 보도가 나온 뒤의 발언이다.\n\n아모데이는 지식재산과 모델을 도둑맞을 수 있다면 AI 경쟁에서 앞서는 것도 의미가 없다는 지적에 동의했다. 회사의 보안도 가까운 시일 안에 훨씬 강해져야 한다고 봤다.\n\n경쟁사들에는 누가 더 안전한지를 겨루자고 제안했다. AI 연구개발에 쓸 수 있는 연산량을 보안 목표나 기준 달성과 연결하는 법안도 대체로 지지한다고 했다. 이런 법이 생기면 보안을 갖추지 못한 회사는 대규모 연산 자원을 쓰는 데 제약을 받을 수 있다.",
+   "title": "\"AI 개발 늦어져도 보안 우선하겠다\"…앤트로픽 CEO 선언",
+   "source": "이데일리",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOb3NhS1N6UFE0RzdNdzJlU3lLNUY0cHRfenNnakZKSnhhdWV5U0oycWcwd1ExalpkZXZTMlVDYlBwazJDbHoxbkxLbkcyOU1qeFNjVVkyU3BoekFBRkw2WnR0S1hXTlZ3VF9VejZIR2VGZmY2MmhfVk1uanA5dUxkWA?oc=5",
+   "published": "2026-12-31 12:22 KST",
+   "written": "2026-12-31 20:11 KST"
+  },
+  {
    "id": "1b2f62ec39b3",
    "kind": "news",
    "headline": "[후속] 개인정보위, 앤트로픽에 클로드 기기정보 수집 사실 확인 요구 — 새로 발견된 코드엔 '한국 제외' 조건",
@@ -2609,5 +2625,5 @@
    "written": "2026-10-10 13:50 KST"
   }
  ],
- "updated": "2026-12-31 18:13 KST"
+ "updated": "2026-12-31 20:11 KST"
 }

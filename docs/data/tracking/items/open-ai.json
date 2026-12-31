@@ -3,6 +3,22 @@
  "slug": "open-ai",
  "items": [
   {
+   "id": "43bad48763f3",
+   "kind": "news",
+   "headline": "오픈AI 하드웨어 부사장 \"자체 반도체 공장도 배제 안 한다\" — 칩 생산까지 직접 할 가능성 열어 뒀다",
+   "bullets": [
+    "오픈AI의 리처드 호 하드웨어 부사장이 세마포 인터뷰에서 자체 반도체 공장을 짓고 완전한 수직계열화로 갈 가능성을 배제하지 않았다.",
+    "AI가 냉각, 칩 연결, 서버 랙 설계를 크게 개선하면서 공장 건설도 예전만큼 터무니없는 일이 아니게 됐다는 설명이다.",
+    "확정된 계획은 아니다. 공장의 시기, 장소, 투자액은 기사에 나오지 않았다."
+   ],
+   "summary": "오픈AI는 2028년 미국 오하이오주에 데이터센터를 열 계획이다. 규모는 8기가와트로 알려졌고, 자사 AI 모델을 활용해 설계한 가속기 '할라페뇨'가 들어간다. 자체 칩은 AI를 돌리는 비용을 낮추고 이익률을 높이는 데 도움이 될 수 있다.\n\n지금 칩 개발의 초점은 연산 능력을 늘리는 데 있다. AMD와 새 AI 칩 설계를 함께하고 있으며, 엔비디아나 경쟁사 구글과 협력할 가능성도 열어 뒀다. 필요한 연산량이 워낙 커서 공급사 한 곳으로는 채우기 어렵다는 이유다.\n\n공급망 관리에도 AI를 쓴다. 연결 부품이나 랙 나사가 충분한지, 연결 장치에 맞는 레이저 부품이 들어갔는지를 모델로 미리 살핀다.",
+   "title": "OpenAI 不排除自建晶圓廠 考慮走向完全垂直整合",
+   "source": "經濟日報",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9VRWxTQzBGLWRvblZhSUF1bTcyOXdndGNXdS1tcTNEXzlKaGhqcy1IT0V6UHBHOHF6RzRDQmFENkNQOFExcEtHd0VfRHUzRE82V21feUU2Unh4MF92dlRtZUd5d0l0ZGk5WnpmY19CcVp2TnNSbnlSNdIBYkFVX3lxTFBWaGtVMTNza3FFaWdKTm4yNWoxbXl1ZW1ZM21ITTdLSWdTSGtmVkJ1NUUwZDZ1UFpvNjhLSUFqZDVfZFdRZ29BYTNmMDRzSUtMbl82RnpHcXNqSWdvU1RDNEtR?oc=5",
+   "published": "2026-12-31 18:32 KST",
+   "written": "2026-12-31 20:11 KST"
+  },
+  {
    "id": "d39d612cc1ea",
    "kind": "news",
    "headline": "[후속] 오픈AI 영업팀 \"잠재 고객 절반은 앤트로픽만 원한다\" — 제품 설명 듣겠다는 곳은 100곳 중 8곳꼴",
@@ -2707,5 +2723,5 @@
    "written": "2026-10-10 14:48 KST"
   }
  ],
- "updated": "2026-12-30 20:14 KST"
+ "updated": "2026-12-31 20:11 KST"
 }
