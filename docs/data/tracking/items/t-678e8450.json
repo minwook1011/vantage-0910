@@ -3,6 +3,22 @@
  "slug": "t-678e8450",
  "items": [
   {
+   "id": "b5e382a2f970",
+   "kind": "news",
+   "headline": "해킹 공포에 현금 찾는다 — 캐나다 유통 지폐, 일주일 새 33억캐나다달러(약 3조1,000억원) 늘어 역대 최대",
+   "bullets": [
+    "캐나다의 유통 지폐 총액이 12월 23일로 끝난 주에 1,308억캐나다달러로 불었다. 주간 증가폭은 1980년 집계를 시작한 뒤 가장 크다.",
+    "캐나다 정부가 15일 사이버 공격에 대비해 72시간 동안 쓸 생필품 비용을 현금으로 갖고 있으라고 권고한 뒤 나온 변화다.",
+    "영국에서도 성인의 13%인 약 720만명이 최근 한 달 사이 비상용 현금을 뽑았다."
+   ],
+   "summary": "은행에 돈이 있어도 해킹으로 찾거나 결제하지 못할 수 있다는 걱정이 커졌다. 캐나다는 12월 들어 23일까지 유통 지폐가 47억캐나다달러 늘었다. 컴퓨터가 2000년을 잘못 읽을 수 있다는 우려가 퍼졌던 1999년 이후 가장 큰 증가폭이다.\n\n현금을 거의 쓰지 않던 나라도 비슷하다. 덴마크에서는 금융감독청이 17일 비상용 현금을 준비하라고 권고하자 현금인출기 운영사 노카스의 인출이 전날보다 평균 21.3% 늘었다. 영란은행 총재도 12월 유통 지폐가 1년 전보다 약 6% 늘었다고 밝혔다.\n\n뽑은 돈은 대부분 그대로 쥐고 있다. 비상용 현금을 찾은 영국인의 76%는 한 푼도 쓰지 않았다. 독일·프랑스·싱가포르·대만 등에서도 정부와 금융당국이 현금 확보를 권고하고 있고, 네덜란드·오스트리아·핀란드 당국이 제시한 기준은 1인당 70~100유로 또는 사흘치 필수 생활비다.",
+   "title": "\"은행에 돈있어도 못쓸라\"…AI 해킹 공포에 다시 찾는 현금",
+   "source": "한국경제",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tOF9wZmxHTmJjRlo2QzQxcmlEejRhN1Rzb1NsTDlRVHVzWktVRFJ1TGF2aFk3NmJBZkstLVRvUDMwUjE4TzBlYTkxb29SRnp1cU5GT0xjMzNDdw?oc=5",
+   "published": "2026-12-31 21:11 KST",
+   "written": "2026-12-31 22:10 KST"
+  },
+  {
    "id": "6d8e1b9778a3",
    "kind": "news",
    "headline": "볼보차코리아 고객정보 유출 가능성 — 딜러 전산망이 30일 해킹당했다(머니투데이 단독)",
@@ -4785,23 +4801,7 @@
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80cFdvT1Z1dUZfZHYxdUVQQVI5ajJxSkVXUTV5YzBOdTJ6eGVkbVhyRjQ2QWs0ckctM3AwTVJFbmxhdVM3SHVyZlVkX2V5ZFpweHpIbE5veTRrSWfSAWBBVV95cUxNSFQ4dG5jb3QtNTZKTXkwZ0tUaU83QzRfQW91ZkNLUnVKdnhHOGdfZmRwZ3JPbGtfRFlmcVZMRkp3QjZKOHlpTUJleUFtSzJiUHVFLXU2cURJc1AxWE5MZW4?oc=5",
    "published": "2026-10-29 06:13 KST",
    "written": "2026-10-29 06:49 KST"
-  },
-  {
-   "id": "6adb1a23e531",
-   "kind": "news",
-   "headline": "청와대 국가안보실, 금융권 연쇄 해킹 긴급점검회의 — 빗썸·대신증권·미래에셋운용 사고 대응 점검, \"2차 피해 차단\"",
-   "bullets": [
-    "청와대 국가안보실이 28일 송기호 3차장 주재로 '금융권 연쇄 해킹 대응 긴급점검회의'를 열었다.",
-    "은행·증권·보험·온라인투자연계금융(온투업)·가상자산 분야 침해 사고별 조사 진행과 조치 현황을 기관별로 점검했다.",
-    "유출 정보를 악용한 스미싱·보이스피싱 같은 2차 피해 차단에 집중하기로 하고, 금융사 사칭 전화·문자에 주의해 달라고 당부했다."
-   ],
-   "summary": "회의에는 금융위원회와 과학기술정보통신부 등 관계기관이 참석했다. 최근 KB국민은행·미래에셋생명에 이어 대신증권, 미래에셋자산운용, 가상자산 거래소 빗썸까지 해킹 사고가 잇따르면서 공격 대상이 은행·보험에서 증권·자산운용·가상자산으로 번진 상황이다.\n\n같은 날 금융당국은 북한 IP 대역에서 국내 금융권을 겨냥한 접속 시도 약 440만 건을 탐지했다며 전 금융권에 보안 경계 수위를 최고로 유지하라고 요청했다. 다만 이 접속 시도와 실제 해킹 사고의 연관성은 아직 확인되지 않았다.\n\n남은 쟁점은 사고별 피해 규모 확정과 원인 규명, 그리고 금융위가 예고한 전 업권 협의에서 나올 보안 대책 수위다.",
-   "title": "靑, 금융권 연쇄해킹 긴급 대응회의…\"보안 강화·2차피해 차단\"(종합)",
-   "source": "연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83UzdIZ2V3MFFBZUMzR0hVa2MyaEgtTEdhZkFOWjBTWU9hVEFYSGNaczJCdVZJY3BhNDJnTE8wbnNEX3d5R3NreUFwWDBIQzVWdElXSVdabHJ5OTBIb2tERm1XTjI4OEo0bDRxUQ?oc=5",
-   "published": "2026-10-28 17:11 KST",
-   "written": "2026-10-28 20:19 KST"
   }
  ],
- "updated": "2026-12-31 20:11 KST"
+ "updated": "2026-12-31 22:10 KST"
 }
