@@ -3,6 +3,22 @@
  "slug": "nvda",
  "items": [
   {
+   "id": "d00fdd9e8780",
+   "kind": "news",
+   "headline": "머스크 \"스페이스X, 엔비디아 블랙웰 칩 120만개 넘게 가동 중\" — 9월 58만개의 두 배 이상",
+   "bullets": [
+    "머스크가 30일 스페이스X에서 블랙웰 칩 120만개 이상이 돌아가고 있다고 밝혔다. 이 가운데 100만개는 더 빠른 신형 GB300이다.",
+    "9월에는 58만개였다. 10월 말 머스크가 올해 말 목표로 제시한 숫자가 약 120만개였다.",
+    "다만 머스크 본인의 말뿐이다. 모두 멤피스 '콜로서스 2'에 있는지, 다른 시설까지 합친 숫자인지는 밝히지 않았다."
+   ],
+   "summary": "조사기관 에포크AI의 추정치를 바로잡으면서 나온 숫자다. 에포크AI는 콜로서스 2의 연산 능력을 구형 H100 칩 약 147만5,000개분으로 보고 세계 AI 데이터센터 102곳 중 1위에 올렸다. 블랙웰 한 개를 H100 약 2.5개로 치기 때문에, 머스크 말대로라면 약 300만개분으로 추정치의 두 배쯤 된다. 에포크AI 집계에는 10월 말까지 가동이 확인된 건물 3곳만 들어 있어 시점 차이도 있다.\n\n칩을 늘리는 만큼 돈도 많이 나간다. 스페이스X의 3분기 설비투자는 196억달러로 1년 전 69억6,000만달러의 거의 세 배였고, 회사가 제시한 4분기 규모는 350억~400억달러다. AI 부문의 3분기 매출은 75억6,000만달러로 스타링크(52억5,000만달러)보다 많았다.\n\n뉴욕타임스는 스페이스X가 2027년 엔비디아 칩을 약 2,500억달러어치 살 계획이라고 보도했다. 그대로라면 엔비디아의 최대 고객이 되지만, 매출이 한 고객에게 쏠리는 부담도 커진다. 공매도 투자자 짐 채노스는 스페이스X를 세계 최대 AI 칩 임대업체로 부르며 이 점이 약세 논리라고 했다.",
+   "title": "Musk: SpaceX Now Runs “Over 1.2M Blackwells.” Nvidia’s Would-Be Biggest Buyer Isn’t Slowing",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVjlXb1RSbUgzWDRhMXpzNWIzRTdfY3lQVFM0TkNkUTV1UEtXWWRiRnZkMUt5eElIam9zNENhZEx3ZUJwSk50V2ZZaTMySHdiV2hSblc0OUtYUi1OWFlvWUtGUU1RMXRzZFVhZ3cxRl9QTXBrbmt4cDdFQ0doZTVfYzY5M3dnSU84VGdaVUNwSFZWN3M?oc=5",
+   "published": "2026-12-31 05:48 KST",
+   "written": "2026-12-31 10:22 KST"
+  },
+  {
    "id": "4b31b1589da9",
    "kind": "news",
    "headline": "중국 호라이즌로보틱스, 고급 운전보조 칩 월간 탑재량에서 엔비디아 첫 추월 — 11월 28만2,002개, 점유율 29.65%",
@@ -2579,5 +2595,5 @@
    "written": "2026-10-13 11:47 KST"
   }
  ],
- "updated": "2026-12-30 20:14 KST"
+ "updated": "2026-12-31 10:22 KST"
 }

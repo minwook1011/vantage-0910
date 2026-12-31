@@ -3,6 +3,22 @@
  "slug": "t-759fd052",
  "items": [
   {
+   "id": "90f5746c08e3",
+   "kind": "news",
+   "headline": "[후속] 머스크 \"테슬라, 지난주 앤트로픽과 장기 AI 사용 계약\" — 클로드 끊은 건 앤트로픽이 아니라 자신이라고 반박",
+   "bullets": [
+    "머스크가 테슬라와 앤트로픽이 지난주 장기 AI 사용 계약을 맺었다고 공개했다. 금액·기간·쓰는 범위는 밝히지 않았다.",
+    "스페이스X가 클로드 답변으로 그록을 훈련하다 접속이 끊겼다는 뉴욕타임스 보도에는, 접속을 막은 사람은 자신이라고 반박했다.",
+    "테슬라와 스페이스X 일부 직원의 클로드 접속은 복구됐지만, 그록 훈련 담당자에 대한 제한은 그대로인 것으로 전해졌다."
+   ],
+   "summary": "머스크는 갈등의 원인이 데이터 소유권이었다고 설명했다. 앤트로픽·오픈AI·구글의 AI를 썼다는 이유로 그 회사들이 스페이스X와 테슬라의 데이터와 지식재산을 갖게 되는 것은 부당하다는 주장이다. 그록 학습 데이터가 약 130조 토큰이라 앤트로픽 쪽 코딩 데이터가 준 영향은 미미하다고도 했다.\n\n두 회사는 경쟁자이면서 거래 상대다. 앤트로픽은 올해 5월 스페이스X 데이터센터의 연산 자원을 빌리는 계약을 맺었다. 앤트로픽 상장 서류에 따르면 규모는 2029년까지 최대 1,205억달러이고, 자원이 모두 공급되면 월 이용료는 약 31억달러다.\n\n접속을 누가 끊었는지는 보도와 머스크의 말이 엇갈린다. 테슬라 계약의 구체적인 조건도 아직 공개되지 않았다.",
+   "title": "경쟁사 AI로 그록 학습 의혹… 머스크, 앤트로픽과 장기 계약 공개",
+   "source": "IT조선",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tNEVGcnJicXUwanUtSGVmSUtxczM3UnVCeURIOUIwOGVQM0VwZ2EySllrR0JGX3R6Rzh1WG5EM0pNVDJiVzk0dllCV0VkMmJwdmVmU3pyTjJhQl9PQmVaX0RIZUNnU0tNRHFPV0hhMTnSAXRBVV95cUxPMVFxZExxc0tQRngyNFp4bzF0Q2ZPSC1NLUcxVnkwckNRNkVMQVhfNmItTnotQnRTMGtfdVY5S2ZZUHVsOXkwbTBiLWJxY2NveHp0NmxUZDRjRWk1QnpTZGItblJ3cXg0RWJnUTdncmNNVW5oeQ?oc=5",
+   "published": "2026-12-31 08:03 KST",
+   "written": "2026-12-31 10:22 KST"
+  },
+  {
    "id": "f2fd39fd6ee8",
    "kind": "news",
    "headline": "앤트로픽도 구글과 비슷한 시기에 해킹 시도 받았다 — 탐지해 차단, 모델·고객 정보 유출 정황 없어(로이터)",
@@ -2577,5 +2593,5 @@
    "written": "2026-10-10 13:50 KST"
   }
  ],
- "updated": "2026-12-31 08:14 KST"
+ "updated": "2026-12-31 10:22 KST"
 }
