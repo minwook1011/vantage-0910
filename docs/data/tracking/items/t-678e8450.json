@@ -3,6 +3,22 @@
  "slug": "t-678e8450",
  "items": [
   {
+   "id": "67ac891545ee",
+   "kind": "news",
+   "headline": "프랑스 타이어 회사 미쉐린 해킹당했다 — 일부 전산망 떼어내 서비스 차질 가능성, 복구 시점은 미정",
+   "bullets": [
+    "미쉐린이 1월 1일 전산망 일부가 사이버보안 사고를 겪고 있다고 공식 발표했다.",
+    "사고는 12월 27일 일요일 밤늦게 발견됐다. 곧바로 영향받은 시스템을 떼어내고 보호 조치를 했다.",
+    "이 조치 때문에 일부 업무 환경과 프로그램이 멈춰 고객 서비스에 영향이 갈 수 있다. 언제 정상으로 돌아오는지는 밝히지 않았다."
+   ],
+   "summary": "미쉐린은 고객이 받을 영향을 줄이면서 최대한 빨리 단계적으로 복구하겠다고 했다. 시스템 보안과 데이터 보호, 고객·협력사·직원 지원을 우선순위로 들었다.\n\n발표문에는 누가 공격했는지, 정보가 새어 나갔는지, 공장 생산이 영향을 받았는지가 나오지 않는다. 피해 규모도 공개하지 않았다.\n\n프랑스에서는 연말부터 해킹이 이어지고 있다. 여권·신분증 발급 사이트와 국세청 사이트가 닫혔고 하원 사이트도 공격받았다. 미쉐린 사고가 이들과 관련 있다는 발표는 없다. 앞으로 볼 것은 복구 시점과 정보 유출 여부다.",
+   "title": "Michelin: Information concerning a cybersecurity incident",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQzA2VjIwOFJQS3N2a1B3aUtDOVFjbG1HMzdadU1GWk5uRHplVWlxMjhUN3BuRVJTel9pRTZSenJicnVIUWJQaWV4bll6WjZaVlZrU3BkcFBCamlCb3p6RTA2cmVBblNmZGtoUXVqS1lJY3g5OEY2SkFiNmpjemhsYWlqVUhyZDZ3RXNuUnhHOWxOS2hESWV6Zi1nWDgxakp6dGxPMGFOWGV5QUxzSVJtejhpZ1dBdw?oc=5",
+   "published": "2027-01-01 23:15 KST",
+   "written": "2027-01-02 08:12 KST"
+  },
+  {
    "id": "37bc5e3b32ed",
    "kind": "news",
    "headline": "금융위·검찰, 국정원 보안 평가에서 최하 등급 '미흡' — 금융위는 2년 연속 한 단계씩 떨어졌다",
@@ -4785,23 +4801,7 @@
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IeWVNcXE4LV83dHRMcmJrWXlmaWFLOGlDWmxNMVoyUG9rV2RiNkZxQnF3a0pLX09uLUpCMWNZU2RBME1ORzVhOTBUa1RMT0xxcUFoXzFhRWZheHIxVUZWU9IBYEFVX3lxTE9IeWVNcXE4LV83dHRMcmJrWXlmaWFLOGlDWmxNMVoyUG9rV2RiNkZxQnF3a0pLX09uLUpCMWNZU2RBME1ORzVhOTBUa1RMT0xxcUFoXzFhRWZheHIxVUZWUw?oc=5",
    "published": "2026-11-04 15:17 KST",
    "written": "2026-11-04 17:27 KST"
-  },
-  {
-   "id": "a5428e26fd43",
-   "kind": "news",
-   "headline": "크라우드스트라이크 \"중국 연계 해킹조직, AI 침투 도구 '아르텍스'·딥시크로 14개국 200여 기관 공격\"",
-   "bullets": [
-    "크라우드스트라이크 위협 헌팅 조직 '오버워치'가 중국 연계 해킹조직 '베이퍼 판다'의 AI 기반 공격을 탐지했다고 4일 공개했다.",
-    "10월 17일부터 11일간 아르텍스 통제 서버 하나에서 최소 14개국 200개 이상 조직을 겨냥한 취약점 공격이 나왔고, 미국에서는 제약·반도체·방위·원자력·금융 19곳이 표적이었다.",
-    "아르텍스는 지난달 국내 금융권 연쇄 해킹에도 쓰인 정황이 있는 도구로, 크라우드스트라이크는 이 조직이 AI 침투 도구를 쓴 첫 관찰 사례라고 설명했다."
-   ],
-   "summary": "공격 대상은 중남미 2개국 외교부, 중동 한 내무부(침해 확인), 유럽 한 국가의 외교부·대통령실·총리실과 국방·법무·재무·정보기관 등이다. 미국·벨기에·필리핀 통신사에서도 침해가 확인됐다. 베이퍼 판다는 중국 AI 모델 딥시크로 자율형 AI 에이전트 침투 테스트 도구인 아르텍스를 돌렸고, 확인되지 않은 구독형 상용 대형언어모델 1개도 보조로 썼다. 침투 한 건에서 계획 담당 에이전트가 쓴 입력 토큰은 약 14억개에 달했다.\n\n아르텍스는 원래 모의 침투시험용 오픈소스 도구다. 크라우드스트라이크는 중국 연계 조직들이 앞으로 12개월 동안 이런 AI 에이전트형 침투 도구를 계속 도입할 가능성이 매우 높다고 전망했다. 공격 자동화로 한 조직이 동시에 노릴 수 있는 대상이 크게 늘어난 만큼, 보안 업계의 AI 기반 탐지 수요와 국내 금융권 공격과의 연관성 조사가 쟁점이다.",
-   "title": "중국 연계 해킹 조직, '아르텍스'로 14개국 200여 조직 공격 정황",
-   "source": "뉴스1",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93U1NrX0NaR0J6VWJmSlZoNnRWejFJT09sRFMxbzVVWkticGYzUGprVXEySkhQTUFlcm5PWUZscGZwanBZM3JOVHN2LTM4eldTRWlkeUVocDI4NTBuLWlyTm95TWhJV2M?oc=5",
-   "published": "2026-11-04 14:23 KST",
-   "written": "2026-11-04 17:27 KST"
   }
  ],
- "updated": "2027-01-02 06:11 KST"
+ "updated": "2027-01-02 08:12 KST"
 }
