@@ -3,6 +3,22 @@
  "slug": "t-759fd052",
  "items": [
   {
+   "id": "e9bc2408deb8",
+   "kind": "news",
+   "headline": "[후속] 앤트로픽, 클로드 대화 제목 2년 6개월간 외부 업체에 잘못 보냈다 — 기술총괄 사과, 협력사 전부 감사",
+   "bullets": [
+    "앤트로픽이 2024년 6월부터 2026년 12월까지 클로드 웹·PC 앱의 대화·프로젝트 제목을 부정 이용 탐지 업체 시프트(Sift)에 잘못 보냈다고 인정했다. 일부 이용자는 휴대전화 위치 정보도 넘어갔다.",
+    "라훌 파틸 최고기술책임자가 12월 31일(현지시간) 직접 사과했다. 이용자에게 알리는 것도 늦었다고 인정했다.",
+    "모든 외부 협력업체와의 데이터 공유를 점검해 결과를 공개한다. 불필요한 수집은 중단하고 개인정보 보호 인력과 투자를 늘린다."
+   ],
+   "summary": "대화 제목은 대부분 클로드가 자동으로 요약해 붙이지만, 이용자가 입력한 문장이 그대로 들어가기도 한다. 접속한 페이지 주소도 함께 전달됐다. 대화 전문과 기업용 프로그램 연결(API)로 주고받은 내용은 넘어가지 않았다는 게 회사 설명이다. 시프트는 제목을 AI 학습에 쓰지 않았다고 밝혔고, 지금 데이터를 삭제하고 있다.\n\n앞서 집단소송으로 번진 PC 앱 기기정보 수집과는 별개의 사고다. 악시오스는 직접 시험해 클로드 PC 앱에서 수집 도구를 두 개 더 확인했다. 하나는 시프트의 프로그램이고, 다른 하나는 앤트로픽이 조용히 제거한 '글리스닝 서밋'이다. 그래픽 장치 등을 살펴 컴퓨터를 식별하는 도구였다.\n\n영향을 받은 이용자 수는 아직 공개되지 않았다. 감사 결과와 새 개인정보 보호 원칙이 언제, 어디까지 나오는지가 남은 쟁점이다.",
+   "title": "클로드 대화 제목 2년 넘게 외부로… 앤트로픽, 개인정보 전면 감사",
+   "source": "IT조선",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuR1dZWENpdkxYVEtJWWVlNFZtMFQwWVFTRGVITjhmTW1Fc1Q5UWVoNVUySUpXR01pekVodEhPcEx4eUV3cVJFcVdpYlVnY0FNV05NNE9GWUpVbHNxR0xFZjhiR21mb01uY1ZfZ2ZIY2LSAXRBVV95cUxNc3NOQ3A4a1IyZUN3SWMwWENaQzVoRWhzVU96X3oxLUdDdHloMzNzNk9PMjNHTTJqdGtjMnFDbl9qQWZhOEZqRWVaalU2UzVsZjJ3dGVTNmE2MVdjU2dFX19JNzJzVTRJd0h5UHhxM0VTbHZCeQ?oc=5",
+   "published": "2027-01-01 17:32 KST",
+   "written": "2027-01-02 02:10 KST"
+  },
+  {
    "id": "bdaa39f74586",
    "kind": "news",
    "headline": "앤트로픽, 클로드 PC 앱 기기정보 수집으로 집단소송 2건 당했다 — 주가 장중 6.6% 하락",
@@ -2641,5 +2657,5 @@
    "written": "2026-10-10 13:50 KST"
   }
  ],
- "updated": "2027-01-01 06:13 KST"
+ "updated": "2027-01-02 02:10 KST"
 }
