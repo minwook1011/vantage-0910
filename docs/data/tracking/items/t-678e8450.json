@@ -3,6 +3,22 @@
  "slug": "t-678e8450",
  "items": [
   {
+   "id": "962f584def75",
+   "kind": "news",
+   "headline": "서울대 구글 이메일 이용자 개인정보 유출 — 유지보수 업체가 약 4시간 40분 동안 뚫렸다",
+   "bullets": [
+    "서울대 이메일 유지보수 업체 에쓰비씨테크놀로지가 12월 30일 낮 12시 1분부터 오후 4시 44분까지 외부 공격자의 비정상 접근을 받았다.",
+    "공격자가 구글 워크스페이스 관리 연동 정보를 악용해 이름, 소속 학과·부서, 이메일 주소 등이 새 나갔다. 피해 규모는 아직 알려지지 않았다.",
+    "이와 별개로 자유전공학부 학생 1,974명의 학적정보가 약 1년 11개월 동안 깃허브에 공개돼 있던 사실도 드러났다."
+   ],
+   "summary": "업체는 사고를 안 직후 연동 권한을 회수하고 외부 접근을 막았다. 비밀번호는 유출되지 않았다고 밝혔지만 2단계 인증 사용과 비밀번호 변경을 권했다. 서울대는 12월 31일 구성원에게 문자로 유출 사실을 알렸다.\n\n학적정보 노출은 해킹이 아니라 관리 소홀이었다. 객원교수로 일했던 교수가 전공 선택 현황 프로그램을 만들면서 2009~2022학번 자료를 공개 저장소에 올렸다. 학번과 전공 선택 내역은 물론 질병휴학 같은 휴학 사유까지 들어 있었고, 지난해 12월 17일 한 학생이 발견한 뒤 접근이 차단됐다. 같은 교수 자료에서 지난해 3월에도 졸업생 1,200명 이상의 정보가 노출된 것으로 추정된다.\n\n서울대가 국회에 낸 자료를 보면 2021년부터 지난해까지 해킹 피해는 모두 28건이다. 서울대 학부대학은 문제의 저장소를 모두 삭제했고 재발 방지 대책을 마련하고 있다고 밝혔다.",
+   "title": "서울대 이메일 해킹…학적정보 노출도 2년 가까이 몰라(종합)",
+   "source": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BVUJ2c1hac3ZrYW1wekNteU5mWU9pYzVNMVl4QUFTVGtkcGRqT1BTNDZSYWE2NVJKVXQ5eDAyaWkwX1ZwNW9xVU9aSVB3R1ltUEZWNTFMMW16eGdOaGIyWNIBeEFVX3lxTE1DN09mZlhIR1R5MGNBWUNvazBlRV9DdjdDQjNGZjdYMlpBRlhVU0ZVN0hrNFJCa3ZxWDJTU2YtQlFMQnR1UE1DS1djeFppWl9FSVNuMENLMDFzaGtna0JqbFQ2RWxGWE9OdW9pZ3p4bDV6YUxUVnJjbw?oc=5",
+   "published": "2027-01-01 19:08 KST",
+   "written": "2027-01-02 00:13 KST"
+  },
+  {
    "id": "c61886618d3d",
    "kind": "news",
    "headline": "[후속] 프랑스 검찰, 하원·지적도·신분증·대입 사이트 해킹 4건 배후로 같은 해커 의심 — 해커는 \"부처 두 곳에도 침투\" 주장",
@@ -4785,23 +4801,7 @@
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTDZiYjQxblhnX1QzRlRsbkhDSHZqX1luenNILUgtT3ZQLXNhb2RYdnFrNWdoMUg1T1l4b09YUjVCMUVwdHZtcjg1NFIyNGhQVE1mYTlhdlJMa2FuVEdQenFteEFQa25SSi14Tzc0eDBfVXBLbWNTbkpPTGVZdnVZUNIBX0FVX3lxTE91cnVpUl9jY0VremhaaGFtb3VwMkJqMDF2T2FoR0JKUTB5VW92d1JsXzFzQjJIN2J0bEJIcUNjT3JNWFYzR2tJUlR1SkE2MWo2OUI3NnZTNnlad2JVZTZB?oc=5",
    "published": "2026-10-29 17:22 KST",
    "written": "2026-10-29 17:51 KST"
-  },
-  {
-   "id": "5716d2802232",
-   "kind": "news",
-   "headline": "[후속] 일본 GMO인터넷 \"해커 신원 특정할 정보 확보, 경시청에 넘긴다\" — 몸값 대신 100만 달러 현상금, FX 피해 투자손실 전액 보상·고객 1인당 5,000엔 위로금",
-   "bullets": [
-    "해킹당한 일본 GMO인터넷이 자사 화이트해커 팀 조사로 해커 용의자 신원을 밝힐 정보를 얻었다고 29일 발표하고, 이를 경시청에 넘기기로 했다(아사히신문).",
-    "해커는 100만 달러를 안 내면 고객정보를 뿌리겠다고 협박했지만, GMO는 협상을 거부하고 같은 액수를 현상금으로 걸었다. 해커가 고객정보 1건을 공개하자 총무성이 그 사이트 접속을 막았다.",
-    "외환거래(FX) 고객 계좌에서 알고리즘과 다른 이상 거래가 일어나 한 투자자는 2초 만에 400만엔 넘게 잃었다. GMO는 확인된 투자 손실을 전액 보상하고 1인당 5,000엔을 지급한다."
-   ],
-   "summary": "GMO인터넷 해킹은 고객정보 유출에서 그치지 않고 실제 돈이 빠져나간 사고라는 점이 드러나고 있다. 해커는 외환거래 서비스 서버에 침투했는데, 이 서비스는 고객이 미리 짜 둔 거래 알고리즘을 회사 서버에서 24시간 돌리는 구조다. 일부 고객은 계좌 잔고가 이상 거래로 실시간 줄어드는 걸 지켜봤고, 해커는 손실 본 고객에게 계좌를 망가뜨렸다는 이메일까지 보냈다.\n\n해커는 GMO의 부실한 관리로 생긴 보안 구멍을 이용했다고 주장했고, GMO도 서버 관리에 문제가 있었다고 인정했지만 구체적인 내용은 밝히지 않았다. 전문가들은 해커가 중앙 서버 관리 권한을 빼앗은 뒤 고객정보에 접근했을 가능성이 크다고 본다. 남은 쟁점은 경찰 수사로 해커가 실제 특정되는지, 그리고 보상 규모가 얼마로 커지는지다.",
-   "title": "2초만에 3천만원 털린 고객 \"패닉\"…日 기업 해킹피해 일파만파 - 머니투데이",
-   "source": "머니투데이",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tejFnc1NHMzhVQkJUQnQ2V2M5czhFQkJLMUlJSHN1S2VOdXlpR0h0dDV4dlNUWmlHcU9xN29rY2lOMEljck5mZTd2R0M5QWxQcFBob2NDeFZTYW5GaGJvODVSbERMZEVSc3F6QWgtUXh3Qk4wMUHSAXtBVV95cUxOYXkzSE1UbjVJVDNfeG1HM0JSMWlYc2kyb0tLYWZlWm1iNjMyYnVvd2RhbEN4LURxNmlKd2gzdzN1MUp3WHdwa2N1bElLWFpVYS1sZEFNWGFLZVgyUmk0TEFiaFp1S1c1WDFBLXZnY1J2cDJDVlQ0YWxsRk0?oc=5",
-   "published": "2026-10-29 17:09 KST",
-   "written": "2026-10-29 17:17 KST"
   }
  ],
- "updated": "2027-01-01 10:13 KST"
+ "updated": "2027-01-02 00:13 KST"
 }

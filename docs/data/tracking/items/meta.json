@@ -3,6 +3,22 @@
  "slug": "meta",
  "items": [
   {
+   "id": "b42dd345d5dd",
+   "kind": "news",
+   "headline": "뉴욕주 AI 안전법 1월 1일 시행 — 메타·오픈AI·구글 등 6곳, 중대 사고 72시간 안에 신고해야",
+   "bullets": [
+    "뉴욕주의 AI 안전법(RAISE법)이 1월 1일 시행됐다. 대형 AI 개발사는 중대한 안전 사고를 알게 된 뒤 72시간 안에 주 금융서비스국 산하 전담 조직에 신고해야 한다.",
+    "앤트로픽·구글·메타·마이크로소프트·오픈AI·스페이스X(옛 xAI) 등 6곳이 규제 대상 개발사로 이미 등록했다.",
+    "캘리포니아의 신고 기한 15일보다 훨씬 짧다. 사람이 다칠 위험이 임박한 사고는 24시간 안에 공공안전 당국에 알려야 한다."
+   ],
+   "summary": "일리노이주에서도 비슷한 법이 같은 날 시행됐다. 일리노이는 2028년까지 외부 기관 감사와 위험 완화 계획 공개도 의무로 만든다. 미국 전체에 적용되는 AI 안전 기준이 없는 사이 주마다 규칙을 먼저 세우는 흐름이다.\n\n오픈AI와 앤트로픽은 연방 차원의 기준을 요구하면서도 뉴욕주 법을 지지했다. 앤트로픽은 2025년 6월 법안 통과 때는 일부 정의가 너무 넓고 불분명하다고 지적했지만, 그해 12월 주지사가 서명하자 공개 지지로 돌아섰다.\n\n업계가 모두 찬성한 것은 아니다. 오픈AI 경영진과 벤처투자사 a16z 쪽이 돈을 댄 정치단체 '리딩 더 퓨처'는 처음에 이 법에 반대했고, 반대 광고에 800만달러 넘게 썼다.",
+   "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSmdYUl9iaXhuS2U0R2ppVy1rZkNPbGRaWS1sUXVLRS16MkQwQTVBUW1FdFRZR1lxTDRvRjh5VGhqOWx1X1FNWnkxOGhFV2hrc3RwVGNGNDdWUWJZR0tEQ0t3X0FzeGhzdkJka0ZfX0JHTjVCNkpKTHBEaFE3c2FFaUxPa2d1NlQ5YTRtMdIBkgFBVV95cUxPNHhfTWEwdjhEZFdmOXJxQ0V0QmlsNVVyaDJrVGNjOGZ3WlpCbERIQlBGLUczWEZmaXBtWmJUcmpqQjVRQVpJYmEwOXAwLXkyUXZHVlJUZm9oYTJZMTgxT01qc1Zla2tZT0lLWVlXN2FWTlFnNF9YWkRTdzhqOXJxUEUxVnNwM0cxeHNMeS1GOHE2dw?oc=5",
+   "published": "2027-01-01 20:00 KST",
+   "written": "2027-01-02 00:13 KST"
+  },
+  {
    "id": "c325b5104c7b",
    "kind": "news",
    "headline": "[후속] 구글, 캘리포니아 청소년 소셜미디어법 판결에 항소한다 — 법은 예정대로 1월 1일 시행",
@@ -1041,5 +1057,5 @@
    "written": "2026-10-10 13:48 KST"
   }
  ],
- "updated": "2026-12-31 20:11 KST"
+ "updated": "2027-01-02 00:13 KST"
 }
