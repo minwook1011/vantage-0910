@@ -3,6 +3,22 @@
  "slug": "t-678e8450",
  "items": [
   {
+   "id": "047319c0ad89",
+   "kind": "news",
+   "headline": "중국, AI 자율 해킹 통제 의무화한다 — 첫 AI 종합법 초안 공개, 심하게 어기면 AI 폐기 명령까지",
+   "bullets": [
+    "중국 전국인민대표대회 상무위원회가 12월 31일 '인공지능법' 초안 전문을 공개했다. 6장 81조로, 1월 29일까지 의견을 받는다.",
+    "AI가 스스로 사이버공격을 하거나 돕는 일을 '극단적 위험'으로 못 박고, 개발사와 서비스 제공사에 예방·통제 의무를 지운다.",
+    "안전 의무를 특히 심각하게 어기면 AI 폐기, 데이터 삭제, 영업정지, 사업허가 취소까지 명령할 수 있다. 벌금은 기업 최대 1,000만위안(약 20억원), 직접 책임자 최대 100만위안(약 2억원)이다."
+   ],
+   "summary": "초안은 지난해 12월 28일 첫 심의에 들어갔고, 사흘 뒤 전문이 나왔다. AI 개발과 안전의 균형을 기본 원칙으로 두고, AI가 항상 사람의 통제 아래 있어야 한다는 점을 명문화했다.\n\n극단적 위험은 네 가지다. 자율적인 사이버공격 외에 AI가 통제를 벗어나거나 사람을 조종하는 위험, 생물·화학·방사성·핵 분야 통제 품목의 확산, 국가안보와 공익을 심각하게 위협하는 기타 위험이 들어간다.\n\nAI 제공사는 서비스 출시와 주요 업데이트 전에 안전조치가 실제로 작동하는지 스스로 평가해야 한다. 정부가 지정하는 '핵심 AI' 제공사는 별도 보안 시험과 영향평가를 하고 결과를 당국에 보고해야 한다. 비상시 가동을 멈추는 기능도 평가 대상이다.\n\n중국에 AI 제품과 서비스를 공급하는 해외 사업자에게도 적용된다. 아직 의견을 받는 초안이라 최종 내용은 달라질 수 있다.",
+   "title": "中, AI 자율 해킹 통제 의무화 추진…위반 시 AI 폐기까지",
+   "source": "전자신문",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9lc04xcEZYLXczaENpZmczTFlhd2YwanJzejR0elR2Vml3dHZHUDY0VmpVb0xGVHlYZXpsWDlfWEhYVzhzUFhyN2h3Y1EwQQ?oc=5",
+   "published": "2027-01-02 08:38 KST",
+   "written": "2027-01-02 10:10 KST"
+  },
+  {
    "id": "67ac891545ee",
    "kind": "news",
    "headline": "프랑스 타이어 회사 미쉐린 해킹당했다 — 일부 전산망 떼어내 서비스 차질 가능성, 복구 시점은 미정",
@@ -4785,23 +4801,7 @@
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5oRzc2SnRuOEs3dVZaSlJxamM3blpXaVNwSkw4dU96YVVBLUtfc20wNlRoMVp1a09oSl9WYXBtNTNodWVVZFExT25kaFRDN21fTGw5TnhVRTJ5RmUtcmRoV2J2TU16UQ?oc=5",
    "published": "2026-11-04 12:16 KST",
    "written": "2026-11-04 17:49 KST"
-  },
-  {
-   "id": "9a3b5d8d8435",
-   "kind": "news",
-   "headline": "금융당국, 빗썸·한양증권 해킹 통로 '다우오피스' 쓰는 금융사에 긴급 패치·보고 지시",
-   "bullets": [
-    "금융감독원이 빗썸·한양증권 해킹 경로로 지목된 그룹웨어 '다우오피스' 취약점을 금융권에 공유하고 긴급 패치 적용을 요구했다.",
-    "당국은 다우오피스를 쓰는 금융회사 명단을 모으고 있으며, 해당 회사는 패치 등 후속 조치를 마친 뒤 따로 보고해야 한다.",
-    "다우오피스 고객사는 약 1만7000곳, 사용자는 약 70만명이어서 추가 피해 가능성이 거론된다."
-   ],
-   "summary": "빗썸은 10월 27일 다우오피스에 외부 비인가자가 침입해 6444명의 개인정보가 유출됐고, 한양증권도 29일 같은 경로로 공격받아 고객정보 등이 유출됐다. 보안뉴스에 따르면 다우오피스 접근통제 미흡을 노린 제로데이(패치 전 취약점) 공격으로, 한국인터넷진흥원 공지 뒤 다우기술도 2일 대응에 나섰다. 금감원은 10월 30일 금융권에 취약점을 공유했고 4일 긴급 보안조치를 다시 당부했다.\n\n금융권에서는 대신증권·미래에셋자산운용 등 해킹 사고가 잇따르고 있어 당국이 외부 연결 시스템 전수 점검과 최고경영자 책임 강화를 추진 중이다. 같은 날 크라우드스트라이크는 국내 금융권 연쇄 공격에 쓰인 정황이 있는 AI 침투 도구 '아르텍스'가 중국 연계 조직의 세계 200여 기관 공격에도 쓰였다고 밝혔다. 남은 쟁점은 금융권 밖 다우오피스 사용 기업의 피해 규모다.",
-   "title": "금융당국, '해킹 통로' 지목 다우오피스 관련 보안조치 당부",
-   "source": "연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IeWVNcXE4LV83dHRMcmJrWXlmaWFLOGlDWmxNMVoyUG9rV2RiNkZxQnF3a0pLX09uLUpCMWNZU2RBME1ORzVhOTBUa1RMT0xxcUFoXzFhRWZheHIxVUZWU9IBYEFVX3lxTE9IeWVNcXE4LV83dHRMcmJrWXlmaWFLOGlDWmxNMVoyUG9rV2RiNkZxQnF3a0pLX09uLUpCMWNZU2RBME1ORzVhOTBUa1RMT0xxcUFoXzFhRWZheHIxVUZWUw?oc=5",
-   "published": "2026-11-04 15:17 KST",
-   "written": "2026-11-04 17:27 KST"
   }
  ],
- "updated": "2027-01-02 08:12 KST"
+ "updated": "2027-01-02 10:10 KST"
 }
