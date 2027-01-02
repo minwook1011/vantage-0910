@@ -383,11 +383,30 @@ def calendar_bea():
     return out
 
 
+def bea_start_year(html, months):
+    """표 첫 행의 연도를 'Personal Income and Outlays, <대상월> <연도>' 행들로 역산한다(다수결).
+    머리글은 믿을 수 없다 — 2027-01-02 에 2027년 표가 'Year 2026' 머리글로 나와 GDP·PCE 일정이 통째로 사라졌다."""
+    votes, rolled, prev_month = {}, 0, 0
+    for row in re.findall(r"<tr[^>]*>(.*?)</tr>", html, re.S):
+        t = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", row)).strip()
+        m = re.match(r"([A-Z][a-z]+) \d{1,2} \d{1,2}:\d{2} (?:AM|PM)", t)
+        if not m or m.group(1) not in months:
+            continue
+        mo = months[m.group(1)]
+        rolled += mo < prev_month
+        prev_month = mo
+        ref = re.search(r"Personal Income and Outlays, ([A-Z][a-z]+) (20\d\d)", t)
+        if ref and ref.group(1) in months:
+            y = int(ref.group(2)) + (months[ref.group(1)] > mo) - rolled   # 12월분을 1월에 발표하면 다음 해
+            votes[y] = votes.get(y, 0) + 1
+    return max(votes, key=votes.get) if votes else None
+
+
 def parse_bea_schedule(html, base_year):
-    head = re.search(r"Year (20\d\d)", re.sub(r"<[^>]+>", "", html))   # 표 머리글 'Year 2027'
-    out, yr, prev_month = [], int(head.group(1)) if head else base_year, 0
     months = {m: i for i, m in enumerate(["January", "February", "March", "April", "May", "June", "July", "August",
                                            "September", "October", "November", "December"], 1)}
+    head = re.search(r"Year (20\d\d)", re.sub(r"<[^>]+>", "", html))   # 표 머리글 'Year 2027' (대상월로 못 정할 때만)
+    out, yr, prev_month = [], bea_start_year(html, months) or (int(head.group(1)) if head else base_year), 0
     for row in re.findall(r"<tr[^>]*>(.*?)</tr>", html, re.S):
         t = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", row)).strip()
         m = re.match(r"([A-Z][a-z]+) (\d{1,2}) (\d{1,2}:\d{2}) (AM|PM)", t)
@@ -711,6 +730,9 @@ def main(watch_only=False):
             status["calendar_" + name] = f"fail: {ex}"; log(f"  [일정 {name} 실패] {ex}")
     if not events and prev.get("calendar"):
         events = prev["calendar"]
+    # BEA 표는 해가 바뀌면 새해 일정만 남는다 — 이미 지난 작년 GDP·PCE 발표는 직전 JSON 에서 이어받는다(2027-01-02)
+    bea_first = min((e["date"] for e in events if e["key"] in ("gdp", "pce")), default="9999")
+    events += [e for e in prev.get("calendar") or [] if e["key"] in ("gdp", "pce") and e["date"] < min(bea_first, TODAY.isoformat())]
     lo, hi = (TODAY - timedelta(days=60)).isoformat(), (TODAY + timedelta(days=120)).isoformat()
     events = sorted({(e["date"], e["key"], e["title"]): e for e in events if lo <= e["date"] <= hi}.values(),
                     key=lambda e: (e["date"], e["time_et"]))
