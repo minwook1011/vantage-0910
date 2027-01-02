@@ -3,6 +3,22 @@
  "slug": "t-678e8450",
  "items": [
   {
+   "id": "f97c8b9db0bb",
+   "kind": "news",
+   "headline": "대만 엔노콘, 싱가포르 보안회사 NERA와 자회사 캐스웰 서비스 합친다 — 보안 장비에서 동남아 보안 서비스로 확장",
+   "bullets": [
+    "엔노콘(樺漢)의 주푸취안 회장이 지분 약 65%를 가진 싱가포르 상장사 NERA와 네트워크 보안 장비 자회사 캐스웰(瑞祺電通)의 서비스를 통합하겠다고 밝혔다.",
+    "설계·개발부터 마케팅, 사후 서비스까지 한 번에 제공하고 동남아 각국으로 넓히는 계획이다.",
+    "캐스웰이 2026년 4월 인수한 홍콩 보안 서비스 회사 네트워크박스의 기술도 NERA와 묶는다."
+   ],
+   "summary": "엔노콘 그룹의 보안 사업은 지금까지 캐스웰의 네트워크 보안 장비가 중심이었다. AI 발전과 잇따른 해킹으로 보안 수요가 커지자 그룹 안의 회사들을 묶어 더 큰 시장에 들어가기로 했다. 주 회장은 엔노콘과 캐스웰의 회장을 함께 맡고 있다.\n\nNERA는 엔노콘이 2024년 하반기에 투자한 회사로, 아시아태평양·유럽·중동·아프리카 16개 국가·지역에서 통신망, 보안, 클라우드·데이터센터 사업을 한다. 네트워크박스는 월 구독료를 받는 방식이며 2026년 매출은 약 1억8,000만~2억대만달러로 예상됐다. 장비를 한 번 파는 데서 벗어나 꾸준히 들어오는 서비스 매출을 늘리려는 인수였다.\n\n캐스웰은 독일·싱가포르 등 해외 협력사도 통합해 2027년부터 인수 효과를 차례로 내는 것이 목표다. 이번 발표는 계획 단계로, NERA와의 통합 시기와 방식, 예상 매출은 나오지 않았다.",
+   "title": "樺漢規劃整合 NERA 與瑞祺電技術 打造資安「一條鞭」服務",
+   "source": "經濟日報",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wZFlFVEZXWjQtVHpwVkFvRWlYdU1fcUtwUGQ3djRvT0xlWjRQalRSMmo0SnpSQkxtejFOenVpdzJzZ0JZZWc2SGtLUDROX0tSRHlQeE5Uc3BaZ9IBX0FVX3lxTE41NmRvNlBYYTN5dUFpQ3RoSW0xMzdNRTZTV2JYeWtvb21tTkxFYWJOUFNYamtibHdBeFFWUm1CNU9saTFoQXQ1Q3F0aUllZDhKdmFfcjVHeUJOc0diNFUw?oc=5",
+   "published": "2027-01-01 17:00 KST",
+   "written": "2027-01-02 22:08 KST"
+  },
+  {
    "id": "a85f095789c7",
    "kind": "news",
    "headline": "[후속] PDF 프로그램 회사 폭싯 해킹, 피해 서비스 더 나왔다 — 고객사 마이크로소프트 계정에 무단 로그인도 확인",
@@ -4785,23 +4801,7 @@
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WbkxSTEluLS1PZDdhbkJiSFZ1VHVmQXBlTlBWd1FkM2NubmEwRV82YUpqWVJ2cFJTcUJSeFp2VmJScWp1aU1OeEZNbzNwd3NMNldz?oc=5",
    "published": "2026-11-04 22:22 KST",
    "written": "2026-11-04 22:50 KST"
-  },
-  {
-   "id": "e6c9fbe50c3e",
-   "kind": "news",
-   "headline": "[후속] 바이낸스 초기 조사 보고서 — 북한 해커, 가짜 채용 면접으로 엔지니어 PC 감염시켜 5개월 다단계 침투",
-   "bullets": [
-    "바이낸스가 3일(현지시간) 63억달러(약 8조4,000억원) 해킹의 초기 조사 보고서를 내고 '가짜 채용 면접'이 침투 입구였다고 밝혔다.",
-    "공격은 6월 악성 소프트웨어 공급망 공격으로 시작했고, 9월 구직 플랫폼으로 다른 엔지니어에게 접근해 면접 과제 파일에 악성코드를 심었다. 사내 AI 도구도 악용됐다.",
-    "바이낸스는 도난 자산 손실을 이용자가 아닌 회사가 부담하겠다고 했다."
-   ],
-   "summary": "10월 29일 해킹 발생 뒤 처음 나온 회사 공식 경위 설명이다. 바이낸스는 이번 사고를 단순 피싱이 아닌 '정교한 다단계 공격'으로 규정했다. 미국 연방수사국(FBI)은 공격 주체를 북한으로 지목한 상태다. 보도에 따르면 가짜 면접관은 경계심을 풀려고 사생활 사진이 담긴 소셜미디어 계정까지 보여줬고, 1차 화상 면접 뒤 과제 파일을 내려받게 하는 방식이었다.\n\n블록체인 분석업체 체이널리시스는 북한 연계 가짜 면접·악성코드 수법 피해가 지난 18개월간 1,430만달러(약 192억원)를 넘었다고 분석했다. 개인 지갑부터 탈중앙화자율조직까지 수십 건 공격으로 수법을 다듬은 끝에 이번 사건이 나왔다는 설명이다.\n\n바이낸스는 이번 내용이 초기 분석이라 독립 검증으로 추가 사실을 확인하겠다고 했다. 출금 정상화 시점과 지급능력 검증이 다음 쟁점이다.",
-   "title": "바이낸스 해킹, 가짜 채용 면접서 시작…北 해커 수개월간 침투",
-   "source": "지디넷코리아",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53U1huME1MVmRuNFAtRzV6T2ljQzZ6VU1vOThERm9oNXdpOWM3X3BDYWQ2ZGtlSHNVSlh3OHQ5UldYSmRWdHZWVmNnaURVeWVZMUxObHZB?oc=5",
-   "published": "2026-11-04 10:06 KST",
-   "written": "2026-11-04 18:21 KST"
   }
  ],
- "updated": "2027-01-02 12:12 KST"
+ "updated": "2027-01-02 22:08 KST"
 }
