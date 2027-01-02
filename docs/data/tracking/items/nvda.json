@@ -3,6 +3,22 @@
  "slug": "nvda",
  "items": [
   {
+   "id": "64bdc07a39df",
+   "kind": "news",
+   "headline": "[후속] 미국 대중국 AI 칩 수출통제법 발효됐다 — 트럼프 서명 없이 자동으로 법률 확정, 중국은 희토류로 맞설 가능성",
+   "bullets": [
+    "트럼프 대통령이 시한인 1일까지 서명도 거부권 행사도 하지 않아 법이 2일(현지시간) 자동으로 발효됐다.",
+    "상무부는 중국 등 우려국에 엔비디아 블랙웰급 첨단 AI 칩 수출 허가를 내줄 수 없다. H200처럼 성능이 낮은 칩은 허가를 받아 팔 길이 남아 있다.",
+    "수출통제를 어기면 내는 벌금은 건당 약 37만4,000달러에서 120만달러로 오른다. 정부가 사건을 제기할 수 있는 기간도 5년에서 10년으로 늘어난다."
+   ],
+   "summary": "모든 조항이 한꺼번에 적용되지는 않는다. 데이터센터용 칩과 서버에 빼돌려지지 않았는지 확인하는 장치를 넣는 의무는 1년 안에 시행된다. 동맹국이 중국으로 가는 반도체 장비를 미국 수준으로 통제하도록 규정을 만드는 데는 150일이 주어진다.\n\n로이터는 AMD와 브로드컴, 네덜란드 장비회사 ASML의 매출도 타격을 받을 수 있다고 봤다. 엔비디아는 이번 분기 매출 전망에 중국 데이터센터 매출을 이미 넣지 않았다. 삼성전자와 SK하이닉스의 중국 공장은 장비 통제 조항의 직접 적용을 피할 것으로 보이지만, 미국산 장비를 들여오는 연간 허가는 따로 받아야 한다.\n\n남은 변수는 중국의 대응이다. 중국은 양국 관계를 심각하게 해칠 것이라고 반발해 왔고, 희토류 수출을 폭넓게 제한하는 방안을 검토해 온 것으로 알려졌다.",
+   "title": "US restricts China's access to AI chips following Nvidia scandal",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
+   "published": "2027-01-02 14:49 KST",
+   "written": "2027-01-02 16:10 KST"
+  },
+  {
    "id": "d1ae837f72d9",
    "kind": "news",
    "headline": "영국 블루웨일 펀드, 엔비디아 보유 비중 줄인다(FT) — 지난해 5월 말 기준 펀드의 9.9%를 담았던 종목",
@@ -2659,5 +2675,5 @@
    "written": "2026-10-13 11:47 KST"
   }
  ],
- "updated": "2027-01-02 14:12 KST"
+ "updated": "2027-01-02 16:10 KST"
 }
