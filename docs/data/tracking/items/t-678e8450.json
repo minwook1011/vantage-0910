@@ -3,6 +3,22 @@
  "slug": "t-678e8450",
  "items": [
   {
+   "id": "a85f095789c7",
+   "kind": "news",
+   "headline": "[후속] PDF 프로그램 회사 폭싯 해킹, 피해 서비스 더 나왔다 — 고객사 마이크로소프트 계정에 무단 로그인도 확인",
+   "bullets": [
+    "폭싯이 1월 1일(현지시간) 조사 과정에서 피해를 본 서비스를 추가로 확인했다고 밝혔다. 처음 알려진 곳은 기업용 관리 도구인 '관리자 콘솔'이다.",
+    "해커는 관리자 콘솔의 권한 확인 허점을 뚫고 일부 고객사의 연동 설정과 접속 키를 빼냈다. 고객사의 마이크로소프트 로그인 서비스(엔트라 ID) 앱에 무단 로그인한 흔적도 나왔다.",
+    "긴급 수정판이 나왔지만 이미 새 나간 키까지 막아 주지는 못한다. 폭싯은 이상 징후가 없어도 직원 명부 연동에 쓰는 키를 지우라고 고객사에 요청했다."
+   ],
+   "summary": "폭싯 공지를 보면 이번 사건과 연결된 무단 활동은 11월 24일부터 있었다. 회사가 이상 활동을 알아챈 건 12월 29일이고, 공격에 쓰인 인터넷 주소 차단과 고객 통지는 31일에 시작했다. 첫 활동부터 탐지까지 한 달 넘게 걸렸다.\n\n빠져나간 키로는 앱에 준 권한에 따라 고객사의 직원 명부 정보를 볼 수 있다. 폭싯은 안전하다고 공지할 때까지 새 키를 만들거나 연동을 다시 켜지 말라고 했다. 앱에 메일이나 쓰기 권한이 있으면 우선 조사하라고도 안내했다.\n\n피해 고객사 수와 다른 데이터가 더 유출됐는지는 아직 조사 중이다. 이번에 추가된 서비스 이름은 보도자료 본문을 열지 못해 확인하지 못했다.",
+   "title": "Foxit Provides Update on Cybersecurity Incident; Investigation Identifies Additional Affected Services",
+   "source": "Business Wire",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZjQ0aW50ZFdUa09UVXN1cEp1c2FCaUt4S0ZZNWxnX05FS2lNZXRRQnpYQlgxNUFqeE9RQkE0bzdhY2RXUkZKdFVYWmpibHpqY0lhMXNMM3E0VklhM1BoN0I3ZFg3YVVKVWJESTVyeFIweG1qSHZ0ZzhpdzJVelNTMWh6ajh3VTRWanF6cDl4Q3hTd2JyVHl2bEdoOG9fdFl5THVNSEUyUTFjZ0RDNzFYU3lsaVg1OVZrTEFMX0k2V0VJbVhFLXhaLVpqcVE0cWhOSFNNNTlhbXBfSk5LczIwRU5zbkoyYUFuWGdrTjNFUQ?oc=5",
+   "published": "2027-01-02 09:14 KST",
+   "written": "2027-01-02 12:12 KST"
+  },
+  {
    "id": "047319c0ad89",
    "kind": "news",
    "headline": "중국, AI 자율 해킹 통제 의무화한다 — 첫 AI 종합법 초안 공개, 심하게 어기면 AI 폐기 명령까지",
@@ -4785,23 +4801,7 @@
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53U1huME1MVmRuNFAtRzV6T2ljQzZ6VU1vOThERm9oNXdpOWM3X3BDYWQ2ZGtlSHNVSlh3OHQ5UldYSmRWdHZWVmNnaURVeWVZMUxObHZB?oc=5",
    "published": "2026-11-04 10:06 KST",
    "written": "2026-11-04 18:21 KST"
-  },
-  {
-   "id": "b054cbf3c3a2",
-   "kind": "news",
-   "headline": "K-LNG, 9월 해킹 의혹 LNG선 '비빗 아프리카'를 선대 교환으로 떠안아 — 운항 제어(OT) 보안 자체 점검 준비",
-   "bullets": [
-    "K-LNG(옛 SK해운)가 에이치라인해운에서 넘겨받는 LNG 운반선 16척에, 9월 해킹 추정 사고를 겪은 17만4103㎥급 '비빗 아프리카 LNG'가 포함됐다.",
-    "이 배는 9월 화물 모니터링 시스템 오작동으로 하역을 못 했고, 선원들이 한국선급·이탈리아 해안경비대에 사이버 공격 가능성을 보고했지만 원인은 아직 공식적으로 밝혀지지 않았다.",
-    "에이치라인은 한국인터넷진흥원·해양수산부와 조사를 마쳤고 엔진 제어 장비는 인터넷망과 분리돼 무관하다는 입장이지만, K-LNG는 운항 제어 시스템 보안을 연내 자체 점검할 계획이다."
-   ],
-   "summary": "이번 이전은 두 회사의 대주주 한앤컴퍼니가 계열사 선대를 재편하면서 생겼다. LNG 운반선은 K-LNG로, 탱커·벌크선은 에이치라인으로 몰기로 하고, K-LNG가 LNG선 16척을 받는 대신 초대형원유운반선 11척과 제품운반선 1척을 넘긴다. 선박에 붙은 장기운송계약과 승선 인력도 함께 옮기며, 화주·대주단 동의를 거쳐 연내 거래 종결이 목표다.\n\n쟁점은 선박 보안이다. 배는 정보기술 시스템과 운항을 감시·제어하는 운영기술(OT) 시스템으로 나뉘는데, 위성항법·선박자동식별장치·위성통신을 쓰면서 둘이 연결되는 추세다. K-LNG는 조사에 참여하지 않았고 운영기술 쪽 점검이 빠졌다고 우려한다.\n\n인수 뒤 비슷한 사고가 나면 수리·복구비, 운항 중단 손실, 화주에 대한 계약 책임이 따른다. 사고 원인이 인수 전부터 있던 결함인지 가려야 책임 주체도 정해지므로, K-LNG 자체 점검 결과가 관건이다.",
-   "title": "해킹 의혹 LNG선 떠안는 K-LNG의 '속앓이'",
-   "source": "디일렉",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5oRzc2SnRuOEs3dVZaSlJxamM3blpXaVNwSkw4dU96YVVBLUtfc20wNlRoMVp1a09oSl9WYXBtNTNodWVVZFExT25kaFRDN21fTGw5TnhVRTJ5RmUtcmRoV2J2TU16UQ?oc=5",
-   "published": "2026-11-04 12:16 KST",
-   "written": "2026-11-04 17:49 KST"
   }
  ],
- "updated": "2027-01-02 10:10 KST"
+ "updated": "2027-01-02 12:12 KST"
 }
