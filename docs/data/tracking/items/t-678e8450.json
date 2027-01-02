@@ -3,6 +3,22 @@
  "slug": "t-678e8450",
  "items": [
   {
+   "id": "9ec5c2c7cd0b",
+   "kind": "news",
+   "headline": "고려대도 해킹당했다 — 교수·강사·직원 주민번호·계좌번호 유출, 침입 12일 뒤에야 발견",
+   "bullets": [
+    "외부인이 지난달 19일 오전 4~5시 고려대 정보시스템에 몰래 들어가 교원·강사·직원 일부의 주민등록번호와 계좌번호를 빼냈다.",
+    "학교는 12일이 지난 31일에야 의심 정황을 발견했다. 피해 인원은 공개하지 않았고, 비밀번호는 유출되지 않았다고 밝혔다.",
+    "교육부는 대학 해킹이 잇따르자 지난달 25일 전국 380여개 대학에 해외 인터넷주소로 주요 시스템에 접속하는 것을 제한하라고 긴급 권고했다."
+   ],
+   "summary": "공격자는 특정 구성원의 아이디·비밀번호와 일부 업무용 소프트웨어의 취약점 등을 이용했다. 이름·생년월일·연락처·주소·이메일·직위도 함께 나갔고, 자격증 등록 정보나 동호회 가입 정보가 유출된 사람도 있다. 고려대는 서버를 격리하고 공격자 주소와 유출 경로를 막은 뒤 교육부와 개인정보보호위원회에 신고했다.\n\n고려대는 2000년 정보보호대학원을 세워 보안 전문가를 2,000명 넘게 배출한 곳이라 충격이 더 크다. 다른 대학도 잇따라 뚫렸다. 연세대는 지난달 24일 대표 웹사이트와 포털이 약 2시간 15분 동안 침입당해 주민등록번호 등 11개 항목이 유출됐고, 서울대는 지난달 30일 이메일 유지보수 업체를 거친 공격으로 이용자 정보가 빠져나갔다.\n\n정확한 피해 규모와 사고 원인은 아직 나오지 않았다. 고려대는 원인을 밝히고 보안 체계 전반을 고치겠다며, 학교나 금융기관을 사칭한 문자에 주의하라고 당부했다.",
+   "title": "'정보보호 명문' 고려대마저…해킹에 주민번호·계좌번호 유출",
+   "source": "지디넷코리아",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NNnRTWmVKb2xhZWcwcnVrZEJjSE1VaTE2MzdWN1BoVUF1cFc5SHd2UWtzaHkzU0F6T3FYY210MngtTVVGZDZmYVJSaG1VQ19FZGNPdE5n?oc=5",
+   "published": "2027-01-02 22:44 KST",
+   "written": "2027-01-03 00:10 KST"
+  },
+  {
    "id": "f97c8b9db0bb",
    "kind": "news",
    "headline": "대만 엔노콘, 싱가포르 보안회사 NERA와 자회사 캐스웰 서비스 합친다 — 보안 장비에서 동남아 보안 서비스로 확장",
@@ -4785,23 +4801,7 @@
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ2xFRW9MOWEwU3JycjVpd01ubTdRV1VBZW5vdWJEU0VPbWttU1h2NDFuekFCQTlpR21qN25NaTNlbWVwc3Q5X0tpd1hEa1RzXzljalA5ZDJtcFFYRUNMZ2phMkFvNTJMN1cwUUR0TF9tbmRaZ3BHMnBXLVhuUVl0c20zdTVNWEtrU3hBTE0ta0ppM3FSNEpQblR3TzRzMTJUT3R2ZnNsSk5xVEE?oc=5",
    "published": "2026-11-05 01:20 KST",
    "written": "2026-11-05 02:47 KST"
-  },
-  {
-   "id": "c2372f647938",
-   "kind": "news",
-   "headline": "프랑스 혈액원(EFS) 혈장 시설 3곳 냉장고 해킹 — 유럽 슈퍼마켓 냉장·냉동고 해킹 이어 보건기관까지 표적",
-   "bullets": [
-    "프랑스 혈액원(EFS)의 혈장 시설 3곳이 냉장 설비를 노린 사이버 공격을 받았다.",
-    "혈액원은 이상 징후를 빨리 잡아 손상을 막았다며, 보건 문제나 혈액 제제 손실은 없고 서비스도 정상이라고 밝혔다.",
-    "프랑스 보건부와 사이버 당국이 정확한 경위를 조사 중이다."
-   ],
-   "summary": "최근 유럽 여러 나라에서 대형 슈퍼마켓의 냉장·냉동 시설이 해킹으로 잇따라 오작동한 데 이어, 이번에는 혈액을 보관하는 보건기관의 냉장 시설이 공격 대상이 됐다. 냉장 설비처럼 인터넷에 연결된 운영 장비(운영기술·OT)가 표적이 되는 흐름이 사무용 전산망을 넘어 공공 보건 인프라로 번지고 있다는 점이 핵심이다.\n\n이번 공격으로 실제 피해는 없었다. 다만 누가 어떤 방식으로 침투했는지, 슈퍼마켓 공격과 같은 세력인지는 아직 밝혀지지 않았다. 당국 조사 결과와 다른 의료기관으로 공격이 번지는지가 남은 쟁점이다.",
-   "title": "프랑스서 혈액은행 냉장고 해킹…슈퍼마켓 이어 표적 확산",
-   "source": "뉴스1",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WbkxSTEluLS1PZDdhbkJiSFZ1VHVmQXBlTlBWd1FkM2NubmEwRV82YUpqWVJ2cFJTcUJSeFp2VmJScWp1aU1OeEZNbzNwd3NMNldz?oc=5",
-   "published": "2026-11-04 22:22 KST",
-   "written": "2026-11-04 22:50 KST"
   }
  ],
- "updated": "2027-01-02 22:08 KST"
+ "updated": "2027-01-03 00:10 KST"
 }
